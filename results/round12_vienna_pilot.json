@@ -1,0 +1,164 @@
+{
+  "source": "https://researchdata.tuwien.at/api/records/0g1we-dm372/files/datasets.zip/content",
+  "scope": "One rig traversal, no verified pedestrians or model calibration result",
+  "roles": {
+    "Fixed RTK": 192,
+    "Code RTK": 47
+  },
+  "RTK_rows": 239,
+  "phone_gps_fixes": 262,
+  "excluded_fused_fix_rows": 262,
+  "phone_uncal_acc_rows": 26691,
+  "anchor_max_abs_residual_ms": 4.642781,
+  "notes": "The archive pairs these streams by dataset_08. Selection uses timestamps exclusively; no adaptive clock fit to positions.",
+  "clock_candidates": {
+    "literal_CET_UTC_plus_1": {
+      "gps_inside_reference": 0,
+      "reference_inside_gps": 0
+    },
+    "Vienna_civil_local_time": {
+      "gps_inside_reference": 239,
+      "reference_inside_gps": 239
+    }
+  },
+  "matched_clock": "Vienna_civil_local_time",
+  "spatial_scope": "RTK easting/northing used internally for chord-length gate; no phone-to-rover frame transformation validated",
+  "quality_scope": "Fixed versus code RTK flag only, no validated midpoint-error bound or lever-arm correction",
+  "all_RTK_roles": {
+    "event_clock": {
+      "attempted": 8,
+      "eligible": 8,
+      "both_signs": 8
+    },
+    "clock_sensitivity": {
+      "logger_utc": {
+        "counts": {
+          "attempted": 8,
+          "eligible": 8,
+          "both_signs": 8
+        },
+        "gain": 0,
+        "loss": 0
+      },
+      "event_minus_50ms": {
+        "counts": {
+          "attempted": 8,
+          "eligible": 8,
+          "both_signs": 8
+        },
+        "gain": 0,
+        "loss": 0
+      },
+      "event_plus_50ms": {
+        "counts": {
+          "attempted": 8,
+          "eligible": 8,
+          "both_signs": 8
+        },
+        "gain": 0,
+        "loss": 0
+      },
+      "reference_label_-1s": {
+        "counts": {
+          "attempted": 8,
+          "eligible": 8,
+          "both_signs": 8
+        },
+        "gain": 0,
+        "loss": 0
+      },
+      "reference_label_+1s": {
+        "counts": {
+          "attempted": 8,
+          "eligible": 8,
+          "both_signs": 8
+        },
+        "gain": 0,
+        "loss": 0
+      }
+    }
+  },
+  "fixed_RTK_only": {
+    "event_clock": {
+      "attempted": 8,
+      "code_reference_touch": 7,
+      "eligible": 1,
+      "both_signs": 1
+    },
+    "clock_sensitivity": {
+      "logger_utc": {
+        "counts": {
+          "attempted": 8,
+          "code_reference_touch": 7,
+          "eligible": 1,
+          "both_signs": 1
+        },
+        "gain": 0,
+        "loss": 0
+      },
+      "event_minus_50ms": {
+        "counts": {
+          "attempted": 8,
+          "code_reference_touch": 7,
+          "eligible": 1,
+          "both_signs": 1
+        },
+        "gain": 0,
+        "loss": 0
+      },
+      "event_plus_50ms": {
+        "counts": {
+          "attempted": 8,
+          "code_reference_touch": 7,
+          "eligible": 1,
+          "both_signs": 1
+        },
+        "gain": 0,
+        "loss": 0
+      },
+      "reference_label_-1s": {
+        "counts": {
+          "attempted": 8,
+          "eligible": 3,
+          "both_signs": 3,
+          "code_reference_touch": 5
+        },
+        "gain": 2,
+        "loss": 0
+      },
+      "reference_label_+1s": {
+        "counts": {
+          "attempted": 8,
+          "eligible": 3,
+          "both_signs": 3,
+          "code_reference_touch": 5
+        },
+        "gain": 2,
+        "loss": 0
+      }
+    }
+  },
+  "reference_horizontal_step_speed_mps": {
+    "50": 1.1787188505544424,
+    "95": 1.3830756988171697,
+    "100": 1.6808021892860325
+  },
+  "recording_span_overlap_s": 238.0,
+  "extraction": {
+    "downloaded_bytes": 6035185,
+    "member_checks": [
+      {
+        "path": "dataset_forest_area/dataset_08/Google Pixel 9 Pro/gnss_log_2026_09_22_11_28_36.txt",
+        "bytes": 24453216,
+        "crc32": "2ec986a4",
+        "sha256": "7e9845e2029dec5aaef0d508268a9513fe938a4c26254894c88f60d08bacc696"
+      },
+      {
+        "path": "dataset_forest_area/dataset_08/RTK_points.txt",
+        "bytes": 37426,
+        "crc32": "fc8f3b1d",
+        "sha256": "74544e42a1e79154bc376781979fce4169555663a084e0698330c587f1b2fe45"
+      }
+    ]
+  }
+}

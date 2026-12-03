@@ -86,3 +86,10 @@ The [direction control](docs/round11_mirror_control.md) shows how independently
 sampled excerpts can create directional coverage gaps before any
 direction-by-mask effect is established. The two directions now see exactly
 the same records with mirrored timestamps and masks.
+
+## Round 12: external TU Wien source qualification
+The [one-run independent RTK audit](docs/round12_vienna_source.md)
+finds that time convention and reference solution quality are separate gates:
+8/8 device-windows have matched supported masks, but only 1/8 has fixed
+RTK at all target/endpoint brackets under the primary clock interpretation.
+The note also indexes the completed evidence and remaining real-data gaps.
