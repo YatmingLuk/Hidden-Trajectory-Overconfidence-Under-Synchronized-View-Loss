@@ -74,3 +74,9 @@ probe sensitivity to missing links; one informative contrast changes by
 The [Gaussian oracle](docs/round09_gaussian_oracle.md) separates genuine
 information loss from pooled interval undercoverage. Equal observation counts
 do not ensure the same amount of information or even order the masks.
+
+## Round 10: practical recalibration at equal interval width
+[Width-budget results](docs/round10_width_budget.md) distinguish a higher
+synchronous-arm coverage from a genuine improvement: sign-only reallocation
+improved that arm but worsened minimum offset coverage and interval score
+on both held-out street shapes in the informative synthetic settings.
