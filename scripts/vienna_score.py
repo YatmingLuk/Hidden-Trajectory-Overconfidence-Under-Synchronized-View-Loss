@@ -172,7 +172,7 @@ def setup(raw,n):
     return g,a,r,pe,re,acc,eligible,dual,robust,frame
 
 
-def one_rig(data):
+def one_rig(data, collect=None):
     g,a,r,pe,re,acc,eligible,dual,robust,frame=data
     result=Counter()
     rows=[]
@@ -234,6 +234,8 @@ def one_rig(data):
                 d[f"coverage_delta_bound/{tag}/radius_{rad:g}m"]=np.mean(
                     [ref_coverage_delta(S,p,y[0]-rad,y[0]+rad) for p in oo],axis=0)
         rows.append(d)
+    if collect is not None:
+        collect.extend(rows)
     return dict(frame=frame, counts=dict(result), aggregates=describe(rows))
 
 
