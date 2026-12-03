@@ -80,3 +80,9 @@ do not ensure the same amount of information or even order the masks.
 synchronous-arm coverage from a genuine improvement: sign-only reallocation
 improved that arm but worsened minimum offset coverage and interval score
 on both held-out street shapes in the informative synthetic settings.
+
+## Round 11: strict physical direction and mask reflection
+The [direction control](docs/round11_mirror_control.md) shows how independently
+sampled excerpts can create directional coverage gaps before any
+direction-by-mask effect is established. The two directions now see exactly
+the same records with mirrored timestamps and masks.
