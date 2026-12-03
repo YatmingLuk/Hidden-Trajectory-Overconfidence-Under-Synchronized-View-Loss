@@ -53,8 +53,8 @@ def read_ref(p):
     return t,pos,np.array(quality),cq
 
 
-def run_one(root,n):
-    desc,ref,phone=[root/x for x in pathnames(n)]
+def run_one(root,n,paths=None):
+    desc,ref,phone=[root/x for x in (pathnames(n) if paths is None else paths)]
     desc_data=desc.read_text()
     times=re.search(r"^UTC:\s*(.+)$",desc_data,re.MULTILINE)
     if not times or "measurement type: kinematic" not in desc_data:
