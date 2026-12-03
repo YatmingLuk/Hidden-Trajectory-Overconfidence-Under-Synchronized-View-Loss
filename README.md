@@ -106,3 +106,9 @@ found 14 candidate rig recordings on three dates without opening the full
 archive. The single selected phone confirmed 9 phase-quality matched
 device-windows (8 stable under the reference label stress), not 21:
 reference-only availability is not a paired-data denominator.
+
+## Round 15: prospective three-date support check
+[Top-reference candidates on two additional dates](docs/round15_vienna_prospective.md)
+replicate paired mask feasibility under the phase-quality gate. The primary
+three-date set contains 31/48 qualified device-windows; 30 are stable to
+the reference label stress. This does not certify person-disjoint calibration.
