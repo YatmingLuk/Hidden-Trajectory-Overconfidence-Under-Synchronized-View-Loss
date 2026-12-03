@@ -69,3 +69,8 @@ The [supplemental corridor experiment](docs/shanghai_repair_results.md)
 keeps the original network-exclusion audit intact. Nine explicit assumptions
 probe sensitivity to missing links; one informative contrast changes by
 3.70 percentage points. These are not measured pedestrian routes or field results.
+
+## Round 09: analytic information versus calibration control
+The [Gaussian oracle](docs/round09_gaussian_oracle.md) separates genuine
+information loss from pooled interval undercoverage. Equal observation counts
+do not ensure the same amount of information or even order the masks.
