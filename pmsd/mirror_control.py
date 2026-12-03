@@ -67,8 +67,9 @@ def get_starts(u,d,L,mode):
 
 def track(path,s,start,speed):
     t=start+np.r_[0.,np.cumsum(speed)]
-    if t[0]<0 or t[-1]>s[-1]:
+    if t[0]<-1e-12 or t[-1]>s[-1]+1e-12:
         raise ValueError("out of route")
+    t=np.clip(t,0.,s[-1])
     return np.column_stack([np.interp(t,s,path[:,i]) for i in range(2)])
 
 

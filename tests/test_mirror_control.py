@@ -16,6 +16,15 @@ class TestMirrorControl(TestCase):
                 x[np.isin(m.D,w)]=1e5; y[np.isin(m.D,t)]=2e5
                 np.testing.assert_array_equal(m.feature(v,k,rev),m.feature(m.View(x,y,v.chord,v.target),k,rev))
 
+    def test_endpoint_roundoff_does_not_allow_out_of_route(self):
+        s=np.array([0., 161.])
+        x=np.column_stack((s,s*0.))
+        speed=np.full(24,1.3)
+        q=m.track(x,s,np.nextafter(s[-1]-speed.sum(),np.inf),speed)
+        self.assertAlmostEqual(q[-1,0],s[-1])
+        with self.assertRaises(ValueError):
+            m.track(x,s,s[-1]-speed.sum()+.001,speed)
+
     def test_exact_evidence_pair_and_equivariance(self):
         rng=np.random.default_rng(42)
         route=p.procedural(rng);draw=p.latent(rng)
