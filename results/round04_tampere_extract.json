@@ -1,0 +1,31 @@
+{
+  "source": "https://zenodo.org/records/8340005/files/Android_GNSS_Dataset_Hervanta.zip?download=1",
+  "license": "CC-BY-4.0",
+  "downloaded_bytes": 1316325,
+  "member_checks": [
+    {
+      "path": "Android_GNSS_Dataset_Hervanta/readme.md",
+      "bytes": 9147,
+      "crc32": "f9aa7fef",
+      "sha256": "3597a4e41dacc09a4cd5a3fc5624de80bfd8867c18191c6e61df777d065c3ed9"
+    },
+    {
+      "path": "Android_GNSS_Dataset_Hervanta/S2_dynamic_campus/raw/log_SamsungA52_20230811101903.txt",
+      "bytes": 7726420,
+      "crc32": "435b8fdf",
+      "sha256": "4cfcc91181c6def6fa94ae77dd2582b10a1f09bf4f2b22cbfbc0844a34af4611"
+    },
+    {
+      "path": "Android_GNSS_Dataset_Hervanta/S2_dynamic_campus/_reference/rover/NMND17420010S_2023-08-11_07-29-33.pos",
+      "bytes": 97581,
+      "crc32": "74b7c3da",
+      "sha256": "517cd20ff23fb4aa7f53b2ac31eb13cccc99da804daeb72b4a1b19de2a3e1b67"
+    },
+    {
+      "path": "Android_GNSS_Dataset_Hervanta/S2_dynamic_campus/_reference/rover/NMND17420010S_2023-08-11_07-40-20.pos",
+      "bytes": 86791,
+      "crc32": "6ecb2877",
+      "sha256": "dd5a0e19257732b6b28c0b49ba939775d73e190feec933e9b7b78c41f7fa5141"
+    }
+  ]
+}

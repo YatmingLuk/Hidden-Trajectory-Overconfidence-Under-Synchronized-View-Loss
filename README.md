@@ -35,3 +35,9 @@ See [counts](results/round03_uliss.json) and the extraction/audit commands in th
 A [bounded Mobile-GVIO probe](docs/mobile_gvio_range_audit.md) retrieved the pinned
 Outdoor-1 reference member without downloading or expanding the ROS bag. This is a candidate
 for a subsequent independent data audit, not a replication result.
+
+## Round 04: second public-source ingest
+The [clock and mask support audit](docs/round04_clock_and_support.md) covers one licensed
+Tampere phone walk with an independently carried rover solution, and a bounded Mobile-GVIO
+ROS prefix. The Tampere logged UTC and event-clock assignments can produce equal denominators
+while changing which windows enter the paired experiment. No real-data model result is claimed.

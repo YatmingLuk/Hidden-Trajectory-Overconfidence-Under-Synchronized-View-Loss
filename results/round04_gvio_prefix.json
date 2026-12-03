@@ -1,0 +1,54 @@
+{
+  "protocol": "zip_prefix_only_no_full_member_crc",
+  "source": "https://zenodo.org/records/24711981/files/Outdoor-1.zip?download=1",
+  "compressed_prefix_bytes": 16777216,
+  "prefix_sha256": "ee6a606055b944da342d2a1e9ac533b8ed99b0e53c94db9389c9dd6c00ceba3f",
+  "decoded_prefix_bytes": 26154233,
+  "reference_rows": 3950,
+  "reference_span_s": 394.899820566,
+  "stats": {
+    "/gnss0": {
+      "valid": 1,
+      "unique": 1,
+      "nonmonotonic": 0,
+      "source_delta_median_ms": null,
+      "observed_span_s": 0.0,
+      "first_header_minus_reference_start_s": -286.988099099,
+      "last_header_minus_reference_start_s": -286.988099099,
+      "bag_minus_header_p50_ms": 0.0,
+      "in_reference_time_span": 0,
+      "nearest_reference_median_ms": null
+    },
+    "/imu0": {
+      "valid": 93,
+      "unique": 93,
+      "nonmonotonic": 0,
+      "source_delta_median_ms": 9.99999,
+      "observed_span_s": 0.919998646,
+      "first_header_minus_reference_start_s": -286.997237444,
+      "last_header_minus_reference_start_s": -286.077238798,
+      "bag_minus_header_p50_ms": 0.0,
+      "in_reference_time_span": 0,
+      "nearest_reference_median_ms": null
+    }
+  },
+  "bag": {
+    "connections": [
+      [
+        "/cam0/image_raw",
+        "sensor_msgs/Image"
+      ],
+      [
+        "/gnss0",
+        "sensor_msgs/NavSatFix"
+      ],
+      [
+        "/imu0",
+        "sensor_msgs/Imu"
+      ]
+    ],
+    "chunks": 28,
+    "excluded": {}
+  },
+  "nonclaims": "Prefix only: no asserted rest-of-track support, frame or device offset calibration, participant independence, or field model result."
+}

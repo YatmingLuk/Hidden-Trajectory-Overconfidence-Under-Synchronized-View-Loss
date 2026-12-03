@@ -1,0 +1,82 @@
+{
+  "scope": "one generic walking traversal; phone vs independently carried reference, no model or metro claim",
+  "search": "time-only GPST minus 18s; mount offset not removed; raw reference positions never fitted to phone",
+  "phone_valid_gps": 543,
+  "phone_valid_accelerometer": 6997,
+  "reference_candidates": [
+    {
+      "name": "NMND17420010S_2023-08-11_07-29-33.pos",
+      "matches": 543,
+      "overlap_s": 542.0
+    },
+    {
+      "name": "NMND17420010S_2023-08-11_07-40-20.pos",
+      "matches": 0,
+      "overlap_s": 0.0
+    }
+  ],
+  "accepted_reference": "NMND17420010S_2023-08-11_07-29-33.pos",
+  "reference_quality_codes": {
+    "1": 408,
+    "2": 270
+  },
+  "reference_median_reported_sd_m": [
+    0.0026,
+    0.0015
+  ],
+  "anchor_max_abs_residual_ms": 40.308501,
+  "accel_logged_utc_vs_event_clock_abs_median_ms": 1286.576993,
+  "accel_median_interval_ms": 95.95198,
+  "matched_gps_rows": 515,
+  "gps_to_interpolated_reference_distance_m": {
+    "median": 2.7685461915656955,
+    "p95": 5.825437186740196
+  },
+  "window_protocol": "24s nonoverlap, 1s grid, 10-cell block; 30s startup screen; 1.25s reference bracket cap; reference-derived endpoints used for feasibility only",
+  "window_counts": {
+    "attempted": 21,
+    "valid_shift": 15,
+    "both_signs": 14,
+    "reference_unavailable": 3,
+    "no_exact_positive_exchange": 2,
+    "short_chord": 1
+  },
+  "pair_support_clock_sensitivity": {
+    "event_clock_minus_50ms": {
+      "counts": {
+        "attempted": 21,
+        "valid_shift": 14,
+        "both_signs": 14,
+        "no_exact_positive_exchange": 3,
+        "reference_unavailable": 3,
+        "short_chord": 1
+      },
+      "gained_vs_event": 2,
+      "lost_vs_event": 3
+    },
+    "event_clock_plus_50ms": {
+      "counts": {
+        "attempted": 21,
+        "valid_shift": 16,
+        "both_signs": 13,
+        "no_exact_positive_exchange": 1,
+        "reference_unavailable": 3,
+        "short_chord": 1
+      },
+      "gained_vs_event": 2,
+      "lost_vs_event": 1
+    },
+    "logged_utc_column": {
+      "counts": {
+        "attempted": 21,
+        "valid_shift": 15,
+        "both_signs": 14,
+        "reference_unavailable": 3,
+        "no_exact_positive_exchange": 2,
+        "short_chord": 1
+      },
+      "gained_vs_event": 2,
+      "lost_vs_event": 2
+    }
+  }
+}
