@@ -1,5 +1,6 @@
 """Fixed-axis, startup-aligned ULISS foot-target scoring, no predictor fitting."""
 import argparse
+from collections import Counter
 import hashlib
 import json
 from pathlib import Path
@@ -62,7 +63,7 @@ def alignment(g, pe, a, acc, r, foot, lo):
     return (foot+shift if not failures else None),out
 
 
-def prepare(root,n):
+def prepare(root,n, align=alignment, guard_early=False, audit=None):
     group,name=cohorts(n)
     p=root/group/name
     f=read_numeric(p/"ground_truth/gt_trajectory.csv",3)
@@ -80,30 +81,41 @@ def prepare(root,n):
     pe,_=common_enu(lla,ecef(lla))
     lo=max(g[0],a[0],r[0])
     hi=min(g[-1],a[-1],r[-1])
-    re,frame=alignment(g,pe,a,acc,r,foot,lo)
+    re,frame=align(g,pe,a,acc,r,foot,lo)
     if re is None:
         return frame,None
     e,d,b=set(),set(),set()
+    count=Counter()
     for s in list(range((int(lo)//SEC+41)*SEC,int(hi)-24*SEC+1,24*SEC))[1:]:
+        count["later_windows_considered"]+=1
+        if guard_early and s-3*SEC//2<lo+64*SEC:
+            count["safety_margin_touch"]+=1
+            continue
         tg=(s,s+12*SEC,s+24*SEC)
         def qual(t):
             return all(brackets(t,q,GAP) is not None for q in tg)
         if not qual(r):
+            count["reference_unavailable"]+=1
             continue
         i,j=nearest(g,tg[0]),nearest(g,tg[-1])
         if i is None or j is None or np.linalg.norm(pe[j]-pe[i])<2:
+            count["endpoint_unavailable_or_short"]+=1
             continue
         grid=Grid(s,s+24*SEC,SEC)
         A,B=cells(g,g,grid),cells(a,a,grid)
         W=block(grid,10)
         if not len(A[grid.q]) or not len(B[grid.q]):
+            count["naturally_missing_midpoint"]+=1
             continue
         sh=offsets(grid,W,{j:[()]*len(v) for j,v in B.items()})
         if not sh:
+            count["no_exact_shift"]+=1
             continue
         e.add(s)
         if min(sh)<0<max(sh): d.add(s)
         if qual(r-SEC) and qual(r+SEC): b.add(s)
+    if audit is not None:
+        audit.update(count)
     return frame,(g,a,r,pe,re,acc,e,d,b,frame)
 
 
