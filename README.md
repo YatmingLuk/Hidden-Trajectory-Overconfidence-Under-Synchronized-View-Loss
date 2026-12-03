@@ -58,3 +58,8 @@ map of one mandatory-street interchange link. Neither is a measured passenger re
 [Matched mapped and straight trajectory experiments](docs/round07_map_pilot.md)
 show that the coverage contrast under synchronized synthetic gaps does not
 consistently carry over to the mapped trajectory. No field effect is inferred.
+
+## Round 08: second street-geometry stress test
+The [route gate](docs/round08_route_gate.md) records why West Nanjing Road
+was not simulated. The [Hongo-sanchome fallback](docs/round08_hongo_replication.md)
+uses the prior frozen simulator and a second public map shape, not field data.

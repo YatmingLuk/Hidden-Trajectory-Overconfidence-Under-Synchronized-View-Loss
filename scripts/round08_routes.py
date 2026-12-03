@@ -50,6 +50,7 @@ def main():
     p.add_argument("--download",action="store_true")
     a=p.parse_args()
     result={}
+    selected=None
     for key,(url,ids) in CASES.items():
         filename=a.raw/f"{key}.xml"
         if a.download:
@@ -66,9 +67,12 @@ def main():
             if not any(x["status"]=="connected" for x in result.values()):
                 chosen["audit_date"]="2026-12-03"
                 chosen["route_case"]=key
-                a.map.write_text(json.dumps(chosen,ensure_ascii=False,indent=2)+"\n")
+                selected=chosen
         result[key]=report
     a.summary.write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n")
+    if selected is None:
+        raise SystemExit("No qualified route; existing map output, if any, was not touched.")
+    a.map.write_text(json.dumps(selected,ensure_ascii=False,indent=2)+"\n")
 
 if __name__=="__main__":
     main()
