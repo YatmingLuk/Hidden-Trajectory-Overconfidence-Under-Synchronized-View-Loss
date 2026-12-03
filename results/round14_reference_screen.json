@@ -1,0 +1,866 @@
+{
+  "source": "https://researchdata.tuwien.at/api/records/y6gxm-6mg51/files/collected_data.zip/content",
+  "license": "CC-BY-4.0",
+  "scope": "Reference-only candidate screen before any additional phone log",
+  "range_checks": {
+    "zip_tail_sha256": "bdf794dadbadd35548659f8edc2d98f731a66bb027ad7dfd4a38950124d0414b",
+    "notes_and_reference": {
+      "10_12_2025": {
+        "status": "complete",
+        "downloaded_bytes": 536218,
+        "member_checks": [
+          {
+            "path": "collected_data/10_12_2025/dataset_06/description06.txt",
+            "bytes": 295,
+            "crc32": "0660c88f",
+            "sha256": "d5dc57acc4cd451b4d0c5a0c1de08f6f7c8d21b9685da2b6defeffb8be0722ce"
+          },
+          {
+            "path": "collected_data/10_12_2025/dataset_06/rover_trajectory_data/dataset_06_trajectory.txt",
+            "bytes": 8404,
+            "crc32": "33ecb64e",
+            "sha256": "5a1f3df12a12f9a66edfa44b5415d456881cbaa5f3e5988d092798d02ebc31a3"
+          },
+          {
+            "path": "collected_data/10_12_2025/dataset_07/description07.txt",
+            "bytes": 295,
+            "crc32": "cc12cca8",
+            "sha256": "a966a3f9b4ee905cae4492ac35fe5cab3fb308e85c244cb55fec8802235ed7c6"
+          },
+          {
+            "path": "collected_data/10_12_2025/dataset_07/rover_trajectory_data/dataset_07_trajectory.txt",
+            "bytes": 8143,
+            "crc32": "cdbb0e1c",
+            "sha256": "3a3cc78b4a46ee770771cd02e8a71d3487ef247eeb4dc49fdbbe1d3ff0db8f88"
+          },
+          {
+            "path": "collected_data/10_12_2025/dataset_08/description08.txt",
+            "bytes": 293,
+            "crc32": "08c661e6",
+            "sha256": "18a4eabba1735f30f233764151435c76f71016f2fb6817e1d343cee965efd8a3"
+          },
+          {
+            "path": "collected_data/10_12_2025/dataset_08/rover_trajectory_data/dataset_08_trajectory.txt",
+            "bytes": 10315,
+            "crc32": "fbcf4829",
+            "sha256": "b0ba34549d98af18a4d1fb47a4892be7d272bc953e115635eb9e22be760fb0f0"
+          },
+          {
+            "path": "collected_data/10_12_2025/dataset_09/description09.txt",
+            "bytes": 295,
+            "crc32": "63a3c3db",
+            "sha256": "c25babd756646ff192918454f14904263f1b90e3dfc424c3710fab233ada7593"
+          },
+          {
+            "path": "collected_data/10_12_2025/dataset_09/rover_trajectory_data/dataset_09_trajectory.txt",
+            "bytes": 8324,
+            "crc32": "32b6f5ae",
+            "sha256": "4643cc0eefdfb3f3c617ff3996b67a916061fcb9721792573b4b78acbc9090ea"
+          },
+          {
+            "path": "collected_data/10_12_2025/dataset_10/description10.txt",
+            "bytes": 298,
+            "crc32": "7cd39893",
+            "sha256": "3b8fff927945c213bb49f0a925e409f9dd397958ca7c673d89696d56a183da61"
+          },
+          {
+            "path": "collected_data/10_12_2025/dataset_10/rover_trajectory_data/dataset_10_trajectory.txt",
+            "bytes": 11944,
+            "crc32": "1395b924",
+            "sha256": "39c051a1d849bac9cb342dedfef0756028abd678c00a61fdfe3e9edbd6b48496"
+          }
+        ]
+      },
+      "15_01_2026": {
+        "status": "complete",
+        "downloaded_bytes": 885292,
+        "member_checks": [
+          {
+            "path": "collected_data/15_01_2026/dataset_27/description27.txt",
+            "bytes": 282,
+            "crc32": "95f7087c",
+            "sha256": "9165be15b2bd5e3ff1e4a0034219ac913360eda6e0aabe4d4f166fbf6e539b6a"
+          },
+          {
+            "path": "collected_data/15_01_2026/dataset_27/rover_trajectory_data/dataset_27_trajectory.txt",
+            "bytes": 60483,
+            "crc32": "6c5fafe4",
+            "sha256": "f0bfb446999283db54eb0546fe09ba73961aa697cbc37ed69488630c34551e3b"
+          },
+          {
+            "path": "collected_data/15_01_2026/dataset_28/description28.txt",
+            "bytes": 282,
+            "crc32": "2161fe9f",
+            "sha256": "2a3504867e2fed38d6a836910c6cda78a5d3d9409037daed821f3e55d5420c8a"
+          },
+          {
+            "path": "collected_data/15_01_2026/dataset_28/rover_trajectory_data/dataset_28_trajectory.txt",
+            "bytes": 67255,
+            "crc32": "454a7edb",
+            "sha256": "e91fe402e4d4cdd39c0a8bf141e24cc1bd1df189092209af5a88187dc278698d"
+          },
+          {
+            "path": "collected_data/15_01_2026/dataset_29/description29.txt",
+            "bytes": 283,
+            "crc32": "8fa2fab3",
+            "sha256": "769d4e5a25eea2bb8d8224ffa60d06197684109b5b4c53682e68c88bb3481d81"
+          },
+          {
+            "path": "collected_data/15_01_2026/dataset_29/rover_trajectory_data/dataset_29_trajectory.txt",
+            "bytes": 57065,
+            "crc32": "008ca01c",
+            "sha256": "f4766467dae49058b37b0da8c242aa792e4d5a022cfb02ce71a93488154be442"
+          },
+          {
+            "path": "collected_data/15_01_2026/dataset_30/description30.txt",
+            "bytes": 284,
+            "crc32": "4b1db1b3",
+            "sha256": "863fee80555f783f65487d5aae29362d266bc9ff90a88ea5ce7638eb23188cc8"
+          },
+          {
+            "path": "collected_data/15_01_2026/dataset_30/rover_trajectory_data/dataset_30_trajectory.txt",
+            "bytes": 50486,
+            "crc32": "845ddce2",
+            "sha256": "bf308fc25cf7b0428500ec8ca21ac8d84fd1b994f579a071c17790d7f9640eb3"
+          },
+          {
+            "path": "collected_data/15_01_2026/dataset_31/description31.txt",
+            "bytes": 274,
+            "crc32": "2cfd1bbc",
+            "sha256": "69c2c09cc22107b509521941e23e8f2252b6abf5ac457f284feaec2cb557094a"
+          },
+          {
+            "path": "collected_data/15_01_2026/dataset_31/rover_trajectory_data/dataset_31_trajectory.txt",
+            "bytes": 119000,
+            "crc32": "814ff041",
+            "sha256": "e2f665561d4f0820f5da35fe05d07a36e97d8fd8fede5f63cf77202ee10cadde"
+          },
+          {
+            "path": "collected_data/15_01_2026/dataset_32/description32.txt",
+            "bytes": 274,
+            "crc32": "1c3e80cc",
+            "sha256": "05e6d0546a48607c69b1799e965bbae7bdf437d564ce1dc814239f153c13dfac"
+          },
+          {
+            "path": "collected_data/15_01_2026/dataset_32/rover_trajectory_data/dataset_32_trajectory.txt",
+            "bytes": 50489,
+            "crc32": "7f9f4bd9",
+            "sha256": "a15c21eb2ac02eed6ed87599a3d4d33f4dab65194657b2f9919a5c4baa3a5cab"
+          },
+          {
+            "path": "collected_data/15_01_2026/dataset_33/description33.txt",
+            "bytes": 274,
+            "crc32": "f8aa159d",
+            "sha256": "0b9c0cbc34667fc9c26e787b54293dfc45e3a9d1e894348979e5717f8a530003"
+          },
+          {
+            "path": "collected_data/15_01_2026/dataset_33/rover_trajectory_data/dataset_33_trajectory.txt",
+            "bytes": 181898,
+            "crc32": "726ebf0f",
+            "sha256": "d82b66d769f572c95e1dbca9ce60baeadcdfbba4ccdd10c1baa4bf5f55de4920"
+          },
+          {
+            "path": "collected_data/15_01_2026/dataset_34/description34.txt",
+            "bytes": 274,
+            "crc32": "328f7cda",
+            "sha256": "54e927a0b5a431375d274ad52873d13d00c833db6106f5116d97131de2a69fd2"
+          },
+          {
+            "path": "collected_data/15_01_2026/dataset_34/rover_trajectory_data/dataset_34_trajectory.txt",
+            "bytes": 114757,
+            "crc32": "21d0f234",
+            "sha256": "1269389ca556ac6f638dbcdfe138b48c4bbc48cdcfa8b539464276d7b94d8a49"
+          },
+          {
+            "path": "collected_data/15_01_2026/dataset_35/description35.txt",
+            "bytes": 274,
+            "crc32": "8f46c3c3",
+            "sha256": "33b90241a815bcabc9c88148e08d38149247974e5a5904b701a4e2e5a080e2bc"
+          },
+          {
+            "path": "collected_data/15_01_2026/dataset_35/rover_trajectory_data/dataset_35_trajectory.txt",
+            "bytes": 65275,
+            "crc32": "ddbd79c4",
+            "sha256": "abd95c9e2dc6f57e8218d99d1032809e639f66f080a0e81463f1d19d901fa8be"
+          },
+          {
+            "path": "collected_data/15_01_2026/dataset_36/description36.txt",
+            "bytes": 274,
+            "crc32": "64d7ac54",
+            "sha256": "8114b308bde3e2b154dcdb5d09fb77a1e4ac35736f3a88a628cc090684db8735"
+          },
+          {
+            "path": "collected_data/15_01_2026/dataset_36/rover_trajectory_data/dataset_36_trajectory.txt",
+            "bytes": 98876,
+            "crc32": "edea7708",
+            "sha256": "cec9a43da1ed5221a271c1650f164c00a42a1401c1aa9147278a8277b47c4657"
+          },
+          {
+            "path": "collected_data/15_01_2026/dataset_37/description37.txt",
+            "bytes": 274,
+            "crc32": "a741d1f6",
+            "sha256": "ff43ff3c4d99f284b807683c8fb6bbe54cfbd6205ec3b6ff8157ca01f99ff2f2"
+          },
+          {
+            "path": "collected_data/15_01_2026/dataset_37/rover_trajectory_data/dataset_37_trajectory.txt",
+            "bytes": 43619,
+            "crc32": "df36bab1",
+            "sha256": "785d77b985d1ea44e01e112bf2244b4a1e71b3f95f251f1e81b2c01f13747719"
+          },
+          {
+            "path": "collected_data/15_01_2026/dataset_38/description38.txt",
+            "bytes": 281,
+            "crc32": "cba8c479",
+            "sha256": "679d4d226b3a58e816e32551ff3f5d47111f69deb07e42eedfca31a444dd4de4"
+          },
+          {
+            "path": "collected_data/15_01_2026/dataset_38/rover_trajectory_data/dataset_38_trajectory.txt",
+            "bytes": 133003,
+            "crc32": "b075b99b",
+            "sha256": "ace1ec8b9b0732cb355a50a867315e9221c17c399ceb30bbe878b433633cb92c"
+          },
+          {
+            "path": "collected_data/15_01_2026/dataset_39/description39.txt",
+            "bytes": 283,
+            "crc32": "b69fd070",
+            "sha256": "1390ce5f4d625afa211e1520ce8e61389c97d286027677512d5be76b85c65862"
+          },
+          {
+            "path": "collected_data/15_01_2026/dataset_39/rover_trajectory_data/dataset_39_trajectory.txt",
+            "bytes": 60974,
+            "crc32": "199a2d9a",
+            "sha256": "504f7580999782ff82a3f24477bcacb4fc0c99f20e18c52e69370651458ade5b"
+          },
+          {
+            "path": "collected_data/15_01_2026/dataset_40/description40.txt",
+            "bytes": 291,
+            "crc32": "8ee2d99e",
+            "sha256": "adc7c42f4e2c00252d6e966e482d3b501d3fa93f29fccdb5a20cc493a19a7873"
+          },
+          {
+            "path": "collected_data/15_01_2026/dataset_40/rover_trajectory_data/dataset_40_trajectory.txt",
+            "bytes": 81424,
+            "crc32": "6c6da732",
+            "sha256": "e1a89406d047f501ab20738dac7db0150215d8e0cd39ca0046b854d6ff5d5b14"
+          },
+          {
+            "path": "collected_data/15_01_2026/dataset_41/description41.txt",
+            "bytes": 266,
+            "crc32": "e4f0bcf5",
+            "sha256": "42a1393335ffc61520f03d004a32b6c9d5a7bb1ea4f5e97873fa739c7cb97314"
+          },
+          {
+            "path": "collected_data/15_01_2026/dataset_41/rover_trajectory_data/dataset_41_trajectory.txt",
+            "bytes": 44340,
+            "crc32": "a5f1f3ae",
+            "sha256": "389b5b2f8bcf8d0d9434d4e716ea7d0a4020ef28b568cd4ac69fdc5e98d24378"
+          },
+          {
+            "path": "collected_data/15_01_2026/dataset_42/description42.txt",
+            "bytes": 266,
+            "crc32": "57b8bcdb",
+            "sha256": "2ce60858107e9b4aaf03fcd2500f0590f2ddbe813888f64bbd77174147372195"
+          },
+          {
+            "path": "collected_data/15_01_2026/dataset_42/rover_trajectory_data/dataset_42_trajectory.txt",
+            "bytes": 37982,
+            "crc32": "8f9c26ff",
+            "sha256": "3da41e6f22e9764ba4d00749b092012daf54a52f04256119419e183734807f7c"
+          }
+        ]
+      },
+      "16_12_2025": {
+        "status": "complete",
+        "downloaded_bytes": 624399,
+        "member_checks": [
+          {
+            "path": "collected_data/16_12_2025/dataset_11/description11.txt",
+            "bytes": 272,
+            "crc32": "16a7f59c",
+            "sha256": "ada3c9dc1f633bd563c7b3e3a717fdf100d66bf2090ed179a05600a79e38036a"
+          },
+          {
+            "path": "collected_data/16_12_2025/dataset_11/rover_trajectory_data/dataset_11_trajectory.txt",
+            "bytes": 55801,
+            "crc32": "67bd07b8",
+            "sha256": "cca3634c4e76409f7b190480ac4905dab8fdd24c569636816764b93f7e5f3e69"
+          },
+          {
+            "path": "collected_data/16_12_2025/dataset_12/description12.txt",
+            "bytes": 312,
+            "crc32": "62cbf1fb",
+            "sha256": "dca698c542ea303e9a369d8d45c1d6619128943ae7cc388e11d9cbc35d1355d1"
+          },
+          {
+            "path": "collected_data/16_12_2025/dataset_12/rover_trajectory_data/dataset_12_trajectory.txt",
+            "bytes": 44028,
+            "crc32": "62567d93",
+            "sha256": "22455f386d7a4a1c70d9969250b1cf6ee3166f0988a303217b49389d97313c5f"
+          },
+          {
+            "path": "collected_data/16_12_2025/dataset_13/description13.txt",
+            "bytes": 276,
+            "crc32": "8506c90f",
+            "sha256": "db757cc36052276d92eba52f8c2ea6b3c2ee6ba553e2c420ffe138dc12fe257a"
+          },
+          {
+            "path": "collected_data/16_12_2025/dataset_13/rover_trajectory_data/dataset_13_trajectory.txt",
+            "bytes": 55478,
+            "crc32": "07f82d90",
+            "sha256": "61ce3d72ec1c4cc56b07d8cd5a8a341028777003d3957172d5516be8bc449bff"
+          },
+          {
+            "path": "collected_data/16_12_2025/dataset_14/description14.txt",
+            "bytes": 277,
+            "crc32": "a39f9f7d",
+            "sha256": "acf7ffd71861a313d9205d4595165a2ae5e3f8863aca0c69da3a34183d79bf93"
+          },
+          {
+            "path": "collected_data/16_12_2025/dataset_14/rover_trajectory_data/dataset_14_trajectory.txt",
+            "bytes": 61466,
+            "crc32": "08fbb0fd",
+            "sha256": "ec2cbd6069c266ae176a5a6086a61585bb7c8ad5038de4dd42c449c78cd4c294"
+          },
+          {
+            "path": "collected_data/16_12_2025/dataset_15/description15.txt",
+            "bytes": 277,
+            "crc32": "d76549ec",
+            "sha256": "5b35873063f6c16db2cbc1dd5af02817f76beb0a45745839afb0497262003cd3"
+          },
+          {
+            "path": "collected_data/16_12_2025/dataset_15/rover_trajectory_data/dataset_15_trajectory.txt",
+            "bytes": 73211,
+            "crc32": "5e0f1156",
+            "sha256": "3bcda612fc1e684d6b1498d4aa3324ab2eac181b6b1cc708d32b9c3d6429c073"
+          },
+          {
+            "path": "collected_data/16_12_2025/dataset_16/description16.txt",
+            "bytes": 277,
+            "crc32": "28d5b765",
+            "sha256": "eba618ec4150bb82ac814cfef0677344a8219f7591f64e9280975cb7c64f8de3"
+          },
+          {
+            "path": "collected_data/16_12_2025/dataset_16/rover_trajectory_data/dataset_16_trajectory.txt",
+            "bytes": 45655,
+            "crc32": "0c1fc83b",
+            "sha256": "02170c8dee233704780fa5e27651671aedfd7af905e6322e998d384bbb75aaa3"
+          }
+        ]
+      },
+      "18_12_2025": {
+        "status": "complete",
+        "downloaded_bytes": 701371,
+        "member_checks": [
+          {
+            "path": "collected_data/18_12_2025/dataset_17/description17.txt",
+            "bytes": 318,
+            "crc32": "4050824d",
+            "sha256": "764ac506190b06f837a6c46306897426db64e88c31405a074ad72fafc8229d4b"
+          },
+          {
+            "path": "collected_data/18_12_2025/dataset_17/rover_trajectory_data/dataset_17_trajectory.txt",
+            "bytes": 45531,
+            "crc32": "d036e949",
+            "sha256": "91fb739513cbbc968e1a9b79d05d8fd7a459ea12420c11dd8ec2906f82e0a80c"
+          },
+          {
+            "path": "collected_data/18_12_2025/dataset_18/description18.txt",
+            "bytes": 318,
+            "crc32": "9a667b23",
+            "sha256": "ba01d05e1659c7f623f50ba08a5a860bf711b75e81b3bfe112da08466d216955"
+          },
+          {
+            "path": "collected_data/18_12_2025/dataset_18/rover_trajectory_data/dataset_18_trajectory.txt",
+            "bytes": 75372,
+            "crc32": "0edbe133",
+            "sha256": "e395758f4523877ee98a8a53d2cbe0ed5b4bf6eaa6445306c1357371f6690159"
+          },
+          {
+            "path": "collected_data/18_12_2025/dataset_19/description19.txt",
+            "bytes": 317,
+            "crc32": "b8bf0485",
+            "sha256": "1b27f8b5588ce78c4e6ff8d59aee0c2910832812dfaaeb4b48d1a87f38bc2b33"
+          },
+          {
+            "path": "collected_data/18_12_2025/dataset_19/rover_trajectory_data/dataset_19_trajectory.txt",
+            "bytes": 48659,
+            "crc32": "950d7ed2",
+            "sha256": "ee4bc9718507cadd6e30ee4695d57cba71ce916f25323149f14d6dd50708df21"
+          },
+          {
+            "path": "collected_data/18_12_2025/dataset_20/description20.txt",
+            "bytes": 302,
+            "crc32": "13923c75",
+            "sha256": "fe787706b48c2c4324f834314440f5dd58dfdbc31ca807940df899d29ec71946"
+          },
+          {
+            "path": "collected_data/18_12_2025/dataset_20/rover_trajectory_data/dataset_20_trajectory.txt",
+            "bytes": 54986,
+            "crc32": "d016b2a2",
+            "sha256": "ea49f6a20ff1d8e4bac09b9e359b27da6f8948e9ddbcd39a102955a5a5151401"
+          },
+          {
+            "path": "collected_data/18_12_2025/dataset_21/description21.txt",
+            "bytes": 263,
+            "crc32": "bec57ba8",
+            "sha256": "74b27889e210a85cee7bd9eadebe3d1bc72c11183587f5b015e2a8f9283cc27b"
+          },
+          {
+            "path": "collected_data/18_12_2025/dataset_21/rover_trajectory_data/dataset_21_trajectory.txt",
+            "bytes": 62198,
+            "crc32": "587653ec",
+            "sha256": "65a99fd025d57b043e3dbbe51f181d3844d3eae27919eb636754176a6e910a4b"
+          },
+          {
+            "path": "collected_data/18_12_2025/dataset_22/description22.txt",
+            "bytes": 297,
+            "crc32": "bc05184b",
+            "sha256": "43115b904e8f771c6191642c339ce130f4682512945ad2ffec74117bd77b804a"
+          },
+          {
+            "path": "collected_data/18_12_2025/dataset_22/rover_trajectory_data/dataset_22_trajectory.txt",
+            "bytes": 68770,
+            "crc32": "f4e8b19c",
+            "sha256": "a4eee23d73c1ec6414c99ca01aa41be9e0a66877ece588179d12c036947c4b68"
+          },
+          {
+            "path": "collected_data/18_12_2025/dataset_23/description23.txt",
+            "bytes": 263,
+            "crc32": "02c19ccf",
+            "sha256": "3b7629aabfc6e42852b56334594e78fa14b1aa65eb8f5a49583265ef2070fe1e"
+          },
+          {
+            "path": "collected_data/18_12_2025/dataset_23/rover_trajectory_data/dataset_23_trajectory.txt",
+            "bytes": 57188,
+            "crc32": "eaa0296c",
+            "sha256": "018136e0348413e52b4165041dbe2e56243969f0dc49ac5699c0589443406a83"
+          },
+          {
+            "path": "collected_data/18_12_2025/dataset_24/description24.txt",
+            "bytes": 264,
+            "crc32": "98ebcbdd",
+            "sha256": "2c9511698c1dcca40a99a0cec1d8825131372d352bb9636912200e3c99205919"
+          },
+          {
+            "path": "collected_data/18_12_2025/dataset_24/rover_trajectory_data/dataset_24_trajectory.txt",
+            "bytes": 105664,
+            "crc32": "4f8b35c1",
+            "sha256": "e720b60b79fa051b86aa96e0914808df69ad3cdc66063cebe01808903fc2b688"
+          },
+          {
+            "path": "collected_data/18_12_2025/dataset_25/description25.txt",
+            "bytes": 264,
+            "crc32": "d4e59856",
+            "sha256": "18d9f25924e74317994d7b8214c8ae1a15f9f8b4a0fb031f8ae6e673ff3b1f62"
+          },
+          {
+            "path": "collected_data/18_12_2025/dataset_25/rover_trajectory_data/dataset_25_trajectory.txt",
+            "bytes": 80800,
+            "crc32": "72e61ff4",
+            "sha256": "bf816bd9d4d449ee0d586bae329e09f9fd03bd1ead92277334b8a79577fc94de"
+          },
+          {
+            "path": "collected_data/18_12_2025/dataset_26/description26.txt",
+            "bytes": 263,
+            "crc32": "55722a33",
+            "sha256": "8f6188786b5cc56a378a24e5c915acca3e754fd4d21b293560c3b6b88a047a76"
+          },
+          {
+            "path": "collected_data/18_12_2025/dataset_26/rover_trajectory_data/dataset_26_trajectory.txt",
+            "bytes": 42582,
+            "crc32": "1977d2d2",
+            "sha256": "50202a428ee8cd50caacb94ecc265144eee4596d84aa3e0e768cac71c2c75364"
+          }
+        ]
+      }
+    }
+  },
+  "candidate_threshold": {
+    "min_stable": 4,
+    "min_fraction": 0.5
+  },
+  "cases": {
+    "01": {
+      "date": "02_12_2025",
+      "status": "missing_processed_reference_or_description"
+    },
+    "02": {
+      "date": "02_12_2025",
+      "status": "missing_processed_reference_or_description"
+    },
+    "03": {
+      "date": "02_12_2025",
+      "status": "missing_processed_reference_or_description"
+    },
+    "04": {
+      "date": "02_12_2025",
+      "status": "missing_processed_reference_or_description"
+    },
+    "05": {
+      "date": "02_12_2025",
+      "status": "missing_processed_reference_or_description"
+    },
+    "06": {
+      "date": "10_12_2025",
+      "status": "not_kinematic"
+    },
+    "07": {
+      "date": "10_12_2025",
+      "status": "not_kinematic"
+    },
+    "08": {
+      "date": "10_12_2025",
+      "status": "not_kinematic"
+    },
+    "09": {
+      "date": "10_12_2025",
+      "status": "not_kinematic"
+    },
+    "10": {
+      "date": "10_12_2025",
+      "status": "unqualified_reference_schema",
+      "error_type": "ValueError"
+    },
+    "11": {
+      "date": "16_12_2025",
+      "status": "insufficient_stable_reference",
+      "attempted": 16,
+      "phase_cq_geometry": 4,
+      "stable_pm1s": 4,
+      "stable_fraction": 0.25,
+      "phase_rows": 206,
+      "reference_rows": 309,
+      "new_phone_candidate": false
+    },
+    "12": {
+      "date": "16_12_2025",
+      "status": "insufficient_stable_reference",
+      "attempted": 9,
+      "phase_cq_geometry": 4,
+      "stable_pm1s": 3,
+      "stable_fraction": 0.3333333333333333,
+      "phase_rows": 157,
+      "reference_rows": 243,
+      "new_phone_candidate": true
+    },
+    "13": {
+      "date": "16_12_2025",
+      "status": "reference_candidate",
+      "attempted": 11,
+      "phase_cq_geometry": 6,
+      "stable_pm1s": 6,
+      "stable_fraction": 0.5454545454545454,
+      "phase_rows": 222,
+      "reference_rows": 306,
+      "new_phone_candidate": true
+    },
+    "14": {
+      "date": "16_12_2025",
+      "status": "insufficient_stable_reference",
+      "attempted": 12,
+      "phase_cq_geometry": 1,
+      "stable_pm1s": 1,
+      "stable_fraction": 0.08333333333333333,
+      "phase_rows": 88,
+      "reference_rows": 340,
+      "new_phone_candidate": true
+    },
+    "15": {
+      "date": "16_12_2025",
+      "status": "insufficient_stable_reference",
+      "attempted": 15,
+      "phase_cq_geometry": 3,
+      "stable_pm1s": 2,
+      "stable_fraction": 0.13333333333333333,
+      "phase_rows": 136,
+      "reference_rows": 405,
+      "new_phone_candidate": true
+    },
+    "16": {
+      "date": "16_12_2025",
+      "status": "insufficient_stable_reference",
+      "attempted": 10,
+      "phase_cq_geometry": 2,
+      "stable_pm1s": 2,
+      "stable_fraction": 0.2,
+      "phase_rows": 128,
+      "reference_rows": 252,
+      "new_phone_candidate": true
+    },
+    "17": {
+      "date": "18_12_2025",
+      "status": "insufficient_stable_reference",
+      "attempted": 9,
+      "phase_cq_geometry": 1,
+      "stable_pm1s": 1,
+      "stable_fraction": 0.1111111111111111,
+      "phase_rows": 188,
+      "reference_rows": 251,
+      "new_phone_candidate": true
+    },
+    "18": {
+      "date": "18_12_2025",
+      "status": "insufficient_stable_reference",
+      "attempted": 16,
+      "phase_cq_geometry": 4,
+      "stable_pm1s": 3,
+      "stable_fraction": 0.1875,
+      "phase_rows": 218,
+      "reference_rows": 418,
+      "new_phone_candidate": true
+    },
+    "19": {
+      "date": "18_12_2025",
+      "status": "reference_candidate",
+      "attempted": 9,
+      "phase_cq_geometry": 7,
+      "stable_pm1s": 6,
+      "stable_fraction": 0.6666666666666666,
+      "phase_rows": 241,
+      "reference_rows": 268,
+      "new_phone_candidate": true
+    },
+    "20": {
+      "date": "18_12_2025",
+      "status": "insufficient_stable_reference",
+      "attempted": 11,
+      "phase_cq_geometry": 5,
+      "stable_pm1s": 5,
+      "stable_fraction": 0.45454545454545453,
+      "phase_rows": 272,
+      "reference_rows": 303,
+      "new_phone_candidate": true
+    },
+    "21": {
+      "date": "18_12_2025",
+      "status": "reference_candidate",
+      "attempted": 13,
+      "phase_cq_geometry": 11,
+      "stable_pm1s": 11,
+      "stable_fraction": 0.8461538461538461,
+      "phase_rows": 299,
+      "reference_rows": 345,
+      "new_phone_candidate": true
+    },
+    "22": {
+      "date": "18_12_2025",
+      "status": "insufficient_stable_reference",
+      "attempted": 15,
+      "phase_cq_geometry": 0,
+      "stable_pm1s": 0,
+      "stable_fraction": 0.0,
+      "phase_rows": 0,
+      "reference_rows": 381,
+      "new_phone_candidate": true
+    },
+    "23": {
+      "date": "18_12_2025",
+      "status": "reference_candidate",
+      "attempted": 11,
+      "phase_cq_geometry": 11,
+      "stable_pm1s": 11,
+      "stable_fraction": 1.0,
+      "phase_rows": 311,
+      "reference_rows": 315,
+      "new_phone_candidate": true
+    },
+    "24": {
+      "date": "18_12_2025",
+      "status": "reference_candidate",
+      "attempted": 22,
+      "phase_cq_geometry": 16,
+      "stable_pm1s": 16,
+      "stable_fraction": 0.7272727272727273,
+      "phase_rows": 505,
+      "reference_rows": 580,
+      "new_phone_candidate": true
+    },
+    "25": {
+      "date": "18_12_2025",
+      "status": "insufficient_stable_reference",
+      "attempted": 39,
+      "phase_cq_geometry": 15,
+      "stable_pm1s": 14,
+      "stable_fraction": 0.358974358974359,
+      "phase_rows": 440,
+      "reference_rows": 443,
+      "new_phone_candidate": true
+    },
+    "26": {
+      "date": "18_12_2025",
+      "status": "reference_candidate",
+      "attempted": 8,
+      "phase_cq_geometry": 8,
+      "stable_pm1s": 8,
+      "stable_fraction": 1.0,
+      "phase_rows": 230,
+      "reference_rows": 233,
+      "new_phone_candidate": true
+    },
+    "27": {
+      "date": "15_01_2026",
+      "status": "insufficient_stable_reference",
+      "attempted": 12,
+      "phase_cq_geometry": 7,
+      "stable_pm1s": 5,
+      "stable_fraction": 0.4166666666666667,
+      "phase_rows": 240,
+      "reference_rows": 332,
+      "new_phone_candidate": false
+    },
+    "28": {
+      "date": "15_01_2026",
+      "status": "reference_candidate",
+      "attempted": 14,
+      "phase_cq_geometry": 8,
+      "stable_pm1s": 8,
+      "stable_fraction": 0.5714285714285714,
+      "phase_rows": 340,
+      "reference_rows": 369,
+      "new_phone_candidate": true
+    },
+    "29": {
+      "date": "15_01_2026",
+      "status": "reference_candidate",
+      "attempted": 11,
+      "phase_cq_geometry": 9,
+      "stable_pm1s": 8,
+      "stable_fraction": 0.7272727272727273,
+      "phase_rows": 263,
+      "reference_rows": 313,
+      "new_phone_candidate": true
+    },
+    "30": {
+      "date": "15_01_2026",
+      "status": "reference_candidate",
+      "attempted": 10,
+      "phase_cq_geometry": 5,
+      "stable_pm1s": 5,
+      "stable_fraction": 0.5,
+      "phase_rows": 194,
+      "reference_rows": 277,
+      "new_phone_candidate": true
+    },
+    "31": {
+      "date": "15_01_2026",
+      "status": "insufficient_stable_reference",
+      "attempted": 27,
+      "phase_cq_geometry": 10,
+      "stable_pm1s": 9,
+      "stable_fraction": 0.3333333333333333,
+      "phase_rows": 486,
+      "reference_rows": 654,
+      "new_phone_candidate": true
+    },
+    "32": {
+      "date": "15_01_2026",
+      "status": "reference_candidate",
+      "attempted": 10,
+      "phase_cq_geometry": 5,
+      "stable_pm1s": 5,
+      "stable_fraction": 0.5,
+      "phase_rows": 196,
+      "reference_rows": 277,
+      "new_phone_candidate": true
+    },
+    "33": {
+      "date": "15_01_2026",
+      "status": "reference_candidate",
+      "attempted": 42,
+      "phase_cq_geometry": 23,
+      "stable_pm1s": 21,
+      "stable_fraction": 0.5,
+      "phase_rows": 876,
+      "reference_rows": 1003,
+      "new_phone_candidate": true
+    },
+    "34": {
+      "date": "15_01_2026",
+      "status": "insufficient_stable_reference",
+      "attempted": 25,
+      "phase_cq_geometry": 14,
+      "stable_pm1s": 12,
+      "stable_fraction": 0.48,
+      "phase_rows": 583,
+      "reference_rows": 630,
+      "new_phone_candidate": true
+    },
+    "35": {
+      "date": "15_01_2026",
+      "status": "reference_candidate",
+      "attempted": 13,
+      "phase_cq_geometry": 9,
+      "stable_pm1s": 8,
+      "stable_fraction": 0.6153846153846154,
+      "phase_rows": 333,
+      "reference_rows": 358,
+      "new_phone_candidate": true
+    },
+    "36": {
+      "date": "15_01_2026",
+      "status": "insufficient_stable_reference",
+      "attempted": 22,
+      "phase_cq_geometry": 9,
+      "stable_pm1s": 9,
+      "stable_fraction": 0.4090909090909091,
+      "phase_rows": 458,
+      "reference_rows": 543,
+      "new_phone_candidate": true
+    },
+    "37": {
+      "date": "15_01_2026",
+      "status": "reference_candidate",
+      "attempted": 8,
+      "phase_cq_geometry": 5,
+      "stable_pm1s": 5,
+      "stable_fraction": 0.625,
+      "phase_rows": 206,
+      "reference_rows": 239,
+      "new_phone_candidate": true
+    },
+    "38": {
+      "date": "15_01_2026",
+      "status": "unqualified_reference_schema",
+      "error_type": "ValueError"
+    },
+    "39": {
+      "date": "15_01_2026",
+      "status": "unqualified_reference_schema",
+      "error_type": "ValueError"
+    },
+    "40": {
+      "date": "15_01_2026",
+      "status": "insufficient_stable_reference",
+      "attempted": 17,
+      "phase_cq_geometry": 0,
+      "stable_pm1s": 0,
+      "stable_fraction": 0.0,
+      "phase_rows": 20,
+      "reference_rows": 449,
+      "new_phone_candidate": true
+    },
+    "41": {
+      "date": "15_01_2026",
+      "status": "insufficient_stable_reference",
+      "attempted": 8,
+      "phase_cq_geometry": 6,
+      "stable_pm1s": 3,
+      "stable_fraction": 0.375,
+      "phase_rows": 199,
+      "reference_rows": 243,
+      "new_phone_candidate": true
+    },
+    "42": {
+      "date": "15_01_2026",
+      "status": "reference_candidate",
+      "attempted": 7,
+      "phase_cq_geometry": 4,
+      "stable_pm1s": 4,
+      "stable_fraction": 0.5714285714285714,
+      "phase_rows": 178,
+      "reference_rows": 208,
+      "new_phone_candidate": true
+    }
+  },
+  "chosen_phone_candidate": "33"
+}
