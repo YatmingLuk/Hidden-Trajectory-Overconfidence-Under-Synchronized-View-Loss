@@ -1,0 +1,65 @@
+{
+  "tracks": {
+    "TEST_01": {
+      "attempted": 12,
+      "handheld_chord_below_2m": 3,
+      "reference_native_units_chord_ge_2": 9,
+      "handheld_endpoint_and_exact_mask": 6,
+      "both_signs": 4,
+      "also_r03_reference_chord_gate": 6,
+      "endpoint_unavailable": 2,
+      "target_naturally_missing": 1
+    },
+    "TEST_02": {
+      "attempted": 5,
+      "reference_native_units_chord_ge_2": 5,
+      "handheld_endpoint_and_exact_mask": 5,
+      "both_signs": 4,
+      "also_r03_reference_chord_gate": 5
+    },
+    "TEST_03": {
+      "attempted": 9,
+      "reference_native_units_chord_ge_2": 9,
+      "handheld_endpoint_and_exact_mask": 9,
+      "both_signs": 9,
+      "also_r03_reference_chord_gate": 9
+    },
+    "TEST_04": {
+      "attempted": 10,
+      "reference_native_units_chord_ge_2": 10,
+      "handheld_endpoint_and_exact_mask": 9,
+      "both_signs": 9,
+      "also_r03_reference_chord_gate": 9,
+      "no_exact_shift": 1
+    },
+    "TEST_05": {
+      "attempted": 12,
+      "reference_native_units_chord_ge_2": 12,
+      "handheld_endpoint_and_exact_mask": 11,
+      "both_signs": 9,
+      "also_r03_reference_chord_gate": 11,
+      "no_exact_shift": 1
+    },
+    "TEST_06": {
+      "attempted": 14,
+      "reference_native_units_chord_ge_2": 14,
+      "handheld_endpoint_and_exact_mask": 14,
+      "both_signs": 13,
+      "also_r03_reference_chord_gate": 14
+    }
+  },
+  "total": {
+    "attempted": 62,
+    "handheld_chord_below_2m": 3,
+    "reference_native_units_chord_ge_2": 59,
+    "handheld_endpoint_and_exact_mask": 54,
+    "both_signs": 48,
+    "also_r03_reference_chord_gate": 54,
+    "endpoint_unavailable": 2,
+    "target_naturally_missing": 1,
+    "no_exact_shift": 2
+  },
+  "archive_sha256": "4c8915b835707ba70c412241ecba212f80e595316d53f2593e94c823dedfcab1",
+  "readme_sha256": "01c599af45c1c318de52b3577d86892521617e71ddb65ff18616dd5a88e6e473",
+  "scope": "Temporal and handheld geometry preflight, not target scoring"
+}
