@@ -1,0 +1,1337 @@
+{
+  "date_split_possible": false,
+  "participant_split_verified": false,
+  "physical_group_rule": "One scenario/date/reference group. Do not count multiple devices on a traversal as independent.",
+  "protocol": "Round 04 frozen time-only pairing and mask logic; no outcome used for matching.",
+  "source": {
+    "downloaded_bytes": 152802105,
+    "license": "CC-BY-4.0",
+    "member_checks": [
+      {
+        "bytes": 97725,
+        "crc32": "353a2a26",
+        "path": "Android_GNSS_Dataset_Hervanta/S2_dynamic_campus/_reference/rover/NMND17420010S_2023-08-01_08-14-05.pos",
+        "sha256": "28eefc89fcf57d5b8913b0ff3240d71c691deeec7c347eef41121021ce6dd284"
+      },
+      {
+        "bytes": 81537,
+        "crc32": "0039a986",
+        "path": "Android_GNSS_Dataset_Hervanta/S2_dynamic_campus/_reference/rover/NMND17420010S_2023-08-01_08-24-35.pos",
+        "sha256": "0977ab1b13bbd60e2c20398d58b50e03f9d6909cf7759fc2871c788489184c51"
+      },
+      {
+        "bytes": 97581,
+        "crc32": "74b7c3da",
+        "path": "Android_GNSS_Dataset_Hervanta/S2_dynamic_campus/_reference/rover/NMND17420010S_2023-08-11_07-29-33.pos",
+        "sha256": "517cd20ff23fb4aa7f53b2ac31eb13cccc99da804daeb72b4a1b19de2a3e1b67"
+      },
+      {
+        "bytes": 86791,
+        "crc32": "6ecb2877",
+        "path": "Android_GNSS_Dataset_Hervanta/S2_dynamic_campus/_reference/rover/NMND17420010S_2023-08-11_07-40-20.pos",
+        "sha256": "dd5a0e19257732b6b28c0b49ba939775d73e190feec933e9b7b78c41f7fa5141"
+      },
+      {
+        "bytes": 108471468,
+        "crc32": "c531c46e",
+        "path": "Android_GNSS_Dataset_Hervanta/S2_dynamic_campus/raw/log_GooglePixel7_20230801110405.txt",
+        "sha256": "b7126e567d8e1699a21ce7e0874baf2351d3efa54bc98abc7720e8f959396f4e"
+      },
+      {
+        "bytes": 7742646,
+        "crc32": "3feed26d",
+        "path": "Android_GNSS_Dataset_Hervanta/S2_dynamic_campus/raw/log_GooglePixelWatch_20230801110404.txt",
+        "sha256": "b23d6437b93f7e095753a3872f9ac9c968591d0b9c22acb2599be59c87e32bfe"
+      },
+      {
+        "bytes": 20018820,
+        "crc32": "645d9be1",
+        "path": "Android_GNSS_Dataset_Hervanta/S2_dynamic_campus/raw/log_OnePlusNord2_20230811103018.txt",
+        "sha256": "7e1d885cc828a04bba0a0403f94e30c3fefa7f4c9fdd14d88bf4bdbd7eb795fb"
+      },
+      {
+        "bytes": 7726420,
+        "crc32": "435b8fdf",
+        "path": "Android_GNSS_Dataset_Hervanta/S2_dynamic_campus/raw/log_SamsungA52_20230811101903.txt",
+        "sha256": "4cfcc91181c6def6fa94ae77dd2582b10a1f09bf4f2b22cbfbc0844a34af4611"
+      },
+      {
+        "bytes": 89685786,
+        "crc32": "7dd8a665",
+        "path": "Android_GNSS_Dataset_Hervanta/S2_dynamic_campus/raw/log_Xiaomi11T_20230801111451.txt",
+        "sha256": "e731eff40be747500fc2ba4faaac5655c9254560a4bd40cb1c5378d6faf0530c"
+      },
+      {
+        "bytes": 357539,
+        "crc32": "e154705d",
+        "path": "Android_GNSS_Dataset_Hervanta/S3_dynamic_hervanta/_reference/rover/NMND17420010S_2023-08-11_12-00-17.pos",
+        "sha256": "ee3ebdca0dbd1c34a75618fa70a5efb1631dce5224deefbcb15c2aad359add23"
+      },
+      {
+        "bytes": 87838866,
+        "crc32": "598a90d0",
+        "path": "Android_GNSS_Dataset_Hervanta/S3_dynamic_hervanta/raw/log_GooglePixel7_20230811141817.txt",
+        "sha256": "fd38e55376804f610fb06725bef7902d3a2cdb0965515d4bbe40434855b1e36d"
+      },
+      {
+        "bytes": 25791221,
+        "crc32": "09eadeb7",
+        "path": "Android_GNSS_Dataset_Hervanta/S3_dynamic_hervanta/raw/log_GooglePixelWatch_20230811141922.txt",
+        "sha256": "50d312a3c23feca8c7c3e8998eb9b6dc31f126ca61c175b271b71193de7f18c3"
+      },
+      {
+        "bytes": 94173224,
+        "crc32": "ae9df700",
+        "path": "Android_GNSS_Dataset_Hervanta/S3_dynamic_hervanta/raw/log_OnePlusNord2_20230811141819.txt",
+        "sha256": "648de521e8c797edb3929e460910e38df6e2ad9d0189186ee66feb5754ee08ef"
+      },
+      {
+        "bytes": 36006145,
+        "crc32": "f039ca7f",
+        "path": "Android_GNSS_Dataset_Hervanta/S3_dynamic_hervanta/raw/log_SamsungA52_20230811141745.txt",
+        "sha256": "773957bf3c0dc11ed905e48f7ed2ea854d19d51e78449b7d3a006480dea92b41"
+      },
+      {
+        "bytes": 95764817,
+        "crc32": "f0d27be0",
+        "path": "Android_GNSS_Dataset_Hervanta/S3_dynamic_hervanta/raw/log_Xiaomi11_20230811141828.txt",
+        "sha256": "59850a94fcefe220c6e7337a844c0c865a642bf22884b294f6df1e47f39ad323"
+      },
+      {
+        "bytes": 239577,
+        "crc32": "8fe7f355",
+        "path": "Android_GNSS_Dataset_Hervanta/S4_dynamic_lake/_reference/rover/NMND17420010S_2023-08-11_12-31-17.pos",
+        "sha256": "b7b77c2d03ea4a230c1bfd102ca4bb361e123ec2cc980e0ee216874d2abb4d5e"
+      },
+      {
+        "bytes": 60018114,
+        "crc32": "0f8f5b67",
+        "path": "Android_GNSS_Dataset_Hervanta/S4_dynamic_lake/raw/log_GooglePixel7_20230811150244.txt",
+        "sha256": "acc027f5152fb5c866d749a865776653ac7c7157ef161f236cfbbdfde25d76b9"
+      },
+      {
+        "bytes": 26622736,
+        "crc32": "30df77da",
+        "path": "Android_GNSS_Dataset_Hervanta/S4_dynamic_lake/raw/log_GooglePixelWatch_20230811150346.txt",
+        "sha256": "fc9cabb8cc73ffcb19b9f1d9ca2a99220b77a4984b55b532f4d767dc332a150d"
+      },
+      {
+        "bytes": 72111940,
+        "crc32": "98abac93",
+        "path": "Android_GNSS_Dataset_Hervanta/S4_dynamic_lake/raw/log_OnePlusNord2_20230811150159.txt",
+        "sha256": "4baa0eb2cd47485830a446712684456475369b6116274e837275b1711d42d45d"
+      },
+      {
+        "bytes": 15660197,
+        "crc32": "6dc82a06",
+        "path": "Android_GNSS_Dataset_Hervanta/S4_dynamic_lake/raw/log_SamsungA52_20230811150240.txt",
+        "sha256": "1729dcbd8b0ed03531e84610ef3493c57f96484199829beea169c37707ad4844"
+      },
+      {
+        "bytes": 72196684,
+        "crc32": "31dc66e4",
+        "path": "Android_GNSS_Dataset_Hervanta/S4_dynamic_lake/raw/log_Xiaomi11_20230811150208.txt",
+        "sha256": "0ae7e1e57d74f9e090b404dfa93f0fe40a019cb694a0f80a9ffcf38271c5b7ee"
+      }
+    ],
+    "source": "https://zenodo.org/records/8340005/files/Android_GNSS_Dataset_Hervanta.zip?download=1"
+  },
+  "streams": {
+    "log_GooglePixel7_20230801110405.txt": {
+      "accel_logged_utc_vs_event_clock_abs_median_ms": 46.982793,
+      "accel_median_interval_ms": 2.118714,
+      "accepted_reference": "NMND17420010S_2023-08-01_08-14-05.pos",
+      "anchor_max_abs_residual_ms": 169.993219,
+      "date": "20230801",
+      "gps_to_interpolated_reference_distance_m": {
+        "median": 1.4647727480859523,
+        "p95": 4.901499732911964
+      },
+      "matched_gps_rows": 556,
+      "pair_support_clock_sensitivity": {
+        "event_clock_minus_50ms": {
+          "counts": {
+            "attempted": 22,
+            "both_signs": 15,
+            "reference_unavailable": 4,
+            "short_chord": 2,
+            "valid_shift": 16
+          },
+          "gained_vs_event": 0,
+          "lost_vs_event": 0
+        },
+        "event_clock_plus_50ms": {
+          "counts": {
+            "attempted": 22,
+            "both_signs": 15,
+            "reference_unavailable": 4,
+            "short_chord": 2,
+            "valid_shift": 16
+          },
+          "gained_vs_event": 0,
+          "lost_vs_event": 0
+        },
+        "logged_utc_column": {
+          "counts": {
+            "attempted": 22,
+            "both_signs": 15,
+            "reference_unavailable": 4,
+            "short_chord": 2,
+            "valid_shift": 16
+          },
+          "gained_vs_event": 0,
+          "lost_vs_event": 0
+        }
+      },
+      "phone_valid_accelerometer": 274099,
+      "phone_valid_gps": 579,
+      "reference_candidates": [
+        {
+          "matches": 579,
+          "name": "NMND17420010S_2023-08-01_08-14-05.pos",
+          "overlap_s": 578.06
+        },
+        {
+          "matches": 0,
+          "name": "NMND17420010S_2023-08-01_08-24-35.pos",
+          "overlap_s": 0.0
+        }
+      ],
+      "reference_median_reported_sd_m": [
+        0.0028,
+        0.0016
+      ],
+      "reference_quality_codes": {
+        "1": 385,
+        "2": 294
+      },
+      "scenario": "S2_dynamic_campus",
+      "scope": "one generic walking traversal; phone vs independently carried reference, no model or metro claim",
+      "search": "time-only GPST minus 18s; mount offset not removed; raw reference positions never fitted to phone",
+      "status": "time_matched",
+      "window_counts": {
+        "attempted": 22,
+        "both_signs": 15,
+        "reference_unavailable": 4,
+        "short_chord": 2,
+        "valid_shift": 16
+      },
+      "window_protocol": "24s nonoverlap, 1s grid, 10-cell block; 30s startup screen; 1.25s reference bracket cap; reference-derived endpoints used for feasibility only"
+    },
+    "log_GooglePixel7_20230811141817.txt": {
+      "accel_logged_utc_vs_event_clock_abs_median_ms": 17986.38123,
+      "accel_median_interval_ms": 16.948782,
+      "accepted_reference": "NMND17420010S_2023-08-11_12-00-17.pos",
+      "anchor_max_abs_residual_ms": 84.782399,
+      "date": "20230811",
+      "gps_to_interpolated_reference_distance_m": {
+        "median": 4.049686243011677,
+        "p95": 12.070401712050833
+      },
+      "matched_gps_rows": 2371,
+      "pair_support_clock_sensitivity": {
+        "event_clock_minus_50ms": {
+          "counts": {
+            "attempted": 101,
+            "both_signs": 82,
+            "reference_unavailable": 6,
+            "short_chord": 12,
+            "valid_shift": 83
+          },
+          "gained_vs_event": 0,
+          "lost_vs_event": 0
+        },
+        "event_clock_plus_50ms": {
+          "counts": {
+            "attempted": 101,
+            "both_signs": 82,
+            "reference_unavailable": 6,
+            "short_chord": 12,
+            "valid_shift": 83
+          },
+          "gained_vs_event": 0,
+          "lost_vs_event": 0
+        },
+        "logged_utc_column": {
+          "counts": {
+            "attempted": 101,
+            "both_signs": 81,
+            "no_exact_positive_exchange": 1,
+            "reference_unavailable": 6,
+            "short_chord": 12,
+            "valid_shift": 82
+          },
+          "gained_vs_event": 0,
+          "lost_vs_event": 1
+        }
+      },
+      "phone_valid_accelerometer": 144903,
+      "phone_valid_gps": 2455,
+      "reference_candidates": [
+        {
+          "matches": 2455,
+          "name": "NMND17420010S_2023-08-11_12-00-17.pos",
+          "overlap_s": 2455.461
+        }
+      ],
+      "reference_median_reported_sd_m": [
+        0.1842,
+        0.1607
+      ],
+      "reference_quality_codes": {
+        "1": 1160,
+        "2": 1347
+      },
+      "scenario": "S3_dynamic_hervanta",
+      "scope": "one generic walking traversal; phone vs independently carried reference, no model or metro claim",
+      "search": "time-only GPST minus 18s; mount offset not removed; raw reference positions never fitted to phone",
+      "status": "time_matched",
+      "window_counts": {
+        "attempted": 101,
+        "both_signs": 81,
+        "reference_unavailable": 6,
+        "short_chord": 12,
+        "valid_shift": 83
+      },
+      "window_protocol": "24s nonoverlap, 1s grid, 10-cell block; 30s startup screen; 1.25s reference bracket cap; reference-derived endpoints used for feasibility only"
+    },
+    "log_GooglePixel7_20230811150244.txt": {
+      "accel_logged_utc_vs_event_clock_abs_median_ms": 18019.902231,
+      "accel_median_interval_ms": 16.950388,
+      "accepted_reference": "NMND17420010S_2023-08-11_12-31-17.pos",
+      "anchor_max_abs_residual_ms": 91.024189,
+      "date": "20230811",
+      "gps_to_interpolated_reference_distance_m": {
+        "median": 2.3048610226773727,
+        "p95": 5.195682447309699
+      },
+      "matched_gps_rows": 1612,
+      "pair_support_clock_sensitivity": {
+        "event_clock_minus_50ms": {
+          "counts": {
+            "attempted": 67,
+            "both_signs": 47,
+            "reference_unavailable": 2,
+            "short_chord": 9,
+            "valid_shift": 56
+          },
+          "gained_vs_event": 0,
+          "lost_vs_event": 0
+        },
+        "event_clock_plus_50ms": {
+          "counts": {
+            "attempted": 67,
+            "both_signs": 50,
+            "reference_unavailable": 2,
+            "short_chord": 9,
+            "valid_shift": 56
+          },
+          "gained_vs_event": 0,
+          "lost_vs_event": 0
+        },
+        "logged_utc_column": {
+          "counts": {
+            "attempted": 67,
+            "both_signs": 51,
+            "no_exact_positive_exchange": 1,
+            "reference_unavailable": 2,
+            "short_chord": 9,
+            "valid_shift": 55
+          },
+          "gained_vs_event": 0,
+          "lost_vs_event": 1
+        }
+      },
+      "phone_valid_accelerometer": 98030,
+      "phone_valid_gps": 1664,
+      "reference_candidates": [
+        {
+          "matches": 1643,
+          "name": "NMND17420010S_2023-08-11_12-31-17.pos",
+          "overlap_s": 1641.999
+        }
+      ],
+      "reference_median_reported_sd_m": [
+        0.22425,
+        0.1679
+      ],
+      "reference_quality_codes": {
+        "1": 733,
+        "2": 945
+      },
+      "scenario": "S4_dynamic_lake",
+      "scope": "one generic walking traversal; phone vs independently carried reference, no model or metro claim",
+      "search": "time-only GPST minus 18s; mount offset not removed; raw reference positions never fitted to phone",
+      "status": "time_matched",
+      "window_counts": {
+        "attempted": 67,
+        "both_signs": 49,
+        "reference_unavailable": 2,
+        "short_chord": 9,
+        "valid_shift": 56
+      },
+      "window_protocol": "24s nonoverlap, 1s grid, 10-cell block; 30s startup screen; 1.25s reference bracket cap; reference-derived endpoints used for feasibility only"
+    },
+    "log_GooglePixelWatch_20230801110404.txt": {
+      "accel_logged_utc_vs_event_clock_abs_median_ms": 132.699655,
+      "accel_median_interval_ms": 78.048722,
+      "accepted_reference": "NMND17420010S_2023-08-01_08-14-05.pos",
+      "anchor_max_abs_residual_ms": 209.970821,
+      "date": "20230801",
+      "gps_to_interpolated_reference_distance_m": {
+        "median": 2.2272672124570922,
+        "p95": 6.56860114735197
+      },
+      "matched_gps_rows": 548,
+      "pair_support_clock_sensitivity": {
+        "event_clock_minus_50ms": {
+          "counts": {
+            "attempted": 22,
+            "both_signs": 15,
+            "reference_unavailable": 3,
+            "short_chord": 2,
+            "valid_shift": 17
+          },
+          "gained_vs_event": 2,
+          "lost_vs_event": 0
+        },
+        "event_clock_plus_50ms": {
+          "counts": {
+            "attempted": 22,
+            "both_signs": 14,
+            "no_exact_positive_exchange": 1,
+            "reference_unavailable": 3,
+            "short_chord": 2,
+            "valid_shift": 16
+          },
+          "gained_vs_event": 2,
+          "lost_vs_event": 1
+        },
+        "logged_utc_column": {
+          "counts": {
+            "attempted": 22,
+            "both_signs": 13,
+            "no_exact_positive_exchange": 1,
+            "reference_unavailable": 3,
+            "short_chord": 2,
+            "valid_shift": 16
+          },
+          "gained_vs_event": 2,
+          "lost_vs_event": 1
+        }
+      },
+      "phone_valid_accelerometer": 7478,
+      "phone_valid_gps": 580,
+      "reference_candidates": [
+        {
+          "matches": 580,
+          "name": "NMND17420010S_2023-08-01_08-14-05.pos",
+          "overlap_s": 581.253
+        },
+        {
+          "matches": 0,
+          "name": "NMND17420010S_2023-08-01_08-24-35.pos",
+          "overlap_s": 0.0
+        }
+      ],
+      "reference_median_reported_sd_m": [
+        0.0028,
+        0.0016
+      ],
+      "reference_quality_codes": {
+        "1": 385,
+        "2": 294
+      },
+      "scenario": "S2_dynamic_campus",
+      "scope": "one generic walking traversal; phone vs independently carried reference, no model or metro claim",
+      "search": "time-only GPST minus 18s; mount offset not removed; raw reference positions never fitted to phone",
+      "status": "time_matched",
+      "window_counts": {
+        "attempted": 22,
+        "both_signs": 15,
+        "no_exact_positive_exchange": 2,
+        "reference_unavailable": 3,
+        "short_chord": 2,
+        "valid_shift": 15
+      },
+      "window_protocol": "24s nonoverlap, 1s grid, 10-cell block; 30s startup screen; 1.25s reference bracket cap; reference-derived endpoints used for feasibility only"
+    },
+    "log_GooglePixelWatch_20230811141922.txt": {
+      "date": "20230811",
+      "error": "ValueError: insufficient read",
+      "scenario": "S3_dynamic_hervanta",
+      "status": "failed"
+    },
+    "log_GooglePixelWatch_20230811150346.txt": {
+      "accel_logged_utc_vs_event_clock_abs_median_ms": 18410.032253,
+      "accel_median_interval_ms": 78.063251,
+      "accepted_reference": "NMND17420010S_2023-08-11_12-31-17.pos",
+      "anchor_max_abs_residual_ms": 141.394225,
+      "date": "20230811",
+      "gps_to_interpolated_reference_distance_m": {
+        "median": 2.56955493419718,
+        "p95": 5.766188911674838
+      },
+      "matched_gps_rows": 1550,
+      "pair_support_clock_sensitivity": {
+        "event_clock_minus_50ms": {
+          "counts": {
+            "attempted": 65,
+            "both_signs": 50,
+            "naturally_missing_target": 1,
+            "no_exact_positive_exchange": 4,
+            "reference_unavailable": 2,
+            "short_chord": 7,
+            "valid_shift": 51
+          },
+          "gained_vs_event": 5,
+          "lost_vs_event": 4
+        },
+        "event_clock_plus_50ms": {
+          "counts": {
+            "attempted": 65,
+            "both_signs": 49,
+            "naturally_missing_target": 1,
+            "no_exact_positive_exchange": 4,
+            "reference_unavailable": 2,
+            "short_chord": 7,
+            "valid_shift": 51
+          },
+          "gained_vs_event": 5,
+          "lost_vs_event": 4
+        },
+        "logged_utc_column": {
+          "counts": {
+            "attempted": 65,
+            "both_signs": 50,
+            "naturally_missing_target": 1,
+            "no_exact_positive_exchange": 3,
+            "reference_unavailable": 2,
+            "short_chord": 7,
+            "valid_shift": 52
+          },
+          "gained_vs_event": 5,
+          "lost_vs_event": 3
+        }
+      },
+      "phone_valid_accelerometer": 20579,
+      "phone_valid_gps": 1580,
+      "reference_candidates": [
+        {
+          "matches": 1580,
+          "name": "NMND17420010S_2023-08-11_12-31-17.pos",
+          "overlap_s": 1602.488
+        }
+      ],
+      "reference_median_reported_sd_m": [
+        0.22425,
+        0.1679
+      ],
+      "reference_quality_codes": {
+        "1": 733,
+        "2": 945
+      },
+      "scenario": "S4_dynamic_lake",
+      "scope": "one generic walking traversal; phone vs independently carried reference, no model or metro claim",
+      "search": "time-only GPST minus 18s; mount offset not removed; raw reference positions never fitted to phone",
+      "status": "time_matched",
+      "window_counts": {
+        "attempted": 65,
+        "both_signs": 50,
+        "naturally_missing_target": 1,
+        "no_exact_positive_exchange": 5,
+        "reference_unavailable": 2,
+        "short_chord": 7,
+        "valid_shift": 50
+      },
+      "window_protocol": "24s nonoverlap, 1s grid, 10-cell block; 30s startup screen; 1.25s reference bracket cap; reference-derived endpoints used for feasibility only"
+    },
+    "log_OnePlusNord2_20230811103018.txt": {
+      "accel_logged_utc_vs_event_clock_abs_median_ms": 594.439593,
+      "accel_median_interval_ms": 19.118354,
+      "accepted_reference": "NMND17420010S_2023-08-11_07-40-20.pos",
+      "anchor_max_abs_residual_ms": 8.0,
+      "date": "20230811",
+      "gps_to_interpolated_reference_distance_m": {
+        "median": 3.463516343172188,
+        "p95": 16.067270403508576
+      },
+      "matched_gps_rows": 524,
+      "pair_support_clock_sensitivity": {
+        "event_clock_minus_50ms": {
+          "counts": {
+            "attempted": 22,
+            "both_signs": 17,
+            "reference_unavailable": 3,
+            "short_chord": 2,
+            "valid_shift": 17
+          },
+          "gained_vs_event": 0,
+          "lost_vs_event": 0
+        },
+        "event_clock_plus_50ms": {
+          "counts": {
+            "attempted": 22,
+            "both_signs": 16,
+            "no_exact_positive_exchange": 1,
+            "reference_unavailable": 3,
+            "short_chord": 2,
+            "valid_shift": 16
+          },
+          "gained_vs_event": 0,
+          "lost_vs_event": 1
+        },
+        "logged_utc_column": {
+          "counts": {
+            "attempted": 22,
+            "both_signs": 16,
+            "no_exact_positive_exchange": 1,
+            "reference_unavailable": 3,
+            "short_chord": 2,
+            "valid_shift": 16
+          },
+          "gained_vs_event": 0,
+          "lost_vs_event": 1
+        }
+      },
+      "phone_valid_accelerometer": 29569,
+      "phone_valid_gps": 564,
+      "reference_candidates": [
+        {
+          "matches": 0,
+          "name": "NMND17420010S_2023-08-11_07-29-33.pos",
+          "overlap_s": 0.0
+        },
+        {
+          "matches": 564,
+          "name": "NMND17420010S_2023-08-11_07-40-20.pos",
+          "overlap_s": 563.066
+        }
+      ],
+      "reference_median_reported_sd_m": [
+        0.1054,
+        0.0693
+      ],
+      "reference_quality_codes": {
+        "1": 301,
+        "2": 301
+      },
+      "scenario": "S2_dynamic_campus",
+      "scope": "one generic walking traversal; phone vs independently carried reference, no model or metro claim",
+      "search": "time-only GPST minus 18s; mount offset not removed; raw reference positions never fitted to phone",
+      "status": "time_matched",
+      "window_counts": {
+        "attempted": 22,
+        "both_signs": 17,
+        "reference_unavailable": 3,
+        "short_chord": 2,
+        "valid_shift": 17
+      },
+      "window_protocol": "24s nonoverlap, 1s grid, 10-cell block; 30s startup screen; 1.25s reference bracket cap; reference-derived endpoints used for feasibility only"
+    },
+    "log_OnePlusNord2_20230811141819.txt": {
+      "accel_logged_utc_vs_event_clock_abs_median_ms": 596.229072,
+      "accel_median_interval_ms": 19.11934,
+      "accepted_reference": "NMND17420010S_2023-08-11_12-00-17.pos",
+      "anchor_max_abs_residual_ms": 13.0,
+      "date": "20230811",
+      "gps_to_interpolated_reference_distance_m": {
+        "median": 9.489600830608396,
+        "p95": 22.57994872083421
+      },
+      "matched_gps_rows": 2424,
+      "pair_support_clock_sensitivity": {
+        "event_clock_minus_50ms": {
+          "counts": {
+            "attempted": 102,
+            "both_signs": 78,
+            "no_exact_positive_exchange": 3,
+            "reference_unavailable": 8,
+            "short_chord": 13,
+            "valid_shift": 78
+          },
+          "gained_vs_event": 3,
+          "lost_vs_event": 3
+        },
+        "event_clock_plus_50ms": {
+          "counts": {
+            "attempted": 102,
+            "both_signs": 77,
+            "no_exact_positive_exchange": 3,
+            "reference_unavailable": 8,
+            "short_chord": 13,
+            "valid_shift": 78
+          },
+          "gained_vs_event": 3,
+          "lost_vs_event": 3
+        },
+        "logged_utc_column": {
+          "counts": {
+            "attempted": 102,
+            "both_signs": 80,
+            "reference_unavailable": 8,
+            "short_chord": 13,
+            "valid_shift": 81
+          },
+          "gained_vs_event": 3,
+          "lost_vs_event": 0
+        }
+      },
+      "phone_valid_accelerometer": 130278,
+      "phone_valid_gps": 2487,
+      "reference_candidates": [
+        {
+          "matches": 2487,
+          "name": "NMND17420010S_2023-08-11_12-00-17.pos",
+          "overlap_s": 2486.02
+        }
+      ],
+      "reference_median_reported_sd_m": [
+        0.1842,
+        0.1607
+      ],
+      "reference_quality_codes": {
+        "1": 1160,
+        "2": 1347
+      },
+      "scenario": "S3_dynamic_hervanta",
+      "scope": "one generic walking traversal; phone vs independently carried reference, no model or metro claim",
+      "search": "time-only GPST minus 18s; mount offset not removed; raw reference positions never fitted to phone",
+      "status": "time_matched",
+      "window_counts": {
+        "attempted": 102,
+        "both_signs": 77,
+        "no_exact_positive_exchange": 3,
+        "reference_unavailable": 8,
+        "short_chord": 13,
+        "valid_shift": 78
+      },
+      "window_protocol": "24s nonoverlap, 1s grid, 10-cell block; 30s startup screen; 1.25s reference bracket cap; reference-derived endpoints used for feasibility only"
+    },
+    "log_OnePlusNord2_20230811150159.txt": {
+      "accel_logged_utc_vs_event_clock_abs_median_ms": 598.3962635,
+      "accel_median_interval_ms": 19.119988,
+      "accepted_reference": "NMND17420010S_2023-08-11_12-31-17.pos",
+      "anchor_max_abs_residual_ms": 9.0,
+      "date": "20230811",
+      "gps_to_interpolated_reference_distance_m": {
+        "median": 3.132567465203132,
+        "p95": 9.954632819337135
+      },
+      "matched_gps_rows": 1661,
+      "pair_support_clock_sensitivity": {
+        "event_clock_minus_50ms": {
+          "counts": {
+            "attempted": 69,
+            "both_signs": 56,
+            "reference_unavailable": 2,
+            "short_chord": 11,
+            "valid_shift": 56
+          },
+          "gained_vs_event": 1,
+          "lost_vs_event": 0
+        },
+        "event_clock_plus_50ms": {
+          "counts": {
+            "attempted": 69,
+            "both_signs": 55,
+            "no_exact_positive_exchange": 1,
+            "reference_unavailable": 2,
+            "short_chord": 11,
+            "valid_shift": 55
+          },
+          "gained_vs_event": 1,
+          "lost_vs_event": 1
+        },
+        "logged_utc_column": {
+          "counts": {
+            "attempted": 69,
+            "both_signs": 53,
+            "no_exact_positive_exchange": 1,
+            "reference_unavailable": 2,
+            "short_chord": 11,
+            "valid_shift": 55
+          },
+          "gained_vs_event": 1,
+          "lost_vs_event": 1
+        }
+      },
+      "phone_valid_accelerometer": 91052,
+      "phone_valid_gps": 1738,
+      "reference_candidates": [
+        {
+          "matches": 1690,
+          "name": "NMND17420010S_2023-08-11_12-31-17.pos",
+          "overlap_s": 1689.0
+        }
+      ],
+      "reference_median_reported_sd_m": [
+        0.22425,
+        0.1679
+      ],
+      "reference_quality_codes": {
+        "1": 733,
+        "2": 945
+      },
+      "scenario": "S4_dynamic_lake",
+      "scope": "one generic walking traversal; phone vs independently carried reference, no model or metro claim",
+      "search": "time-only GPST minus 18s; mount offset not removed; raw reference positions never fitted to phone",
+      "status": "time_matched",
+      "window_counts": {
+        "attempted": 69,
+        "both_signs": 54,
+        "no_exact_positive_exchange": 1,
+        "reference_unavailable": 2,
+        "short_chord": 11,
+        "valid_shift": 55
+      },
+      "window_protocol": "24s nonoverlap, 1s grid, 10-cell block; 30s startup screen; 1.25s reference bracket cap; reference-derived endpoints used for feasibility only"
+    },
+    "log_SamsungA52_20230811101903.txt": {
+      "accel_logged_utc_vs_event_clock_abs_median_ms": 1286.576993,
+      "accel_median_interval_ms": 95.95198,
+      "accepted_reference": "NMND17420010S_2023-08-11_07-29-33.pos",
+      "anchor_max_abs_residual_ms": 40.308501,
+      "date": "20230811",
+      "gps_to_interpolated_reference_distance_m": {
+        "median": 2.7685461915656955,
+        "p95": 5.825437186740196
+      },
+      "matched_gps_rows": 515,
+      "pair_support_clock_sensitivity": {
+        "event_clock_minus_50ms": {
+          "counts": {
+            "attempted": 21,
+            "both_signs": 14,
+            "no_exact_positive_exchange": 3,
+            "reference_unavailable": 3,
+            "short_chord": 1,
+            "valid_shift": 14
+          },
+          "gained_vs_event": 2,
+          "lost_vs_event": 3
+        },
+        "event_clock_plus_50ms": {
+          "counts": {
+            "attempted": 21,
+            "both_signs": 13,
+            "no_exact_positive_exchange": 1,
+            "reference_unavailable": 3,
+            "short_chord": 1,
+            "valid_shift": 16
+          },
+          "gained_vs_event": 2,
+          "lost_vs_event": 1
+        },
+        "logged_utc_column": {
+          "counts": {
+            "attempted": 21,
+            "both_signs": 14,
+            "no_exact_positive_exchange": 2,
+            "reference_unavailable": 3,
+            "short_chord": 1,
+            "valid_shift": 15
+          },
+          "gained_vs_event": 2,
+          "lost_vs_event": 2
+        }
+      },
+      "phone_valid_accelerometer": 6997,
+      "phone_valid_gps": 543,
+      "reference_candidates": [
+        {
+          "matches": 543,
+          "name": "NMND17420010S_2023-08-11_07-29-33.pos",
+          "overlap_s": 542.0
+        },
+        {
+          "matches": 0,
+          "name": "NMND17420010S_2023-08-11_07-40-20.pos",
+          "overlap_s": 0.0
+        }
+      ],
+      "reference_median_reported_sd_m": [
+        0.0026,
+        0.0015
+      ],
+      "reference_quality_codes": {
+        "1": 408,
+        "2": 270
+      },
+      "scenario": "S2_dynamic_campus",
+      "scope": "one generic walking traversal; phone vs independently carried reference, no model or metro claim",
+      "search": "time-only GPST minus 18s; mount offset not removed; raw reference positions never fitted to phone",
+      "status": "time_matched",
+      "window_counts": {
+        "attempted": 21,
+        "both_signs": 14,
+        "no_exact_positive_exchange": 2,
+        "reference_unavailable": 3,
+        "short_chord": 1,
+        "valid_shift": 15
+      },
+      "window_protocol": "24s nonoverlap, 1s grid, 10-cell block; 30s startup screen; 1.25s reference bracket cap; reference-derived endpoints used for feasibility only"
+    },
+    "log_SamsungA52_20230811141745.txt": {
+      "accel_logged_utc_vs_event_clock_abs_median_ms": 1247.907239,
+      "accel_median_interval_ms": 95.95625,
+      "accepted_reference": "NMND17420010S_2023-08-11_12-00-17.pos",
+      "anchor_max_abs_residual_ms": 498.495099,
+      "date": "20230811",
+      "gps_to_interpolated_reference_distance_m": {
+        "median": 5.561328632082438,
+        "p95": 56.95368598367419
+      },
+      "matched_gps_rows": 2399,
+      "pair_support_clock_sensitivity": {
+        "event_clock_minus_50ms": {
+          "counts": {
+            "attempted": 101,
+            "both_signs": 71,
+            "no_exact_positive_exchange": 6,
+            "reference_unavailable": 7,
+            "short_chord": 12,
+            "valid_shift": 76
+          },
+          "gained_vs_event": 3,
+          "lost_vs_event": 6
+        },
+        "event_clock_plus_50ms": {
+          "counts": {
+            "attempted": 101,
+            "both_signs": 69,
+            "no_exact_positive_exchange": 3,
+            "reference_unavailable": 7,
+            "short_chord": 12,
+            "valid_shift": 79
+          },
+          "gained_vs_event": 3,
+          "lost_vs_event": 3
+        },
+        "logged_utc_column": {
+          "counts": {
+            "attempted": 101,
+            "both_signs": 69,
+            "no_exact_positive_exchange": 7,
+            "reference_unavailable": 7,
+            "short_chord": 12,
+            "valid_shift": 75
+          },
+          "gained_vs_event": 3,
+          "lost_vs_event": 7
+        }
+      },
+      "phone_valid_accelerometer": 25821,
+      "phone_valid_gps": 2462,
+      "reference_candidates": [
+        {
+          "matches": 2462,
+          "name": "NMND17420010S_2023-08-11_12-00-17.pos",
+          "overlap_s": 2476.756
+        }
+      ],
+      "reference_median_reported_sd_m": [
+        0.1842,
+        0.1607
+      ],
+      "reference_quality_codes": {
+        "1": 1160,
+        "2": 1347
+      },
+      "scenario": "S3_dynamic_hervanta",
+      "scope": "one generic walking traversal; phone vs independently carried reference, no model or metro claim",
+      "search": "time-only GPST minus 18s; mount offset not removed; raw reference positions never fitted to phone",
+      "status": "time_matched",
+      "window_counts": {
+        "attempted": 101,
+        "both_signs": 67,
+        "no_exact_positive_exchange": 3,
+        "reference_unavailable": 7,
+        "short_chord": 12,
+        "valid_shift": 79
+      },
+      "window_protocol": "24s nonoverlap, 1s grid, 10-cell block; 30s startup screen; 1.25s reference bracket cap; reference-derived endpoints used for feasibility only"
+    },
+    "log_SamsungA52_20230811150240.txt": {
+      "accel_logged_utc_vs_event_clock_abs_median_ms": 1238.866997,
+      "accel_median_interval_ms": 95.960677,
+      "accepted_reference": "NMND17420010S_2023-08-11_12-31-17.pos",
+      "anchor_max_abs_residual_ms": 79.140748,
+      "date": "20230811",
+      "gps_to_interpolated_reference_distance_m": {
+        "median": 9.796987276758967,
+        "p95": 74.89995474951725
+      },
+      "matched_gps_rows": 977,
+      "pair_support_clock_sensitivity": {
+        "event_clock_minus_50ms": {
+          "counts": {
+            "attempted": 41,
+            "both_signs": 28,
+            "naturally_missing_target": 2,
+            "no_exact_positive_exchange": 2,
+            "short_chord": 7,
+            "valid_shift": 30
+          },
+          "gained_vs_event": 3,
+          "lost_vs_event": 2
+        },
+        "event_clock_plus_50ms": {
+          "counts": {
+            "attempted": 41,
+            "both_signs": 26,
+            "naturally_missing_target": 2,
+            "no_exact_positive_exchange": 2,
+            "short_chord": 7,
+            "valid_shift": 30
+          },
+          "gained_vs_event": 3,
+          "lost_vs_event": 2
+        },
+        "logged_utc_column": {
+          "counts": {
+            "attempted": 41,
+            "both_signs": 27,
+            "naturally_missing_target": 2,
+            "no_exact_positive_exchange": 2,
+            "short_chord": 7,
+            "valid_shift": 30
+          },
+          "gained_vs_event": 1,
+          "lost_vs_event": 0
+        }
+      },
+      "phone_valid_accelerometer": 10735,
+      "phone_valid_gps": 986,
+      "reference_candidates": [
+        {
+          "matches": 978,
+          "name": "NMND17420010S_2023-08-11_12-31-17.pos",
+          "overlap_s": 1018.0
+        }
+      ],
+      "reference_median_reported_sd_m": [
+        0.22425,
+        0.1679
+      ],
+      "reference_quality_codes": {
+        "1": 733,
+        "2": 945
+      },
+      "scenario": "S4_dynamic_lake",
+      "scope": "one generic walking traversal; phone vs independently carried reference, no model or metro claim",
+      "search": "time-only GPST minus 18s; mount offset not removed; raw reference positions never fitted to phone",
+      "status": "time_matched",
+      "window_counts": {
+        "attempted": 41,
+        "both_signs": 29,
+        "naturally_missing_target": 2,
+        "no_exact_positive_exchange": 3,
+        "short_chord": 7,
+        "valid_shift": 29
+      },
+      "window_protocol": "24s nonoverlap, 1s grid, 10-cell block; 30s startup screen; 1.25s reference bracket cap; reference-derived endpoints used for feasibility only"
+    },
+    "log_Xiaomi11T_20230801111451.txt": {
+      "accel_logged_utc_vs_event_clock_abs_median_ms": 110.3931195,
+      "accel_median_interval_ms": 2.352,
+      "accepted_reference": "NMND17420010S_2023-08-01_08-24-35.pos",
+      "anchor_max_abs_residual_ms": 170.421833,
+      "date": "20230801",
+      "gps_to_interpolated_reference_distance_m": {
+        "median": 3.8566377453356244,
+        "p95": 9.492485143823753
+      },
+      "matched_gps_rows": 536,
+      "pair_support_clock_sensitivity": {
+        "event_clock_minus_50ms": {
+          "counts": {
+            "attempted": 22,
+            "both_signs": 12,
+            "reference_unavailable": 6,
+            "short_chord": 2,
+            "valid_shift": 14
+          },
+          "gained_vs_event": 0,
+          "lost_vs_event": 0
+        },
+        "event_clock_plus_50ms": {
+          "counts": {
+            "attempted": 22,
+            "both_signs": 14,
+            "reference_unavailable": 6,
+            "short_chord": 2,
+            "valid_shift": 14
+          },
+          "gained_vs_event": 0,
+          "lost_vs_event": 0
+        },
+        "logged_utc_column": {
+          "counts": {
+            "attempted": 22,
+            "both_signs": 10,
+            "no_exact_positive_exchange": 2,
+            "reference_unavailable": 6,
+            "short_chord": 2,
+            "valid_shift": 12
+          },
+          "gained_vs_event": 0,
+          "lost_vs_event": 2
+        }
+      },
+      "phone_valid_accelerometer": 243432,
+      "phone_valid_gps": 571,
+      "reference_candidates": [
+        {
+          "matches": 0,
+          "name": "NMND17420010S_2023-08-01_08-14-05.pos",
+          "overlap_s": 0.0
+        },
+        {
+          "matches": 571,
+          "name": "NMND17420010S_2023-08-01_08-24-35.pos",
+          "overlap_s": 571.0
+        }
+      ],
+      "reference_median_reported_sd_m": [
+        0.0044,
+        0.0024
+      ],
+      "reference_quality_codes": {
+        "1": 287,
+        "2": 278
+      },
+      "scenario": "S2_dynamic_campus",
+      "scope": "one generic walking traversal; phone vs independently carried reference, no model or metro claim",
+      "search": "time-only GPST minus 18s; mount offset not removed; raw reference positions never fitted to phone",
+      "status": "time_matched",
+      "window_counts": {
+        "attempted": 22,
+        "both_signs": 13,
+        "reference_unavailable": 6,
+        "short_chord": 2,
+        "valid_shift": 14
+      },
+      "window_protocol": "24s nonoverlap, 1s grid, 10-cell block; 30s startup screen; 1.25s reference bracket cap; reference-derived endpoints used for feasibility only"
+    },
+    "log_Xiaomi11_20230811141828.txt": {
+      "accel_logged_utc_vs_event_clock_abs_median_ms": 1533.9041895,
+      "accel_median_interval_ms": 18.817288,
+      "accepted_reference": "NMND17420010S_2023-08-11_12-00-17.pos",
+      "anchor_max_abs_residual_ms": 3.0,
+      "date": "20230811",
+      "gps_to_interpolated_reference_distance_m": {
+        "median": 5.5460011107626155,
+        "p95": 19.617640544186344
+      },
+      "matched_gps_rows": 2392,
+      "pair_support_clock_sensitivity": {
+        "event_clock_minus_50ms": {
+          "counts": {
+            "attempted": 101,
+            "both_signs": 73,
+            "reference_unavailable": 8,
+            "short_chord": 12,
+            "valid_shift": 81
+          },
+          "gained_vs_event": 0,
+          "lost_vs_event": 0
+        },
+        "event_clock_plus_50ms": {
+          "counts": {
+            "attempted": 101,
+            "both_signs": 66,
+            "reference_unavailable": 8,
+            "short_chord": 12,
+            "valid_shift": 81
+          },
+          "gained_vs_event": 0,
+          "lost_vs_event": 0
+        },
+        "logged_utc_column": {
+          "counts": {
+            "attempted": 101,
+            "both_signs": 68,
+            "no_exact_positive_exchange": 1,
+            "reference_unavailable": 8,
+            "short_chord": 12,
+            "valid_shift": 80
+          },
+          "gained_vs_event": 0,
+          "lost_vs_event": 1
+        }
+      },
+      "phone_valid_accelerometer": 132428,
+      "phone_valid_gps": 2455,
+      "reference_candidates": [
+        {
+          "matches": 2455,
+          "name": "NMND17420010S_2023-08-11_12-00-17.pos",
+          "overlap_s": 2454.908
+        }
+      ],
+      "reference_median_reported_sd_m": [
+        0.1842,
+        0.1607
+      ],
+      "reference_quality_codes": {
+        "1": 1160,
+        "2": 1347
+      },
+      "scenario": "S3_dynamic_hervanta",
+      "scope": "one generic walking traversal; phone vs independently carried reference, no model or metro claim",
+      "search": "time-only GPST minus 18s; mount offset not removed; raw reference positions never fitted to phone",
+      "status": "time_matched",
+      "window_counts": {
+        "attempted": 101,
+        "both_signs": 64,
+        "reference_unavailable": 8,
+        "short_chord": 12,
+        "valid_shift": 81
+      },
+      "window_protocol": "24s nonoverlap, 1s grid, 10-cell block; 30s startup screen; 1.25s reference bracket cap; reference-derived endpoints used for feasibility only"
+    },
+    "log_Xiaomi11_20230811150208.txt": {
+      "accel_logged_utc_vs_event_clock_abs_median_ms": 1535.567428,
+      "accel_median_interval_ms": 18.818075,
+      "accepted_reference": "NMND17420010S_2023-08-11_12-31-17.pos",
+      "anchor_max_abs_residual_ms": 3.0,
+      "date": "20230811",
+      "gps_to_interpolated_reference_distance_m": {
+        "median": 4.516460461819577,
+        "p95": 10.904221157587266
+      },
+      "matched_gps_rows": 1626,
+      "pair_support_clock_sensitivity": {
+        "event_clock_minus_50ms": {
+          "counts": {
+            "attempted": 67,
+            "both_signs": 45,
+            "reference_unavailable": 2,
+            "short_chord": 9,
+            "valid_shift": 56
+          },
+          "gained_vs_event": 1,
+          "lost_vs_event": 0
+        },
+        "event_clock_plus_50ms": {
+          "counts": {
+            "attempted": 67,
+            "both_signs": 48,
+            "reference_unavailable": 2,
+            "short_chord": 9,
+            "valid_shift": 56
+          },
+          "gained_vs_event": 1,
+          "lost_vs_event": 0
+        },
+        "logged_utc_column": {
+          "counts": {
+            "attempted": 67,
+            "both_signs": 41,
+            "no_exact_positive_exchange": 2,
+            "reference_unavailable": 2,
+            "short_chord": 9,
+            "valid_shift": 54
+          },
+          "gained_vs_event": 1,
+          "lost_vs_event": 2
+        }
+      },
+      "phone_valid_accelerometer": 90070,
+      "phone_valid_gps": 1693,
+      "reference_candidates": [
+        {
+          "matches": 1655,
+          "name": "NMND17420010S_2023-08-11_12-31-17.pos",
+          "overlap_s": 1654.0
+        }
+      ],
+      "reference_median_reported_sd_m": [
+        0.22425,
+        0.1679
+      ],
+      "reference_quality_codes": {
+        "1": 733,
+        "2": 945
+      },
+      "scenario": "S4_dynamic_lake",
+      "scope": "one generic walking traversal; phone vs independently carried reference, no model or metro claim",
+      "search": "time-only GPST minus 18s; mount offset not removed; raw reference positions never fitted to phone",
+      "status": "time_matched",
+      "window_counts": {
+        "attempted": 67,
+        "both_signs": 46,
+        "no_exact_positive_exchange": 1,
+        "reference_unavailable": 2,
+        "short_chord": 9,
+        "valid_shift": 55
+      },
+      "window_protocol": "24s nonoverlap, 1s grid, 10-cell block; 30s startup screen; 1.25s reference bracket cap; reference-derived endpoints used for feasibility only"
+    }
+  },
+  "walks": [
+    {
+      "date": "20230801",
+      "reference": "NMND17420010S_2023-08-01_08-14-05.pos",
+      "scenario": "S2_dynamic_campus",
+      "streams": [
+        "log_GooglePixel7_20230801110405.txt",
+        "log_GooglePixelWatch_20230801110404.txt"
+      ],
+      "with_supported_windows": 2
+    },
+    {
+      "date": "20230801",
+      "reference": "NMND17420010S_2023-08-01_08-24-35.pos",
+      "scenario": "S2_dynamic_campus",
+      "streams": [
+        "log_Xiaomi11T_20230801111451.txt"
+      ],
+      "with_supported_windows": 1
+    },
+    {
+      "date": "20230811",
+      "reference": "NMND17420010S_2023-08-11_07-29-33.pos",
+      "scenario": "S2_dynamic_campus",
+      "streams": [
+        "log_SamsungA52_20230811101903.txt"
+      ],
+      "with_supported_windows": 1
+    },
+    {
+      "date": "20230811",
+      "reference": "NMND17420010S_2023-08-11_07-40-20.pos",
+      "scenario": "S2_dynamic_campus",
+      "streams": [
+        "log_OnePlusNord2_20230811103018.txt"
+      ],
+      "with_supported_windows": 1
+    },
+    {
+      "date": "20230811",
+      "reference": "NMND17420010S_2023-08-11_12-00-17.pos",
+      "scenario": "S3_dynamic_hervanta",
+      "streams": [
+        "log_GooglePixel7_20230811141817.txt",
+        "log_OnePlusNord2_20230811141819.txt",
+        "log_SamsungA52_20230811141745.txt",
+        "log_Xiaomi11_20230811141828.txt"
+      ],
+      "with_supported_windows": 4
+    },
+    {
+      "date": "20230811",
+      "reference": "NMND17420010S_2023-08-11_12-31-17.pos",
+      "scenario": "S4_dynamic_lake",
+      "streams": [
+        "log_GooglePixel7_20230811150244.txt",
+        "log_GooglePixelWatch_20230811150346.txt",
+        "log_OnePlusNord2_20230811150159.txt",
+        "log_SamsungA52_20230811150240.txt",
+        "log_Xiaomi11_20230811150208.txt"
+      ],
+      "with_supported_windows": 5
+    }
+  ]
+}

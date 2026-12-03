@@ -41,3 +41,10 @@ The [clock and mask support audit](docs/round04_clock_and_support.md) covers one
 Tampere phone walk with an independently carried rover solution, and a bounded Mobile-GVIO
 ROS prefix. The Tampere logged UTC and event-clock assignments can produce equal denominators
 while changing which windows enter the paired experiment. No real-data model result is claimed.
+
+## Round 05: full pedestrian cohort and clock stress
+The [Tampere traversal census](docs/round05_traversal_census.md) covers all 15 dynamic logs:
+14 aligned streams across six physical walks on two days. The unchanged equal-budget rule
+admitted 643 of 823 device-windows (591 both signs). A logged-UTC substitution changed
+membership on 13 streams; the sample does not support a date-disjoint three-way split.
+See [aggregate per-stream results and source checks](results/round05_tampere_cohort.json).
