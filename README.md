@@ -93,3 +93,9 @@ finds that time convention and reference solution quality are separate gates:
 8/8 device-windows have matched supported masks, but only 1/8 has fixed
 RTK at all target/endpoint brackets under the primary clock interpretation.
 The note also indexes the completed evidence and remaining real-data gaps.
+
+## Round 13: winter reference quality across two dates
+[TU Wien winter source checks](docs/round13_vienna_winter.md) distinguish
+phase, code and navigation-only records. Eighteen matched device-windows
+become five when a phase solution is required at every reference bracket.
+This is a quality-gated real-source feasibility result, not a calibration set.

@@ -92,7 +92,7 @@ def qualify_clock(g, local):
     return matches,ok[0] if len(ok)==1 else None
 
 
-def windows(g,a,r,loc,quality,span,require_fixed):
+def windows(g,a,r,loc,quality,span,require_fixed,required_role="Fixed RTK"):
     counts=Counter();ok=set()
     for s in range((int(span[0])//NS+31)*NS,int(span[1])-24*NS+1,24*NS):
         end=s+24*NS
@@ -101,7 +101,7 @@ def windows(g,a,r,loc,quality,span,require_fixed):
         counts["attempted"]+=1
         if any(i is None for i in ix):
             counts["reference_bracket_unavailable"]+=1;continue
-        if require_fixed and any(quality[q]!="Fixed RTK" for b in ix for q in b):
+        if require_fixed and any(quality[q]!=required_role for b in ix for q in b):
             counts["code_reference_touch"]+=1;continue
         if np.linalg.norm(loc[ix[-1][0]]-loc[ix[0][0]])<2:
             counts["short_chord"]+=1;continue

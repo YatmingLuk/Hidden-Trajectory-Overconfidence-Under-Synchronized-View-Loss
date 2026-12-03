@@ -1,0 +1,352 @@
+{
+  "source": "https://researchdata.tuwien.at/api/records/y6gxm-6mg51/files/collected_data.zip/content",
+  "license": "CC-BY-4.0",
+  "quality_gates": {
+    "primary": "Vendor GNSSPhaseMeasuredRTK matched at start/mid/end, no interpolation across gaps >1.25s",
+    "reported_cq2d_m_limit": 0.1,
+    "scope": "Reference reported quality, not independently verified accuracy or integer-ambiguity status"
+  },
+  "scope": "Two kinematic rig sessions on separate dates, no documented person identity or model score",
+  "sessions": {
+    "11": {
+      "gps_fixes": 280,
+      "uncal_acc_rows": 33057,
+      "excluded_fused_fixes": 354,
+      "phone_max_abs_event_anchor_residual_ms": 2.381,
+      "phone_fix_minus_description_time_s": 0.0,
+      "rtk_rows": 309,
+      "overlap_s": 279.0,
+      "role_counts": {
+        "GNSSCodeMeasuredRTK": 89,
+        "GNSSPhaseMeasuredRTK": 206,
+        "Navigated": 14
+      },
+      "cq2d_reported_by_role": {
+        "GNSSPhaseMeasuredRTK": [
+          0.01345,
+          0.047725000000000004
+        ],
+        "GNSSCodeMeasuredRTK": [
+          1.0215,
+          10.689739999999999
+        ],
+        "Navigated": [
+          8.65635,
+          10.522834999999999
+        ]
+      },
+      "phase_or_code_RTK": {
+        "primary": {
+          "attempted": 10,
+          "reference_bracket_unavailable": 3,
+          "eligible": 6,
+          "both_signs": 5,
+          "reference_gate_touch": 1
+        },
+        "sensitivity": {
+          "reference_minus_1s": {
+            "counts": {
+              "attempted": 10,
+              "reference_bracket_unavailable": 3,
+              "eligible": 6,
+              "both_signs": 5,
+              "reference_gate_touch": 1
+            },
+            "gained": 0,
+            "lost": 0
+          },
+          "reference_plus_1s": {
+            "counts": {
+              "attempted": 10,
+              "reference_bracket_unavailable": 2,
+              "eligible": 7,
+              "both_signs": 6,
+              "reference_gate_touch": 1
+            },
+            "gained": 1,
+            "lost": 0
+          },
+          "logged_phone_utc": {
+            "counts": {
+              "attempted": 10,
+              "reference_bracket_unavailable": 3,
+              "eligible": 6,
+              "both_signs": 5,
+              "reference_gate_touch": 1
+            },
+            "gained": 0,
+            "lost": 0
+          }
+        }
+      },
+      "phase_only": {
+        "primary": {
+          "attempted": 10,
+          "reference_bracket_unavailable": 3,
+          "eligible": 2,
+          "both_signs": 2,
+          "reference_gate_touch": 5
+        },
+        "sensitivity": {
+          "reference_minus_1s": {
+            "counts": {
+              "attempted": 10,
+              "reference_bracket_unavailable": 3,
+              "eligible": 2,
+              "both_signs": 2,
+              "reference_gate_touch": 5
+            },
+            "gained": 0,
+            "lost": 0
+          },
+          "reference_plus_1s": {
+            "counts": {
+              "attempted": 10,
+              "reference_bracket_unavailable": 2,
+              "eligible": 3,
+              "both_signs": 3,
+              "reference_gate_touch": 5
+            },
+            "gained": 1,
+            "lost": 0
+          },
+          "logged_phone_utc": {
+            "counts": {
+              "attempted": 10,
+              "reference_bracket_unavailable": 3,
+              "eligible": 2,
+              "both_signs": 1,
+              "reference_gate_touch": 5
+            },
+            "gained": 0,
+            "lost": 0
+          }
+        }
+      },
+      "phase_and_reported_CQ2D_le_0p10m": {
+        "primary": {
+          "attempted": 10,
+          "reference_bracket_unavailable": 3,
+          "eligible": 2,
+          "both_signs": 2,
+          "reference_gate_touch": 5
+        },
+        "sensitivity": {
+          "reference_minus_1s": {
+            "counts": {
+              "attempted": 10,
+              "reference_bracket_unavailable": 3,
+              "eligible": 2,
+              "both_signs": 2,
+              "reference_gate_touch": 5
+            },
+            "gained": 0,
+            "lost": 0
+          },
+          "reference_plus_1s": {
+            "counts": {
+              "attempted": 10,
+              "reference_bracket_unavailable": 2,
+              "eligible": 3,
+              "both_signs": 3,
+              "reference_gate_touch": 5
+            },
+            "gained": 1,
+            "lost": 0
+          },
+          "logged_phone_utc": {
+            "counts": {
+              "attempted": 10,
+              "reference_bracket_unavailable": 3,
+              "eligible": 2,
+              "both_signs": 1,
+              "reference_gate_touch": 5
+            },
+            "gained": 0,
+            "lost": 0
+          }
+        }
+      }
+    },
+    "27": {
+      "gps_fixes": 351,
+      "uncal_acc_rows": 41469,
+      "excluded_fused_fixes": 470,
+      "phone_max_abs_event_anchor_residual_ms": 3.129,
+      "phone_fix_minus_description_time_s": 0.0,
+      "rtk_rows": 332,
+      "overlap_s": 326.0,
+      "role_counts": {
+        "GNSSPhaseMeasuredRTK": 240,
+        "GNSSCodeMeasuredRTK": 92
+      },
+      "cq2d_reported_by_role": {
+        "GNSSPhaseMeasuredRTK": [
+          0.01965,
+          0.05524999999999998
+        ],
+        "GNSSCodeMeasuredRTK": [
+          1.12125,
+          1.390265
+        ]
+      },
+      "phase_or_code_RTK": {
+        "primary": {
+          "attempted": 12,
+          "eligible": 12,
+          "both_signs": 11
+        },
+        "sensitivity": {
+          "reference_minus_1s": {
+            "counts": {
+              "attempted": 12,
+              "eligible": 12,
+              "both_signs": 11
+            },
+            "gained": 0,
+            "lost": 0
+          },
+          "reference_plus_1s": {
+            "counts": {
+              "attempted": 12,
+              "eligible": 12,
+              "both_signs": 11
+            },
+            "gained": 0,
+            "lost": 0
+          },
+          "logged_phone_utc": {
+            "counts": {
+              "attempted": 12,
+              "eligible": 12,
+              "both_signs": 10
+            },
+            "gained": 0,
+            "lost": 0
+          }
+        }
+      },
+      "phase_only": {
+        "primary": {
+          "attempted": 12,
+          "eligible": 3,
+          "both_signs": 2,
+          "reference_gate_touch": 9
+        },
+        "sensitivity": {
+          "reference_minus_1s": {
+            "counts": {
+              "attempted": 12,
+              "eligible": 3,
+              "both_signs": 2,
+              "reference_gate_touch": 9
+            },
+            "gained": 0,
+            "lost": 0
+          },
+          "reference_plus_1s": {
+            "counts": {
+              "attempted": 12,
+              "eligible": 4,
+              "both_signs": 3,
+              "reference_gate_touch": 8
+            },
+            "gained": 1,
+            "lost": 0
+          },
+          "logged_phone_utc": {
+            "counts": {
+              "attempted": 12,
+              "eligible": 3,
+              "both_signs": 2,
+              "reference_gate_touch": 9
+            },
+            "gained": 0,
+            "lost": 0
+          }
+        }
+      },
+      "phase_and_reported_CQ2D_le_0p10m": {
+        "primary": {
+          "attempted": 12,
+          "eligible": 3,
+          "both_signs": 2,
+          "reference_gate_touch": 9
+        },
+        "sensitivity": {
+          "reference_minus_1s": {
+            "counts": {
+              "attempted": 12,
+              "eligible": 3,
+              "both_signs": 2,
+              "reference_gate_touch": 9
+            },
+            "gained": 0,
+            "lost": 0
+          },
+          "reference_plus_1s": {
+            "counts": {
+              "attempted": 12,
+              "eligible": 4,
+              "both_signs": 3,
+              "reference_gate_touch": 8
+            },
+            "gained": 1,
+            "lost": 0
+          },
+          "logged_phone_utc": {
+            "counts": {
+              "attempted": 12,
+              "eligible": 3,
+              "both_signs": 2,
+              "reference_gate_touch": 9
+            },
+            "gained": 0,
+            "lost": 0
+          }
+        }
+      }
+    }
+  },
+  "extraction": {
+    "downloaded_bytes": 9937714,
+    "member_checks": [
+      {
+        "path": "collected_data/16_12_2025/dataset_11/description11.txt",
+        "bytes": 272,
+        "crc32": "16a7f59c",
+        "sha256": "ada3c9dc1f633bd563c7b3e3a717fdf100d66bf2090ed179a05600a79e38036a"
+      },
+      {
+        "path": "collected_data/16_12_2025/dataset_11/rover_trajectory_data/dataset_11_trajectory.txt",
+        "bytes": 55801,
+        "crc32": "67bd07b8",
+        "sha256": "cca3634c4e76409f7b190480ac4905dab8fdd24c569636816764b93f7e5f3e69"
+      },
+      {
+        "path": "collected_data/16_12_2025/dataset_11/Pixel_7pro/gnss_log_2025_12_16_14_09_42.txt",
+        "bytes": 18492066,
+        "crc32": "4c61d9af",
+        "sha256": "e43b8f8fcb7bc313abc038b171ee4c52ebd24b13f897dbfa9551831b0771b6aa"
+      },
+      {
+        "path": "collected_data/15_01_2026/dataset_27/description27.txt",
+        "bytes": 282,
+        "crc32": "95f7087c",
+        "sha256": "9165be15b2bd5e3ff1e4a0034219ac913360eda6e0aabe4d4f166fbf6e539b6a"
+      },
+      {
+        "path": "collected_data/15_01_2026/dataset_27/rover_trajectory_data/dataset_27_trajectory.txt",
+        "bytes": 60483,
+        "crc32": "6c5fafe4",
+        "sha256": "f0bfb446999283db54eb0546fe09ba73961aa697cbc37ed69488630c34551e3b"
+      },
+      {
+        "path": "collected_data/15_01_2026/dataset_27/Pixel_7pro/gnss_log_2026_01_15_12_02_48.txt",
+        "bytes": 23321101,
+        "crc32": "cef35370",
+        "sha256": "37777ecdf118dd43947d46b7b1e31097438b181fd0003b5c0f687ecbf37c5b0d"
+      }
+    ]
+  }
+}
