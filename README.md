@@ -63,3 +63,9 @@ consistently carry over to the mapped trajectory. No field effect is inferred.
 The [route gate](docs/round08_route_gate.md) records why West Nanjing Road
 was not simulated. The [Hongo-sanchome fallback](docs/round08_hongo_replication.md)
 uses the prior frozen simulator and a second public map shape, not field data.
+
+## Shanghai reconstruction sensitivity
+The [supplemental corridor experiment](docs/shanghai_repair_results.md)
+keeps the original network-exclusion audit intact. Nine explicit assumptions
+probe sensitivity to missing links; one informative contrast changes by
+3.70 percentage points. These are not measured pedestrian routes or field results.
