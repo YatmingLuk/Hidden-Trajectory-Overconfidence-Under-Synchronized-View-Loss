@@ -38,7 +38,11 @@ def meters(a, b):
     return 2*6371008.8*math.asin(min(1,math.sqrt(h)))
 
 
-def read_route(raw):
+def read_route(raw, entrances=None, source=URL):
+    if entrances is None:
+        entrances = ENTRANCES
+    if len(entrances) != 2 or len(set(entrances.values())) != 2:
+        raise ValueError("Two distinct route endpoints required")
     root = ET.fromstring(raw)
     allowed = {"ref", "name", "railway", "footway", "highway", "crossing", "crossing:signals"}
     def picked(e):
@@ -56,10 +60,10 @@ def read_route(raw):
                 cost = meters(loc[a],loc[b])
                 graph.setdefault(a,[]).append((b,wid,cost))
                 graph.setdefault(b,[]).append((a,wid,cost))
-    for label, nid in ENTRANCES.items():
+    for label, nid in entrances.items():
         if tags(nodes[nid]).get("ref") != label or tags(nodes[nid]).get("railway")!="subway_entrance":
             raise ValueError("Entrance label mismatch, or not mapped as subway entrance")
-    start, end = ENTRANCES.values()
+    start, end = entrances.values()
     queue = [(0.0,start,())]
     seen = set()
     while queue:
@@ -79,7 +83,7 @@ def read_route(raw):
     ids = [start] + [n for _,n in route]
     return dict(
         scope="Public street link only; not paid areas, timing, rider tracks or exhaustive route set",
-        source=URL, license="ODbL-1.0", attribution="© OpenStreetMap contributors",
+        source=source, license="ODbL-1.0", attribution="© OpenStreetMap contributors",
         snapshot_sha256=hashlib.sha256(raw).hexdigest(),
         endpoint_chord_m=meters(loc[start],loc[end]), graph_path_length_m=dist,
         entrances=[meta(nodes[n]) for n in (start,end)],

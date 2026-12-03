@@ -1,0 +1,45 @@
+{
+  "west_nanjing_road": {
+    "source": "https://api.openstreetmap.org/api/0.6/map?bbox=121.4528,31.2285,121.4592,31.2320",
+    "snapshot_sha256": "442d3f82792c4f154c63ab88efc02d1ff79b6bacf04cb8ac607900be340f2ee4",
+    "credit": "© OpenStreetMap contributors",
+    "license": "ODbL-1.0",
+    "endpoints": {
+      "14": {
+        "node_id": "3923199265",
+        "version": "2",
+        "incident_ways": 0,
+        "permitted_ways": 0
+      },
+      "4": {
+        "node_id": "3080447434",
+        "version": "1",
+        "incident_ways": 0,
+        "permitted_ways": 0
+      }
+    },
+    "status": "excluded",
+    "error": "No contiguous eligible path; do not snap or invent links"
+  },
+  "hongo_sanchome": {
+    "source": "https://api.openstreetmap.org/api/0.6/map?bbox=139.7575,35.7052,139.7624,35.7085",
+    "snapshot_sha256": "7f098a2a74ad289489868efe0f1d6e6fc2e770ceb4e46e1adb8dc1ae59933cc3",
+    "credit": "© OpenStreetMap contributors",
+    "license": "ODbL-1.0",
+    "endpoints": {
+      "2": {
+        "node_id": "1817716824",
+        "version": "3",
+        "incident_ways": 3,
+        "permitted_ways": 1
+      },
+      "3": {
+        "node_id": "4414246612",
+        "version": "5",
+        "incident_ways": 2,
+        "permitted_ways": 1
+      }
+    },
+    "status": "connected"
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "scope": "Public street link only; not paid areas, timing, rider tracks or exhaustive route set",
+  "source": "https://api.openstreetmap.org/api/0.6/map?bbox=139.7575,35.7052,139.7624,35.7085",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "snapshot_sha256": "7f098a2a74ad289489868efe0f1d6e6fc2e770ceb4e46e1adb8dc1ae59933cc3",
+  "endpoint_chord_m": 59.84857643085886,
+  "graph_path_length_m": 160.94133109028405,
+  "entrances": [
+    {
+      "id": "1817716824",
+      "version": "3",
+      "timestamp": "2019-01-10T23:33:22Z",
+      "tags": {
+        "name": "本郷三丁目",
+        "railway": "subway_entrance",
+        "ref": "2"
+      }
+    },
+    {
+      "id": "4414246612",
+      "version": "5",
+      "timestamp": "2024-06-17T01:09:54Z",
+      "tags": {
+        "name": "本郷三丁目",
+        "railway": "subway_entrance",
+        "ref": "3"
+      }
+    }
+  ],
+  "path_nodes": [
+    {
+      "id": "1817716824",
+      "version": "3",
+      "timestamp": "2019-01-10T23:33:22Z",
+      "tags": {
+        "name": "本郷三丁目",
+        "railway": "subway_entrance",
+        "ref": "2"
+      },
+      "lat_deg": 35.7067553,
+      "lon_deg": 139.7599935
+    },
+    {
+      "id": "5551874227",
+      "version": "1",
+      "timestamp": "2018-04-14T05:58:27Z",
+      "tags": {},
+      "lat_deg": 35.7067668,
+      "lon_deg": 139.7600165
+    },
+    {
+      "id": "9944168472",
+      "version": "1",
+      "timestamp": "2022-08-10T06:27:03Z",
+      "tags": {},
+      "lat_deg": 35.7067689,
+      "lon_deg": 139.7600823
+    },
+    {
+      "id": "5464743919",
+      "version": "1",
+      "timestamp": "2018-03-08T14:23:00Z",
+      "tags": {},
+      "lat_deg": 35.7067848,
+      "lon_deg": 139.7605834
+    },
+    {
+      "id": "5464743920",
+      "version": "1",
+      "timestamp": "2018-03-08T14:23:00Z",
+      "tags": {},
+      "lat_deg": 35.7073702,
+      "lon_deg": 139.7605034
+    },
+    {
+      "id": "12686194554",
+      "version": "1",
+      "timestamp": "2025-03-21T04:44:44Z",
+      "tags": {},
+      "lat_deg": 35.7073832,
+      "lon_deg": 139.7604799
+    },
+    {
+      "id": "6277091497",
+      "version": "1",
+      "timestamp": "2019-02-13T18:26:56Z",
+      "tags": {},
+      "lat_deg": 35.7073235,
+      "lon_deg": 139.760434
+    },
+    {
+      "id": "6277091498",
+      "version": "2",
+      "timestamp": "2025-03-21T04:44:44Z",
+      "tags": {},
+      "lat_deg": 35.7073203,
+      "lon_deg": 139.7601344
+    },
+    {
+      "id": "4414246612",
+      "version": "5",
+      "timestamp": "2024-06-17T01:09:54Z",
+      "tags": {
+        "name": "本郷三丁目",
+        "railway": "subway_entrance",
+        "ref": "3"
+      },
+      "lat_deg": 35.7072813,
+      "lon_deg": 139.760134
+    }
+  ],
+  "ways": [
+    {
+      "id": "460326058",
+      "version": "5",
+      "timestamp": "2022-08-10T06:27:03Z",
+      "tags": {
+        "highway": "footway"
+      }
+    },
+    {
+      "id": "727481290",
+      "version": "3",
+      "timestamp": "2025-03-21T04:44:44Z",
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway"
+      }
+    },
+    {
+      "id": "670288989",
+      "version": "3",
+      "timestamp": "2025-03-21T04:44:44Z",
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway"
+      }
+    },
+    {
+      "id": "670288990",
+      "version": "1",
+      "timestamp": "2019-02-13T18:26:57Z",
+      "tags": {
+        "highway": "footway"
+      }
+    }
+  ],
+  "path_way_ids": [
+    "460326058",
+    "460326058",
+    "460326058",
+    "727481290",
+    "727481290",
+    "670288989",
+    "670288989",
+    "670288990"
+  ],
+  "audit_date": "2026-12-03",
+  "route_case": "hongo_sanchome"
+}
