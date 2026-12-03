@@ -146,11 +146,11 @@ def target(r,re,tm,origin,u):
     return float((xx-origin)@u)
 
 
-def describe(rows):
+def describe(rows, unit="windows"):
     out={}
     for key in sorted({k for d in rows for k in d}):
         a=np.array([d[key] for d in rows if key in d])
-        out[key]=dict(windows=len(a),mean=a.mean(axis=0).tolist())
+        out[key]={unit:len(a),"mean":a.mean(axis=0).tolist()}
     return out
 
 
@@ -193,7 +193,7 @@ def one_rig(data):
         av=cells(g,(pe-origin)@u,grid)
         bv=cells(a,acc,grid)
         w=block(grid,10)
-        shift=offsets(grid,w,bv)
+        shift=offsets(grid,w,{j:[()]*len(v) for j,v in bv.items()})
         if not shift or grid.q not in w or not len(av[grid.q]) or not len(bv[grid.q]):
             raise ValueError("mask support changed after feature construction")
         result["scored"]+=1
@@ -211,6 +211,12 @@ def one_rig(data):
                     continue
                 assert exchange>0 and grid.q in v and budget(bv,w)==budget(bv,v)
                 O=predict(grid,length,av,bv,w,v,True)
+                assert A==predict(grid,length,av,bv,w,v,False)
+                assert S==predict(grid,length,{j:x+1000 if j in w else x for j,x in av.items()},
+                                  {j:x*1000 if j in w else x for j,x in bv.items()},w,w,True)
+                assert O==predict(grid,length,{j:x+1000 if j in w else x for j,x in av.items()},
+                                  {j:x*1000 if j in v else x for j,x in bv.items()},w,v,True)
+                result["offsets_passed_controls"]+=1
                 oo.append(O)
             if not oo:
                 continue
@@ -247,7 +253,7 @@ def main():
     if all(v[-1]["pass"] for v in z.values()):
         out["by_rig"]={n:one_rig(d) for n,d in z.items()}
         tables=[d["aggregates"] for d in out["by_rig"].values()]
-        out["equal_rig_mean"]=describe([{k:x["mean"] for k,x in d.items()} for d in tables])
+        out["equal_rig_mean"]=describe([{k:x["mean"] for k,x in d.items()} for d in tables],unit="rigs")
         out["mode"]="prospective no-fit descriptive scoring"
     else:
         out["mode"]="predeclared frame gate failed; no scoring"
