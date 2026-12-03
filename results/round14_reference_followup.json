@@ -1,0 +1,177 @@
+{
+  "reference_screen_sha256": "6fc3eea8796a38a02d378af86a3ddb2c045e8a0e54453a4e3364c8aa08e5c101",
+  "run": "33",
+  "date": "15_01_2026",
+  "scope": "One qualified rig run; no model score or verified person cohort",
+  "result": {
+    "gps_fixes": 397,
+    "uncal_acc_rows": 46764,
+    "excluded_fused_fixes": 683,
+    "phone_max_abs_event_anchor_residual_ms": 3.658,
+    "phone_fix_minus_description_time_s": -0.001,
+    "rtk_rows": 1003,
+    "overlap_s": 392.999,
+    "role_counts": {
+      "GNSSPhaseMeasuredRTK": 876,
+      "GNSSCodeMeasuredRTK": 92,
+      "Navigated": 35
+    },
+    "cq2d_reported_by_role": {
+      "GNSSPhaseMeasuredRTK": [
+        0.0173,
+        0.081525
+      ],
+      "GNSSCodeMeasuredRTK": [
+        0.6261000000000001,
+        1.12135
+      ],
+      "Navigated": [
+        4.2527,
+        4.26673
+      ]
+    },
+    "phase_or_code_RTK": {
+      "primary": {
+        "attempted": 15,
+        "eligible": 11,
+        "both_signs": 10,
+        "reference_bracket_unavailable": 2,
+        "reference_gate_touch": 2
+      },
+      "sensitivity": {
+        "reference_minus_1s": {
+          "counts": {
+            "attempted": 15,
+            "eligible": 12,
+            "both_signs": 11,
+            "reference_bracket_unavailable": 1,
+            "reference_gate_touch": 2
+          },
+          "gained": 1,
+          "lost": 0
+        },
+        "reference_plus_1s": {
+          "counts": {
+            "attempted": 15,
+            "eligible": 11,
+            "both_signs": 10,
+            "reference_bracket_unavailable": 2,
+            "reference_gate_touch": 2
+          },
+          "gained": 0,
+          "lost": 0
+        },
+        "logged_phone_utc": {
+          "counts": {
+            "attempted": 15,
+            "eligible": 11,
+            "both_signs": 10,
+            "reference_bracket_unavailable": 2,
+            "reference_gate_touch": 2
+          },
+          "gained": 0,
+          "lost": 0
+        }
+      }
+    },
+    "phase_only": {
+      "primary": {
+        "attempted": 15,
+        "reference_bracket_unavailable": 2,
+        "eligible": 9,
+        "both_signs": 9,
+        "reference_gate_touch": 4
+      },
+      "sensitivity": {
+        "reference_minus_1s": {
+          "counts": {
+            "attempted": 15,
+            "reference_bracket_unavailable": 1,
+            "eligible": 10,
+            "both_signs": 10,
+            "reference_gate_touch": 4
+          },
+          "gained": 1,
+          "lost": 0
+        },
+        "reference_plus_1s": {
+          "counts": {
+            "attempted": 15,
+            "reference_bracket_unavailable": 2,
+            "eligible": 9,
+            "both_signs": 9,
+            "reference_gate_touch": 4
+          },
+          "gained": 0,
+          "lost": 0
+        },
+        "logged_phone_utc": {
+          "counts": {
+            "attempted": 15,
+            "reference_bracket_unavailable": 2,
+            "eligible": 9,
+            "both_signs": 8,
+            "reference_gate_touch": 4
+          },
+          "gained": 0,
+          "lost": 0
+        }
+      }
+    },
+    "phase_and_reported_CQ2D_le_0p10m": {
+      "primary": {
+        "attempted": 15,
+        "reference_bracket_unavailable": 2,
+        "eligible": 9,
+        "both_signs": 9,
+        "reference_gate_touch": 4
+      },
+      "sensitivity": {
+        "reference_minus_1s": {
+          "counts": {
+            "attempted": 15,
+            "reference_bracket_unavailable": 1,
+            "eligible": 10,
+            "both_signs": 10,
+            "reference_gate_touch": 4
+          },
+          "gained": 1,
+          "lost": 0
+        },
+        "reference_plus_1s": {
+          "counts": {
+            "attempted": 15,
+            "reference_bracket_unavailable": 2,
+            "eligible": 8,
+            "both_signs": 8,
+            "reference_gate_touch": 5
+          },
+          "gained": 0,
+          "lost": 1
+        },
+        "logged_phone_utc": {
+          "counts": {
+            "attempted": 15,
+            "reference_bracket_unavailable": 2,
+            "eligible": 9,
+            "both_signs": 8,
+            "reference_gate_touch": 4
+          },
+          "gained": 0,
+          "lost": 0
+        }
+      }
+    }
+  },
+  "exact_phone_extraction": {
+    "downloaded_bytes": 6404829,
+    "member_checks": [
+      {
+        "path": "collected_data/15_01_2026/dataset_33/Pixel_7pro/gnss_log_2026_01_15_14_18_36.txt",
+        "bytes": 26395667,
+        "crc32": "60316f51",
+        "sha256": "0c8e42b5334b9be49f973bb85325350db7a7bc443164e2eca6599a769377fa37"
+      }
+    ]
+  }
+}

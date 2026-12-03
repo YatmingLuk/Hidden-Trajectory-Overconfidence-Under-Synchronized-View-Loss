@@ -99,3 +99,10 @@ The note also indexes the completed evidence and remaining real-data gaps.
 phase, code and navigation-only records. Eighteen matched device-windows
 become five when a phase solution is required at every reference bracket.
 This is a quality-gated real-source feasibility result, not a calibration set.
+
+## Round 14: reference-first source triage
+A [frozen reference-quality filter and a one-phone follow-up](docs/round14_vienna_reference_screen.md)
+found 14 candidate rig recordings on three dates without opening the full
+archive. The single selected phone confirmed 9 phase-quality matched
+device-windows (8 stable under the reference label stress), not 21:
+reference-only availability is not a paired-data denominator.
