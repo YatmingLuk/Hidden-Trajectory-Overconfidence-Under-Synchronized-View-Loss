@@ -1,0 +1,33 @@
+# Hidden Trajectory Overconfidence Under Synchronized View Loss
+Research prototype for the Paired Mask-Shift Diagnostic (PMSD). **This repository does not yet contain any validated result from metro transfers.**
+
+## Experimental scope
+- Test whether a synchronized, continuous gap changes interval coverage, width, and point error versus a whole auxiliary-mask shift with identical per-view raw-record and occupied-cell budgets.
+- Keep both visible endpoint records and the hidden scoring time fixed; require both views to be masked at the scoring cell. Enumerate all supported signed shifts and weight trips equally within sign. A constrained uniform sparse joint draw is a secondary reference.
+- Controlled synthetic fixtures and true pedestrian logs are separate. Mandatory outdoor metro transfer scenarios require a same-name line pair, exit gates, public street, and re-entry; actual transfer evidence is not implied by generic walking recordings.
+- Commit only source, configuration and non-identifying derived outputs. Raw third-party observations and credentials stay outside the checkout.
+
+## Round 01: core protocol
+```sh
+python3 -m unittest discover -s tests -v
+```
+The tests exercise integer grid anchoring, matched counts, exact sparse count and rank, hidden-value mutation, reference uncertainty with a *shared* target, equal trip weights, and split-disjoint participants, dates, and traversals.
+
+## Next gates
+1. Check the [ULISS open deposit](https://doi.org/10.57745/ZCBIIB) for track/clock/reference and paired-mask feasibility. It contains two people, not enough to form disjoint training, calibration and holdout by person; no inflated sample size from windows.
+2. Run the synthetic CPU training/score chain on independently generated mechanism and null worlds.
+3. Audit a second independent dataset; do not claim frozen replication without a qualified source and target. Separately pin dated operating and street-geometry evidence for the strict metro cases.
+
+## Round 02: synthetic CPU fitting
+See [results and limitations](results/round02_synthetic/NOTES.md),
+the committed synthetic per-trip/per-offset scores, and [seed case evidence](docs/metro_evidence.md).
+The point-error response does not establish overconfidence: coverage changes were inconsistent.
+Install CPU PyTorch 2.7.1 from the official CPU wheel index, plus NumPy. The cloud environment did
+not use a desktop, lab server, paid API, or data collection.
+
+## Round 03: measured feasibility on licensed public walking data
+The [ULISS audit](docs/uliss_v2_audit.md) measured grid support and parsed timing on six real
+tracks without treating windows as independent or claiming a transfer measurement.
+The 24 s/1 s configuration has 56/62 windows with a valid shift, 49/62 with both signs,
+and 56 verified exact sparse draws. At 2 s, sparse support is empty under the fixed joint rule.
+See [counts](results/round03_uliss.json) and the extraction/audit commands in the note.
