@@ -92,8 +92,8 @@ def qualify_clock(g, local):
     return matches,ok[0] if len(ok)==1 else None
 
 
-def windows(g,a,r,loc,quality,span,require_fixed,required_role="Fixed RTK"):
-    counts=Counter();ok=set()
+def windows(g,a,r,loc,quality,span,require_fixed,required_role="Fixed RTK",return_sign_ids=False):
+    counts=Counter();ok=set();both=set()
     for s in range((int(span[0])//NS+31)*NS,int(span[1])-24*NS+1,24*NS):
         end=s+24*NS
         g1=Grid(s,end,NS)
@@ -118,9 +118,12 @@ def windows(g,a,r,loc,quality,span,require_fixed,required_role="Fixed RTK"):
         if not off:
             counts["no_exact_positive_exchange"]+=1;continue
         counts["eligible"]+=1
-        counts["both_signs"]+=any(k<0 for k in off) and any(k>0 for k in off)
+        dual=any(k<0 for k in off) and any(k>0 for k in off)
+        counts["both_signs"]+=dual
         ok.add(s)
-    return dict(counts),ok
+        if dual:
+            both.add(s)
+    return (dict(counts),ok,both) if return_sign_ids else (dict(counts),ok)
 
 
 def run(raw):
