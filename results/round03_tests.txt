@@ -1,0 +1,12 @@
+test_exact_signed_offsets (test_design.TestPMSD.test_exact_signed_offsets) ... ok
+test_grid_integer_boundary (test_design.TestPMSD.test_grid_integer_boundary) ... ok
+test_leakage_mutation_all_arms (test_design.TestPMSD.test_leakage_mutation_all_arms) ... ok
+test_scoring_and_reference (test_design.TestPMSD.test_scoring_and_reference) ... ok
+test_sparse_exhaustive (test_design.TestPMSD.test_sparse_exhaustive) ... ok
+test_split_rejects_overlap_and_unknown (test_design.TestPMSD.test_split_rejects_overlap_and_unknown) ... ok
+test_position_validity_and_duplicate (test_uliss.TestULISS.test_position_validity_and_duplicate) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.002s
+
+OK

@@ -31,3 +31,7 @@ tracks without treating windows as independent or claiming a transfer measuremen
 The 24 s/1 s configuration has 56/62 windows with a valid shift, 49/62 with both signs,
 and 56 verified exact sparse draws. At 2 s, sparse support is empty under the fixed joint rule.
 See [counts](results/round03_uliss.json) and the extraction/audit commands in the note.
+
+A [bounded Mobile-GVIO probe](docs/mobile_gvio_range_audit.md) retrieved the pinned
+Outdoor-1 reference member without downloading or expanding the ROS bag. This is a candidate
+for a subsequent independent data audit, not a replication result.

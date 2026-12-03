@@ -1,0 +1,12 @@
+11 informative transformer {'seed': 11, 'world': 'informative', 'model': 'transformer', 'seconds': 3.229, 'calibration_pad_m': 0.0005199909210205078, 'params': 6267}
+11 informative bigru {'seed': 11, 'world': 'informative', 'model': 'bigru', 'seconds': 3.254, 'calibration_pad_m': 0.002890348434448242, 'params': 4131}
+11 null transformer {'seed': 11, 'world': 'null', 'model': 'transformer', 'seconds': 2.36, 'calibration_pad_m': 0.0, 'params': 6267}
+11 null bigru {'seed': 11, 'world': 'null', 'model': 'bigru', 'seconds': 2.956, 'calibration_pad_m': 0.0, 'params': 4131}
+29 informative transformer {'seed': 29, 'world': 'informative', 'model': 'transformer', 'seconds': 2.764, 'calibration_pad_m': 0.0, 'params': 6267}
+29 informative bigru {'seed': 29, 'world': 'informative', 'model': 'bigru', 'seconds': 3.067, 'calibration_pad_m': 0.0, 'params': 4131}
+29 null transformer {'seed': 29, 'world': 'null', 'model': 'transformer', 'seconds': 2.113, 'calibration_pad_m': 0.0, 'params': 6267}
+29 null bigru {'seed': 29, 'world': 'null', 'model': 'bigru', 'seconds': 2.795, 'calibration_pad_m': 0.011259317398071289, 'params': 4131}
+47 informative transformer {'seed': 47, 'world': 'informative', 'model': 'transformer', 'seconds': 1.988, 'calibration_pad_m': 0.0, 'params': 6267}
+47 informative bigru {'seed': 47, 'world': 'informative', 'model': 'bigru', 'seconds': 2.533, 'calibration_pad_m': 0.0, 'params': 4131}
+47 null transformer {'seed': 47, 'world': 'null', 'model': 'transformer', 'seconds': 2.0, 'calibration_pad_m': 0.0, 'params': 6267}
+47 null bigru {'seed': 47, 'world': 'null', 'model': 'bigru', 'seconds': 2.676, 'calibration_pad_m': 0.02407693862915039, 'params': 4131}

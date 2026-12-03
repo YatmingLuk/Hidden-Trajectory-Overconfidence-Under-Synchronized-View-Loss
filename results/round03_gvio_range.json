@@ -1,0 +1,31 @@
+{
+  "status": "reference_only_sensor_payload_not_read",
+  "release_doi": "10.5281/zenodo.24711981",
+  "source": "https://zenodo.org/records/24711981/files/Outdoor-1.zip?download=1",
+  "bytes_total": 5822210706,
+  "bytes_fetched": 315085,
+  "members": [
+    {
+      "name": "Outdoor-1/",
+      "size": 0,
+      "compressed_bytes": 0,
+      "method": 0
+    },
+    {
+      "name": "Outdoor-1/ground_truth.txt",
+      "size": 435291,
+      "compressed_bytes": 183837,
+      "method": 8
+    },
+    {
+      "name": "Outdoor-1/outdoor_1.bag",
+      "size": 10890852043,
+      "compressed_bytes": 5822026193,
+      "method": 8
+    }
+  ],
+  "reference_bytes": 435291,
+  "reference_lines": 3950,
+  "reference_sha256": "8b6f992b5565ccbcbc68e1ad20f79e0904171a3d3bc3addebc3e04f25d19e190",
+  "crc32": "d31f1daf"
+}
