@@ -48,3 +48,8 @@ The [Tampere traversal census](docs/round05_traversal_census.md) covers all 15 d
 admitted 643 of 823 device-windows (591 both signs). A logged-UTC substitution changed
 membership on 13 streams; the sample does not support a date-disjoint three-way split.
 See [aggregate per-stream results and source checks](results/round05_tampere_cohort.json).
+
+## Round 06: reference preflight and first real street geometry
+The [Nantes and Kuramae audits](docs/round06_reference_and_kuramae.md) separate
+a real walking reference that lacks verified synchronization from an independently sourced
+map of one mandatory-street interchange link. Neither is a measured passenger result.

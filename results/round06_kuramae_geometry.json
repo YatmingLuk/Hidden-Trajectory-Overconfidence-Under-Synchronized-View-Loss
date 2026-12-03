@@ -1,0 +1,288 @@
+{
+  "scope": "Public street link only; not paid areas, timing, rider tracks or exhaustive route set",
+  "source": "https://api.openstreetmap.org/api/0.6/map?bbox=139.7898,35.7024,139.7931,35.7063",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "snapshot_sha256": "9aedf101b9b653e27bbc0abdc220ade1ec473bbb3e50cc8753972a98a84e92bf",
+  "endpoint_chord_m": 221.0234658959084,
+  "graph_path_length_m": 295.9077837131481,
+  "entrances": [
+    {
+      "id": "1041337244",
+      "version": "4",
+      "timestamp": "2025-09-27T12:51:54Z",
+      "tags": {
+        "name": "蔵前駅 (都営浅草線)",
+        "railway": "subway_entrance",
+        "ref": "A2"
+      }
+    },
+    {
+      "id": "5754017600",
+      "version": "1",
+      "timestamp": "2018-07-11T12:48:18Z",
+      "tags": {
+        "name": "蔵前駅 (大江戸線)",
+        "railway": "subway_entrance",
+        "ref": "A6"
+      }
+    }
+  ],
+  "path_nodes": [
+    {
+      "id": "1041337244",
+      "version": "4",
+      "timestamp": "2025-09-27T12:51:54Z",
+      "tags": {
+        "name": "蔵前駅 (都営浅草線)",
+        "railway": "subway_entrance",
+        "ref": "A2"
+      },
+      "lat_deg": 35.7035172,
+      "lon_deg": 139.7915694
+    },
+    {
+      "id": "9926291436",
+      "version": "1",
+      "timestamp": "2022-08-02T07:27:58Z",
+      "tags": {},
+      "lat_deg": 35.7035609,
+      "lon_deg": 139.7915196
+    },
+    {
+      "id": "9378257905",
+      "version": "3",
+      "timestamp": "2025-05-04T08:44:57Z",
+      "tags": {},
+      "lat_deg": 35.7039404,
+      "lon_deg": 139.7919714
+    },
+    {
+      "id": "9378257903",
+      "version": "4",
+      "timestamp": "2025-05-04T08:44:59Z",
+      "tags": {
+        "crossing:signals": "no",
+        "highway": "crossing"
+      },
+      "lat_deg": 35.7039655,
+      "lon_deg": 139.7920013
+    },
+    {
+      "id": "9378257904",
+      "version": "3",
+      "timestamp": "2025-05-04T08:44:56Z",
+      "tags": {},
+      "lat_deg": 35.7040024,
+      "lon_deg": 139.7920452
+    },
+    {
+      "id": "9381119220",
+      "version": "1",
+      "timestamp": "2021-12-31T07:02:57Z",
+      "tags": {},
+      "lat_deg": 35.7042488,
+      "lon_deg": 139.7923386
+    },
+    {
+      "id": "9381119218",
+      "version": "6",
+      "timestamp": "2025-09-27T12:52:31Z",
+      "tags": {
+        "crossing:signals": "yes",
+        "highway": "crossing"
+      },
+      "lat_deg": 35.7042963,
+      "lon_deg": 139.7922825
+    },
+    {
+      "id": "12248002570",
+      "version": "1",
+      "timestamp": "2024-10-13T11:06:32Z",
+      "tags": {},
+      "lat_deg": 35.7043255,
+      "lon_deg": 139.7922481
+    },
+    {
+      "id": "9381119219",
+      "version": "6",
+      "timestamp": "2025-09-27T12:52:30Z",
+      "tags": {
+        "crossing:signals": "yes",
+        "highway": "crossing"
+      },
+      "lat_deg": 35.7043491,
+      "lon_deg": 139.7922203
+    },
+    {
+      "id": "9381119221",
+      "version": "1",
+      "timestamp": "2021-12-31T07:02:57Z",
+      "tags": {},
+      "lat_deg": 35.7043981,
+      "lon_deg": 139.7921626
+    },
+    {
+      "id": "9381119260",
+      "version": "3",
+      "timestamp": "2025-09-27T12:52:33Z",
+      "tags": {},
+      "lat_deg": 35.7048135,
+      "lon_deg": 139.7926609
+    },
+    {
+      "id": "7658516634",
+      "version": "6",
+      "timestamp": "2025-09-27T12:52:34Z",
+      "tags": {
+        "crossing:signals": "no",
+        "highway": "crossing"
+      },
+      "lat_deg": 35.7048429,
+      "lon_deg": 139.792696
+    },
+    {
+      "id": "9381119261",
+      "version": "3",
+      "timestamp": "2025-09-27T12:52:33Z",
+      "tags": {},
+      "lat_deg": 35.7048744,
+      "lon_deg": 139.7927349
+    },
+    {
+      "id": "7658516632",
+      "version": "1",
+      "timestamp": "2020-06-27T12:52:00Z",
+      "tags": {},
+      "lat_deg": 35.7051468,
+      "lon_deg": 139.7930713
+    },
+    {
+      "id": "7656150288",
+      "version": "2",
+      "timestamp": "2021-12-30T04:43:25Z",
+      "tags": {},
+      "lat_deg": 35.7052122,
+      "lon_deg": 139.7930619
+    },
+    {
+      "id": "9760828284",
+      "version": "1",
+      "timestamp": "2022-05-22T04:28:16Z",
+      "tags": {},
+      "lat_deg": 35.7053155,
+      "lon_deg": 139.7927582
+    },
+    {
+      "id": "5754017600",
+      "version": "1",
+      "timestamp": "2018-07-11T12:48:18Z",
+      "tags": {
+        "name": "蔵前駅 (大江戸線)",
+        "railway": "subway_entrance",
+        "ref": "A6"
+      },
+      "lat_deg": 35.7052657,
+      "lon_deg": 139.7927336
+    }
+  ],
+  "ways": [
+    {
+      "id": "1083113337",
+      "version": "3",
+      "timestamp": "2026-02-03T15:38:07Z",
+      "tags": {
+        "highway": "footway"
+      }
+    },
+    {
+      "id": "1016786267",
+      "version": "7",
+      "timestamp": "2025-09-27T12:51:53Z",
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway"
+      }
+    },
+    {
+      "id": "1016786268",
+      "version": "3",
+      "timestamp": "2025-05-04T08:44:59Z",
+      "tags": {
+        "footway": "crossing",
+        "highway": "footway"
+      }
+    },
+    {
+      "id": "1016786266",
+      "version": "4",
+      "timestamp": "2025-05-04T08:44:50Z",
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway"
+      }
+    },
+    {
+      "id": "1017069910",
+      "version": "4",
+      "timestamp": "2025-05-04T08:44:55Z",
+      "tags": {
+        "footway": "crossing",
+        "highway": "footway"
+      }
+    },
+    {
+      "id": "1017069934",
+      "version": "3",
+      "timestamp": "2025-09-27T12:52:31Z",
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway"
+      }
+    },
+    {
+      "id": "1017069935",
+      "version": "3",
+      "timestamp": "2025-09-27T12:52:35Z",
+      "tags": {
+        "footway": "crossing",
+        "highway": "footway"
+      }
+    },
+    {
+      "id": "1017069936",
+      "version": "4",
+      "timestamp": "2023-01-02T13:50:00Z",
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway"
+      }
+    },
+    {
+      "id": "1062493195",
+      "version": "1",
+      "timestamp": "2022-05-22T04:28:16Z",
+      "tags": {
+        "highway": "footway"
+      }
+    }
+  ],
+  "path_way_ids": [
+    "1083113337",
+    "1016786267",
+    "1016786268",
+    "1016786268",
+    "1016786266",
+    "1017069910",
+    "1017069910",
+    "1017069910",
+    "1017069910",
+    "1017069934",
+    "1017069935",
+    "1017069935",
+    "1017069936",
+    "1017069936",
+    "1017069936",
+    "1062493195"
+  ]
+}

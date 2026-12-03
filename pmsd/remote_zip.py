@@ -3,7 +3,7 @@ import hashlib, tempfile, urllib.request, zipfile
 from pathlib import Path
 from pathlib import PurePosixPath
 
-def fetch_ranges(url,size,names,out,max_bytes=40*1024**2):
+def fetch_ranges(url,size,names,out,max_bytes=40*1024**2,tail_bytes=131072):
     out=Path(out);out.mkdir(parents=True,exist_ok=True)
     total=0
     def get(lo,hi):
@@ -18,7 +18,8 @@ def fetch_ranges(url,size,names,out,max_bytes=40*1024**2):
         if len(data)!=amount:raise ValueError('truncated range')
         total+=amount
         return data
-    lo=size-131072
+    if not 22 <= tail_bytes <= min(2*1024**2,size):raise ValueError("invalid ZIP tail budget")
+    lo=size-tail_bytes
     tail=get(lo,size)
     records=[]
     with tempfile.TemporaryFile() as f:

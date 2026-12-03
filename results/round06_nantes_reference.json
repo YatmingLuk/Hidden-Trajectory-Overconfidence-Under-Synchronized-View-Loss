@@ -1,0 +1,90 @@
+{
+  "scope": "Reference-only source audit; no independently validated phone-reference synchronization or target precision",
+  "source": {
+    "url": "https://zenodo.org/records/12566912/files/Android_GNSS_Dataset_Nantes.zip?download=1",
+    "license": "CC-BY-4.0",
+    "downloaded_bytes": 2595744,
+    "member_checks": [
+      {
+        "path": "Android_GNSS_Dataset_Nantes/LICENSE.txt",
+        "bytes": 18657,
+        "crc32": "2e986f34",
+        "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+      },
+      {
+        "path": "Android_GNSS_Dataset_Nantes/dataset/notes.txt",
+        "bytes": 3956,
+        "crc32": "e4fe2191",
+        "sha256": "4d780f58d03c3f259ceeef67cf87d7c5d81286857cd68587002d7e13f589c0a7"
+      },
+      {
+        "path": "Android_GNSS_Dataset_Nantes/dataset/S4/notes.txt",
+        "bytes": 1400,
+        "crc32": "bb434928",
+        "sha256": "f160cf86f058344770f4696c65963bf5e80d0c77bb108cb629f1027933cf906f"
+      },
+      {
+        "path": "Android_GNSS_Dataset_Nantes/dataset/S4/A1/AWINDA/pos_awinda_60hz.csv",
+        "bytes": 3927365,
+        "crc32": "5968d043",
+        "sha256": "21af0c5a9f65d4e3d81ca6b2415740ada63d43cf733236f6023e729e160612d9"
+      },
+      {
+        "path": "Android_GNSS_Dataset_Nantes/dataset/S4/A2/AWINDA/pos_awinda_60hz.csv",
+        "bytes": 3170152,
+        "crc32": "d829416e",
+        "sha256": "1451c055e722e1010cc19b3cac307b11e20e3da45e45ad89295aa3fb03e65de5"
+      },
+      {
+        "path": "Android_GNSS_Dataset_Nantes/dataset/S4/A1/AWINDA/awinda_final.kml",
+        "bytes": 177488,
+        "crc32": "08d55c40",
+        "sha256": "fcae10f97b2d087092c5a6bc02231bf9be3c92e858ec58dab798ae10169cd610"
+      },
+      {
+        "path": "Android_GNSS_Dataset_Nantes/dataset/S4/A1/AWINDA/p_awinda_compare.mat",
+        "bytes": 106246,
+        "crc32": "d5c39e1a",
+        "sha256": "23465ae56c4d87d6bf23a15fb480aeccf7b2543af1b90444202823261fef8655"
+      }
+    ]
+  },
+  "dataset_note_years": [
+    "2024"
+  ],
+  "s4_note_date_years": [
+    "2023"
+  ],
+  "companion_mat_format": "MATLAB 5.0",
+  "scoring_gate": "not qualified: no UTC anchors or independent target accuracy bound",
+  "A1": {
+    "rows": 57752,
+    "duration_s": 962.516666667,
+    "median_sample_interval_ms": 16.666667,
+    "max_sample_interval_ms": 16.666667,
+    "full_recording_chord_m": 0.2311546098086049,
+    "reference_only_windows": {
+      "attempted": 38,
+      "geometry_pass": 38
+    },
+    "companion_kml": {
+      "line_vertices": 4813,
+      "time_elements": 0,
+      "sampled_vertices": 482,
+      "nearest_csv_median_m": 0.0,
+      "nearest_csv_p95_m": 0.0
+    }
+  },
+  "A2": {
+    "rows": 46854,
+    "duration_s": 780.883333333,
+    "median_sample_interval_ms": 16.666667,
+    "max_sample_interval_ms": 16.666667,
+    "full_recording_chord_m": 0.35795294228306945,
+    "reference_only_windows": {
+      "attempted": 31,
+      "geometry_pass": 30,
+      "short_chord": 1
+    }
+  }
+}
