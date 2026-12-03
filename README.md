@@ -53,3 +53,8 @@ See [aggregate per-stream results and source checks](results/round05_tampere_coh
 The [Nantes and Kuramae audits](docs/round06_reference_and_kuramae.md) separate
 a real walking reference that lacks verified synchronization from an independently sourced
 map of one mandatory-street interchange link. Neither is a measured passenger result.
+
+## Round 07: held-out map simulator pilot
+[Matched mapped and straight trajectory experiments](docs/round07_map_pilot.md)
+show that the coverage contrast under synchronized synthetic gaps does not
+consistently carry over to the mapped trajectory. No field effect is inferred.
