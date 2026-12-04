@@ -1,0 +1,323 @@
+{
+  "scope": "S1 calibration scores only; no held-out predictions, tuning, or padding changes",
+  "results": {
+    "241001": {
+      "transformer": {
+        "continuous_only": {
+          "joint_pad_m": 10.001823538756067,
+          "weight_by_pass": {
+            "TEST_02": {
+              "windows": 2,
+              "weight": 4.0,
+              "weight_strictly_above_cutoff": 0.0,
+              "weight_exactly_at_cutoff": 0.0,
+              "pass_only_pad_m": 6.7740888909674375
+            },
+            "TEST_03": {
+              "windows": 7,
+              "weight": 14.0,
+              "weight_strictly_above_cutoff": 1.5,
+              "weight_exactly_at_cutoff": 0.5,
+              "pass_only_pad_m": 10.025719994520838
+            }
+          },
+          "cutoff_sources": [
+            [
+              "TEST_03",
+              "earlier"
+            ]
+          ]
+        },
+        "three_arm": {
+          "joint_pad_m": 9.990052813505823,
+          "weight_by_pass": {
+            "TEST_02": {
+              "windows": 2,
+              "weight": 4.0,
+              "weight_strictly_above_cutoff": 0.0,
+              "weight_exactly_at_cutoff": 0.0,
+              "pass_only_pad_m": 6.7950356320715635
+            },
+            "TEST_03": {
+              "windows": 7,
+              "weight": 14.0,
+              "weight_strictly_above_cutoff": 1.5,
+              "weight_exactly_at_cutoff": 0.5,
+              "pass_only_pad_m": 10.000006312346155
+            }
+          },
+          "cutoff_sources": [
+            [
+              "TEST_03",
+              "earlier"
+            ]
+          ]
+        }
+      },
+      "bigru": {
+        "continuous_only": {
+          "joint_pad_m": 10.403822058653528,
+          "weight_by_pass": {
+            "TEST_02": {
+              "windows": 2,
+              "weight": 4.0,
+              "weight_strictly_above_cutoff": 0.0,
+              "weight_exactly_at_cutoff": 0.0,
+              "pass_only_pad_m": 6.71627068998097
+            },
+            "TEST_03": {
+              "windows": 7,
+              "weight": 14.0,
+              "weight_strictly_above_cutoff": 1.5,
+              "weight_exactly_at_cutoff": 0.5,
+              "pass_only_pad_m": 10.415380352949793
+            }
+          },
+          "cutoff_sources": [
+            [
+              "TEST_03",
+              "earlier"
+            ]
+          ]
+        },
+        "three_arm": {
+          "joint_pad_m": 10.498974436735804,
+          "weight_by_pass": {
+            "TEST_02": {
+              "windows": 2,
+              "weight": 4.0,
+              "weight_strictly_above_cutoff": 0.0,
+              "weight_exactly_at_cutoff": 0.0,
+              "pass_only_pad_m": 6.980200533883558
+            },
+            "TEST_03": {
+              "windows": 7,
+              "weight": 14.0,
+              "weight_strictly_above_cutoff": 1.5,
+              "weight_exactly_at_cutoff": 0.5,
+              "pass_only_pad_m": 10.686866635298426
+            }
+          },
+          "cutoff_sources": [
+            [
+              "TEST_03",
+              "earlier"
+            ]
+          ]
+        }
+      }
+    },
+    "241002": {
+      "transformer": {
+        "continuous_only": {
+          "joint_pad_m": 10.012991065001184,
+          "weight_by_pass": {
+            "TEST_02": {
+              "windows": 2,
+              "weight": 4.0,
+              "weight_strictly_above_cutoff": 0.0,
+              "weight_exactly_at_cutoff": 0.0,
+              "pass_only_pad_m": 6.679987223563263
+            },
+            "TEST_03": {
+              "windows": 7,
+              "weight": 14.0,
+              "weight_strictly_above_cutoff": 1.5,
+              "weight_exactly_at_cutoff": 0.5,
+              "pass_only_pad_m": 10.051075095152552
+            }
+          },
+          "cutoff_sources": [
+            [
+              "TEST_03",
+              "later"
+            ]
+          ]
+        },
+        "three_arm": {
+          "joint_pad_m": 9.939211958861048,
+          "weight_by_pass": {
+            "TEST_02": {
+              "windows": 2,
+              "weight": 4.0,
+              "weight_strictly_above_cutoff": 0.0,
+              "weight_exactly_at_cutoff": 0.0,
+              "pass_only_pad_m": 6.763857634482452
+            },
+            "TEST_03": {
+              "windows": 7,
+              "weight": 14.0,
+              "weight_strictly_above_cutoff": 1.5,
+              "weight_exactly_at_cutoff": 0.5,
+              "pass_only_pad_m": 9.986384982084925
+            }
+          },
+          "cutoff_sources": [
+            [
+              "TEST_03",
+              "later"
+            ]
+          ]
+        }
+      },
+      "bigru": {
+        "continuous_only": {
+          "joint_pad_m": 10.398642415022547,
+          "weight_by_pass": {
+            "TEST_02": {
+              "windows": 2,
+              "weight": 4.0,
+              "weight_strictly_above_cutoff": 0.0,
+              "weight_exactly_at_cutoff": 0.0,
+              "pass_only_pad_m": 6.7244672823119025
+            },
+            "TEST_03": {
+              "windows": 7,
+              "weight": 14.0,
+              "weight_strictly_above_cutoff": 1.5,
+              "weight_exactly_at_cutoff": 0.5,
+              "pass_only_pad_m": 10.56685721299618
+            }
+          },
+          "cutoff_sources": [
+            [
+              "TEST_03",
+              "later"
+            ]
+          ]
+        },
+        "three_arm": {
+          "joint_pad_m": 10.437459343886072,
+          "weight_by_pass": {
+            "TEST_02": {
+              "windows": 2,
+              "weight": 4.0,
+              "weight_strictly_above_cutoff": 0.0,
+              "weight_exactly_at_cutoff": 0.0,
+              "pass_only_pad_m": 6.812582736031995
+            },
+            "TEST_03": {
+              "windows": 7,
+              "weight": 14.0,
+              "weight_strictly_above_cutoff": 1.5,
+              "weight_exactly_at_cutoff": 0.5,
+              "pass_only_pad_m": 10.633342379545862
+            }
+          },
+          "cutoff_sources": [
+            [
+              "TEST_03",
+              "later"
+            ]
+          ]
+        }
+      }
+    },
+    "241003": {
+      "transformer": {
+        "continuous_only": {
+          "joint_pad_m": 9.676384324049646,
+          "weight_by_pass": {
+            "TEST_02": {
+              "windows": 2,
+              "weight": 4.0,
+              "weight_strictly_above_cutoff": 0.0,
+              "weight_exactly_at_cutoff": 0.0,
+              "pass_only_pad_m": 6.811570437369415
+            },
+            "TEST_03": {
+              "windows": 7,
+              "weight": 14.0,
+              "weight_strictly_above_cutoff": 1.5,
+              "weight_exactly_at_cutoff": 0.5,
+              "pass_only_pad_m": 9.719998234724695
+            }
+          },
+          "cutoff_sources": [
+            [
+              "TEST_03",
+              "later"
+            ]
+          ]
+        },
+        "three_arm": {
+          "joint_pad_m": 9.539641255354578,
+          "weight_by_pass": {
+            "TEST_02": {
+              "windows": 2,
+              "weight": 4.0,
+              "weight_strictly_above_cutoff": 0.0,
+              "weight_exactly_at_cutoff": 0.0,
+              "pass_only_pad_m": 6.805927546439239
+            },
+            "TEST_03": {
+              "windows": 7,
+              "weight": 14.0,
+              "weight_strictly_above_cutoff": 1.5,
+              "weight_exactly_at_cutoff": 0.5,
+              "pass_only_pad_m": 9.591563815092737
+            }
+          },
+          "cutoff_sources": [
+            [
+              "TEST_03",
+              "later"
+            ]
+          ]
+        }
+      },
+      "bigru": {
+        "continuous_only": {
+          "joint_pad_m": 10.362504834150965,
+          "weight_by_pass": {
+            "TEST_02": {
+              "windows": 2,
+              "weight": 4.0,
+              "weight_strictly_above_cutoff": 0.0,
+              "weight_exactly_at_cutoff": 0.0,
+              "pass_only_pad_m": 6.812710528390394
+            },
+            "TEST_03": {
+              "windows": 7,
+              "weight": 14.0,
+              "weight_strictly_above_cutoff": 1.5,
+              "weight_exactly_at_cutoff": 0.5,
+              "pass_only_pad_m": 10.412524813627893
+            }
+          },
+          "cutoff_sources": [
+            [
+              "TEST_03",
+              "earlier"
+            ]
+          ]
+        },
+        "three_arm": {
+          "joint_pad_m": 10.320845955824549,
+          "weight_by_pass": {
+            "TEST_02": {
+              "windows": 2,
+              "weight": 4.0,
+              "weight_strictly_above_cutoff": 0.0,
+              "weight_exactly_at_cutoff": 0.0,
+              "pass_only_pad_m": 6.888732676522718
+            },
+            "TEST_03": {
+              "windows": 7,
+              "weight": 14.0,
+              "weight_strictly_above_cutoff": 1.5,
+              "weight_exactly_at_cutoff": 0.5,
+              "pass_only_pad_m": 10.505554789519007
+            }
+          },
+          "cutoff_sources": [
+            [
+              "TEST_03",
+              "earlier"
+            ]
+          ]
+        }
+      }
+    }
+  }
+}
