@@ -1,0 +1,224 @@
+{
+  "scope": "Released timestamped observations from public walking tests; not hardware uptime or metro",
+  "archive_sha256": "6b99cfd72b4917ac38464186d6b0ce1ad11a6c9da2709602993d2f5d2bbcee63",
+  "readme_sha256": "57bc59f3196a897ee094fadb6f915d5013a5283a0e7d2cf3bcf35ab59a0a5c3e",
+  "source_doi": "10.5061/dryad.n2z34tn5q",
+  "license": "CC0-1.0",
+  "tracks_in_source": 203,
+  "people_in_source": 19,
+  "source_lists_both": {
+    "Timed Walk": 131,
+    "Malisa": 15
+  },
+  "exclusions": {
+    "source_says_one_or_both_views_missing": 57,
+    "timestamp_reversal": 16,
+    "clock_event_gate": 1,
+    "invalid_session_event_schema_or_bounds": 1
+  },
+  "validity_diagnostics": {
+    "location_invalid": 0,
+    "location_reversal": 16,
+    "location_duplicates": 17,
+    "acceleration_invalid": 0,
+    "acceleration_reversal": 4,
+    "acceleration_duplicates": 117
+  },
+  "clock_anchor_diagnostics": {
+    "Timed Walk": {
+      "event_supported": 125,
+      "alternate_also_near_start": 125
+    },
+    "Malisa": {
+      "event_supported": 3,
+      "alternate_also_near_start": 0
+    }
+  },
+  "accepted_people": 14,
+  "people_by_app": {
+    "Timed Walk": 13,
+    "Malisa": 1
+  },
+  "accepted_source_reference_types": {
+    "final": {
+      "tracks": 111,
+      "people": 10
+    },
+    "continuous": {
+      "tracks": 17,
+      "people": 4
+    }
+  },
+  "measurements": {
+    "primary": {
+      "windows": {
+        "1000": {
+          "windows": 42421,
+          "joint_empty": 729,
+          "only_location_empty": 8248,
+          "only_acceleration_empty": 5,
+          "both_present": 33439
+        },
+        "6000": {
+          "windows": 7054,
+          "joint_empty": 111,
+          "only_location_empty": 185,
+          "only_acceleration_empty": 0,
+          "both_present": 6758
+        },
+        "10000": {
+          "windows": 4223,
+          "joint_empty": 63,
+          "only_location_empty": 62,
+          "only_acceleration_empty": 0,
+          "both_present": 4098
+        },
+        "24000": {
+          "windows": 1744,
+          "joint_empty": 21,
+          "only_location_empty": 9,
+          "only_acceleration_empty": 0,
+          "both_present": 1714
+        }
+      },
+      "joint_interarrival_spans": {
+        "at_least_1s": 14,
+        "at_least_6s": 11,
+        "at_least_10s": 10,
+        "at_least_24s": 4,
+        "max_s": 358.857
+      },
+      "stream_gaps": {
+        "location": {
+          "gaps": 248,
+          "sum_interarrival_s": 3147.769999999999,
+          "max_interarrival_s": 361.436
+        },
+        "acceleration": {
+          "gaps": 1154,
+          "sum_interarrival_s": 854.5420000000004,
+          "max_interarrival_s": 359.611
+        }
+      },
+      "tracks": 128,
+      "people_with_at_least_1s_joint_interarrival_overlap": 3,
+      "by_application": {
+        "Timed Walk": {
+          "tracks": 125,
+          "joint_empty_1000ms": 729,
+          "windows_1000ms": 40157,
+          "joint_empty_6000ms": 111,
+          "windows_6000ms": 6678,
+          "joint_empty_10000ms": 63,
+          "windows_10000ms": 3997,
+          "joint_empty_24000ms": 21,
+          "windows_24000ms": 1651,
+          "tracks_with_at_least_1s_joint_gap": 8
+        },
+        "Malisa": {
+          "tracks": 3,
+          "joint_empty_1000ms": 0,
+          "windows_1000ms": 2264,
+          "joint_empty_6000ms": 0,
+          "windows_6000ms": 376,
+          "joint_empty_10000ms": 0,
+          "windows_10000ms": 226,
+          "joint_empty_24000ms": 0,
+          "windows_24000ms": 93
+        }
+      },
+      "concentration_24s": {
+        "people_with_empty_windows": 1,
+        "people_with_long_spans": 1,
+        "most_empty_windows_from_one_person": 21,
+        "max_leave_one_person_out_rate": 0.013689700130378096,
+        "min_leave_one_person_out_rate": 0.0
+      }
+    },
+    "alternate_uncertified_sensitivity": {
+      "windows": {
+        "1000": {
+          "windows": 42338,
+          "joint_empty": 734,
+          "only_location_empty": 8113,
+          "only_acceleration_empty": 0,
+          "both_present": 33491
+        },
+        "6000": {
+          "windows": 7017,
+          "joint_empty": 111,
+          "only_location_empty": 184,
+          "only_acceleration_empty": 0,
+          "both_present": 6722
+        },
+        "10000": {
+          "windows": 4190,
+          "joint_empty": 63,
+          "only_location_empty": 63,
+          "only_acceleration_empty": 0,
+          "both_present": 4064
+        },
+        "24000": {
+          "windows": 1715,
+          "joint_empty": 21,
+          "only_location_empty": 10,
+          "only_acceleration_empty": 0,
+          "both_present": 1684
+        }
+      },
+      "joint_interarrival_spans": {
+        "at_least_1s": 14,
+        "at_least_6s": 11,
+        "at_least_10s": 10,
+        "at_least_24s": 4,
+        "max_s": 359.611
+      },
+      "stream_gaps": {
+        "location": {
+          "gaps": 254,
+          "sum_interarrival_s": 3243.946999999999,
+          "max_interarrival_s": 361.436
+        },
+        "acceleration": {
+          "gaps": 1154,
+          "sum_interarrival_s": 854.5420000000004,
+          "max_interarrival_s": 359.611
+        }
+      },
+      "tracks": 128,
+      "people_with_at_least_1s_joint_interarrival_overlap": 3,
+      "by_application": {
+        "Timed Walk": {
+          "tracks": 125,
+          "joint_empty_1000ms": 734,
+          "windows_1000ms": 40077,
+          "joint_empty_6000ms": 111,
+          "windows_6000ms": 6641,
+          "joint_empty_10000ms": 63,
+          "windows_10000ms": 3965,
+          "joint_empty_24000ms": 21,
+          "windows_24000ms": 1622,
+          "tracks_with_at_least_1s_joint_gap": 8
+        },
+        "Malisa": {
+          "tracks": 3,
+          "joint_empty_1000ms": 0,
+          "windows_1000ms": 2261,
+          "joint_empty_6000ms": 0,
+          "windows_6000ms": 376,
+          "joint_empty_10000ms": 0,
+          "windows_10000ms": 225,
+          "joint_empty_24000ms": 0,
+          "windows_24000ms": 93
+        }
+      },
+      "concentration_24s": {
+        "people_with_empty_windows": 1,
+        "people_with_long_spans": 1,
+        "most_empty_windows_from_one_person": 21,
+        "max_leave_one_person_out_rate": 0.013953488372093023,
+        "min_leave_one_person_out_rate": 0.0
+      }
+    }
+  }
+}
