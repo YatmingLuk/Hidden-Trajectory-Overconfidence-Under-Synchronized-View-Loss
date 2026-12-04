@@ -91,14 +91,18 @@ def bring_to_clock(g,mode,start):
     return g+start if mode=="testStart" else g
 
 
+class InvalidEvent(ValueError):
+    pass
+
+
 def view(z,m):
     root=f"data/subject_{int(m['subject'])}/{m['testName']}/"
     ev=list(rows(z,root+"events.csv"))
     if len(ev)!=1:
-        raise ValueError("unexpected event count")
+        raise InvalidEvent("unexpected event count")
     zero,start,stop=(int(round(float(ev[0][k]))) for k in ("signalStart","testStart","testEnd"))
     if zero!=0 or not 0<=start<stop:
-        raise ValueError("unexpected event values")
+        raise InvalidEvent("unexpected event values")
     g,gs=stream(z,root+"positions.csv",GPS)
     a,ass=stream(z,root+"motion.csv",AXES)
     return start,stop,g,a,gs,ass
@@ -122,7 +126,11 @@ def audit(z):
         if label not in APPS:
             rejected["unknown_logger"]+=1
             continue
-        start,stop,g,a,gs,ass=view(z,m)
+        try:
+            start,stop,g,a,gs,ass=view(z,m)
+        except InvalidEvent:
+            rejected["invalid_session_event_schema_or_bounds"]+=1
+            continue
         qc.update({f"location_{k}":v for k,v in gs.items()})
         qc.update({f"acceleration_{k}":v for k,v in ass.items()})
         if min(len(g),len(a))<2:
@@ -147,7 +155,6 @@ def audit(z):
         align.setdefault(label,Counter()).update({
             "event_supported":1,"alternate_also_near_start":int(gap[other]<=100)})
         who=m["subject"]
-        npeople.setdefault(label,set()).add(who)
         primary_g=bring_to_clock(g,primary,start)
         for k,g_t in (("primary",primary_g),("alternate_uncertified_sensitivity",bring_to_clock(g,other,start))):
             agg=summary.setdefault(k,{"windows":{},"physical_gap_episodes":Counter(),"stream_gaps":{},"tracks":0})
@@ -156,6 +163,8 @@ def audit(z):
             if not win["1000"]["windows"]:
                 if k=="primary":rejected["no_common_bracketing"]+=1
                 continue
+            if k=="primary":
+                npeople.setdefault(label,set()).add(who)
             agg["tracks"]+=1
             grp["tracks"]+=1
             for d,q in win.items():
