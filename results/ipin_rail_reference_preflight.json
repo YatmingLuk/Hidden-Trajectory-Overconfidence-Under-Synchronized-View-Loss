@@ -1,0 +1,16 @@
+{
+  "DOI": "10.5281/zenodo.10497364",
+  "archive_size": 417375774,
+  "license": "CC-BY-4.0",
+  "reference_rows": {
+    "GroundTruth_AM_Long_Lat_60Hz.csv": 95178,
+    "GroundTruth_PM_Long_Lat_60Hz.csv": 85962
+  },
+  "scope": "published reference availability only; not independently clock-validated, not a strict metro transfer",
+  "scored_source_runs": 2,
+  "verified_member_sha256": [
+    "2ea6c1dede288c9a35d02d38c09749d3213a96e29b32f8e45e0c1f7e68407022",
+    "74c94c285fc9fa1e80ce2d16997c77f795594cf9ef6e5758a9b1302f81a8b8bd",
+    "9f03de041852192f650a25df932d882d385a3235a135a179cec7510a56867c77"
+  ]
+}
