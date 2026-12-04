@@ -172,7 +172,9 @@ def setup(raw,n):
     return g,a,r,pe,re,acc,eligible,dual,robust,frame
 
 
-def one_rig(data, collect=None):
+def one_rig(data, collect=None, mirror_mode=None):
+    if mirror_mode not in (None, "support", "exact"):
+        raise ValueError("unknown mirror mode")
     g,a,r,pe,re,acc,eligible,dual,robust,frame=data
     result=Counter()
     rows=[]
@@ -196,6 +198,12 @@ def one_rig(data, collect=None):
         shift=offsets(grid,w,{j:[()]*len(v) for j,v in bv.items()})
         if not shift or grid.q not in w or not len(av[grid.q]) or not len(bv[grid.q]):
             raise ValueError("mask support changed after feature construction")
+        if mirror_mode is not None:
+            mirrored = {k:v for k,v in shift.items() if -k in shift}
+            if not mirrored:
+                continue
+            if mirror_mode == "exact":
+                shift = mirrored
         result["scored"]+=1
         result["both_signs"]+=int(s in dual)
         result["time_robust"]+=int(s in robust)

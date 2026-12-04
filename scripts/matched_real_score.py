@@ -19,9 +19,9 @@ SIGNS = ("left", "right")
 ARMS = ("sync", "offset")
 
 
-def matched(data):
+def matched(data, mirror_mode=None):
     rows = []
-    before = one_rig(data, collect=rows)["counts"]
+    before = one_rig(data, collect=rows, mirror_mode=mirror_mode)["counts"]
     out = {}
     for shift in (0, "stable_0", -1, 1):
         label = 0 if shift == "stable_0" else shift
@@ -72,6 +72,7 @@ def main():
     p = argparse.ArgumentParser()
     for arg in ("uliss", "archive", "readme", "vienna", "out"):
         p.add_argument("--"+arg, required=True, type=Path)
+    p.add_argument("--mirror-mode", choices=["support", "exact"])
     a = p.parse_args()
     for path, sha in ((a.archive, ARCHIVE), (a.readme, README)):
         if hashlib.sha256(path.read_bytes()).hexdigest() != sha:
@@ -96,15 +97,19 @@ def main():
             if data is None or data[-1]["gate" if stage != "vienna_r16" else "pass"] != (
                     True if stage == "vienna_r16" else "pass"):
                 raise ValueError(f"archived admission failed: {stage}/{key}")
-            support[key], panel = matched(data)
+            support[key], panel = matched(data, a.mirror_mode)
             panels.setdefault(group, []).append(panel)
         expected = dict(vienna_r16=28, uliss_r17=12, uliss_r18=23)[stage]
-        if sum(len(p[0]) for group in panels.values() for p in group) != expected:
+        if a.mirror_mode is None and sum(len(p[0]) for group in panels.values() for p in group) != expected:
             raise ValueError(f"archived dual-sign denominator differs: {stage}")
         results[stage] = dict(archived_support=support, matched=combine(panels))
-    a.out.write_text(json.dumps(dict(metric_order=METRICS, cohorts=results),
+    output = dict(metric_order=METRICS, cohorts=results)
+    if a.mirror_mode is not None:
+        output["mirror_mode"] = a.mirror_mode
+    a.out.write_text(json.dumps(output,
                                 indent=2, allow_nan=False) + "\n")
 
 
 if __name__ == "__main__":
     main()
+

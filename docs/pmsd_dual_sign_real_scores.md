@@ -68,3 +68,33 @@ OPENBLAS_NUM_THREADS=1 python -m unittest discover -s tests -q
 
 [Aggregate results](../results/pmsd_dual_sign_real_scores.json) ·
 [Reproduction script](../scripts/matched_real_score.py)
+
+## Follow-up: match the absolute shift in both directions
+
+The analysis above controls the window membership but not the distribution
+of shift magnitudes. On the same raw recordings, require a symmetric pair
+`(-k,+k)` for each retained magnitude. Both members must independently
+satisfy the existing budget and hidden-target rules. Compare this with
+using all valid offsets on those same windows. All 63 cohort-windows
+remain; the six nominal coverage contrasts still have the same signs.
+
+| Cohort | Both signed offsets retained | Earlier coverage Δ (pp) | Later coverage Δ (pp) | Earlier / later absolute-error Δ (m) |
+| --- | ---: | ---: | ---: | ---: |
+| Vienna R16 | 198 of 236 | +39.32 | +12.73 | −1.027 / −0.381 |
+| ULISS R17 | 60 of 85 | −9.72 | +12.50 | −0.193 / −0.560 |
+| ULISS R18 | 114 of 162 | −2.98 | +13.23 | −0.187 / −0.242 |
+
+These are individual offsets, not independent observations. The ULISS
+coverage reversals are not explained by different eligible windows or
+different absolute shifts; the later-side magnitude changes when unmatched
+offsets are removed. Neither cohort shows higher error alongside lower
+coverage at the nominal label after this control. The interpretation
+remains specific to the fixed heuristic and the observations exposed on
+each side; it is not an inference on trained neural models or transfers.
+
+Re-run with `--mirror-mode support` (all valid offsets on windows that
+admit at least one symmetric pair) and `--mirror-mode exact` (only
+symmetric pairs). The default replay is byte-identical to the table
+already published, and the full 68-test suite passes.
+
+[Equal-magnitude JSON](../results/pmsd_mirrored_real_scores.json).
