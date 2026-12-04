@@ -36,3 +36,19 @@ of at least 1 s so repeated windows are not mistaken for independent
 missing episodes. No population inference from pooled windows. The
 distance-only trundle-wheel target and public walking activity do not
 establish real spatial midpoint or a subway transfer.
+
+Source-schema check inspected the first eligible example of each named
+app before computing gap outcomes. Timed Walk showed position zero
+near the GNSS-ready event, while its acceleration clock starts at
+signalStart. Malisa position had an event-aligned first reading at
+testStart on the signalStart clock. Freeze these two mappings and
+require a location timestamp within 100 ms of GNSS-ready and
+acceleration duration endpoints compatible with the event (1 s
+tolerance). Do not force absent clocks/streams to align. The other
+zero interpretation is shown as an unverified stress variant. Both
+accepted streams must have varied consecutive sampling intervals;
+this disproves an exact regridded cadence but does not certify
+hardware timestamps. Three gravity-inclusive axes form a valid
+acceleration observation. Count duplicates after rounding to the
+documented millisecond unit once, report invalid rows and reject
+reversals. No use of medical status or demographic columns.
