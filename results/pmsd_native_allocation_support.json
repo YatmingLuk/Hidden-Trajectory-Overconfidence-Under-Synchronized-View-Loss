@@ -1,0 +1,45 @@
+{
+  "scope": "Archived symmetric-offset support; no rescoring, no formal inference",
+  "vienna_source_windows": {
+    "13": 5,
+    "24": 14,
+    "33": 9
+  },
+  "uliss_S1_adaptation_windows": {
+    "TEST_02": 2,
+    "TEST_03": 7
+  },
+  "uliss_S2_held_out_windows": {
+    "TEST_04": 7,
+    "TEST_05": 7,
+    "TEST_06": 12
+  },
+  "optimistic_window_rank_only": {
+    "0": {
+      "fit": 0,
+      "calibrate": 9,
+      "finite_rank": true
+    },
+    "0.25": {
+      "fit": 2,
+      "calibrate": 7,
+      "finite_rank": false
+    },
+    "0.5": {
+      "fit": 4,
+      "calibrate": 5,
+      "finite_rank": false
+    },
+    "0.75": {
+      "fit": 6,
+      "calibrate": 3,
+      "finite_rank": false
+    }
+  },
+  "independence_warning": "S1 is one participant; offsets and windows cannot be counted as independently exchangeable groups.",
+  "tampere_windows_by_walk": {
+    "S3_dynamic_hervanta": 33,
+    "S4_dynamic_lake": 13
+  },
+  "tampere_independence_warning": "Two co-carried phones per physical walk; both walks recorded on one date."
+}
