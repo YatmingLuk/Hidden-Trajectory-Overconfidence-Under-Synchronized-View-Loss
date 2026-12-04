@@ -1,0 +1,363 @@
+{
+  "scope": "Input semantics and matched payload support only; no training or model scores",
+  "features_quantiles": "all physically populated cells in frozen selected windows before masking",
+  "cohorts": {
+    "vienna_r16": {
+      "13": {
+        "counts": {
+          "windows": 5,
+          "exact_offsets": 36,
+          "arm_payloads_verified": 41,
+          "present_zero_activity_cells": 0,
+          "present_activity_cells": 492
+        },
+        "features": {
+          "A_chord_residual_m": {
+            "cells": 110,
+            "p05_median_p95": [
+              -6.3537336701566725,
+              -0.26113205343056034,
+              0.5727534626704689
+            ]
+          },
+          "B_mean_accel_norm_mps2": {
+            "cells": 110,
+            "p05_median_p95": [
+              9.673924482076087,
+              9.91660080277685,
+              10.165670652192606
+            ]
+          },
+          "B_activity_sd_mps2": {
+            "cells": 110,
+            "p05_median_p95": [
+              0.602520591399208,
+              2.066705997422502,
+              2.6211715983369874
+            ]
+          }
+        },
+        "phone_orientation_inventory": {
+          "row_counts": {
+            "Agc": 2432,
+            "Fix": 833,
+            "Nav": 971,
+            "OrientationDeg": 35839,
+            "Pressure": 12102,
+            "Raw": 13797,
+            "Status": 12674,
+            "UncalAccel": 35840,
+            "UncalGyro": 35845,
+            "UncalMag": 30376
+          },
+          "finite_orientation_rows": 35839,
+          "nearest_orientation_elapsed_time_ms_p50_p95_p99": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accel_exact_orientation_timestamp": 35839,
+          "accel_within_50ms_of_orientation": 35840
+        }
+      },
+      "24": {
+        "counts": {
+          "windows": 14,
+          "exact_offsets": 92,
+          "arm_payloads_verified": 106,
+          "present_zero_activity_cells": 0,
+          "present_activity_cells": 1272
+        },
+        "features": {
+          "A_chord_residual_m": {
+            "cells": 308,
+            "p05_median_p95": [
+              -4.537734996093769,
+              -0.010693474738860509,
+              0.7197378370093478
+            ]
+          },
+          "B_mean_accel_norm_mps2": {
+            "cells": 308,
+            "p05_median_p95": [
+              9.636562788834949,
+              9.915171966527282,
+              10.224546345091058
+            ]
+          },
+          "B_activity_sd_mps2": {
+            "cells": 308,
+            "p05_median_p95": [
+              1.1320111668322987,
+              2.0185126145911303,
+              2.8412872446820985
+            ]
+          }
+        },
+        "phone_orientation_inventory": {
+          "row_counts": {
+            "Agc": 4768,
+            "Fix": 1697,
+            "Nav": 1529,
+            "OrientationDeg": 70301,
+            "Pressure": 23730,
+            "Raw": 26224,
+            "Status": 25966,
+            "UncalAccel": 70302,
+            "UncalGyro": 70311,
+            "UncalMag": 59588
+          },
+          "finite_orientation_rows": 70301,
+          "nearest_orientation_elapsed_time_ms_p50_p95_p99": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accel_exact_orientation_timestamp": 70301,
+          "accel_within_50ms_of_orientation": 70302
+        }
+      },
+      "33": {
+        "counts": {
+          "windows": 9,
+          "exact_offsets": 70,
+          "arm_payloads_verified": 79,
+          "present_zero_activity_cells": 0,
+          "present_activity_cells": 948
+        },
+        "features": {
+          "A_chord_residual_m": {
+            "cells": 198,
+            "p05_median_p95": [
+              -2.215808379684459,
+              -0.032829664982195084,
+              0.6611673278424804
+            ]
+          },
+          "B_mean_accel_norm_mps2": {
+            "cells": 198,
+            "p05_median_p95": [
+              9.54688383802901,
+              9.899117185232072,
+              10.244624457459324
+            ]
+          },
+          "B_activity_sd_mps2": {
+            "cells": 198,
+            "p05_median_p95": [
+              1.0890768384463216,
+              1.8621834529765646,
+              2.622157433974957
+            ]
+          }
+        },
+        "phone_orientation_inventory": {
+          "row_counts": {
+            "Agc": 3176,
+            "Fix": 1080,
+            "Nav": 1900,
+            "OrientationDeg": 46763,
+            "Pressure": 15786,
+            "Raw": 18774,
+            "Status": 18408,
+            "UncalAccel": 46764,
+            "UncalGyro": 46769,
+            "UncalMag": 39636
+          },
+          "finite_orientation_rows": 46763,
+          "nearest_orientation_elapsed_time_ms_p50_p95_p99": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accel_exact_orientation_timestamp": 46763,
+          "accel_within_50ms_of_orientation": 46764
+        }
+      }
+    },
+    "uliss_r17": {
+      "TEST_06": {
+        "counts": {
+          "windows": 12,
+          "exact_offsets": 60,
+          "arm_payloads_verified": 72,
+          "present_zero_activity_cells": 0,
+          "present_activity_cells": 864
+        },
+        "features": {
+          "A_chord_residual_m": {
+            "cells": 264,
+            "p05_median_p95": [
+              -2.5119639923744375,
+              -0.22006208516952608,
+              1.7019667044449216
+            ]
+          },
+          "B_mean_accel_norm_mps2": {
+            "cells": 264,
+            "p05_median_p95": [
+              9.594150531946768,
+              9.89581494237342,
+              10.09479972559623
+            ]
+          },
+          "B_activity_sd_mps2": {
+            "cells": 264,
+            "p05_median_p95": [
+              1.4992786034746184,
+              1.8245272088671363,
+              2.250283012330622
+            ]
+          }
+        },
+        "raw_uliss_rotation_class": "angular_rate (per source README)"
+      }
+    },
+    "uliss_r18": {
+      "TEST_02": {
+        "counts": {
+          "windows": 2,
+          "exact_offsets": 4,
+          "arm_payloads_verified": 6,
+          "present_zero_activity_cells": 0,
+          "present_activity_cells": 72
+        },
+        "features": {
+          "A_chord_residual_m": {
+            "cells": 44,
+            "p05_median_p95": [
+              -1.1167951742032975,
+              -0.24556981264555677,
+              0.9215896589726131
+            ]
+          },
+          "B_mean_accel_norm_mps2": {
+            "cells": 44,
+            "p05_median_p95": [
+              9.7034453577203,
+              9.854474317378319,
+              9.949215815506829
+            ]
+          },
+          "B_activity_sd_mps2": {
+            "cells": 44,
+            "p05_median_p95": [
+              2.6241075700991585,
+              3.0095012487530832,
+              3.3282249770095307
+            ]
+          }
+        },
+        "raw_uliss_rotation_class": "angular_rate (per source README)"
+      },
+      "TEST_03": {
+        "counts": {
+          "windows": 7,
+          "exact_offsets": 24,
+          "arm_payloads_verified": 31,
+          "present_zero_activity_cells": 0,
+          "present_activity_cells": 372
+        },
+        "features": {
+          "A_chord_residual_m": {
+            "cells": 154,
+            "p05_median_p95": [
+              -5.960919505441804,
+              0.00021759001273746748,
+              3.441368216764954
+            ]
+          },
+          "B_mean_accel_norm_mps2": {
+            "cells": 154,
+            "p05_median_p95": [
+              9.392505878021076,
+              9.858448687819113,
+              10.284096688071834
+            ]
+          },
+          "B_activity_sd_mps2": {
+            "cells": 154,
+            "p05_median_p95": [
+              1.0744960388921083,
+              2.5629998502614173,
+              3.122849193122603
+            ]
+          }
+        },
+        "raw_uliss_rotation_class": "angular_rate (per source README)"
+      },
+      "TEST_04": {
+        "counts": {
+          "windows": 7,
+          "exact_offsets": 52,
+          "arm_payloads_verified": 59,
+          "present_zero_activity_cells": 0,
+          "present_activity_cells": 708
+        },
+        "features": {
+          "A_chord_residual_m": {
+            "cells": 154,
+            "p05_median_p95": [
+              -2.063106753376575,
+              0.35383302240152403,
+              4.5990094299217334
+            ]
+          },
+          "B_mean_accel_norm_mps2": {
+            "cells": 154,
+            "p05_median_p95": [
+              9.513156967620308,
+              9.790475563710459,
+              10.086688322252389
+            ]
+          },
+          "B_activity_sd_mps2": {
+            "cells": 154,
+            "p05_median_p95": [
+              0.7877095008398745,
+              1.8872807482812748,
+              2.4303047069903987
+            ]
+          }
+        },
+        "raw_uliss_rotation_class": "angular_rate (per source README)"
+      },
+      "TEST_05": {
+        "counts": {
+          "windows": 7,
+          "exact_offsets": 34,
+          "arm_payloads_verified": 41,
+          "present_zero_activity_cells": 0,
+          "present_activity_cells": 492
+        },
+        "features": {
+          "A_chord_residual_m": {
+            "cells": 154,
+            "p05_median_p95": [
+              -1.3827848919089591,
+              -0.24608540276997104,
+              0.6648549312016091
+            ]
+          },
+          "B_mean_accel_norm_mps2": {
+            "cells": 154,
+            "p05_median_p95": [
+              9.641243949399993,
+              9.806944878572747,
+              9.951319698757565
+            ]
+          },
+          "B_activity_sd_mps2": {
+            "cells": 154,
+            "p05_median_p95": [
+              1.8586711389202428,
+              2.2463735420775226,
+              2.783608633077639
+            ]
+          }
+        },
+        "raw_uliss_rotation_class": "angular_rate (per source README)"
+      }
+    }
+  }
+}
