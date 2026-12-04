@@ -1,0 +1,44 @@
+{
+  "scope": "Source-specific spatial annotation; not a timed or surveyed crossing",
+  "review_date_utc": "2026-12-04",
+  "direction": "West Nanjing Road L12 Exit 14 to L2 Entrance 4",
+  "route_annotation": "North Maoming Road near West Nanjing Road rather than Weihai Road; join Wujiang Road, take first available right toward L2 Entrance 4",
+  "sources": {
+    "video": "https://www.youtube.com/watch?v=m8g004WReRs",
+    "route": "https://www.jingan.gov.cn/rmtzx/003008/003008003/20151106/6f5741d1-68d0-4262-ab9b-c7d3a463ccea.html",
+    "entry_photo": "https://commons.wikimedia.org/wiki/File:Exit_14_of_West_Nanjing_Road_Station_in_Shanghai_2026.jpg",
+    "exit_photo": "https://commons.wikimedia.org/wiki/File:Exit_4_of_West_Nanjing_Road_Station_in_Shanghai_2026.jpg"
+  },
+  "boundaries": [
+    {
+      "id": "A",
+      "role": "street_entry",
+      "interface": "Street-facing foot of the exterior stairs where the lowest step meets the paved walking area at L12 Exit 14",
+      "direction": "station_to_street",
+      "status": "confirmed_spatial_convention",
+      "playback_context_s": [
+        175,
+        180
+      ],
+      "same_run_crossing_utc": null,
+      "surveyed_line_geometry": null
+    },
+    {
+      "id": "B",
+      "role": "street_exit",
+      "interface": "At ground level, the signed L2 Entrance 4 stair portal threshold; not the street-side edge of the preceding covered recess",
+      "direction": "street_to_station",
+      "status": "confirmed_spatial_convention",
+      "playback_context_s": [
+        310,
+        315,
+        320
+      ],
+      "same_run_crossing_utc": null,
+      "surveyed_line_geometry": null
+    }
+  ],
+  "same_run_native_position_imu_verified": false,
+  "same_run_independent_timed_midpoint_verified": false,
+  "scoreable_trips_added": 0
+}
