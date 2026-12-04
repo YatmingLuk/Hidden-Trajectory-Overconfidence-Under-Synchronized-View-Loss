@@ -1,0 +1,18 @@
+{
+  "predeclared_acquisitions": 4,
+  "recorded_walkers_max": 1,
+  "reference": {
+    "export_position_max_delta_m": 0.006723,
+    "export_time_delta_unique_ms": {
+      "-18000": 14581
+    },
+    "export_time_max_abs_delta_ms": 18000,
+    "space_padded_gpx_hour_rows": 11336
+  },
+  "scope": "no model or metro result",
+  "selected_member_digests_sorted": [
+    "381c81180f35f858c360f00acef0c13d85d2dfff4a2df00f7f2a30b6c67fde0b",
+    "95365ec32b5b20fe033c1f2d8d40cc55baaa4e468f946a0cd1c26927624c6b7d"
+  ],
+  "status": "blocked_on_GPX_GGA_consistency"
+}
