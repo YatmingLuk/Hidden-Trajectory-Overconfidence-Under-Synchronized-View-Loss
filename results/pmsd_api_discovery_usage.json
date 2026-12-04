@@ -1,0 +1,104 @@
+{
+  "schema": "public-safe-use-only",
+  "date": "2026-12-04",
+  "model": "gpt-5-mini-2025-08-07",
+  "requests": [
+    {
+      "pass": "routes-v1",
+      "reasoning": "medium",
+      "max_output_tokens": 5600,
+      "status": "incomplete",
+      "input_tokens": 33971,
+      "cached_input_tokens": 4480,
+      "output_tokens": 5154,
+      "reasoning_tokens": 4736,
+      "search_actions": 9,
+      "source_url_count": 84
+    },
+    {
+      "pass": "instruments-v1",
+      "reasoning": "medium",
+      "max_output_tokens": 5600,
+      "status": "incomplete",
+      "input_tokens": 25563,
+      "cached_input_tokens": 0,
+      "output_tokens": 5085,
+      "reasoning_tokens": 4544,
+      "search_actions": 9,
+      "source_url_count": 49
+    },
+    {
+      "pass": "routes-v2",
+      "reasoning": "low",
+      "max_output_tokens": 10500,
+      "status": "completed",
+      "input_tokens": 18657,
+      "cached_input_tokens": 0,
+      "output_tokens": 2170,
+      "reasoning_tokens": 704,
+      "search_actions": 4,
+      "source_url_count": 36
+    },
+    {
+      "pass": "institutions-v2",
+      "reasoning": "low",
+      "max_output_tokens": 10500,
+      "status": "completed",
+      "input_tokens": 9134,
+      "cached_input_tokens": 3328,
+      "output_tokens": 1745,
+      "reasoning_tokens": 512,
+      "search_actions": 1,
+      "source_url_count": 24
+    },
+    {
+      "pass": "mainland-focused",
+      "reasoning": "low",
+      "max_output_tokens": 8000,
+      "status": "completed",
+      "input_tokens": 8893,
+      "cached_input_tokens": 3456,
+      "output_tokens": 1959,
+      "reasoning_tokens": 384,
+      "search_actions": 1,
+      "source_url_count": 16
+    },
+    {
+      "pass": "korea-taiwan-focused",
+      "reasoning": "low",
+      "max_output_tokens": 8000,
+      "status": "completed",
+      "input_tokens": 8808,
+      "cached_input_tokens": 3456,
+      "output_tokens": 1291,
+      "reasoning_tokens": 512,
+      "search_actions": 1,
+      "source_url_count": 20
+    },
+    {
+      "pass": "archive-join-audit",
+      "reasoning": "high",
+      "max_output_tokens": 30000,
+      "truncation": "disabled",
+      "status": "completed",
+      "input_tokens": 43087,
+      "output_tokens": 23090,
+      "reasoning_tokens": 19072,
+      "cached_input_tokens": 0,
+      "search_actions": 13,
+      "source_url_count": 54
+    }
+  ],
+  "totals": {
+    "input_tokens": 148113,
+    "cached_input_tokens": 14720,
+    "output_tokens": 40494,
+    "reasoning_tokens": 30464,
+    "search_actions": 38
+  },
+  "configured_next": {
+    "reasoning": "high",
+    "truncation": "disabled",
+    "max_output_tokens": 50000
+  }
+}
