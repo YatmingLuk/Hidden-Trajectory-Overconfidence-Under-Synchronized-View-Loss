@@ -1,0 +1,43 @@
+test_exact_signed_offsets (test_design.TestPMSD.test_exact_signed_offsets) ... ok
+test_grid_integer_boundary (test_design.TestPMSD.test_grid_integer_boundary) ... ok
+test_leakage_mutation_all_arms (test_design.TestPMSD.test_leakage_mutation_all_arms) ... ok
+test_scoring_and_reference (test_design.TestPMSD.test_scoring_and_reference) ... ok
+test_sparse_exhaustive (test_design.TestPMSD.test_sparse_exhaustive) ... ok
+test_split_rejects_overlap_and_unknown (test_design.TestPMSD.test_split_rejects_overlap_and_unknown) ... ok
+test_known_gaussian_expected_values (test_gaussian_oracle.TestGaussianOracle.test_known_gaussian_expected_values) ... ok
+test_posterior_null_covariance_and_pooling (test_gaussian_oracle.TestGaussianOracle.test_posterior_null_covariance_and_pooling) ... ok
+test_hidden_mutation_and_same_velocity_on_equal_arcs (test_map_pilot.TestMapPilot.test_hidden_mutation_and_same_velocity_on_equal_arcs) ... ok
+test_scores_conformal_and_exact_invariance (test_map_pilot.TestMapPilot.test_scores_conformal_and_exact_invariance) ... ok
+test_endpoint_roundoff_does_not_allow_out_of_route (test_mirror_control.TestMirrorControl.test_endpoint_roundoff_does_not_allow_out_of_route) ... ok
+test_exact_evidence_pair_and_equivariance (test_mirror_control.TestMirrorControl.test_exact_evidence_pair_and_equivariance) ... ok
+test_full_mask_bijection_and_hidden_mutation (test_mirror_control.TestMirrorControl.test_full_mask_bijection_and_hidden_mutation) ... ok
+test_valid_fix_and_imu_two_clocks (test_ros_extract.TestROS.test_valid_fix_and_imu_two_clocks) ... ok
+test_osm_explicit_connection_only_and_no_indoor_shortcut (test_round06_geometry.TestRound06.test_osm_explicit_connection_only_and_no_indoor_shortcut) ... ok
+test_tow_monotonicity_and_short_chord_gate (test_round06_geometry.TestRound06.test_tow_monotonicity_and_short_chord_gate) ... ok
+test_disconnected_entrance_is_not_snapped_to_permitted_way (test_round08_route_gate.TestRouteGate.test_disconnected_entrance_is_not_snapped_to_permitted_way) ... ok
+test_bracket_and_activity_boundary (test_shl_availability.SHLAvailability.test_bracket_and_activity_boundary) ... ok
+test_zero_sat_rows_are_not_reception (test_shl_availability.SHLAvailability.test_zero_sat_rows_are_not_reception) ... ok
+test_shared_blackout_does_not_count_as_discordant (test_shl_preview_screen.SHLScreen.test_shared_blackout_does_not_count_as_discordant) ... ok
+test_clock_alignment_uses_event_not_log_utc (test_tampere.TestTampere.test_clock_alignment_uses_event_not_log_utc) ... ok
+test_devices_sharing_reference_are_not_extra_walks_or_dates (test_tampere_cohort.TestTampereCohort.test_devices_sharing_reference_are_not_extra_walks_or_dates) ... ok
+test_position_validity_and_duplicate (test_uliss.TestULISS.test_position_validity_and_duplicate) ... ok
+test_fit_only_startup_and_reject_rotated_walking (test_uliss_external_score.ULISSAlignmentTest.test_fit_only_startup_and_reject_rotated_walking) ... ok
+test_axis_reversal_is_not_rescued (test_uliss_moving_score.MovingAlignment.test_axis_reversal_is_not_rescued) ... ok
+test_score_epochs_never_used_to_fit_translation (test_uliss_moving_score.MovingAlignment.test_score_epochs_never_used_to_fit_translation) ... ok
+test_code_only_midpoint_excluded_under_fixed_gate (test_vienna_pilot.TestViennaPilot.test_code_only_midpoint_excluded_under_fixed_gate) ... ok
+test_same_named_session_disambiguates_daylight_time (test_vienna_pilot.TestViennaPilot.test_same_named_session_disambiguates_daylight_time) ... ok
+test_intersect_window_ids_not_counts (test_vienna_prospective.TestProspective.test_intersect_window_ids_not_counts) ... ok
+test_match_canonical_paths_and_exclude_other_phone (test_vienna_reference_screen.TestReferenceScreen.test_match_canonical_paths_and_exclude_other_phone) ... ok
+test_timelabel_sensitivity_rejects_borderline_window (test_vienna_reference_screen.TestReferenceScreen.test_timelabel_sensitivity_rejects_borderline_window) ... ok
+test_controls_and_raw_mask_counterfactual (test_vienna_score.ViennaScore.test_controls_and_raw_mask_counterfactual) ... ok
+test_frame_endpoints_and_reference (test_vienna_score.ViennaScore.test_frame_endpoints_and_reference) ... ok
+test_no_view_is_closed_form_endpoint_bridge (test_vienna_score.ViennaScore.test_no_view_is_closed_form_endpoint_bridge) ... ok
+test_leica_explicit_tab_schema_and_winter_timezone (test_vienna_winter.TestWinter.test_leica_explicit_tab_schema_and_winter_timezone) ... ok
+test_navigation_never_enters_rtk_gate (test_vienna_winter.TestWinter.test_navigation_never_enters_rtk_gate) ... ok
+test_bad_labels_and_no_finite_group_rejected (test_width_budget.TestWidthBudget.test_bad_labels_and_no_finite_group_rejected) ... ok
+test_budget_normalizes_to_pooled_without_hiding_tradeoff (test_width_budget.TestWidthBudget.test_budget_normalizes_to_pooled_without_hiding_tradeoff) ... ok
+
+----------------------------------------------------------------------
+Ran 38 tests in 0.066s
+
+OK
