@@ -80,7 +80,7 @@ def reframe(A_source, chord_source, grid, refxy):
     rewritten=cells(g,(pe-base)@u-(g-s)/(24*NS)*dist,grid)
     return rewritten,float((refxy-base)@u-dist/2)
 
-def audit(root,s, collect_fixed=None, collect_frames=None, collect_geometry=None):
+def audit(root,s, collect_fixed=None, collect_frames=None, collect_geometry=None, collect_reveal_hook=None):
     m=members(s)
     r,rpos,qual=reference(root/m["reference"])
     origin=rpos[0]
@@ -124,6 +124,8 @@ def audit(root,s, collect_fixed=None, collect_frames=None, collect_geometry=None
         if qual[i,0]==qual[j,0]==1:
             windows["both_rover_brackets_fix"]+=1
             windows["fix_common_signed_offsets"]+=len(ks)
+            if collect_reveal_hook is not None:
+                collect_reveal_hook(grid,q,d,r,rp,qual)
             if collect_geometry is not None:
                 def mid(name):
                     gp,xy,*_=d[name]
