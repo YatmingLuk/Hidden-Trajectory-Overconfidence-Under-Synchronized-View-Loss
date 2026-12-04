@@ -1,0 +1,424 @@
+{
+  "scope": "Exploratory restoration-value intervention on ordinary outdoor records, no field validation",
+  "frozen_weight_sha256": "dd60e770e0b788141d639bd9f7260089fc29e65c1b7947f0a18310e4363fb01d",
+  "frozen_calibration_sha256": "36af1bdee7bd91cbf132803f99d56d6e6ea867fa315813ddab8d2b7db92e89ff",
+  "paired_score_columns": [
+    "coverage",
+    "width_m",
+    "absolute_error_m",
+    "interval_score_m"
+  ],
+  "contrast": "sync minus signed shifted; average offsets within window, then windows",
+  "native_readback": "Raw and adjusted sync/shift/delta vectors for both signs; F12 Tampere and F09 S2 if supplied",
+  "walks": {
+    "S3_dynamic_hervanta": {
+      "pixel": {
+        "native_windows": 33,
+        "intervention_windows": 33,
+        "magnitudes_attempted": 109,
+        "magnitudes_without_common_B": 0,
+        "magnitudes_retained": 109,
+        "earlier_minus_later_restored_mean_mps2": 0.006180381577277876,
+        "absolute_restored_mean_gap_mps2": 0.40476132930446423,
+        "fraction_offset_magnitudes_equal_restored_counts": 1.0,
+        "sides": {
+          "earlier": {
+            "restored_cell_count_mean_value_mean_abs_difference_from_common_median": [
+              2.3888888888888893,
+              3.8439429724157845,
+              0.3512174815966905
+            ],
+            "intervened_minus_native_center_m": 0.01107325089559629,
+            "intervened_minus_native_width_m": -0.0033278254505208975,
+            "center_change_abs_m": 0.03219104887849999,
+            "native_raw": [
+              -0.13131313131313133,
+              -0.5408414586849586,
+              0.19944070061054092,
+              3.1713361693417874
+            ],
+            "intervened_raw": [
+              -0.13131313131313133,
+              -0.5375136332344378,
+              0.2057975121743964,
+              3.206471198265022
+            ],
+            "native_adjusted": [
+              0.0,
+              -0.5408414586849585,
+              0.19944070061054092,
+              -0.5408414586849585
+            ],
+            "intervened_adjusted": [
+              0.0,
+              -0.5375136332344377,
+              0.2057975121743964,
+              -0.5375136332344377
+            ]
+          },
+          "later": {
+            "restored_cell_count_mean_value_mean_abs_difference_from_common_median": [
+              2.3888888888888893,
+              3.8377625908385062,
+              0.3047735287595215
+            ],
+            "intervened_minus_native_center_m": 0.002252901619868452,
+            "intervened_minus_native_width_m": 0.0023511034549808353,
+            "center_change_abs_m": 0.061842608046644015,
+            "native_raw": [
+              -0.05555555555555556,
+              -0.13132302283828048,
+              0.13242625389546,
+              3.2846936758609053
+            ],
+            "intervened_raw": [
+              -0.05555555555555556,
+              -0.1336741262932613,
+              0.1225986105521846,
+              3.095763420208997
+            ],
+            "native_adjusted": [
+              0.0,
+              -0.1313230228382806,
+              0.13242625389546,
+              -0.1313230228382806
+            ],
+            "intervened_adjusted": [
+              0.0,
+              -0.13367412629326117,
+              0.1225986105521846,
+              -0.13367412629326117
+            ]
+          }
+        }
+      },
+      "oneplus": {
+        "native_windows": 33,
+        "intervention_windows": 33,
+        "magnitudes_attempted": 109,
+        "magnitudes_without_common_B": 0,
+        "magnitudes_retained": 109,
+        "earlier_minus_later_restored_mean_mps2": 0.017190946181502204,
+        "absolute_restored_mean_gap_mps2": 0.37446387029041406,
+        "fraction_offset_magnitudes_equal_restored_counts": 1.0,
+        "sides": {
+          "earlier": {
+            "restored_cell_count_mean_value_mean_abs_difference_from_common_median": [
+              2.3888888888888893,
+              3.6449681189865033,
+              0.32054202997816295
+            ],
+            "intervened_minus_native_center_m": 0.002283993169557956,
+            "intervened_minus_native_width_m": 0.0019029093491797454,
+            "center_change_abs_m": 0.021461473373350786,
+            "native_raw": [
+              -0.007575757575757576,
+              -0.36597768051111046,
+              0.20826255842438168,
+              1.6736423263713631
+            ],
+            "intervened_raw": [
+              -0.007575757575757576,
+              -0.3678805898602902,
+              0.20541188388496195,
+              1.7241118783600686
+            ],
+            "native_adjusted": [
+              0.007575757575757576,
+              -0.36597768051111074,
+              0.20826255842438168,
+              0.42714396611538
+            ],
+            "intervened_adjusted": [
+              0.007575757575757576,
+              -0.3678805898602906,
+              0.20541188388496195,
+              0.42735060909314393
+            ]
+          },
+          "later": {
+            "restored_cell_count_mean_value_mean_abs_difference_from_common_median": [
+              2.3888888888888893,
+              3.6277771728050023,
+              0.2942693921182481
+            ],
+            "intervened_minus_native_center_m": 0.010132756512062246,
+            "intervened_minus_native_width_m": 0.006557599126920818,
+            "center_change_abs_m": 0.05267958953353029,
+            "native_raw": [
+              -0.007575757575757576,
+              -0.10757504436212172,
+              0.16941565360350444,
+              3.4682121124798426
+            ],
+            "intervened_raw": [
+              -0.007575757575757576,
+              -0.11413264348904252,
+              0.18065835068166194,
+              3.68136705669982
+            ],
+            "native_adjusted": [
+              -0.007575757575757576,
+              -0.10757504436212194,
+              0.16941565360350444,
+              1.2360656426718963
+            ],
+            "intervened_adjusted": [
+              -0.007575757575757576,
+              -0.1141326434890427,
+              0.18065835068166194,
+              1.2483352981838376
+            ]
+          }
+        }
+      }
+    },
+    "S4_dynamic_lake": {
+      "pixel": {
+        "native_windows": 13,
+        "intervention_windows": 13,
+        "magnitudes_attempted": 47,
+        "magnitudes_without_common_B": 0,
+        "magnitudes_retained": 47,
+        "earlier_minus_later_restored_mean_mps2": -0.11756288441238058,
+        "absolute_restored_mean_gap_mps2": 0.3220404950241033,
+        "fraction_offset_magnitudes_equal_restored_counts": 1.0,
+        "sides": {
+          "earlier": {
+            "restored_cell_count_mean_value_mean_abs_difference_from_common_median": [
+              2.3846153846153846,
+              2.802279517770299,
+              0.3106392599988515
+            ],
+            "intervened_minus_native_center_m": -0.0057135316912995905,
+            "intervened_minus_native_width_m": -0.002982350628918791,
+            "center_change_abs_m": 0.027953246132639047,
+            "native_raw": [
+              0.0,
+              -0.17997783232645775,
+              -0.36469363030309815,
+              2.578823566881267
+            ],
+            "intervened_raw": [
+              0.0,
+              -0.17699548169753895,
+              -0.37914429478607914,
+              2.2590395546435342
+            ],
+            "native_adjusted": [
+              0.0,
+              -0.17997783232645725,
+              -0.36469363030309815,
+              -0.17997783232645725
+            ],
+            "intervened_adjusted": [
+              0.0,
+              -0.17699548169753854,
+              -0.37914429478607914,
+              -0.17699548169753854
+            ]
+          },
+          "later": {
+            "restored_cell_count_mean_value_mean_abs_difference_from_common_median": [
+              2.3846153846153846,
+              2.919842402182679,
+              0.2573216341285342
+            ],
+            "intervened_minus_native_center_m": -0.008826912907809003,
+            "intervened_minus_native_width_m": -0.005646182940895492,
+            "center_change_abs_m": 0.03876132536172108,
+            "native_raw": [
+              0.0,
+              -0.05126850256005059,
+              -0.1516548136689793,
+              -0.6129815252345848
+            ],
+            "intervened_raw": [
+              0.0,
+              -0.0456223196191551,
+              -0.1315859352729274,
+              -0.5019973590927258
+            ],
+            "native_adjusted": [
+              0.0,
+              -0.05126850256005041,
+              -0.1516548136689793,
+              -0.05126850256005041
+            ],
+            "intervened_adjusted": [
+              0.0,
+              -0.045622319619155124,
+              -0.1315859352729274,
+              -0.045622319619155124
+            ]
+          }
+        }
+      },
+      "oneplus": {
+        "native_windows": 13,
+        "intervention_windows": 13,
+        "magnitudes_attempted": 47,
+        "magnitudes_without_common_B": 0,
+        "magnitudes_retained": 47,
+        "earlier_minus_later_restored_mean_mps2": -0.31670842233392216,
+        "absolute_restored_mean_gap_mps2": 0.6556205075670849,
+        "fraction_offset_magnitudes_equal_restored_counts": 1.0,
+        "sides": {
+          "earlier": {
+            "restored_cell_count_mean_value_mean_abs_difference_from_common_median": [
+              2.3846153846153846,
+              3.335551051503319,
+              0.3905613573513949
+            ],
+            "intervened_minus_native_center_m": -0.004259820983797861,
+            "intervened_minus_native_width_m": -0.012414407359411581,
+            "center_change_abs_m": 0.035039370496863294,
+            "native_raw": [
+              -0.057692307692307696,
+              -0.32936567482436746,
+              -0.07645065541504523,
+              1.8625615551205081
+            ],
+            "intervened_raw": [
+              -0.057692307692307696,
+              -0.3169512674649559,
+              -0.08762918069797282,
+              1.5702497986800286
+            ],
+            "native_adjusted": [
+              0.0,
+              -0.3293656748243674,
+              -0.07645065541504523,
+              -0.3293656748243674
+            ],
+            "intervened_adjusted": [
+              0.0,
+              -0.31695126746495605,
+              -0.08762918069797282,
+              -0.31695126746495605
+            ]
+          },
+          "later": {
+            "restored_cell_count_mean_value_mean_abs_difference_from_common_median": [
+              2.3846153846153846,
+              3.6522594738372414,
+              0.45154445344709804
+            ],
+            "intervened_minus_native_center_m": -0.002430869468279029,
+            "intervened_minus_native_width_m": 0.016184294804553294,
+            "center_change_abs_m": 0.06172007028719935,
+            "native_raw": [
+              0.0,
+              -0.06176179890167152,
+              -0.04542815806532285,
+              0.9828547262662066
+            ],
+            "intervened_raw": [
+              -0.038461538461538464,
+              -0.07794609370622482,
+              -0.05748083550522717,
+              0.5877287177833167
+            ],
+            "native_adjusted": [
+              0.0,
+              -0.06176179890167166,
+              -0.04542815806532285,
+              -0.06176179890167166
+            ],
+            "intervened_adjusted": [
+              0.0,
+              -0.07794609370622478,
+              -0.05748083550522717,
+              -0.07794609370622478
+            ]
+          }
+        }
+      }
+    }
+  },
+  "ULISS_S2": {
+    "native_walk_window_counts": {
+      "TEST_06": 12,
+      "TEST_04": 7,
+      "TEST_05": 7
+    },
+    "native_windows": 26,
+    "intervention_windows": 26,
+    "magnitudes_attempted": 73,
+    "magnitudes_without_common_B": 0,
+    "magnitudes_retained": 73,
+    "earlier_minus_later_restored_mean_mps2": -0.004840117155343484,
+    "absolute_restored_mean_gap_mps2": 0.23325164401462095,
+    "fraction_offset_magnitudes_equal_restored_counts": 1.0,
+    "sides": {
+      "earlier": {
+        "restored_cell_count_mean_value_mean_abs_difference_from_common_median": [
+          2.3974358974358974,
+          1.9506116234413697,
+          0.17529808821489196
+        ],
+        "intervened_minus_native_center_m": -0.005372997085065653,
+        "intervened_minus_native_width_m": -0.003684611003947548,
+        "center_change_abs_m": 0.014151313175918749,
+        "native_raw": [
+          -0.038461538461538464,
+          -0.14475462082944296,
+          0.028005896544787728,
+          0.8908142711360401
+        ],
+        "intervened_raw": [
+          -0.038461538461538464,
+          -0.14107000982549545,
+          0.027650748598433326,
+          0.8974459462868118
+        ],
+        "native_adjusted": [
+          0.0,
+          -0.14475462082944351,
+          0.028005896544787728,
+          -0.14475462082944351
+        ],
+        "intervened_adjusted": [
+          0.0,
+          -0.14107000982549542,
+          0.027650748598433326,
+          -0.14107000982549542
+        ]
+      },
+      "later": {
+        "restored_cell_count_mean_value_mean_abs_difference_from_common_median": [
+          2.3974358974358974,
+          1.9554517405967131,
+          0.23447934126601827
+        ],
+        "intervened_minus_native_center_m": 0.003395191628501391,
+        "intervened_minus_native_width_m": 0.003821555528796443,
+        "center_change_abs_m": 0.04589683969765406,
+        "native_raw": [
+          0.0,
+          -0.00883708170746509,
+          0.01284991991643127,
+          -0.0994189819770722
+        ],
+        "intervened_raw": [
+          0.0,
+          -0.012658637236261535,
+          0.013942783039602573,
+          -0.05184699258809885
+        ],
+        "native_adjusted": [
+          0.0,
+          -0.008837081707465628,
+          0.01284991991643127,
+          -0.008837081707465628
+        ],
+        "intervened_adjusted": [
+          0.0,
+          -0.012658637236261537,
+          0.013942783039602573,
+          -0.012658637236261537
+        ]
+      }
+    }
+  }
+}
