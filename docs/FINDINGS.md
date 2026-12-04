@@ -45,6 +45,7 @@ strict field. Evidence does not automatically transfer between those levels.
 | **F24 · Native support and IdeaSpark scope review** | [Archived support check and crosswalk](pmsd_ideaspark_alignment_review.md): the disjoint ULISS S1 adaptation side has nine supported windows from one person. All three F23 fit splits leave fewer than nine even if windows are optimistically counted as independent. | No native split score is claimed. Target-label tuning is secondary to the IdeaSpark source-only comparison; move back to the named sequence models. **→ F25** |
 | **F25 · Frozen sequence-model coupling test** | [CPU Transformer and BiGRU pilot](pmsd_sequence_architecture_pilot.md): all six calibrated model/seed fits show the predicted relative directions for the designed restoring sign in each of two restoring worlds, and none in the both-remove world. Some have no absolute synchronous undercoverage. | The learned response survives this benchmark but is coupling- and sign-dependent. Test empirical support patterns and independent labelled trajectories; this synthetic test cannot resolve the station or natural-gap claims. |
 | **F26 · Frozen sequence models on archived native walks** | [Vienna → ULISS source-only replay](pmsd_native_sequence_pilot.md): one raw Transformer fit has the three directions on both sides, five have zero pooled raw coverage contrast. The S1 pad yields 100% coverage in all six fits on S2's 26 windows. | The raw pattern is fit-sensitive and a padding ceiling can hide it. Carry the same frozen weights and pads to the previously validated Tampere support to test whether the ceiling survives another acquisition. This is a descriptive real-walk result, not S9 or metro. |
+| **F27 · Fixed calibration on a second measured acquisition** | [Frozen Tampere replay](pmsd_tampere_sequence_replay.md): the unchanged S1 pads give 100% coverage on three walk/phone records and 87.88% on S3 OnePlus, at comparable mean widths. Proper interval score improves in both arms in all 12 S3 OnePlus fit/sign cells; most other cells pay a score cost. | Calibration had different value across these records. Relative coverage ties coexist with differences in point error. Next use the IdeaSpark S8 independent-neighbor reveal to test whether the frozen median responds to known local evidence. |
 
 ## The field-evidence chain
 
@@ -68,7 +69,8 @@ Before a new run, name the exact predecessor above and the competing
 interpretation or decision it could resolve. Afterward, record the
 observed result (including nulls or contradictions), evidence level,
 link to the English report and work products, and what the result actually
-changes. If it changes nothing, record it in the technical notes or update
+changes. Lead with the observed finding and magnitude, then specify its
+data, conditions and inference scope. If it changes nothing, record it in the technical notes or update
 an existing entry instead of promoting it here. If it cannot affect the
 research question, design, interpretation, or a live evidence gap, do not
 run it just to add a round. Branches may be independent when they serve
