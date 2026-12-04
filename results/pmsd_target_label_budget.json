@@ -1,0 +1,602 @@
+{
+  "scope": "Synthetic 80-replicate target label-budget stress; 88% and 1.10 illustrative joint operating screen, not a general requirement",
+  "seed": 2026120420,
+  "reps": 80,
+  "tests_per_rep": 4000,
+  "train_source": 4000,
+  "cal_source": 2500,
+  "arm_order": [
+    "sync",
+    "earlier",
+    "later"
+  ],
+  "world_labels": {
+    "1": "earlier-restores",
+    "2": "both-remove"
+  },
+  "label_budgets": [
+    8,
+    16,
+    32,
+    64,
+    128,
+    256,
+    512
+  ],
+  "results": {
+    "1": {
+      "0": {
+        "world-aware oracle": {
+          "reps": 80,
+          "mean_coverage_by_arm": [
+            0.8998437499999999,
+            0.8999218749999999,
+            0.8998437499999999
+          ],
+          "mean_interval_width_by_arm": [
+            3.2897072539029453,
+            2.6317658031223607,
+            3.2897072539029453
+          ],
+          "worst_arm_coverage_p10_p50_p90": [
+            0.8925,
+            0.8975,
+            0.9025
+          ],
+          "mean_proper_score_ratio_to_oracle": 1,
+          "fraction_reps_illustrative_88pct_all_arms_and_1p1_mean_oracle_score": 0.9875
+        },
+        "zero-label source": {
+          "reps": 80,
+          "mean_coverage_by_arm": [
+            0.9008593750000002,
+            0.8987406249999997,
+            0.7373031249999997
+          ],
+          "mean_interval_width_by_arm": [
+            3.3030971364739172,
+            3.3136936863552364,
+            2.6171359433477055
+          ],
+          "worst_arm_coverage_p10_p50_p90": [
+            0.72925,
+            0.7385,
+            0.74375
+          ],
+          "mean_proper_score_ratio_to_oracle": 1.2136991576997072,
+          "fraction_reps_illustrative_88pct_all_arms_and_1p1_mean_oracle_score": 0
+        }
+      },
+      "8": {
+        "target radius only": {
+          "reps": 0
+        },
+        "target center + radius": {
+          "reps": 0
+        }
+      },
+      "16": {
+        "target radius only": {
+          "reps": 80,
+          "mean_coverage_by_arm": [
+            0.94549375,
+            0.9452031249999999,
+            0.9372781250000003
+          ],
+          "mean_interval_width_by_arm": [
+            4.231094245573333,
+            4.269062616318155,
+            4.814246126468802
+          ],
+          "worst_arm_coverage_p10_p50_p90": [
+            0.83125,
+            0.9345,
+            0.985
+          ],
+          "mean_proper_score_ratio_to_oracle": 1.2842262449225035,
+          "fraction_reps_illustrative_88pct_all_arms_and_1p1_mean_oracle_score": 0
+        },
+        "target center + radius": {
+          "reps": 0
+        }
+      },
+      "32": {
+        "target radius only": {
+          "reps": 80,
+          "mean_coverage_by_arm": [
+            0.907490625,
+            0.9073937499999998,
+            0.9102437500000005
+          ],
+          "mean_interval_width_by_arm": [
+            3.4569466825324,
+            3.4899528882280846,
+            4.074627798334583
+          ],
+          "worst_arm_coverage_p10_p50_p90": [
+            0.8295,
+            0.888,
+            0.94
+          ],
+          "mean_proper_score_ratio_to_oracle": 1.167136672778964,
+          "fraction_reps_illustrative_88pct_all_arms_and_1p1_mean_oracle_score": 0
+        },
+        "target center + radius": {
+          "reps": 80,
+          "mean_coverage_by_arm": [
+            0.95005625,
+            0.9442562500000007,
+            0.9516843750000004
+          ],
+          "mean_interval_width_by_arm": [
+            6.674324540157896,
+            5.35965319859776,
+            6.526637881722165
+          ],
+          "worst_arm_coverage_p10_p50_p90": [
+            0.83125,
+            0.9305,
+            0.98175
+          ],
+          "mean_proper_score_ratio_to_oracle": 1.7603997010867332,
+          "fraction_reps_illustrative_88pct_all_arms_and_1p1_mean_oracle_score": 0
+        }
+      },
+      "64": {
+        "target radius only": {
+          "reps": 80,
+          "mean_coverage_by_arm": [
+            0.91005625,
+            0.9099968750000004,
+            0.9082125000000001
+          ],
+          "mean_interval_width_by_arm": [
+            3.446879545014343,
+            3.47988768776766,
+            4.011329321012842
+          ],
+          "worst_arm_coverage_p10_p50_p90": [
+            0.8555,
+            0.894,
+            0.93325
+          ],
+          "mean_proper_score_ratio_to_oracle": 1.1549160029832817,
+          "fraction_reps_illustrative_88pct_all_arms_and_1p1_mean_oracle_score": 0
+        },
+        "target center + radius": {
+          "reps": 80,
+          "mean_coverage_by_arm": [
+            0.9171937500000004,
+            0.9132062500000002,
+            0.9110250000000001
+          ],
+          "mean_interval_width_by_arm": [
+            4.580860312788405,
+            3.6999786810156947,
+            4.528827197790769
+          ],
+          "worst_arm_coverage_p10_p50_p90": [
+            0.8105,
+            0.895,
+            0.941
+          ],
+          "mean_proper_score_ratio_to_oracle": 1.3335058883924382,
+          "fraction_reps_illustrative_88pct_all_arms_and_1p1_mean_oracle_score": 0
+        }
+      },
+      "128": {
+        "target radius only": {
+          "reps": 80,
+          "mean_coverage_by_arm": [
+            0.9072125,
+            0.9078875,
+            0.9062500000000002
+          ],
+          "mean_interval_width_by_arm": [
+            3.39750531119524,
+            3.4352012952370417,
+            3.9540827395349227
+          ],
+          "worst_arm_coverage_p10_p50_p90": [
+            0.86925,
+            0.89525,
+            0.9245
+          ],
+          "mean_proper_score_ratio_to_oracle": 1.1467842516352729,
+          "fraction_reps_illustrative_88pct_all_arms_and_1p1_mean_oracle_score": 0
+        },
+        "target center + radius": {
+          "reps": 80,
+          "mean_coverage_by_arm": [
+            0.9086281250000008,
+            0.9085250000000002,
+            0.9050874999999998
+          ],
+          "mean_interval_width_by_arm": [
+            3.860863671352152,
+            3.07684900128295,
+            3.8556276861547447
+          ],
+          "worst_arm_coverage_p10_p50_p90": [
+            0.84775,
+            0.88775,
+            0.92275
+          ],
+          "mean_proper_score_ratio_to_oracle": 1.1461735047910335,
+          "fraction_reps_illustrative_88pct_all_arms_and_1p1_mean_oracle_score": 0.05
+        }
+      },
+      "256": {
+        "target radius only": {
+          "reps": 80,
+          "mean_coverage_by_arm": [
+            0.8992562500000002,
+            0.899446875,
+            0.8998499999999996
+          ],
+          "mean_interval_width_by_arm": [
+            3.3035462658235666,
+            3.336162549116132,
+            3.8648232030482994
+          ],
+          "worst_arm_coverage_p10_p50_p90": [
+            0.872,
+            0.892,
+            0.916
+          ],
+          "mean_proper_score_ratio_to_oracle": 1.1420537078665445,
+          "fraction_reps_illustrative_88pct_all_arms_and_1p1_mean_oracle_score": 0
+        },
+        "target center + radius": {
+          "reps": 80,
+          "mean_coverage_by_arm": [
+            0.9050187499999998,
+            0.9030156250000003,
+            0.9037374999999999
+          ],
+          "mean_interval_width_by_arm": [
+            3.5804069130835385,
+            2.834071010928556,
+            3.5723567913396104
+          ],
+          "worst_arm_coverage_p10_p50_p90": [
+            0.857,
+            0.89,
+            0.918
+          ],
+          "mean_proper_score_ratio_to_oracle": 1.071180094842543,
+          "fraction_reps_illustrative_88pct_all_arms_and_1p1_mean_oracle_score": 0.525
+        }
+      },
+      "512": {
+        "target radius only": {
+          "reps": 80,
+          "mean_coverage_by_arm": [
+            0.9003468750000003,
+            0.900103125,
+            0.9005468750000001
+          ],
+          "mean_interval_width_by_arm": [
+            3.3098273909936524,
+            3.3376083076340413,
+            3.862934375369658
+          ],
+          "worst_arm_coverage_p10_p50_p90": [
+            0.87775,
+            0.89325,
+            0.913
+          ],
+          "mean_proper_score_ratio_to_oracle": 1.1396778895461608,
+          "fraction_reps_illustrative_88pct_all_arms_and_1p1_mean_oracle_score": 0
+        },
+        "target center + radius": {
+          "reps": 80,
+          "mean_coverage_by_arm": [
+            0.9048468750000003,
+            0.9039749999999998,
+            0.9039500000000004
+          ],
+          "mean_interval_width_by_arm": [
+            3.449926565444882,
+            2.7439385942945544,
+            3.447391686754229
+          ],
+          "worst_arm_coverage_p10_p50_p90": [
+            0.87,
+            0.89725,
+            0.913
+          ],
+          "mean_proper_score_ratio_to_oracle": 1.0332878544354451,
+          "fraction_reps_illustrative_88pct_all_arms_and_1p1_mean_oracle_score": 0.7875
+        }
+      }
+    },
+    "2": {
+      "0": {
+        "world-aware oracle": {
+          "reps": 80,
+          "mean_coverage_by_arm": [
+            0.8999218749999999,
+            0.8998250000000001,
+            0.899796875
+          ],
+          "mean_interval_width_by_arm": [
+            2.6317658031223607,
+            2.978956617581559,
+            2.978956617581559
+          ],
+          "worst_arm_coverage_p10_p50_p90": [
+            0.89125,
+            0.89675,
+            0.90275
+          ],
+          "mean_proper_score_ratio_to_oracle": 1,
+          "fraction_reps_illustrative_88pct_all_arms_and_1p1_mean_oracle_score": 0.9875
+        },
+        "zero-label source": {
+          "reps": 80,
+          "mean_coverage_by_arm": [
+            0.8985562500000001,
+            0.9020218750000005,
+            0.732978125
+          ],
+          "mean_interval_width_by_arm": [
+            3.3030971364739172,
+            3.3136936863552364,
+            2.6171359433477055
+          ],
+          "worst_arm_coverage_p10_p50_p90": [
+            0.7225,
+            0.733,
+            0.74225
+          ],
+          "mean_proper_score_ratio_to_oracle": 1.306284843112839,
+          "fraction_reps_illustrative_88pct_all_arms_and_1p1_mean_oracle_score": 0
+        }
+      },
+      "8": {
+        "target radius only": {
+          "reps": 0
+        },
+        "target center + radius": {
+          "reps": 0
+        }
+      },
+      "16": {
+        "target radius only": {
+          "reps": 80,
+          "mean_coverage_by_arm": [
+            0.9438500000000001,
+            0.943484375,
+            0.9340937499999997
+          ],
+          "mean_interval_width_by_arm": [
+            4.163468473767308,
+            4.129539290081682,
+            4.796793077439106
+          ],
+          "worst_arm_coverage_p10_p50_p90": [
+            0.84475,
+            0.941,
+            0.98475
+          ],
+          "mean_proper_score_ratio_to_oracle": 1.3641983039827337,
+          "fraction_reps_illustrative_88pct_all_arms_and_1p1_mean_oracle_score": 0
+        },
+        "target center + radius": {
+          "reps": 0
+        }
+      },
+      "32": {
+        "target radius only": {
+          "reps": 80,
+          "mean_coverage_by_arm": [
+            0.9077124999999997,
+            0.9083593750000001,
+            0.9007906249999994
+          ],
+          "mean_interval_width_by_arm": [
+            3.4914412958123306,
+            3.4729944239941384,
+            4.019495405654052
+          ],
+          "worst_arm_coverage_p10_p50_p90": [
+            0.80725,
+            0.88725,
+            0.93825
+          ],
+          "mean_proper_score_ratio_to_oracle": 1.257783825355038,
+          "fraction_reps_illustrative_88pct_all_arms_and_1p1_mean_oracle_score": 0
+        },
+        "target center + radius": {
+          "reps": 80,
+          "mean_coverage_by_arm": [
+            0.9533218750000003,
+            0.94115625,
+            0.9413812499999995
+          ],
+          "mean_interval_width_by_arm": [
+            5.583982345022624,
+            6.003768600719422,
+            5.981802272978436
+          ],
+          "worst_arm_coverage_p10_p50_p90": [
+            0.81225,
+            0.91775,
+            0.9755
+          ],
+          "mean_proper_score_ratio_to_oracle": 1.8059850120823877,
+          "fraction_reps_illustrative_88pct_all_arms_and_1p1_mean_oracle_score": 0
+        }
+      },
+      "64": {
+        "target radius only": {
+          "reps": 80,
+          "mean_coverage_by_arm": [
+            0.9104468749999999,
+            0.9111218750000001,
+            0.9041374999999998
+          ],
+          "mean_interval_width_by_arm": [
+            3.476274484516413,
+            3.461123995286601,
+            4.003623741983369
+          ],
+          "worst_arm_coverage_p10_p50_p90": [
+            0.849,
+            0.8965,
+            0.93525
+          ],
+          "mean_proper_score_ratio_to_oracle": 1.242410908454271,
+          "fraction_reps_illustrative_88pct_all_arms_and_1p1_mean_oracle_score": 0
+        },
+        "target center + radius": {
+          "reps": 80,
+          "mean_coverage_by_arm": [
+            0.90583125,
+            0.9157406250000001,
+            0.9063781250000001
+          ],
+          "mean_interval_width_by_arm": [
+            3.5306841434077816,
+            4.186065575267799,
+            4.040323131702966
+          ],
+          "worst_arm_coverage_p10_p50_p90": [
+            0.7695,
+            0.88675,
+            0.94025
+          ],
+          "mean_proper_score_ratio_to_oracle": 1.3300169231811816,
+          "fraction_reps_illustrative_88pct_all_arms_and_1p1_mean_oracle_score": 0
+        }
+      },
+      "128": {
+        "target radius only": {
+          "reps": 80,
+          "mean_coverage_by_arm": [
+            0.9058250000000003,
+            0.9058124999999999,
+            0.9055406250000001
+          ],
+          "mean_interval_width_by_arm": [
+            3.408936100288416,
+            3.385480821849703,
+            3.9816816675489326
+          ],
+          "worst_arm_coverage_p10_p50_p90": [
+            0.8585,
+            0.89275,
+            0.92875
+          ],
+          "mean_proper_score_ratio_to_oracle": 1.2332953625284395,
+          "fraction_reps_illustrative_88pct_all_arms_and_1p1_mean_oracle_score": 0
+        },
+        "target center + radius": {
+          "reps": 80,
+          "mean_coverage_by_arm": [
+            0.9131687499999999,
+            0.917203125,
+            0.9104593750000001
+          ],
+          "mean_interval_width_by_arm": [
+            3.1279541630013776,
+            3.5607227685732115,
+            3.5376889590963656
+          ],
+          "worst_arm_coverage_p10_p50_p90": [
+            0.84975,
+            0.8955,
+            0.9305
+          ],
+          "mean_proper_score_ratio_to_oracle": 1.1453538674330537,
+          "fraction_reps_illustrative_88pct_all_arms_and_1p1_mean_oracle_score": 0.1
+        }
+      },
+      "256": {
+        "target radius only": {
+          "reps": 80,
+          "mean_coverage_by_arm": [
+            0.9002875000000001,
+            0.9005468750000002,
+            0.9009531249999998
+          ],
+          "mean_interval_width_by_arm": [
+            3.3360638010029176,
+            3.314349133672907,
+            3.9068916548159174
+          ],
+          "worst_arm_coverage_p10_p50_p90": [
+            0.86625,
+            0.89175,
+            0.916
+          ],
+          "mean_proper_score_ratio_to_oracle": 1.225381454398168,
+          "fraction_reps_illustrative_88pct_all_arms_and_1p1_mean_oracle_score": 0
+        },
+        "target center + radius": {
+          "reps": 80,
+          "mean_coverage_by_arm": [
+            0.9019281250000002,
+            0.9011124999999998,
+            0.9001218749999997
+          ],
+          "mean_interval_width_by_arm": [
+            2.8245586728374574,
+            3.1888104497684053,
+            3.1894017739254665
+          ],
+          "worst_arm_coverage_p10_p50_p90": [
+            0.84475,
+            0.8825,
+            0.9145
+          ],
+          "mean_proper_score_ratio_to_oracle": 1.0684941119458042,
+          "fraction_reps_illustrative_88pct_all_arms_and_1p1_mean_oracle_score": 0.525
+        }
+      },
+      "512": {
+        "target radius only": {
+          "reps": 80,
+          "mean_coverage_by_arm": [
+            0.9008249999999997,
+            0.9003343749999997,
+            0.8992343750000001
+          ],
+          "mean_interval_width_by_arm": [
+            3.3340433167093693,
+            3.3073290465523906,
+            3.878428739655515
+          ],
+          "worst_arm_coverage_p10_p50_p90": [
+            0.87525,
+            0.894,
+            0.90925
+          ],
+          "mean_proper_score_ratio_to_oracle": 1.2232247603155904,
+          "fraction_reps_illustrative_88pct_all_arms_and_1p1_mean_oracle_score": 0
+        },
+        "target center + radius": {
+          "reps": 80,
+          "mean_coverage_by_arm": [
+            0.9032062499999997,
+            0.9038156250000003,
+            0.9059937499999998
+          ],
+          "mean_interval_width_by_arm": [
+            2.73714820655614,
+            3.1119074889067457,
+            3.1307812533082187
+          ],
+          "worst_arm_coverage_p10_p50_p90": [
+            0.868,
+            0.897,
+            0.91625
+          ],
+          "mean_proper_score_ratio_to_oracle": 1.0325774659646636,
+          "fraction_reps_illustrative_88pct_all_arms_and_1p1_mean_oracle_score": 0.8125
+        }
+      }
+    }
+  }
+}

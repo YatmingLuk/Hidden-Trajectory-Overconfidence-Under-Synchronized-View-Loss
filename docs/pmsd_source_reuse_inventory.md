@@ -28,8 +28,7 @@ YouTube's public oEmbed metadata matches the named transfers for the
 [Kuramae upload](https://www.youtube.com/watch?v=-yPgX8ACzMQ) and two
 [Hongo uploads](https://www.youtube.com/watch?v=A6idANaKIKs)
 ([other upload](https://www.youtube.com/watch?v=BKiX8-yxW6Y)).
-For Kuramae, start by resolving whether the recorded walk uses Asakusa
-exit A2 or A4 before the approach to Oedo A6; the
+The [Kuramae media audit](pmsd_kuramae_a2_a6_media_audit.md) now corroborates A2 → A6 and both portal state pairs, not continuous crossing or rate; the
 [photographed route guide](https://tren.hatenablog.com/entry/a1)
 shows different portal/road choices. For Hongo, compare the recorded
 turn and subway entry to the
