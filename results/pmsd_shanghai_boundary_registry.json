@@ -21,7 +21,15 @@
         180
       ],
       "same_run_crossing_utc": null,
-      "surveyed_line_geometry": null
+      "surveyed_line_geometry": null,
+      "reported_playback_locator": {
+        "point_s": 183,
+        "source": "reviewer viewing published video",
+        "precision": "approximate displayed playback point; no before/after bracket supplied",
+        "continuity": "not verified",
+        "capture_clock_alignment": "not verified",
+        "tracked_reference_point": "not verified"
+      }
     },
     {
       "id": "B",
@@ -35,10 +43,20 @@
         320
       ],
       "same_run_crossing_utc": null,
-      "surveyed_line_geometry": null
+      "surveyed_line_geometry": null,
+      "reported_playback_locator": {
+        "point_s": 316,
+        "source": "reviewer viewing published video",
+        "precision": "approximate displayed playback point; no before/after bracket supplied",
+        "continuity": "not verified",
+        "capture_clock_alignment": "not verified",
+        "tracked_reference_point": "not verified"
+      }
     }
   ],
   "same_run_native_position_imu_verified": false,
   "same_run_independent_timed_midpoint_verified": false,
-  "scoreable_trips_added": 0
+  "scoreable_trips_added": 0,
+  "reported_playback_point_difference_s": 133,
+  "reported_playback_point_difference_scope": "Subtraction of playback locators only; not a measured street duration"
 }
