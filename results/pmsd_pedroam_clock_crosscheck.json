@@ -1,0 +1,82 @@
+{
+  "flp-P02": {
+    "participant_code": "P02",
+    "utc_nearest_pair_count": 9367,
+    "utc_nearest_abs_ms_median_and_p95": [
+      131.6316,
+      337.1214
+    ],
+    "utc_nearest_position_separation_m_median_and_p95": [
+      6.960953933197224,
+      24.002303125230043
+    ],
+    "provider": "flp",
+    "decimal_places": 8,
+    "shared_rounded_coordinate_count": 0,
+    "unique_same_rounded_gps_coordinate_count": 0,
+    "unfiltered_cross_app_time_differences": null,
+    "same_fix_differences_within_1s": null,
+    "sensorlogger_location_minus_motion_median_derived_utc_anchor_ms": 3e-06
+  },
+  "flp-P04": {
+    "participant_code": "P04",
+    "utc_nearest_pair_count": 3709,
+    "utc_nearest_abs_ms_median_and_p95": [
+      0.569,
+      108.85059999999994
+    ],
+    "utc_nearest_position_separation_m_median_and_p95": [
+      0.0,
+      0.1893109495490523
+    ],
+    "provider": "flp",
+    "decimal_places": 8,
+    "shared_rounded_coordinate_count": 3169,
+    "unique_same_rounded_gps_coordinate_count": 3165,
+    "unfiltered_cross_app_time_differences": {
+      "n": 3165,
+      "signed_ms_p05_p50_p95": [
+        -0.75856,
+        0.3514,
+        0.929
+      ],
+      "absolute_ms_p95_max": [
+        0.9429399999999999,
+        0.9997
+      ]
+    },
+    "same_fix_differences_within_1s": {
+      "n": 3165,
+      "signed_ms_p05_p50_p95": [
+        -0.75856,
+        0.3514,
+        0.929
+      ],
+      "absolute_ms_p95_max": [
+        0.9429399999999999,
+        0.9997
+      ]
+    },
+    "sensorlogger_location_minus_motion_median_derived_utc_anchor_ms": -1e-06
+  },
+  "flp7-P02": {
+    "participant_code": "P02",
+    "provider": "flp",
+    "decimal_places": 7,
+    "shared_rounded_coordinate_count": 0,
+    "unique_same_rounded_gps_coordinate_count": 0,
+    "unfiltered_cross_app_time_differences": null,
+    "same_fix_differences_within_1s": null,
+    "sensorlogger_location_minus_motion_median_derived_utc_anchor_ms": 3e-06
+  },
+  "gps7-P02": {
+    "participant_code": "P02",
+    "provider": "gps",
+    "decimal_places": 7,
+    "shared_rounded_coordinate_count": 0,
+    "unique_same_rounded_gps_coordinate_count": 0,
+    "unfiltered_cross_app_time_differences": null,
+    "same_fix_differences_within_1s": null,
+    "sensorlogger_location_minus_motion_median_derived_utc_anchor_ms": 3e-06
+  }
+}
