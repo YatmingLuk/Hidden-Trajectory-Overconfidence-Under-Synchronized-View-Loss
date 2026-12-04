@@ -97,6 +97,7 @@ def screen(seq):
         for label,sign in (("entry",-1),("exit",1)):
             ends=[t for i in sub if (t:=event(seq,i,sign,relaxed)) is not None]
             out[name+"_"+label]=[(t,control(seq,t,sign)) for t in ends]
+    out["incl_unknown_combined"]=out["incl_unknown_entry"]+out["incl_unknown_exit"]
     return {"subway_label_runs":len(sub),"counts":{k:len(v) for k,v in out.items()},
             "boundary_adjacent_coarse_labels":{"before":dict(Counter(seq[i-1][2] for i in sub if i>0)),
             "after":dict(Counter(seq[i+1][2] for i in sub if i+1<len(seq)))}},out
