@@ -1,0 +1,13 @@
+{
+  "mixed_sign_calibration_exact": {
+    "adjustment": 10.0,
+    "supported_trip_sides": 11,
+    "supported_trips": 10
+  },
+  "mixed_sign_calibration_legacy": {
+    "adjustment": 0.0,
+    "supported_trip_sides": 11,
+    "supported_trips": 10
+  },
+  "scope": "synthetic numerical contract, not a field/model result"
+}
