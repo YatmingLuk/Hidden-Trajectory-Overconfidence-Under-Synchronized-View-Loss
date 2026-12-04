@@ -172,12 +172,15 @@ def setup(raw,n):
     return g,a,r,pe,re,acc,eligible,dual,robust,frame
 
 
-def one_rig(data, collect=None, mirror_mode=None):
+def one_rig(data, collect=None, mirror_mode=None, pair_diagnostic=None):
+    if pair_diagnostic is not None and (mirror_mode != "exact" or collect is None):
+        raise ValueError("paired diagnostics require mirror_mode=exact and collect")
     if mirror_mode not in (None, "support", "exact"):
         raise ValueError("unknown mirror mode")
     g,a,r,pe,re,acc,eligible,dual,robust,frame=data
     result=Counter()
     rows=[]
+    diagnostics=[]
     for s in sorted(eligible):
         grid=Grid(s,s+24*NS,NS)
         left,right=(nearest(g,int(t)) for t in (s,grid.end_ns))
@@ -212,6 +215,7 @@ def one_rig(data, collect=None, mirror_mode=None):
         A=predict(grid,length,av,bv,w,(),False)
         S=predict(grid,length,av,bv,w,w,True)
         d={"endpoint_mae":[abs(length/2-y[0])],"a_only":paired_score(A,y[0])}
+        shifted = {} if pair_diagnostic is not None else None
         for sign in (-1,1):
             oo=[]
             for k,(v,exchange) in shift.items():
@@ -226,6 +230,8 @@ def one_rig(data, collect=None, mirror_mode=None):
                                   {j:x*1000 if j in v else x for j,x in bv.items()},w,v,True)
                 result["offsets_passed_controls"]+=1
                 oo.append(O)
+                if shifted is not None:
+                    shifted[k] = O
             if not oo:
                 continue
             tag="left" if sign<0 else "right"
@@ -242,9 +248,15 @@ def one_rig(data, collect=None, mirror_mode=None):
                 d[f"coverage_delta_bound/{tag}/radius_{rad:g}m"]=np.mean(
                     [ref_coverage_delta(S,p,y[0]-rad,y[0]+rad) for p in oo],axis=0)
         rows.append(d)
+        if shifted is not None:
+            diagnostics.append(pair_diagnostic(S, shifted, y))
+    summary = describe(rows)
     if collect is not None:
+        if pair_diagnostic is not None:
+            for row, diagnostic in zip(rows, diagnostics, strict=True):
+                row["attribution"] = diagnostic
         collect.extend(rows)
-    return dict(frame=frame, counts=dict(result), aggregates=describe(rows))
+    return dict(frame=frame, counts=dict(result), aggregates=summary)
 
 
 def main():
