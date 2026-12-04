@@ -1,0 +1,111 @@
+{
+  "scope": "D04 published-media event determinability only; no independent inter-annotator replication, metric labels, model scores, or field admission",
+  "events_order": [
+    "fare_gate_exit",
+    "street_entry",
+    "street_exit",
+    "fare_gate_reentry"
+  ],
+  "sources": {
+    "shanghai": {
+      "direction": "West Nanjing Road L12 Exit 14 to L2 Entrance 4",
+      "kind": "publisher storyboard, nominal 5 s",
+      "url": "https://www.youtube.com/watch?v=m8g004WReRs",
+      "route_rule": "public exterior interface of documented portal, pending ground-plane line verification for the footage date",
+      "events": {
+        "fare_gate_exit": {
+          "status": "context_only",
+          "playback_context_s": [
+            85,
+            110
+          ],
+          "media_pass": "concourse/possible gate area",
+          "line_pass": "no continuous crossing of identifiable exit barrier by tracked traveler"
+        },
+        "street_entry": {
+          "status": "state_transition_only",
+          "playback_context_s": [
+            175,
+            180
+          ],
+          "media_pass": "interior storefront and open-air brick passage in next thumbnail",
+          "line_pass": "actual line and traveler intersection not continuously visible; no capture clock"
+        },
+        "street_exit": {
+          "status": "state_transition_only",
+          "playback_context_s": [
+            310,
+            320
+          ],
+          "media_pass": "exterior, railing/canopy, stairwell in separate thumbnails",
+          "line_pass": "canopy or camera viewpoint is not a defined ground-plane crossing"
+        },
+        "fare_gate_reentry": {
+          "status": "context_only",
+          "playback_context_s": [
+            385,
+            395
+          ],
+          "media_pass": "receiving concourse and possible barrier area",
+          "line_pass": "gate crossing and continuity between samples not verified"
+        }
+      },
+      "same_run_native_A_B": false,
+      "timed_metric_midpoint": false,
+      "formally_scoreable": false
+    },
+    "guangzhou": {
+      "direction": "Wuyangcun L10 F to L5 A",
+      "kind": "publisher's edited MP4",
+      "url": "https://www.xkb.com.cn/articleDetail/414771",
+      "route_rule": "primary physical street interface, not route sign or counter",
+      "events": {
+        "fare_gate_exit": {
+          "status": "context_only",
+          "playback_context_s": [
+            1.9,
+            4.3
+          ],
+          "media_pass": "gate detail and then escalator from different shots",
+          "line_pass": "cannot use any visible opening as a tracked same-trip gate crossing"
+        },
+        "street_entry": {
+          "status": "edit_blocks",
+          "playback_neighbor_frames": [
+            272,
+            273
+          ],
+          "playback_cut_s": 9.1,
+          "media_pass": "escalator to already-outdoor route sign cut",
+          "line_pass": "street interface not crossed on the recorded adjacent frames"
+        },
+        "street_exit": {
+          "status": "context_only",
+          "playback_neighbor_frames": [
+            765,
+            860
+          ],
+          "playback_context_s": [
+            25.5,
+            28.667
+          ],
+          "media_pass": "outside-facing railing/sign then descent scene",
+          "line_pass": "point-of-view views do not bound tracked reference-point crossing of a defined line"
+        },
+        "fare_gate_reentry": {
+          "status": "edit_blocks",
+          "playback_neighbor_frames": [
+            886,
+            887
+          ],
+          "playback_cut_s": 29.566667,
+          "media_pass": "stairwell to receiving gate area cut",
+          "line_pass": "arrival at gate view is not a tracked gate crossing"
+        }
+      },
+      "same_run_native_A_B": false,
+      "timed_metric_midpoint": false,
+      "formally_scoreable": false
+    }
+  }
+}

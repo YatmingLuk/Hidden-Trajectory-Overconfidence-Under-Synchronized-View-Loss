@@ -1,0 +1,37 @@
+{
+  "source_fingerprints": {
+    "gz.mp4": {
+      "sha256": "f0b3e93d2450a241e50076f0a1151af866239f8ba3e20a9e3e5b44563f104cea",
+      "bytes": 16172965
+    },
+    "sh-0.jpg": {
+      "sha256": "207bfa228846b7fed3c7eef8bb2a3b3c0079069024d016edcd9e092a6ad02899",
+      "bytes": 60697
+    },
+    "sh-1.jpg": {
+      "sha256": "bec89f77e230a5be4473cedb134cd7906235fb087ed41013ce901d153ea64d4c",
+      "bytes": 61624
+    },
+    "sh-2.jpg": {
+      "sha256": "6277d072993cf2cf2f960bc0744a8ab20a9ec95db3c12c499e401416a2528218",
+      "bytes": 60440
+    },
+    "sh-3.jpg": {
+      "sha256": "cbb42ee3505ec69db6fcfa06dc45db6bd91b7f7a8b079fcb77882b6c83a4cc23",
+      "bytes": 28675
+    }
+  },
+  "guangzhou_presentation_timestamps_s": {
+    "272": 9.066667,
+    "273": 9.1,
+    "765": 25.5,
+    "810": 27.0,
+    "824": 27.466667,
+    "846": 28.2,
+    "860": 28.666667,
+    "886": 29.533333,
+    "887": 29.566667
+  },
+  "shanghai_preview_stride_s": 5,
+  "scope": "Encoded playback positions only; no independently timed capture events"
+}
