@@ -1,0 +1,406 @@
+{
+  "source": "University of Sussex-Huawei Locomotion Dataset preview",
+  "scope": "one participant-day; one handheld device; no native IMU uptime or ground truth claim",
+  "subway_runs": 7,
+  "subway_label_duration_s": 11099.49,
+  "candidate_boundaries": {
+    "strict_entry": 0,
+    "strict_exit": 0,
+    "with_unknown_entry": 0,
+    "with_unknown_exit": 0
+  },
+  "matched_summaries": {
+    "strict_entry": {
+      "location": {
+        "all": {
+          "candidates": 0,
+          "bracketed": 0,
+          "empty_24s": 0,
+          "counts_24s": null,
+          "center_interarrival_s": null
+        },
+        "with_control": {
+          "candidates": 0,
+          "bracketed": 0,
+          "empty_24s": 0,
+          "counts_24s": null,
+          "center_interarrival_s": null
+        },
+        "controls": {
+          "candidates": 0,
+          "bracketed": 0,
+          "empty_24s": 0,
+          "counts_24s": null,
+          "center_interarrival_s": null
+        }
+      },
+      "sat_callback": {
+        "all": {
+          "candidates": 0,
+          "bracketed": 0,
+          "empty_24s": 0,
+          "counts_24s": null,
+          "center_interarrival_s": null
+        },
+        "with_control": {
+          "candidates": 0,
+          "bracketed": 0,
+          "empty_24s": 0,
+          "counts_24s": null,
+          "center_interarrival_s": null
+        },
+        "controls": {
+          "candidates": 0,
+          "bracketed": 0,
+          "empty_24s": 0,
+          "counts_24s": null,
+          "center_interarrival_s": null
+        }
+      },
+      "sat_positive": {
+        "all": {
+          "candidates": 0,
+          "bracketed": 0,
+          "empty_24s": 0,
+          "counts_24s": null,
+          "center_interarrival_s": null
+        },
+        "with_control": {
+          "candidates": 0,
+          "bracketed": 0,
+          "empty_24s": 0,
+          "counts_24s": null,
+          "center_interarrival_s": null
+        },
+        "controls": {
+          "candidates": 0,
+          "bracketed": 0,
+          "empty_24s": 0,
+          "counts_24s": null,
+          "center_interarrival_s": null
+        }
+      }
+    },
+    "strict_exit": {
+      "location": {
+        "all": {
+          "candidates": 0,
+          "bracketed": 0,
+          "empty_24s": 0,
+          "counts_24s": null,
+          "center_interarrival_s": null
+        },
+        "with_control": {
+          "candidates": 0,
+          "bracketed": 0,
+          "empty_24s": 0,
+          "counts_24s": null,
+          "center_interarrival_s": null
+        },
+        "controls": {
+          "candidates": 0,
+          "bracketed": 0,
+          "empty_24s": 0,
+          "counts_24s": null,
+          "center_interarrival_s": null
+        }
+      },
+      "sat_callback": {
+        "all": {
+          "candidates": 0,
+          "bracketed": 0,
+          "empty_24s": 0,
+          "counts_24s": null,
+          "center_interarrival_s": null
+        },
+        "with_control": {
+          "candidates": 0,
+          "bracketed": 0,
+          "empty_24s": 0,
+          "counts_24s": null,
+          "center_interarrival_s": null
+        },
+        "controls": {
+          "candidates": 0,
+          "bracketed": 0,
+          "empty_24s": 0,
+          "counts_24s": null,
+          "center_interarrival_s": null
+        }
+      },
+      "sat_positive": {
+        "all": {
+          "candidates": 0,
+          "bracketed": 0,
+          "empty_24s": 0,
+          "counts_24s": null,
+          "center_interarrival_s": null
+        },
+        "with_control": {
+          "candidates": 0,
+          "bracketed": 0,
+          "empty_24s": 0,
+          "counts_24s": null,
+          "center_interarrival_s": null
+        },
+        "controls": {
+          "candidates": 0,
+          "bracketed": 0,
+          "empty_24s": 0,
+          "counts_24s": null,
+          "center_interarrival_s": null
+        }
+      }
+    },
+    "with_unknown_entry": {
+      "location": {
+        "all": {
+          "candidates": 0,
+          "bracketed": 0,
+          "empty_24s": 0,
+          "counts_24s": null,
+          "center_interarrival_s": null
+        },
+        "with_control": {
+          "candidates": 0,
+          "bracketed": 0,
+          "empty_24s": 0,
+          "counts_24s": null,
+          "center_interarrival_s": null
+        },
+        "controls": {
+          "candidates": 0,
+          "bracketed": 0,
+          "empty_24s": 0,
+          "counts_24s": null,
+          "center_interarrival_s": null
+        }
+      },
+      "sat_callback": {
+        "all": {
+          "candidates": 0,
+          "bracketed": 0,
+          "empty_24s": 0,
+          "counts_24s": null,
+          "center_interarrival_s": null
+        },
+        "with_control": {
+          "candidates": 0,
+          "bracketed": 0,
+          "empty_24s": 0,
+          "counts_24s": null,
+          "center_interarrival_s": null
+        },
+        "controls": {
+          "candidates": 0,
+          "bracketed": 0,
+          "empty_24s": 0,
+          "counts_24s": null,
+          "center_interarrival_s": null
+        }
+      },
+      "sat_positive": {
+        "all": {
+          "candidates": 0,
+          "bracketed": 0,
+          "empty_24s": 0,
+          "counts_24s": null,
+          "center_interarrival_s": null
+        },
+        "with_control": {
+          "candidates": 0,
+          "bracketed": 0,
+          "empty_24s": 0,
+          "counts_24s": null,
+          "center_interarrival_s": null
+        },
+        "controls": {
+          "candidates": 0,
+          "bracketed": 0,
+          "empty_24s": 0,
+          "counts_24s": null,
+          "center_interarrival_s": null
+        }
+      }
+    },
+    "with_unknown_exit": {
+      "location": {
+        "all": {
+          "candidates": 0,
+          "bracketed": 0,
+          "empty_24s": 0,
+          "counts_24s": null,
+          "center_interarrival_s": null
+        },
+        "with_control": {
+          "candidates": 0,
+          "bracketed": 0,
+          "empty_24s": 0,
+          "counts_24s": null,
+          "center_interarrival_s": null
+        },
+        "controls": {
+          "candidates": 0,
+          "bracketed": 0,
+          "empty_24s": 0,
+          "counts_24s": null,
+          "center_interarrival_s": null
+        }
+      },
+      "sat_callback": {
+        "all": {
+          "candidates": 0,
+          "bracketed": 0,
+          "empty_24s": 0,
+          "counts_24s": null,
+          "center_interarrival_s": null
+        },
+        "with_control": {
+          "candidates": 0,
+          "bracketed": 0,
+          "empty_24s": 0,
+          "counts_24s": null,
+          "center_interarrival_s": null
+        },
+        "controls": {
+          "candidates": 0,
+          "bracketed": 0,
+          "empty_24s": 0,
+          "counts_24s": null,
+          "center_interarrival_s": null
+        }
+      },
+      "sat_positive": {
+        "all": {
+          "candidates": 0,
+          "bracketed": 0,
+          "empty_24s": 0,
+          "counts_24s": null,
+          "center_interarrival_s": null
+        },
+        "with_control": {
+          "candidates": 0,
+          "bracketed": 0,
+          "empty_24s": 0,
+          "counts_24s": null,
+          "center_interarrival_s": null
+        },
+        "controls": {
+          "candidates": 0,
+          "bracketed": 0,
+          "empty_24s": 0,
+          "counts_24s": null,
+          "center_interarrival_s": null
+        }
+      }
+    }
+  },
+  "activity_occupancy": {
+    "walk": {
+      "location": {
+        "supported_full_seconds": 1049,
+        "seconds_with_arrival": 1044,
+        "within_run_gap_ge_10s": 0,
+        "within_run_interarrival_s": {
+          "p50": 1.003,
+          "p90": 1.011,
+          "max": 1.766
+        }
+      },
+      "sat_callback": {
+        "supported_full_seconds": 1049,
+        "seconds_with_arrival": 1049,
+        "within_run_gap_ge_10s": 0,
+        "within_run_interarrival_s": {
+          "p50": 1.0,
+          "p90": 1.011,
+          "max": 1.52
+        }
+      },
+      "sat_positive": {
+        "supported_full_seconds": 1049,
+        "seconds_with_arrival": 1049,
+        "within_run_gap_ge_10s": 0,
+        "within_run_interarrival_s": {
+          "p50": 1.0,
+          "p90": 1.011,
+          "max": 1.52
+        }
+      }
+    },
+    "subway": {
+      "location": {
+        "supported_full_seconds": 11092,
+        "seconds_with_arrival": 1543,
+        "within_run_gap_ge_10s": 4,
+        "within_run_interarrival_s": {
+          "p50": 1.003,
+          "p90": 1.01,
+          "max": 3169.846
+        }
+      },
+      "sat_callback": {
+        "supported_full_seconds": 11092,
+        "seconds_with_arrival": 11092,
+        "within_run_gap_ge_10s": 0,
+        "within_run_interarrival_s": {
+          "p50": 1.0,
+          "p90": 1.008,
+          "max": 1.72
+        }
+      },
+      "sat_positive": {
+        "supported_full_seconds": 11092,
+        "seconds_with_arrival": 1647,
+        "within_run_gap_ge_10s": 12,
+        "within_run_interarrival_s": {
+          "p50": 1.0,
+          "p90": 1.011,
+          "max": 1454.898
+        }
+      }
+    }
+  },
+  "ranges": {
+    "archive_bytes": 2281498329,
+    "downloaded_bytes": 1924668,
+    "members": {
+      "LICENSE": {
+        "crc32": "f17716d8",
+        "sha256": "97182cf9c311e3c60cce150e9f0b30e65d230669fabdd4ab95c5ffd516ec6c2f",
+        "compressed_http_bytes": 782,
+        "uncompressed_bytes": 1535
+      },
+      "Hand_GPS.txt": {
+        "crc32": "a5d43d79",
+        "sha256": "bdbe2d692bee0513ec224922d862346de0c861d258f022d50249ee3a11fab950",
+        "compressed_http_bytes": 355367,
+        "uncompressed_bytes": 5573825
+      },
+      "Hand_Location.txt": {
+        "crc32": "ff3c4559",
+        "sha256": "5fe47692a82466fea97b454db6e310ebe986936669f9420277bd18af0ac606b1",
+        "compressed_http_bytes": 260894,
+        "uncompressed_bytes": 1077646
+      },
+      "Label.txt": {
+        "crc32": "7ef44912",
+        "sha256": "e8bc5d0dd2b687338cb55ed29a19f736038c97146aeba678d2cc8d9a37597ede",
+        "compressed_http_bytes": 782805,
+        "uncompressed_bytes": 86186599
+      },
+      "labels_track_main.txt": {
+        "crc32": "0c454ba0",
+        "sha256": "ae872600f0442a08fac3bc84100e908654534b6dd3b5fa436630d7e836c8cc89",
+        "compressed_http_bytes": 328,
+        "uncompressed_bytes": 580
+      },
+      "labels_track_tunnels.txt": {
+        "crc32": "2f7452d8",
+        "sha256": "1c6b60f1bd12a34ca0da39b0aaca2163c4a342ca286e6b32eff04150844c7eae",
+        "compressed_http_bytes": 204,
+        "uncompressed_bytes": 210
+      }
+    }
+  }
+}
