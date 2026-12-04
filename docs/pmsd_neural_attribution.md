@@ -46,6 +46,27 @@ primary threshold or a claim of calibrated conditional coverage. It shows
 why a real test must report both signed contrasts, the joint metrics, and
 the practical/inferential requirements, with attribution secondary.
 
+## Why the two matched directions are not identical in the fixture
+
+Equal |k| and equal deletion budgets do not guarantee equal informative
+content. R02's synchronous B block covers cells 7–16, while its clean
+synthetic acceleration is nonzero at 9–15. Enumerating the visible cells
+in the [archived masks](../results/round02_synthetic/mask_examples.json)
+against the acceleration formula in [R02](../pmsd/synthetic.py) gives:
+
+| Absolute shift | Clean-signal cells newly visible, earlier / later | Sum of squared clean acceleration on those cells, earlier / later |
+| --- | ---: | ---: |
+| 1 | 0 / 0 | 0 / 0 |
+| 2 | 1 / 0 | 1.414799 / 0 |
+| 3 | 2 / 1 | 1.493900 / 1.414799 |
+| 4 | 3 / 2 | 2.428596 / 1.493900 |
+
+The sums are in (m/s²)² and exclude noise. The asymmetric +5 comparator
+is not used in the mirrored table. This establishes one source of
+directional asymmetry in the fixture, not a causal attribution of model
+scores to those cells. It does not change the metrics, reweight the
+directions, or motivate dropping one from the field test.
+
 ## Reproduction
 
 Input artifacts are from Git base `bbbdcd906b74982ff3e1ee6b0aab07123155eddc`.
