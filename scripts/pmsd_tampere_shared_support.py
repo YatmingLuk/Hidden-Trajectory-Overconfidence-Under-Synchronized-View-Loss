@@ -80,7 +80,7 @@ def reframe(A_source, chord_source, grid, refxy):
     rewritten=cells(g,(pe-base)@u-(g-s)/(24*NS)*dist,grid)
     return rewritten,float((refxy-base)@u-dist/2)
 
-def audit(root,s, collect_fixed=None, collect_frames=None):
+def audit(root,s, collect_fixed=None, collect_frames=None, collect_geometry=None):
     m=members(s)
     r,rpos,qual=reference(root/m["reference"])
     origin=rpos[0]
@@ -124,6 +124,20 @@ def audit(root,s, collect_fixed=None, collect_frames=None):
         if qual[i,0]==qual[j,0]==1:
             windows["both_rover_brackets_fix"]+=1
             windows["fix_common_signed_offsets"]+=len(ks)
+            if collect_geometry is not None:
+                def mid(name):
+                    gp,xy,*_=d[name]
+                    i,j=[nearest(gp,int(t)) for t in (st,grid.end_ns)]
+                    return (xy[i]+xy[j])/2
+                p0,o0=mid("pixel"),mid("oneplus")
+                up,yp=q["pixel"][-2:]
+                uo,yo=q["oneplus"][-2:]
+                axis=(up-uo)@(rmid-(p0+o0)/2)
+                translation=((up+uo)/2)@(o0-p0)
+                if not np.isclose(yp-yo,axis+translation,rtol=0,atol=1e-10):
+                    raise ValueError("target decomposition does not add up")
+                collect_geometry.append([float(yp-yo),float(axis),float(translation)])
+
         ua,ya=q["pixel"][-2:]; ub,yb=q["oneplus"][-2:]
         angles.append(float(np.rad2deg(np.arccos(np.clip(ua@ub,-1,1)))))
         target_diff.append(abs(ya-yb))

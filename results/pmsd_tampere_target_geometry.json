@@ -1,0 +1,60 @@
+{
+  "scope": "Physical midpoint-label decomposition; not prediction or score attribution",
+  "columns": [
+    "pixel_minus_oneplus_label",
+    "chord_axis",
+    "chord_midpoint_translation"
+  ],
+  "walks": {
+    "S3_dynamic_hervanta": {
+      "windows": 33,
+      "signed_mean_m": [
+        -4.222824487234128,
+        -0.48220559807570607,
+        -3.7406188891584216
+      ],
+      "abs_median_m": [
+        3.032908869124757,
+        0.10994316913801905,
+        2.8090114164468813
+      ],
+      "abs_mean_m": [
+        4.340989113919636,
+        0.5784698746501978,
+        3.897457666888136
+      ],
+      "abs_p95_m": [
+        11.985898064192419,
+        1.3698205734333007,
+        10.036298333920175
+      ],
+      "terms_oppose": 14,
+      "abs_axis_dominates": 4
+    },
+    "S4_dynamic_lake": {
+      "windows": 13,
+      "signed_mean_m": [
+        -2.2608597723082413,
+        -0.3920374214458468,
+        -1.8688223508623927
+      ],
+      "abs_median_m": [
+        1.9645132930132085,
+        0.07719756923436598,
+        1.5703722900200514
+      ],
+      "abs_mean_m": [
+        2.7340489339134892,
+        0.47284565984929205,
+        2.323051729522462
+      ],
+      "abs_p95_m": [
+        6.816746375221493,
+        2.2427560749636446,
+        6.9528781089747085
+      ],
+      "terms_oppose": 4,
+      "abs_axis_dominates": 1
+    }
+  }
+}
