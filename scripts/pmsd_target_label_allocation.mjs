@@ -1,6 +1,8 @@
 // F22: fixed train/calibration allocations on the original F20 synthetic draws.
-function run(){
-  const seed=2026120420,reps=80,tests=4000,N=[8,16,32,64,128,256,512];
+import { pathToFileURL } from "node:url";
+export function run(seed=2026120420,coupling=1){
+  if(!Number.isInteger(seed)||seed<1||seed>2147483647||!Number.isFinite(coupling)||coupling<=0)throw Error("seed/coupling");
+  const reps=80,tests=4000,N=[8,16,32,64,128,256,512];
   let state=seed,extra=null;
   function rnd(){state^=state<<13;state^=state>>>17;state^=state<<5;return ((state>>>0)+.5)/4294967296;}
   function gauss(){if(extra!==null){const v=extra;extra=null;return v;}
@@ -8,9 +10,9 @@ function run(){
   const keys=["sync","earlier","later"],bounds=[[7,16],[5,14],[9,18]],d=Array.from({length:22},(_,i)=>i+1);
   const kept=bounds.map(([a,b])=>d.filter(j=>j<a||j>b));if(kept.some(k=>k.length!==12||k.includes(12)))throw Error("mask");
   function draw(n){return Array.from({length:n},()=>{
-    const a=gauss(),b=[0,...d.map(gauss)],e=gauss(),common=.4*a+.8*e,r=.6/Math.sqrt(2);
-    return {x:kept.map(k=>[1,a,...k.map(j=>b[j])]), y:[common+r*(b[7]+b[8]),common+r*(b[15]+b[16]),common+.3*(b[5]+b[6]+b[17]+b[18])],
-      oracle:[[.4*a,.4*a,.4*a+r*(b[7]+b[8])],[.4*a,.4*a+r*(b[15]+b[16]),.4*a],[.4*a+.3*(b[5]+b[6]+b[17]+b[18]),.4*a+.3*(b[17]+b[18]),.4*a+.3*(b[5]+b[6])]]};
+    const a=gauss(),b=[0,...d.map(gauss)],e=gauss(),common=.4*a+.8*e,r=.6/Math.sqrt(2),t=r*coupling,u=.3*coupling;
+    return {x:kept.map(k=>[1,a,...k.map(j=>b[j])]), y:[common+r*(b[7]+b[8]),common+t*(b[15]+b[16]),common+u*(b[5]+b[6]+b[17]+b[18])],
+      oracle:[[.4*a,.4*a,.4*a+r*(b[7]+b[8])],[.4*a,.4*a+t*(b[15]+b[16]),.4*a],[.4*a+u*(b[5]+b[6]+b[17]+b[18]),.4*a+u*(b[17]+b[18]),.4*a+u*(b[5]+b[6])]]};
   });}
   function pred(a,b){let s=0;for(let i=0;i<a.length;i++)s+=a[i]*b[i];return s;}
   function fit(data,world,k,anchor,ridge){
@@ -24,7 +26,7 @@ function run(){
   const calNames=["zero-label source","target radius only"], fractions=[.25,.5,.75], out={};
   const train=draw(4000),sourceCal=draw(2500);
   const source=keys.map((_,k)=>fit(train,0,k,null,0)), sh=source.map((b,k)=>rad(sourceCal,0,k,b));
-  const z90=1.6448536269514722,vars=[[1,1,.64],[1,.64,1],[.64,.82,.82]];
+  const z90=1.6448536269514722,g2=coupling*coupling,vars=[[1,1,.64],[.64+.36*g2,.64,.64+.36*g2],[.64,.64+.18*g2,.64+.18*g2]];
   const by={},add=(w,n,m,val)=>{(by[[w,n,m]]??=[]).push(val)};
   for(let rep=0;rep<reps;rep++){
     const target=draw(512), test=draw(tests);
@@ -85,7 +87,7 @@ function run(){
   }
   return {scope:"F22 synthetic allocation sensitivity on exactly the F20 draws; no field evidence or tuning claim",
     fixed_ridge:32,fit_fractions:fractions,paired_contrasts:paired,
-    seed,reps,tests_per_rep:tests,train_source:4000,cal_source:2500,arm_order:keys,
+    seed,coupling,reps,tests_per_rep:tests,train_source:4000,cal_source:2500,arm_order:keys,
     world_labels:{"1":"earlier-restores","2":"both-remove"},label_budgets:N,results:out};
 }
-console.log(JSON.stringify(run(),null,2));
+if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href)console.log(JSON.stringify(run(),null,2));
