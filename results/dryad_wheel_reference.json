@@ -1,0 +1,92 @@
+{
+  "archive_sha256": "6b99cfd72b4917ac38464186d6b0ce1ad11a6c9da2709602993d2f5d2bbcee63",
+  "copy_screen": {
+    "component_sizes": [
+      4
+    ],
+    "cross_person_pairs": 6,
+    "exact_pairs": 6,
+    "grouped_traces": 4,
+    "multi_trace_components": 1
+  },
+  "file_diagnostics": {
+    "distance_not_strict": 19,
+    "strict_meter_trace": 16
+  },
+  "nominal_bracket_width_histograms": {
+    "center_minus_start_width_m_2": 129,
+    "midpoint_width_m_1": 129
+  },
+  "person_counts": {
+    "both_view_clock_admissible": 4,
+    "both_view_flags": 4,
+    "clock_and_strict_not_detected_shared": 1,
+    "clock_and_strict_reference": 4,
+    "continuous_flag": 5,
+    "parsed_finite_reference": 5,
+    "strict_meter_trace": 5,
+    "with_disjoint_24s_denom": 4
+  },
+  "readme_sha256": "57bc59f3196a897ee094fadb6f915d5013a5283a0e7d2cf3bcf35ab59a0a5c3e",
+  "scope": "secondary along-path distance eligibility, no prediction scores",
+  "score_status": "not_run_lineage_and_clock_provenance_unverified",
+  "track_counts": {
+    "both_view_clock_admissible": 17,
+    "both_view_flags": 30,
+    "clock_and_strict_not_detected_shared": 3,
+    "clock_and_strict_reference": 6,
+    "continuous_flag": 35,
+    "parsed_finite_reference": 35,
+    "strict_meter_trace": 16,
+    "with_disjoint_24s_denom": 6
+  },
+  "track_counts_by_app": {
+    "Malisa": {
+      "both_view_clock_admissible": 3,
+      "both_view_flags": 15,
+      "clock_and_strict_not_detected_shared": 3,
+      "clock_and_strict_reference": 3,
+      "continuous_flag": 20,
+      "parsed_finite_reference": 20,
+      "strict_meter_trace": 13,
+      "with_disjoint_24s_denom": 3
+    },
+    "Timed Walk": {
+      "both_view_clock_admissible": 14,
+      "both_view_flags": 15,
+      "clock_and_strict_reference": 3,
+      "continuous_flag": 15,
+      "parsed_finite_reference": 15,
+      "strict_meter_trace": 3,
+      "with_disjoint_24s_denom": 3
+    }
+  },
+  "verified_own_wheel_and_cross_clock_tracks": 0,
+  "version": 325529,
+  "window_counts": {
+    "both_signs_and_nominal": 102,
+    "earlier_and_nominal": 108,
+    "exact_budget_and_brackets": 112,
+    "exact_budget_and_brackets_all_shifts": 111,
+    "exact_budget_and_brackets_not_detected_shared": 85,
+    "exact_budget_with_original_views": 119,
+    "later_and_nominal": 106,
+    "technical_24s": 137,
+    "three_brackets_-1000": 133,
+    "three_brackets_0": 129,
+    "three_brackets_1000": 129
+  },
+  "window_people": {
+    "both_signs_and_nominal": 4,
+    "earlier_and_nominal": 4,
+    "exact_budget_and_brackets": 4,
+    "exact_budget_and_brackets_all_shifts": 4,
+    "exact_budget_and_brackets_not_detected_shared": 1,
+    "exact_budget_with_original_views": 4,
+    "later_and_nominal": 4,
+    "technical_24s": 4,
+    "three_brackets_-1000": 4,
+    "three_brackets_0": 4,
+    "three_brackets_1000": 4
+  }
+}
