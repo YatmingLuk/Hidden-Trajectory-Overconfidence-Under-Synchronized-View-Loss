@@ -45,10 +45,10 @@ def streams(root):
     with (root/"Hand_GPS.txt").open() as f:
         for line in f:
             t,a,b,*v=line.split()
-            if len(v)%4:
+            if not v or (len(v)-1)%4 or int(v[-1])!=(len(v)-1)//4:
                 raise ValueError("unknown satellite block width")
             tt["sat_callback"].add(int(t))
-            if v:
+            if int(v[-1])>0:
                 tt["sat_positive"].add(int(t))
     return {k:np.array(sorted(x),dtype=np.int64) for k,x in tt.items()}
 
