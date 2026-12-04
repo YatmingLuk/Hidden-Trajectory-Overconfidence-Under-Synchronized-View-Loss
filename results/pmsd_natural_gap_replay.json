@@ -1,0 +1,251 @@
+{
+  "census": {
+    "aligned_fraction_of_assessable": 0.2857142857142857,
+    "assessable": 7,
+    "attempted": 23,
+    "distinct_overlapping_runs": 6,
+    "no_overlap": 2,
+    "overlap_fraction_of_assessable": 0.7142857142857143,
+    "overlapping_trips": 5,
+    "run_category_counts": {
+      "aligned": 2,
+      "boundary_censored": 1,
+      "unaligned": 3
+    },
+    "run_category_fraction_of_overlapping": {
+      "aligned": 0.3333333333333333,
+      "boundary_censored": 0.16666666666666666,
+      "unaligned": 0.5
+    },
+    "trip_category_counts": {
+      "aligned": 2,
+      "boundary_censored": 1,
+      "unaligned": 2
+    },
+    "trip_category_fraction_of_overlapping": {
+      "aligned": 0.4,
+      "boundary_censored": 0.2,
+      "unaligned": 0.4
+    },
+    "trip_reason_counts": {
+      "documented_interruption": 1,
+      "event_or_reference_match_failed": 1,
+      "listener_status_or_clock_unverified": 14,
+      "original_observation_log_unavailable": 1
+    },
+    "unassessable": 16,
+    "unassessable_reason_fraction_of_attempted": {
+      "documented_interruption": 0.043478260869565216,
+      "event_or_reference_match_failed": 0.043478260869565216,
+      "listener_status_or_clock_unverified": 0.6086956521739131,
+      "original_observation_log_unavailable": 0.043478260869565216
+    }
+  },
+  "fixture_limits": {
+    "ack_deadline_ms": 100,
+    "clock_bound_ms": 10,
+    "heartbeat_ms": 200,
+    "max_anchor_gap_ms": 1200,
+    "max_cells": 10000,
+    "max_drift_ppm": 300,
+    "max_report_gap_ms": 250,
+    "step_ms": 1000
+  },
+  "outcomes": {
+    "active_silent_both_aligned": {
+      "reasons": [],
+      "runs": {
+        "aligned": 1
+      },
+      "status": "aligned"
+    },
+    "callback_only_unassessable_even_with_known_fixture_events": {
+      "reasons": [
+        "listener_status_or_clock_unverified"
+      ],
+      "runs": {},
+      "status": "unassessable"
+    },
+    "clock_anchor_gap_unknown": {
+      "reasons": [
+        "listener_status_or_clock_unverified"
+      ],
+      "runs": {},
+      "status": "unassessable"
+    },
+    "clock_error_bound_unknown": {
+      "reasons": [
+        "listener_status_or_clock_unverified"
+      ],
+      "runs": {},
+      "status": "unassessable"
+    },
+    "clock_jump_unknown": {
+      "reasons": [
+        "listener_status_or_clock_unverified"
+      ],
+      "runs": {},
+      "status": "unassessable"
+    },
+    "clock_missing_unknown": {
+      "reasons": [
+        "listener_status_or_clock_unverified"
+      ],
+      "runs": {},
+      "status": "unassessable"
+    },
+    "confirmed_unaligned_single": {
+      "reasons": [],
+      "runs": {
+        "unaligned": 1
+      },
+      "status": "unaligned"
+    },
+    "disjoint_non_aligned_runs": {
+      "reasons": [],
+      "runs": {
+        "unaligned": 2
+      },
+      "status": "unaligned"
+    },
+    "empty_only_touches_street_boundary": {
+      "reasons": [],
+      "runs": {},
+      "status": "no_overlap"
+    },
+    "failed_registration_unknown": {
+      "reasons": [
+        "listener_status_or_clock_unverified"
+      ],
+      "runs": {},
+      "status": "unassessable"
+    },
+    "late_ack_unknown": {
+      "reasons": [
+        "listener_status_or_clock_unverified"
+      ],
+      "runs": {},
+      "status": "unassessable"
+    },
+    "missed_ack_unknown": {
+      "reasons": [
+        "listener_status_or_clock_unverified"
+      ],
+      "runs": {},
+      "status": "unassessable"
+    },
+    "missing_independent_events_unknown": {
+      "reasons": [
+        "event_or_reference_match_failed"
+      ],
+      "runs": {},
+      "status": "unassessable"
+    },
+    "observations_in_either_listener_end_run": {
+      "reasons": [],
+      "runs": {
+        "aligned": 1
+      },
+      "status": "aligned"
+    },
+    "observed_no_overlap": {
+      "reasons": [],
+      "runs": {},
+      "status": "no_overlap"
+    },
+    "one_endpoint_censored_despite_near_street_edge": {
+      "reasons": [],
+      "runs": {
+        "boundary_censored": 1
+      },
+      "status": "boundary_censored"
+    },
+    "one_unknown_listener": {
+      "reasons": [
+        "listener_status_or_clock_unverified"
+      ],
+      "runs": {},
+      "status": "unassessable"
+    },
+    "sequence_gap_unknown": {
+      "reasons": [
+        "listener_status_or_clock_unverified"
+      ],
+      "runs": {},
+      "status": "unassessable"
+    },
+    "state_transition_unknown": {
+      "reasons": [
+        "listener_status_or_clock_unverified"
+      ],
+      "runs": {},
+      "status": "unassessable"
+    },
+    "stopped_restarted_documented_interruption": {
+      "reasons": [
+        "documented_interruption",
+        "listener_status_or_clock_unverified"
+      ],
+      "runs": {},
+      "status": "unassessable"
+    },
+    "truncated_export_is_not_observed_silence": {
+      "reasons": [
+        "original_observation_log_unavailable"
+      ],
+      "runs": {},
+      "status": "unassessable"
+    },
+    "write_health_failure_unknown": {
+      "reasons": [
+        "listener_status_or_clock_unverified"
+      ],
+      "runs": {},
+      "status": "unassessable"
+    },
+    "wrong_listener_ack_unknown": {
+      "reasons": [
+        "listener_status_or_clock_unverified"
+      ],
+      "runs": {},
+      "status": "unassessable"
+    }
+  },
+  "scope": "synthetic status and classification contract only",
+  "zero_assessable": {
+    "aligned_fraction_of_assessable": null,
+    "assessable": 0,
+    "attempted": 1,
+    "distinct_overlapping_runs": 0,
+    "no_overlap": 0,
+    "overlap_fraction_of_assessable": null,
+    "overlapping_trips": 0,
+    "run_category_counts": {
+      "aligned": 0,
+      "boundary_censored": 0,
+      "unaligned": 0
+    },
+    "run_category_fraction_of_overlapping": {
+      "aligned": null,
+      "boundary_censored": null,
+      "unaligned": null
+    },
+    "trip_category_counts": {
+      "aligned": 0,
+      "boundary_censored": 0,
+      "unaligned": 0
+    },
+    "trip_category_fraction_of_overlapping": {
+      "aligned": null,
+      "boundary_censored": null,
+      "unaligned": null
+    },
+    "trip_reason_counts": {
+      "event_or_reference_match_failed": 1
+    },
+    "unassessable": 1,
+    "unassessable_reason_fraction_of_attempted": {
+      "event_or_reference_match_failed": 1.0
+    }
+  }
+}
