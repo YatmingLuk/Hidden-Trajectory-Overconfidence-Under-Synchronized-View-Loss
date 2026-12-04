@@ -28,6 +28,11 @@ is not a score-path or rerun disagreement.
 evidence of no mask effect nor a useful real-data estimate of how the
 contrast would behave at an informative width. A single calibration
 person can produce pads that overshoot markedly on the only other person.
+The calibration CDF gives each of nine two-sign windows 1/9 of its weight.
+Seven of those windows are from one traversal. A single window has more
+total weight than the 10% upper-tail budget (distributed across that
+window’s arms); this is a design sensitivity, not evidence that one
+particular window determined the observed adjustment.
 The diagnostic boundary uses S2 outcomes; it is not a valid replacement
 pad, training input or tuning target. The defensible next independent
 input is a broader calibration and held-out cohort; keep the same frozen

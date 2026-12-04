@@ -1,0 +1,124 @@
+{
+  "scope": "Same-carrier device/mount sensitivity preflight, not model scores",
+  "manifest": {
+    "downloaded_bytes": 62799148,
+    "member_checks": [
+      {
+        "path": "Android_GNSS_Dataset_Hervanta/S3_dynamic_hervanta/raw/log_GooglePixel7_20230811141817.txt",
+        "bytes": 87838866,
+        "crc32": "598a90d0",
+        "sha256": "fd38e55376804f610fb06725bef7902d3a2cdb0965515d4bbe40434855b1e36d"
+      },
+      {
+        "path": "Android_GNSS_Dataset_Hervanta/S3_dynamic_hervanta/raw/log_OnePlusNord2_20230811141819.txt",
+        "bytes": 94173224,
+        "crc32": "ae9df700",
+        "sha256": "648de521e8c797edb3929e460910e38df6e2ad9d0189186ee66feb5754ee08ef"
+      },
+      {
+        "path": "Android_GNSS_Dataset_Hervanta/S3_dynamic_hervanta/_reference/rover/NMND17420010S_2023-08-11_12-00-17.pos",
+        "bytes": 357539,
+        "crc32": "e154705d",
+        "sha256": "ee3ebdca0dbd1c34a75618fa70a5efb1631dce5224deefbcb15c2aad359add23"
+      },
+      {
+        "path": "Android_GNSS_Dataset_Hervanta/S4_dynamic_lake/raw/log_GooglePixel7_20230811150244.txt",
+        "bytes": 60018114,
+        "crc32": "0f8f5b67",
+        "sha256": "acc027f5152fb5c866d749a865776653ac7c7157ef161f236cfbbdfde25d76b9"
+      },
+      {
+        "path": "Android_GNSS_Dataset_Hervanta/S4_dynamic_lake/raw/log_OnePlusNord2_20230811150159.txt",
+        "bytes": 72111940,
+        "crc32": "98abac93",
+        "sha256": "4baa0eb2cd47485830a446712684456475369b6116274e837275b1711d42d45d"
+      },
+      {
+        "path": "Android_GNSS_Dataset_Hervanta/S4_dynamic_lake/_reference/rover/NMND17420010S_2023-08-11_12-31-17.pos",
+        "bytes": 239577,
+        "crc32": "8fe7f355",
+        "sha256": "b7b77c2d03ea4a230c1bfd102ca4bb361e123ec2cc980e0ee216874d2abb4d5e"
+      }
+    ]
+  },
+  "walks": {
+    "S3_dynamic_hervanta": {
+      "windows": {
+        "shared_grid_attempts": 100,
+        "common_mirrored_windows": 82,
+        "common_signed_offsets": 552,
+        "both_rover_brackets_fix": 33,
+        "fix_common_signed_offsets": 218,
+        "verified_payloads": 1268
+      },
+      "excluded": {
+        "one_or_both_device_windows_unavailable": 12,
+        "no_common_mirrored_offsets": 5,
+        "no_rover_midpoint_bracket": 1
+      },
+      "device": {
+        "pixel": {
+          "phone_chord_below_2m": 12,
+          "with_matched_shift": 87,
+          "with_mirrored_shift": 87
+        },
+        "oneplus": {
+          "phone_chord_below_2m": 12,
+          "with_matched_shift": 84,
+          "with_mirrored_shift": 82
+        }
+      },
+      "gps_anchor_max_residual_ms": {
+        "pixel": 84.782399,
+        "oneplus": 13.0
+      },
+      "own_phone_chord_angle_difference_deg_p50_p95": [
+        4.159328333639622,
+        23.18900224223432
+      ],
+      "own_phone_target_residual_abs_difference_m_p50_p95": [
+        5.146159713092966,
+        15.788773497115852
+      ]
+    },
+    "S4_dynamic_lake": {
+      "windows": {
+        "shared_grid_attempts": 67,
+        "common_mirrored_windows": 48,
+        "common_signed_offsets": 338,
+        "both_rover_brackets_fix": 13,
+        "fix_common_signed_offsets": 94,
+        "verified_payloads": 772
+      },
+      "excluded": {
+        "one_or_both_device_windows_unavailable": 9,
+        "no_common_mirrored_offsets": 9,
+        "no_rover_midpoint_bracket": 1
+      },
+      "device": {
+        "pixel": {
+          "phone_chord_below_2m": 8,
+          "with_matched_shift": 58,
+          "with_mirrored_shift": 51
+        },
+        "oneplus": {
+          "phone_chord_below_2m": 8,
+          "with_matched_shift": 57,
+          "with_mirrored_shift": 56
+        }
+      },
+      "gps_anchor_max_residual_ms": {
+        "pixel": 91.024189,
+        "oneplus": 9.0
+      },
+      "own_phone_chord_angle_difference_deg_p50_p95": [
+        2.6524253052368536,
+        13.656790869258112
+      ],
+      "own_phone_target_residual_abs_difference_m_p50_p95": [
+        3.341839761542821,
+        8.605454979719358
+      ]
+    }
+  }
+}
