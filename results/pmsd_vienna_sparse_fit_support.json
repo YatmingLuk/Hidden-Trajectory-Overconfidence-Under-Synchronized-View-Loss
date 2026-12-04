@@ -1,0 +1,23 @@
+{
+  "scope": "Vienna source-only native S5 support; no held-out scores or fitting",
+  "results": {
+    "13": {
+      "F26_fit_windows": 5,
+      "with_exact_sparse_mask": 5,
+      "originally_empty_target_view": 0,
+      "unavailable": {}
+    },
+    "24": {
+      "F26_fit_windows": 14,
+      "with_exact_sparse_mask": 14,
+      "originally_empty_target_view": 0,
+      "unavailable": {}
+    },
+    "33": {
+      "F26_fit_windows": 9,
+      "with_exact_sparse_mask": 9,
+      "originally_empty_target_view": 0,
+      "unavailable": {}
+    }
+  }
+}
