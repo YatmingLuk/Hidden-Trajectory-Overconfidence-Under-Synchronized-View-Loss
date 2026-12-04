@@ -116,7 +116,7 @@ def audit(z):
     rejected=Counter(); candidates=Counter(); qc=Counter()
     summary={}
     align={}; npeople={}
-    positive_people={}; byapp={}
+    positive_people={}; byapp={}; concentrations={}; reference_counts={}
     for m in rank:
         label=m["smartphone app"]
         if m["hasMotion"].lower()!="true" or m["hasGNSS"].lower()!="true":
@@ -157,7 +157,7 @@ def audit(z):
         who=m["subject"]
         primary_g=bring_to_clock(g,primary,start)
         for k,g_t in (("primary",primary_g),("alternate_uncertified_sensitivity",bring_to_clock(g,other,start))):
-            agg=summary.setdefault(k,{"windows":{},"physical_gap_episodes":Counter(),"stream_gaps":{},"tracks":0})
+            agg=summary.setdefault(k,{"windows":{},"joint_interarrival_spans":Counter(),"stream_gaps":{},"tracks":0})
             grp=byapp.setdefault(k,{}).setdefault(label,Counter())
             win=joint_windows(g_t,a,start,stop)
             if not win["1000"]["windows"]:
@@ -165,6 +165,9 @@ def audit(z):
                 continue
             if k=="primary":
                 npeople.setdefault(label,set()).add(who)
+                ref=reference_counts.setdefault(m["gt_type"],{"tracks":0,"people":set()})
+                ref["tracks"]+=1
+                ref["people"].add(who)
             agg["tracks"]+=1
             grp["tracks"]+=1
             for d,q in win.items():
@@ -178,7 +181,11 @@ def audit(z):
                     running[f]+=v[f]
                 running["max_interarrival_s"]=max(running["max_interarrival_s"],v["max_interarrival_s"])
             pools=intersections(g_t,a,start,stop)
-            d=agg["physical_gap_episodes"]
+            c=concentrations.setdefault(k,{}).setdefault(who,Counter())
+            c["long_joint_spans"]+=pools["at_least_24s"]
+            c["empty_24s"]+=win["24000"]["joint_empty"]
+            c["denom_24s"]+=win["24000"]["windows"]
+            d=agg["joint_interarrival_spans"]
             for f,v in pools.items():
                 d[f]=max(d[f],v) if f=="max_s" else d[f]+v
             if pools["at_least_1s"]:
@@ -187,12 +194,24 @@ def audit(z):
     for k,v in summary.items():
         v["people_with_at_least_1s_joint_interarrival_overlap"]=len(positive_people.get(k,set()))
         v["by_application"]=byapp[k]
+        c=list(concentrations.get(k,{}).values())
+        v["concentration_24s"]=dict(people_with_empty_windows=sum(x["empty_24s"]>0 for x in c),
+              people_with_long_spans=sum(x["long_joint_spans"]>0 for x in c),
+              most_empty_windows_from_one_person=max((x["empty_24s"] for x in c),default=0),
+              max_leave_one_person_out_rate=max(((v["windows"]["24000"]["joint_empty"]-x["empty_24s"])/
+                  (v["windows"]["24000"]["windows"]-x["denom_24s"]) for x in c
+                  if v["windows"]["24000"]["windows"]>x["denom_24s"]),default=None),
+              min_leave_one_person_out_rate=min(((v["windows"]["24000"]["joint_empty"]-x["empty_24s"])/
+                  (v["windows"]["24000"]["windows"]-x["denom_24s"]) for x in c
+                  if v["windows"]["24000"]["windows"]>x["denom_24s"]),default=None))
     return dict(scope="Released timestamped observations from public walking tests; not hardware uptime or metro",
                 archive_sha256=EXPECTED,readme_sha256=README,source_doi="10.5061/dryad.n2z34tn5q",license="CC0-1.0",
                 tracks_in_source=len(md), people_in_source=19,
                 source_lists_both=candidates,exclusions=rejected,validity_diagnostics=qc,
                 clock_anchor_diagnostics=align,accepted_people=len(set().union(*npeople.values())),
-                people_by_app={k:len(v) for k,v in npeople.items()},measurements=summary)
+                people_by_app={k:len(v) for k,v in npeople.items()},
+                accepted_source_reference_types={k:{"tracks":v["tracks"],"people":len(v["people"])}
+                                                 for k,v in reference_counts.items()},measurements=summary)
 
 
 def main():
