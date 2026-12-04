@@ -1,0 +1,186 @@
+{
+  "family_intervals": 48,
+  "replicates": 20000,
+  "reports": {
+    "a": {
+      "bounds": {
+        "c_offset": [
+          0.6666666666666666,
+          1.0
+        ],
+        "c_sync": [
+          1.0,
+          1.0
+        ],
+        "cross_product": [
+          0.0,
+          2.0
+        ],
+        "delta_c": [
+          0.0,
+          0.33333333333333337
+        ],
+        "delta_e": [
+          -1.0,
+          0.0
+        ],
+        "delta_w": [
+          -2.0,
+          -1.0
+        ],
+        "e_offset": [
+          0.0,
+          1.0
+        ],
+        "e_sync": [
+          0.0,
+          0.0
+        ],
+        "nominal_delta_offset": [
+          -0.2333333333333334,
+          0.09999999999999998
+        ],
+        "nominal_delta_sync": [
+          0.09999999999999998,
+          0.09999999999999998
+        ],
+        "w_offset": [
+          3.0,
+          4.0
+        ],
+        "w_sync": [
+          2.0,
+          2.0
+        ]
+      },
+      "empty_resamples": 0,
+      "estimates": {
+        "c_offset": 0.9333333333333332,
+        "c_sync": 1.0,
+        "cross_product": 0.4,
+        "delta_c": 0.06666666666666676,
+        "delta_e": -0.2,
+        "delta_w": -1.7999999999999998,
+        "e_offset": 0.2,
+        "e_sync": 0.0,
+        "nominal_delta_offset": 0.033333333333333215,
+        "nominal_delta_sync": 0.09999999999999998,
+        "w_offset": 3.8,
+        "w_sync": 2.0
+      },
+      "frame_days": 10,
+      "supported_days": 10,
+      "trips": 10,
+      "unavailable_reasons": []
+    },
+    "b": {
+      "bounds": {
+        "c_offset": [
+          0.6666666666666666,
+          1.0
+        ],
+        "c_sync": [
+          1.0,
+          1.0
+        ],
+        "cross_product": [
+          0.0,
+          2.0
+        ],
+        "delta_c": [
+          0.0,
+          0.33333333333333337
+        ],
+        "delta_e": [
+          -1.0,
+          0.0
+        ],
+        "delta_w": [
+          -2.0,
+          -1.0
+        ],
+        "e_offset": [
+          0.0,
+          1.0
+        ],
+        "e_sync": [
+          0.0,
+          0.0
+        ],
+        "nominal_delta_offset": [
+          -0.2333333333333334,
+          0.09999999999999998
+        ],
+        "nominal_delta_sync": [
+          0.09999999999999998,
+          0.09999999999999998
+        ],
+        "w_offset": [
+          3.0,
+          4.0
+        ],
+        "w_sync": [
+          2.0,
+          2.0
+        ]
+      },
+      "empty_resamples": 0,
+      "estimates": {
+        "c_offset": 0.9333333333333332,
+        "c_sync": 1.0,
+        "cross_product": 0.4,
+        "delta_c": 0.06666666666666676,
+        "delta_e": -0.2,
+        "delta_w": -1.7999999999999998,
+        "e_offset": 0.2,
+        "e_sync": 0.0,
+        "nominal_delta_offset": 0.033333333333333215,
+        "nominal_delta_sync": 0.09999999999999998,
+        "w_offset": 3.8,
+        "w_sync": 2.0
+      },
+      "frame_days": 10,
+      "supported_days": 10,
+      "trips": 10,
+      "unavailable_reasons": []
+    },
+    "empty": {
+      "bounds": null,
+      "empty_resamples": 20000,
+      "estimates": null,
+      "frame_days": 10,
+      "supported_days": 0,
+      "trips": 0,
+      "unavailable_reasons": [
+        "no_pairs",
+        "insufficient_days",
+        "empty_resample"
+      ]
+    },
+    "thin": {
+      "bounds": null,
+      "empty_resamples": 2171,
+      "estimates": {
+        "c_offset": 0.6666666666666666,
+        "c_sync": 1.0,
+        "cross_product": 2.0,
+        "delta_c": 0.33333333333333337,
+        "delta_e": -1.0,
+        "delta_w": -1.0,
+        "e_offset": 1.0,
+        "e_sync": 0.0,
+        "nominal_delta_offset": -0.2333333333333334,
+        "nominal_delta_sync": 0.09999999999999998,
+        "w_offset": 3.0,
+        "w_sync": 2.0
+      },
+      "frame_days": 10,
+      "supported_days": 2,
+      "trips": 2,
+      "unavailable_reasons": [
+        "empty_resample"
+      ]
+    }
+  },
+  "tail": 0.0005208333333333333
+}

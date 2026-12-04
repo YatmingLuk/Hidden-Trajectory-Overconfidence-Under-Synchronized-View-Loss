@@ -1,0 +1,65 @@
+{
+  "rows": [
+    {
+      "cross_product_m2": 2.264859331925596,
+      "delta_abs_error_m": -0.6351864700741165,
+      "delta_coverage_pp": 13.095238095238093,
+      "delta_width_m": -0.02104149854127968,
+      "people": 2,
+      "raw_predicted_directions": false,
+      "reference_label_shift_s": -1,
+      "side": "left"
+    },
+    {
+      "cross_product_m2": 0.8939034665308867,
+      "delta_abs_error_m": -0.26543140471603,
+      "delta_coverage_pp": -2.083333333333326,
+      "delta_width_m": -0.02104149854127968,
+      "people": 2,
+      "raw_predicted_directions": false,
+      "reference_label_shift_s": 0,
+      "side": "left"
+    },
+    {
+      "cross_product_m2": -0.38591520159995696,
+      "delta_abs_error_m": 0.07772230870070107,
+      "delta_coverage_pp": -16.071428571428577,
+      "delta_width_m": -0.02104149854127968,
+      "people": 2,
+      "raw_predicted_directions": true,
+      "reference_label_shift_s": 1,
+      "side": "left"
+    },
+    {
+      "cross_product_m2": -0.9980241801239718,
+      "delta_abs_error_m": 0.2717307962830331,
+      "delta_coverage_pp": 18.9375,
+      "delta_width_m": 0.0027104852110690913,
+      "people": 2,
+      "raw_predicted_directions": false,
+      "reference_label_shift_s": -1,
+      "side": "right"
+    },
+    {
+      "cross_product_m2": 0.3557236946878426,
+      "delta_abs_error_m": -0.09243592572210968,
+      "delta_coverage_pp": 18.218749999999996,
+      "delta_width_m": 0.0027104852110690913,
+      "people": 2,
+      "raw_predicted_directions": false,
+      "reference_label_shift_s": 0,
+      "side": "right"
+    },
+    {
+      "cross_product_m2": 0.7301392698422831,
+      "delta_abs_error_m": -0.192984942319268,
+      "delta_coverage_pp": 16.875,
+      "delta_width_m": 0.0027104852110690913,
+      "people": 2,
+      "raw_predicted_directions": false,
+      "reference_label_shift_s": 1,
+      "side": "right"
+    }
+  ],
+  "scope": "descriptive non-neural outside strict metro; no intervals, no falsification or joint evidence"
+}
