@@ -1,0 +1,201 @@
+{
+  "scope": "Synthetic pilot with one source regime; exploratory not field",
+  "train": 4000,
+  "calibration": 2500,
+  "test_per_regime": 20000,
+  "source": "later-restores",
+  "target_regimes": [
+    "later-restores",
+    "earlier-restores",
+    "both-remove"
+  ],
+  "paired_test_observations_identical_across_regimes": true,
+  "results": {
+    "0": {
+      "sync": {
+        "learned_pooled": {
+          "coverage": 0.88605,
+          "MAE": 0.8032487960843543,
+          "width": 3.147129188912481,
+          "interval_score": 4.151989603264108
+        },
+        "learned_by_mask": {
+          "coverage": 0.9125,
+          "MAE": 0.8032487960843543,
+          "width": 3.4106365422287013,
+          "interval_score": 4.1539169119046235
+        },
+        "oracle": {
+          "coverage": 0.90235,
+          "MAE": 0.8018055785060907,
+          "width": 3.2897072539029444,
+          "interval_score": 4.135294165334594
+        }
+      },
+      "earlier": {
+        "learned_pooled": {
+          "coverage": 0.8867,
+          "MAE": 0.8025975296860792,
+          "width": 3.147129188912481,
+          "interval_score": 4.149502676958235
+        },
+        "learned_by_mask": {
+          "coverage": 0.9118,
+          "MAE": 0.8025975296860792,
+          "width": 3.400489004735369,
+          "interval_score": 4.149282271591046
+        },
+        "oracle": {
+          "coverage": 0.90235,
+          "MAE": 0.8018055785060907,
+          "width": 3.2897072539029444,
+          "interval_score": 4.135294165334594
+        }
+      },
+      "later": {
+        "learned_pooled": {
+          "coverage": 0.9515,
+          "MAE": 0.638158152025743,
+          "width": 3.147129188912481,
+          "interval_score": 3.4475692964633255
+        },
+        "learned_by_mask": {
+          "coverage": 0.8959,
+          "MAE": 0.638158152025743,
+          "width": 2.621149063549476,
+          "interval_score": 3.3096188430795017
+        },
+        "oracle": {
+          "coverage": 0.89875,
+          "MAE": 0.6375754712117415,
+          "width": 2.631765803122356,
+          "interval_score": 3.3063260586311465
+        }
+      }
+    },
+    "1": {
+      "sync": {
+        "learned_pooled": {
+          "coverage": 0.8842,
+          "MAE": 0.803025174643535,
+          "width": 3.147129188912481,
+          "interval_score": 4.142509169768492
+        },
+        "learned_by_mask": {
+          "coverage": 0.9104,
+          "MAE": 0.803025174643535,
+          "width": 3.4106365422287013,
+          "interval_score": 4.137283846625052
+        },
+        "oracle": {
+          "coverage": 0.8999,
+          "MAE": 0.8013247634085583,
+          "width": 3.2897072539029444,
+          "interval_score": 4.125067701680777
+        }
+      },
+      "earlier": {
+        "learned_pooled": {
+          "coverage": 0.8864,
+          "MAE": 0.7984836291234797,
+          "width": 3.147129188912481,
+          "interval_score": 4.1172064577248655
+        },
+        "learned_by_mask": {
+          "coverage": 0.9118,
+          "MAE": 0.7984836291234797,
+          "width": 3.400489004735369,
+          "interval_score": 4.115737399253777
+        },
+        "oracle": {
+          "coverage": 0.89875,
+          "MAE": 0.6375754712117415,
+          "width": 2.631765803122356,
+          "interval_score": 3.3063260586311474
+        }
+      },
+      "later": {
+        "learned_pooled": {
+          "coverage": 0.8217,
+          "MAE": 0.9331481448051978,
+          "width": 3.147129188912481,
+          "interval_score": 5.052838578112817
+        },
+        "learned_by_mask": {
+          "coverage": 0.7365,
+          "MAE": 0.9331481448051978,
+          "width": 2.621149063549476,
+          "interval_score": 5.674946922608956
+        },
+        "oracle": {
+          "coverage": 0.8999,
+          "MAE": 0.8013247634085583,
+          "width": 3.2897072539029444,
+          "interval_score": 4.125067701680777
+        }
+      }
+    },
+    "2": {
+      "sync": {
+        "learned_pooled": {
+          "coverage": 0.8754,
+          "MAE": 0.8102938418163762,
+          "width": 3.147129188912481,
+          "interval_score": 4.228680497554569
+        },
+        "learned_by_mask": {
+          "coverage": 0.90495,
+          "MAE": 0.8102938418163762,
+          "width": 3.4106365422287013,
+          "interval_score": 4.2041649090500375
+        },
+        "oracle": {
+          "coverage": 0.89875,
+          "MAE": 0.6375754712117416,
+          "width": 2.631765803122356,
+          "interval_score": 3.3063260586311465
+        }
+      },
+      "earlier": {
+        "learned_pooled": {
+          "coverage": 0.87975,
+          "MAE": 0.801527356455532,
+          "width": 3.147129188912481,
+          "interval_score": 4.175162685491446
+        },
+        "learned_by_mask": {
+          "coverage": 0.90775,
+          "MAE": 0.801527356455532,
+          "width": 3.400489004735369,
+          "interval_score": 4.160444443432775
+        },
+        "oracle": {
+          "coverage": 0.899,
+          "MAE": 0.7202476478013872,
+          "width": 2.9789566175815576,
+          "interval_score": 3.7464435716814273
+        }
+      },
+      "later": {
+        "learned_pooled": {
+          "coverage": 0.8217,
+          "MAE": 0.9302698560357093,
+          "width": 3.147129188912481,
+          "interval_score": 5.070606694535345
+        },
+        "learned_by_mask": {
+          "coverage": 0.73755,
+          "MAE": 0.9302698560357093,
+          "width": 2.621149063549476,
+          "interval_score": 5.694749889944903
+        },
+        "oracle": {
+          "coverage": 0.89845,
+          "MAE": 0.7238385574652308,
+          "width": 2.9789566175815576,
+          "interval_score": 3.7337742942497636
+        }
+      }
+    }
+  }
+}
