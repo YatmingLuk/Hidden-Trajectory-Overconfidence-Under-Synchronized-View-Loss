@@ -1,0 +1,158 @@
+{
+  "P02": {
+    "participant_code": "P02",
+    "members": {
+      "phones/P02/gnsslogger/gnss_log_2026_04_22_16_06_46.txt": {
+        "bytes": 66521901,
+        "sha256": "3f6a6f38c1c5350736b7411bfc14eccf295dd3b5737624e0261e0f1237f692ec"
+      },
+      "phones/P02/sensorlogger/AccelerometerUncalibrated.csv": {
+        "bytes": 37345791,
+        "sha256": "db488b8af5c34d7e3815bfc1cbd72123190197f5231e93b8bf8fe131f1e569f1"
+      },
+      "reference/P02/trajectory-gt.csv": {
+        "bytes": 563524,
+        "sha256": "f68553e424b2c7646920b6d046c92010429abd18d73f4607ee4a7b55791c09e7"
+      }
+    },
+    "native_fix": 3921,
+    "native_uncalaccel": 390815,
+    "clock": {
+      "raw_clock_epochs": 3921,
+      "phone_fix_anchor_abs_ms": [
+        2.243479,
+        4.611482,
+        5.987046
+      ],
+      "motion_relative_to_utc_anchor_residual_abs_ms": [
+        6.3e-05,
+        0.000153,
+        0.00025
+      ],
+      "phone_raw_hardware_vs_app_utc_abs_ms": [
+        7.999986,
+        14.999974,
+        16.000012
+      ]
+    },
+    "reference": {
+      "rows_all": 3921,
+      "methods": {
+        "invalid": 71,
+        "nearest": 3847,
+        "interpolated": 3
+      },
+      "gt_valid_count": 3847,
+      "utc_vs_gpst_abs_ms": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nearest_reference_time_difference_s": [
+        0.0117688,
+        0.01905263,
+        0.0957351
+      ],
+      "reference_interp_span_s": null
+    },
+    "technical_screen": {
+      "common_utc_seconds": 3844.4232995,
+      "exact_support": {
+        "attempted": 158,
+        "phone_endpoint_unavailable_or_short": 3,
+        "paired": 150,
+        "earlier_only": 17,
+        "later_only": 35,
+        "both_signs": 98,
+        "mirrored_magnitude": 88,
+        "no_exact_positive_exchange": 5
+      },
+      "nearest_unadjusted_separation_m": [
+        10.985828757302578,
+        47.28692911517119,
+        61.69067808004051
+      ],
+      "nearest_pair_count": 3847
+    }
+  },
+  "P04": {
+    "participant_code": "P04",
+    "members": {
+      "phones/P04/gnsslogger/gnss_log_2026_04_23_13_38_32.txt": {
+        "bytes": 24915571,
+        "sha256": "17b6f56d4cf423c63242977579edc14351183229a3e452201486f9623e6f2b56"
+      },
+      "phones/P04/sensorlogger/AccelerometerUncalibrated.csv": {
+        "bytes": 14703819,
+        "sha256": "6d40ddae39c08ba7246c5f2abe7c82e9b9da20a837207e2b47713cee21ad5f33"
+      },
+      "reference/P04/trajectory-gt.csv": {
+        "bytes": 222914,
+        "sha256": "fba0700eba768653f48dd765f34d09203ca90d716651891a103ca2ebc132d601"
+      }
+    },
+    "native_fix": 1558,
+    "native_uncalaccel": 154178,
+    "clock": {
+      "raw_clock_epochs": 1558,
+      "phone_fix_anchor_abs_ms": [
+        0.774167,
+        1.9897817999999994,
+        3.275901
+      ],
+      "motion_relative_to_utc_anchor_residual_abs_ms": [
+        6.3e-05,
+        0.000152,
+        0.00025
+      ],
+      "phone_raw_hardware_vs_app_utc_abs_ms": [
+        2.9999865,
+        5.999973,
+        6.000023
+      ]
+    },
+    "reference": {
+      "rows_all": 1558,
+      "methods": {
+        "invalid": 20,
+        "nearest": 1535,
+        "interpolated": 3
+      },
+      "gt_valid_count": 1535,
+      "utc_vs_gpst_abs_ms": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nearest_reference_time_difference_s": [
+        0.0053168,
+        0.00838135,
+        0.0956287
+      ],
+      "reference_interp_span_s": null
+    },
+    "technical_screen": {
+      "common_utc_seconds": 1534.7179964,
+      "exact_support": {
+        "attempted": 62,
+        "paired": 49,
+        "earlier_only": 15,
+        "later_only": 13,
+        "both_signs": 21,
+        "mirrored_magnitude": 12,
+        "no_exact_positive_exchange": 12,
+        "phone_endpoint_unavailable_or_short": 1
+      },
+      "nearest_unadjusted_separation_m": [
+        9.745877374847009,
+        35.82651666147826,
+        42.752588923484986
+      ],
+      "nearest_pair_count": 1535
+    }
+  },
+  "archive_hashes": {
+    "ped-0422.zip": "a9c62b745b6180a889b9622883c41d4e1cb917eca123d1956a5445518753613b",
+    "ped-0423.zip": "cc295689f6c26f2a33871835bfe0f6d14a578ad27feb9a76890569b3ad10dd48"
+  }
+}

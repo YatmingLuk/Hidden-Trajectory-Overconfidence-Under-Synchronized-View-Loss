@@ -1,0 +1,109 @@
+{
+  "wuhan_dataset_2026_0804walk.tar.zst": {
+    "sha256": "81831c81fa78e712f986b25d19299f37137696a9395e8456e4f49f5b8f243166",
+    "bytes": 172303865,
+    "member_count": 4,
+    "walk_logs": [
+      {
+        "device_label": "google",
+        "first_100k_known_row_types": {
+          "UncalAccel": 7770,
+          "Accel": 7770,
+          "UncalGyro": 7770,
+          "Gyro": 7769,
+          "NMEA": 11111,
+          "Status": 12296,
+          "Raw": 6293,
+          "Fix": 117
+        }
+      },
+      {
+        "device_label": "vivo",
+        "first_100k_known_row_types": {
+          "Accel": 8813,
+          "UncalAccel": 8813,
+          "Gyro": 17450,
+          "UncalGyro": 17450,
+          "NMEA": 3037,
+          "Status": 5115,
+          "Raw": 2232,
+          "Fix": 29
+        }
+      },
+      {
+        "device_label": "redmi",
+        "first_100k_known_row_types": {
+          "Accel": 8074,
+          "UncalAccel": 8074,
+          "Gyro": 8074,
+          "UncalGyro": 8073,
+          "NMEA": 6304,
+          "Status": 15659,
+          "Raw": 11928,
+          "Fix": 133
+        }
+      }
+    ],
+    "independent_reference_members": []
+  },
+  "wuhan_dataset_2026_0813walk.tar.zst": {
+    "sha256": "d839cc435ae722dfc0b9d6468f7215bf686e943464506dcc0229eb6ebe33f6b2",
+    "bytes": 94188892,
+    "member_count": 5,
+    "walk_logs": [
+      {
+        "device_label": "redmi",
+        "first_100k_known_row_types": {
+          "Accel": 7896,
+          "UncalAccel": 7896,
+          "Gyro": 7896,
+          "UncalGyro": 7895,
+          "NMEA": 6348,
+          "Status": 16470,
+          "Raw": 12422,
+          "Fix": 148
+        }
+      },
+      {
+        "device_label": "vivo",
+        "first_100k_known_row_types": {
+          "Accel": 9324,
+          "UncalAccel": 9324,
+          "Gyro": 16610,
+          "UncalGyro": 16610,
+          "NMEA": 3088,
+          "Status": 5441,
+          "Raw": 2255,
+          "Fix": 35
+        }
+      },
+      {
+        "device_label": "goo",
+        "first_100k_known_row_types": {
+          "UncalGyro": 7499,
+          "Gyro": 7498,
+          "UncalAccel": 7498,
+          "Accel": 7498,
+          "NMEA": 11369,
+          "Status": 13743,
+          "Raw": 6963,
+          "Fix": 146
+        }
+      },
+      {
+        "device_label": "watch",
+        "first_100k_known_row_types": {
+          "Accel": 10042,
+          "UncalAccel": 10042,
+          "UncalGyro": 10042,
+          "Gyro": 10040,
+          "Status": 6050,
+          "NMEA": 3219,
+          "Raw": 4440,
+          "Fix": 149
+        }
+      }
+    ],
+    "independent_reference_members": []
+  }
+}
