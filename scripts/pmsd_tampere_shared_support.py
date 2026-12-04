@@ -63,7 +63,24 @@ def embed(grid,A,B,w,v):
         [(float(np.std(np.linalg.norm(B[j],axis=1))),)] for j in grid.domain}
     return np.asarray(payload(grid,a,b,w,v,1,1))
 
-def audit(root,s, collect_fixed=None):
+def reframe(A_source, chord_source, grid, refxy):
+    """Project the unchanged A GPS observations with another observed phone chord."""
+    s=grid.start_ns
+    g,pe,*_=A_source
+    cg,cp,*_=chord_source
+    i,j=(nearest(cg,int(t)) for t in (s,grid.end_ns))
+    if i is None or j is None:
+        raise ValueError("missing observed chord")
+    base=cp[i]
+    chord=cp[j]-base
+    dist=np.linalg.norm(chord)
+    if dist<2:
+        raise ValueError("short observed chord")
+    u=chord/dist
+    rewritten=cells(g,(pe-base)@u-(g-s)/(24*NS)*dist,grid)
+    return rewritten,float((refxy-base)@u-dist/2)
+
+def audit(root,s, collect_fixed=None, collect_frames=None):
     m=members(s)
     r,rpos,qual=reference(root/m["reference"])
     origin=rpos[0]
@@ -123,6 +140,24 @@ def audit(root,s, collect_fixed=None):
             if collect_fixed is not None and qual[i,0]==qual[j,0]==1:
                 collect_fixed.setdefault(name,[]).append(({k:embed(grid,A,B,w,w if k==0 else sh[k])[:,:4]
                                                             for k in [0,*ks]},y))
+            if collect_frames is not None and qual[i,0]==qual[j,0]==1:
+                for frame in d:
+                    AA,yy=reframe(d[name],d[frame],grid,rmid)
+                    if name==frame and (any(not np.array_equal(A[j],AA[j]) for j in A) or yy!=y):
+                        raise ValueError("native re-expression differs")
+                    transformed={}
+                    for k in [0,*ks]:
+                        v=w if k==0 else sh[k]
+                        clean=embed(grid,AA,B,w,v)
+                        native=embed(grid,A,B,w,v)
+                        if not np.array_equal(clean[:,1:],native[:,1:]):
+                            raise ValueError("frame change affected B, flags or time")
+                        changed={j:x+1e6 if j in w else x for j,x in AA.items()}
+                        if not np.array_equal(clean,embed(grid,changed,B,w,v)):
+                            raise ValueError("masked positions affect transformed prediction")
+                        transformed[k]=clean[:,:4]
+                    collect_frames.setdefault((name,frame),[]).append((transformed,yy))
+
     return dict(windows=dict(windows),excluded=dict(excluded),device=dict(device),
                 gps_anchor_max_residual_ms={k:v[-1] for k,v in d.items()},
                 own_phone_chord_angle_difference_deg_p50_p95=np.quantile(angles,[.5,.95]).tolist() if angles else None,
