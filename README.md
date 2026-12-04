@@ -1,6 +1,8 @@
 # Hidden Trajectory Overconfidence Under Synchronized View Loss
 Research prototype for the Paired Mask-Shift Diagnostic (PMSD). **This repository does not yet contain any validated result from metro transfers.**
 
+**[Findings ledger](docs/FINDINGS.md):** what each key result changed, how it motivates the next experiment, and what remains open.
+
 ## Experimental scope
 - Test whether a synchronized, continuous gap changes interval coverage, width, and point error versus a whole auxiliary-mask shift with identical per-view raw-record and occupied-cell budgets.
 - Keep both visible endpoint records and the hidden scoring time fixed; require both views to be masked at the scoring cell. Enumerate all supported signed shifts and weight trips equally within sign. A constrained uniform sparse joint draw is a secondary reference.
