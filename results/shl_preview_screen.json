@@ -30,18 +30,11 @@
         "140617": {
           "subway_label_runs": 0,
           "counts": {
-            "subway_label_runs": 0,
-            "counts": {
-              "strict_entry": 0,
-              "strict_exit": 0,
-              "incl_unknown_entry": 0,
-              "incl_unknown_exit": 0,
-              "incl_unknown_combined": 0
-            },
-            "boundary_adjacent_coarse_labels": {
-              "before": {},
-              "after": {}
-            }
+            "strict_entry": 0,
+            "strict_exit": 0,
+            "incl_unknown_entry": 0,
+            "incl_unknown_exit": 0,
+            "incl_unknown_combined": 0
           },
           "boundary_adjacent_coarse_labels": {
             "before": {},
@@ -51,22 +44,11 @@
         "140717": {
           "subway_label_runs": 6,
           "counts": {
-            "subway_label_runs": 6,
-            "counts": {
-              "strict_entry": 0,
-              "strict_exit": 0,
-              "incl_unknown_entry": 2,
-              "incl_unknown_exit": 5,
-              "incl_unknown_combined": 7
-            },
-            "boundary_adjacent_coarse_labels": {
-              "before": {
-                "0": 6
-              },
-              "after": {
-                "0": 6
-              }
-            }
+            "strict_entry": 0,
+            "strict_exit": 0,
+            "incl_unknown_entry": 2,
+            "incl_unknown_exit": 5,
+            "incl_unknown_combined": 7
           },
           "boundary_adjacent_coarse_labels": {
             "before": {
@@ -344,18 +326,11 @@
         "180717": {
           "subway_label_runs": 0,
           "counts": {
-            "subway_label_runs": 0,
-            "counts": {
-              "strict_entry": 0,
-              "strict_exit": 0,
-              "incl_unknown_entry": 0,
-              "incl_unknown_exit": 0,
-              "incl_unknown_combined": 0
-            },
-            "boundary_adjacent_coarse_labels": {
-              "before": {},
-              "after": {}
-            }
+            "strict_entry": 0,
+            "strict_exit": 0,
+            "incl_unknown_entry": 0,
+            "incl_unknown_exit": 0,
+            "incl_unknown_combined": 0
           },
           "boundary_adjacent_coarse_labels": {
             "before": {},
@@ -385,22 +360,11 @@
         "030717": {
           "subway_label_runs": 7,
           "counts": {
-            "subway_label_runs": 7,
-            "counts": {
-              "strict_entry": 0,
-              "strict_exit": 0,
-              "incl_unknown_entry": 0,
-              "incl_unknown_exit": 0,
-              "incl_unknown_combined": 0
-            },
-            "boundary_adjacent_coarse_labels": {
-              "before": {
-                "0": 7
-              },
-              "after": {
-                "0": 7
-              }
-            }
+            "strict_entry": 0,
+            "strict_exit": 0,
+            "incl_unknown_entry": 0,
+            "incl_unknown_exit": 0,
+            "incl_unknown_combined": 0
           },
           "boundary_adjacent_coarse_labels": {
             "before": {
@@ -414,18 +378,11 @@
         "070717": {
           "subway_label_runs": 0,
           "counts": {
-            "subway_label_runs": 0,
-            "counts": {
-              "strict_entry": 0,
-              "strict_exit": 0,
-              "incl_unknown_entry": 0,
-              "incl_unknown_exit": 0,
-              "incl_unknown_combined": 0
-            },
-            "boundary_adjacent_coarse_labels": {
-              "before": {},
-              "after": {}
-            }
+            "strict_entry": 0,
+            "strict_exit": 0,
+            "incl_unknown_entry": 0,
+            "incl_unknown_exit": 0,
+            "incl_unknown_combined": 0
           },
           "boundary_adjacent_coarse_labels": {
             "before": {},
@@ -435,18 +392,11 @@
         "140617": {
           "subway_label_runs": 0,
           "counts": {
-            "subway_label_runs": 0,
-            "counts": {
-              "strict_entry": 0,
-              "strict_exit": 0,
-              "incl_unknown_entry": 0,
-              "incl_unknown_exit": 0,
-              "incl_unknown_combined": 0
-            },
-            "boundary_adjacent_coarse_labels": {
-              "before": {},
-              "after": {}
-            }
+            "strict_entry": 0,
+            "strict_exit": 0,
+            "incl_unknown_entry": 0,
+            "incl_unknown_exit": 0,
+            "incl_unknown_combined": 0
           },
           "boundary_adjacent_coarse_labels": {
             "before": {},
