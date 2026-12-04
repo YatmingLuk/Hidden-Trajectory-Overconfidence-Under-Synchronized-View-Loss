@@ -1,0 +1,650 @@
+{
+  "archive_bytes": 4095161822,
+  "number_of_h5": 208,
+  "sample_members_first": [
+    {
+      "path": "TJU_IMU_DS/Mate20/24_10_12_18_23_36/data.h5",
+      "compressed": 12084583,
+      "size": 28268152,
+      "sha256": "91387127325c6cee88a7ff65bbed46e23897f2396c5c3520619ab12dfe396e91"
+    },
+    {
+      "path": "TJU_IMU_DS/Mate20/24_10_13_09_49_03/data.h5",
+      "compressed": 11797127,
+      "size": 28185368,
+      "sha256": "ae4fcf4db9fcbd9bc407ccd503a91c8ac657cffdbdf5cfaf556ed973308c3255"
+    },
+    {
+      "path": "TJU_IMU_DS/Mate20/24_10_16_10_42_12/data.h5",
+      "compressed": 11767922,
+      "size": 28185344,
+      "sha256": "f08ff9902ae7e3db407e72c1bc5fa2eeb1a989579b46398b04e4f8a153b8c7fa"
+    },
+    {
+      "path": "TJU_IMU_DS/Oneplus9r/23_05_03_19_29_39/data.h5",
+      "compressed": 24749464,
+      "size": 50542008,
+      "sha256": "e86dbe64d98f8de6c512add489aa0ab10b443e4fe2eb11adfcf97d83d9a6932b"
+    },
+    {
+      "path": "TJU_IMU_DS/Mate20/24_10_12_18_23_36/info.yaml",
+      "compressed": 156,
+      "size": 246,
+      "sha256": "97a6bfbb46149240c200213dc54c1b36637bd42a516e6dfc4fc1f9c9a0277112"
+    },
+    {
+      "path": "TJU_IMU_DS/Mate20/24_10_13_09_49_03/info.yaml",
+      "compressed": 157,
+      "size": 248,
+      "sha256": "f91dadd54e837920782c26c2418ae3e2c3b40e4ddf8ba75805d489fe52f3d767"
+    },
+    {
+      "path": "TJU_IMU_DS/Mate20/24_10_16_10_42_12/info.yaml",
+      "compressed": 155,
+      "size": 248,
+      "sha256": "4e85500cac592c850d7a91121ebf40fa1c6c6b4bc7f26ff5ee672f50d6434fd5"
+    },
+    {
+      "path": "TJU_IMU_DS/Oneplus9r/23_05_03_19_29_39/info.yaml",
+      "compressed": 177,
+      "size": 280,
+      "sha256": "7e67c1c8847b423fb35c649298f4c56daa921299648964286413a7220b7ee794"
+    },
+    {
+      "path": "TJU_IMU_DS/train.txt",
+      "compressed": 919,
+      "size": 5548,
+      "sha256": "2215ce2b0b4c446b7f98c949c3296ab67fdc15b3df472d3eea10f288d4b68d55"
+    },
+    {
+      "path": "TJU_IMU_DS/test.txt",
+      "compressed": 466,
+      "size": 1960,
+      "sha256": "f76f550fefa93333e2bd1d562da8d3b74ef58f0193a41d0c12b6db2064c4a1ec"
+    }
+  ],
+  "sample_members_expansion": [
+    {
+      "path": "TJU_IMU_DS/Mate30_2/23_04_19_11_21_34/data.h5",
+      "compressed": 23503103,
+      "size": 47975112,
+      "sha256": "50c822857136200363cde69c1dabb26a0fcb613d0e01e51a26675b11a74a41aa"
+    },
+    {
+      "path": "TJU_IMU_DS/Mate40E/23_04_25_19_11_29/data.h5",
+      "compressed": 24658359,
+      "size": 50459184,
+      "sha256": "0d1bcc08b872ecaf774e6aadf31bf30dff308ea63de40d4dbb320b78364db78e"
+    },
+    {
+      "path": "TJU_IMU_DS/Mi8/01_12_12_31/data.h5",
+      "compressed": 24116822,
+      "size": 46733040,
+      "sha256": "efc3178307e7b1e271af340864220f5c25ef7f02f6717258b9c5a2cb1e5e2f10"
+    },
+    {
+      "path": "TJU_IMU_DS/Nova9Pro/23_03_12_17_18_23/data.h5",
+      "compressed": 23478873,
+      "size": 48057912,
+      "sha256": "fff37328e94ff3b8aa8f2f2283d09de85069654c9b1605fa6a28d04d8ded8d8e"
+    },
+    {
+      "path": "TJU_IMU_DS/Mate30_2/23_04_19_11_21_34/info.yaml",
+      "compressed": 149,
+      "size": 212,
+      "sha256": "310f94ff5ed3273a995c74fa69bf68afd6709b6aedab88d6a731890dfaeeaf81"
+    },
+    {
+      "path": "TJU_IMU_DS/Mate40E/23_04_25_19_11_29/info.yaml",
+      "compressed": 130,
+      "size": 166,
+      "sha256": "23002db9c160ef1e6f12c944485cb52081f5bf56932bb4874c9953dc8d50bcf2"
+    },
+    {
+      "path": "TJU_IMU_DS/Mi8/01_12_12_31/info.yaml",
+      "compressed": 164,
+      "size": 248,
+      "sha256": "0557d077cdb586105143f747bb631074c8f31748e5e26b121179d008527f92f6"
+    },
+    {
+      "path": "TJU_IMU_DS/Nova9Pro/23_03_12_17_18_23/info.yaml",
+      "compressed": 160,
+      "size": 257,
+      "sha256": "f3b8f354659b3f0402f22e00d24ba237a0473386fea48ef3143265a7bb391d8f"
+    },
+    {
+      "path": "TJU_IMU_DS/train.txt",
+      "compressed": 919,
+      "size": 5548,
+      "sha256": "2215ce2b0b4c446b7f98c949c3296ab67fdc15b3df472d3eea10f288d4b68d55"
+    },
+    {
+      "path": "TJU_IMU_DS/test.txt",
+      "compressed": 466,
+      "size": 1960,
+      "sha256": "f76f550fefa93333e2bd1d562da8d3b74ef58f0193a41d0c12b6db2064c4a1ec"
+    }
+  ],
+  "manifest_counts": {
+    "train_records": 156,
+    "test_records": 52,
+    "labelled_participant_tags_union": 10,
+    "participant_tag_overlap_train_test": 10
+  },
+  "sample_distinct_participant_tags": 6,
+  "sample_missing_tag_count": 1,
+  "sample": {
+    "Mate20/24_10_12_18_23_36": {
+      "acc": {
+        "source_counts": {
+          "Inter": 25198
+        },
+        "sensor_utc_delta_ms": null,
+        "sensor_utc_minus_grid_ms": null,
+        "sensor_finite_uncal_xyz": 0
+      },
+      "fix": {
+        "source_counts": {
+          "Inter": 24934,
+          "Sensor": 264
+        },
+        "sensor_utc_delta_ms": [
+          20.0,
+          1000.0,
+          1000.0,
+          1000.0
+        ],
+        "sensor_utc_minus_grid_ms": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "gngga": {
+        "source_counts": {
+          "Inter": 23939,
+          "Sensor": 1259
+        },
+        "sensor_utc_delta_ms": [
+          200.0,
+          200.0,
+          200.0,
+          200.0
+        ],
+        "sensor_utc_minus_grid_ms": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "sensor_quality": {
+          "4.0": 1259
+        },
+        "interpolated_fractional_quality_rows": 0
+      },
+      "matched_support_screen": {
+        "attempted": 9,
+        "at_least_one_signed_offset": 0,
+        "matched_both_signs": 0,
+        "naturally_missing_target_view": 9
+      }
+    },
+    "Mate20/24_10_13_09_49_03": {
+      "acc": {
+        "source_counts": {
+          "Inter": 25096,
+          "Sensor": 2
+        },
+        "sensor_utc_delta_ms": [
+          14820.0,
+          14820.0,
+          14820.0,
+          14820.0
+        ],
+        "sensor_utc_minus_grid_ms": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "sensor_finite_uncal_xyz": 2
+      },
+      "fix": {
+        "source_counts": {
+          "Inter": 24835,
+          "Sensor": 263
+        },
+        "sensor_utc_delta_ms": [
+          350.0,
+          1000.0,
+          1000.0,
+          1000.0
+        ],
+        "sensor_utc_minus_grid_ms": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "gngga": {
+        "source_counts": {
+          "Inter": 23844,
+          "Sensor": 1254
+        },
+        "sensor_utc_delta_ms": [
+          200.0,
+          200.0,
+          200.0,
+          200.0
+        ],
+        "sensor_utc_minus_grid_ms": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "sensor_quality": {
+          "5.0": 659,
+          "4.0": 594,
+          "2.0": 1
+        },
+        "interpolated_fractional_quality_rows": 1216
+      },
+      "matched_support_screen": {
+        "attempted": 9,
+        "at_least_one_signed_offset": 0,
+        "matched_both_signs": 0,
+        "naturally_missing_target_view": 5,
+        "missing_qualified_reference": 4
+      }
+    },
+    "Mate20/24_10_16_10_42_12": {
+      "acc": {
+        "source_counts": {
+          "Inter": 25098
+        },
+        "sensor_utc_delta_ms": null,
+        "sensor_utc_minus_grid_ms": null,
+        "sensor_finite_uncal_xyz": 0
+      },
+      "fix": {
+        "source_counts": {
+          "Inter": 24835,
+          "Sensor": 263
+        },
+        "sensor_utc_delta_ms": [
+          250.0,
+          1000.0,
+          1000.0,
+          1000.0
+        ],
+        "sensor_utc_minus_grid_ms": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "gngga": {
+        "source_counts": {
+          "Inter": 23844,
+          "Sensor": 1254
+        },
+        "sensor_utc_delta_ms": [
+          200.0,
+          200.0,
+          200.0,
+          200.0
+        ],
+        "sensor_utc_minus_grid_ms": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "sensor_quality": {
+          "5.0": 193,
+          "4.0": 446,
+          "1.0": 597,
+          "2.0": 18
+        },
+        "interpolated_fractional_quality_rows": 379
+      },
+      "matched_support_screen": {
+        "attempted": 9,
+        "at_least_one_signed_offset": 0,
+        "matched_both_signs": 0,
+        "missing_qualified_reference": 6,
+        "naturally_missing_target_view": 3
+      }
+    },
+    "Mate30_2/23_04_19_11_21_34": {
+      "acc": {
+        "source_counts": {
+          "Inter": 48995,
+          "Sensor": 3
+        },
+        "sensor_utc_delta_ms": [
+          99440.0,
+          107825.0,
+          115371.5,
+          116210.0
+        ],
+        "sensor_utc_minus_grid_ms": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "sensor_finite_uncal_xyz": 3
+      },
+      "fix": {
+        "source_counts": {
+          "Inter": 48509,
+          "Sensor": 489
+        },
+        "sensor_utc_delta_ms": [
+          1000.0,
+          1000.0,
+          1000.0,
+          1000.0
+        ],
+        "sensor_utc_minus_grid_ms": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "gngga": {
+        "source_counts": {
+          "Inter": 46549,
+          "Sensor": 2449
+        },
+        "sensor_utc_delta_ms": [
+          200.0,
+          200.0,
+          200.0,
+          200.0
+        ],
+        "sensor_utc_minus_grid_ms": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "sensor_quality": {
+          "4.0": 2449
+        },
+        "interpolated_fractional_quality_rows": 0
+      },
+      "matched_support_screen": {
+        "attempted": 19,
+        "at_least_one_signed_offset": 0,
+        "matched_both_signs": 0,
+        "naturally_missing_target_view": 19
+      }
+    },
+    "Mate40E/23_04_25_19_11_29": {
+      "acc": {
+        "source_counts": {
+          "Inter": 51995,
+          "Sensor": 3
+        },
+        "sensor_utc_delta_ms": [
+          80740.0,
+          142425.0,
+          197941.5,
+          204110.0
+        ],
+        "sensor_utc_minus_grid_ms": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "sensor_finite_uncal_xyz": 3
+      },
+      "fix": {
+        "source_counts": {
+          "Inter": 51508,
+          "Sensor": 490
+        },
+        "sensor_utc_delta_ms": [
+          1000.0,
+          1000.0,
+          2000.0,
+          2000.0
+        ],
+        "sensor_utc_minus_grid_ms": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "gngga": {
+        "source_counts": {
+          "Inter": 49400,
+          "Sensor": 2598
+        },
+        "sensor_utc_delta_ms": [
+          200.0,
+          200.0,
+          200.0,
+          400.0
+        ],
+        "sensor_utc_minus_grid_ms": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "sensor_quality": {
+          "4.0": 2511,
+          "5.0": 87
+        },
+        "interpolated_fractional_quality_rows": 418
+      },
+      "matched_support_screen": {
+        "attempted": 20,
+        "at_least_one_signed_offset": 0,
+        "matched_both_signs": 0,
+        "naturally_missing_target_view": 18,
+        "missing_qualified_reference": 1,
+        "no_matched_positive_exchange": 1
+      }
+    },
+    "Mi8/01_12_12_31": {
+      "acc": {
+        "source_counts": {
+          "Inter": 47497,
+          "Sensor": 1
+        },
+        "sensor_utc_delta_ms": null,
+        "sensor_utc_minus_grid_ms": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "sensor_finite_uncal_xyz": 1
+      },
+      "fix": {
+        "source_counts": {
+          "Inter": 47032,
+          "Sensor": 466
+        },
+        "sensor_utc_delta_ms": [
+          1000.0,
+          1000.0,
+          1000.0,
+          2000.0
+        ],
+        "sensor_utc_minus_grid_ms": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "gngga": {
+        "source_counts": {
+          "Inter": 45124,
+          "Sensor": 2374
+        },
+        "sensor_utc_delta_ms": [
+          200.0,
+          200.0,
+          200.0,
+          200.0
+        ],
+        "sensor_utc_minus_grid_ms": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "sensor_quality": {
+          "4.0": 2374
+        },
+        "interpolated_fractional_quality_rows": 0
+      },
+      "matched_support_screen": {
+        "attempted": 18,
+        "at_least_one_signed_offset": 0,
+        "matched_both_signs": 0,
+        "naturally_missing_target_view": 14,
+        "phone_endpoint_unavailable_or_short": 4
+      }
+    },
+    "Nova9Pro/23_03_12_17_18_23": {
+      "acc": {
+        "source_counts": {
+          "Inter": 49098
+        },
+        "sensor_utc_delta_ms": null,
+        "sensor_utc_minus_grid_ms": null,
+        "sensor_finite_uncal_xyz": 0
+      },
+      "fix": {
+        "source_counts": {
+          "Inter": 48608,
+          "Sensor": 490
+        },
+        "sensor_utc_delta_ms": [
+          1000.0,
+          1000.0,
+          1000.0,
+          1000.0
+        ],
+        "sensor_utc_minus_grid_ms": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "gngga": {
+        "source_counts": {
+          "Inter": 46849,
+          "Sensor": 2249
+        },
+        "sensor_utc_delta_ms": [
+          200.0,
+          200.0,
+          200.0,
+          12000.0
+        ],
+        "sensor_utc_minus_grid_ms": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "sensor_quality": {
+          "4.0": 1895,
+          "5.0": 354
+        },
+        "interpolated_fractional_quality_rows": 356
+      },
+      "matched_support_screen": {
+        "attempted": 19,
+        "at_least_one_signed_offset": 0,
+        "matched_both_signs": 0,
+        "missing_qualified_reference": 5,
+        "naturally_missing_target_view": 14
+      }
+    },
+    "Oneplus9r/23_05_03_19_29_39": {
+      "acc": {
+        "source_counts": {
+          "Inter": 52095,
+          "Sensor": 3
+        },
+        "sensor_utc_delta_ms": [
+          47150.0,
+          57195.0,
+          66235.5,
+          67240.0
+        ],
+        "sensor_utc_minus_grid_ms": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "sensor_finite_uncal_xyz": 3
+      },
+      "fix": {
+        "source_counts": {
+          "Inter": 51578,
+          "Sensor": 520
+        },
+        "sensor_utc_delta_ms": [
+          1000.0,
+          1000.0,
+          1000.0,
+          1000.0
+        ],
+        "sensor_utc_minus_grid_ms": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "gngga": {
+        "source_counts": {
+          "Inter": 49494,
+          "Sensor": 2604
+        },
+        "sensor_utc_delta_ms": [
+          200.0,
+          200.0,
+          200.0,
+          200.0
+        ],
+        "sensor_utc_minus_grid_ms": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "sensor_quality": {
+          "4.0": 2604
+        },
+        "interpolated_fractional_quality_rows": 0
+      },
+      "matched_support_screen": {
+        "attempted": 20,
+        "at_least_one_signed_offset": 0,
+        "matched_both_signs": 0,
+        "naturally_missing_target_view": 19,
+        "no_matched_positive_exchange": 1
+      }
+    }
+  }
+}
