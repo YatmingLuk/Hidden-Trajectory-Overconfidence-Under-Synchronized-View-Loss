@@ -1,0 +1,372 @@
+{
+  "scope": "Diagnostic only; no test-set pad selected",
+  "weights_sha256": "dd60e770e0b788141d639bd9f7260089fc29e65c1b7947f0a18310e4363fb01d",
+  "results": {
+    "full": {
+      "s1_pad_m": 8.372627155707908,
+      "groups": {
+        "all": {
+          "n": 26,
+          "first_pad_all_arms_covered_m": 3.7212078214108137,
+          "coverage_at_landmarks": {
+            "raw": {
+              "sync": 0.23076923076923078,
+              "earlier": 0.2692307692307692,
+              "later": 0.23076923076923078
+            },
+            "half_s1_pad": {
+              "sync": 1.0,
+              "earlier": 1.0,
+              "later": 1.0
+            },
+            "first_all_covered": {
+              "sync": 1.0,
+              "earlier": 1.0,
+              "later": 1.0
+            },
+            "s1_pad": {
+              "sync": 1.0,
+              "earlier": 1.0,
+              "later": 1.0
+            }
+          },
+          "interval_after_first_all_covered_to_s1_pad_m": 4.651419334297095,
+          "signed_difference_over_breakpoints": {
+            "earlier": {
+              "min": -0.09615384615384615,
+              "max": 0.038461538461538436,
+              "first_permanent_zero_pad_m": 3.41319599425786
+            },
+            "later": {
+              "min": -0.04807692307692302,
+              "max": 0.05769230769230771,
+              "first_permanent_zero_pad_m": 3.7212078214108137
+            }
+          }
+        },
+        "static": {
+          "n": 12,
+          "first_pad_all_arms_covered_m": 2.785600061855953,
+          "coverage_at_landmarks": {
+            "raw": {
+              "sync": 0.08333333333333333,
+              "earlier": 0.16666666666666666,
+              "later": 0.08333333333333333
+            },
+            "half_s1_pad": {
+              "sync": 1.0,
+              "earlier": 1.0,
+              "later": 1.0
+            },
+            "first_all_covered": {
+              "sync": 1.0,
+              "earlier": 1.0,
+              "later": 1.0
+            },
+            "s1_pad": {
+              "sync": 1.0,
+              "earlier": 1.0,
+              "later": 1.0
+            }
+          },
+          "interval_after_first_all_covered_to_s1_pad_m": 5.5870270938519555,
+          "signed_difference_over_breakpoints": {
+            "earlier": {
+              "min": -0.16666666666666669,
+              "max": 0.08333333333333337,
+              "first_permanent_zero_pad_m": 2.785600061855953
+            },
+            "later": {
+              "min": -0.08333333333333337,
+              "max": 0.10416666666666663,
+              "first_permanent_zero_pad_m": 2.7312970389712783
+            }
+          }
+        },
+        "moving": {
+          "n": 14,
+          "first_pad_all_arms_covered_m": 3.7212078214108137,
+          "coverage_at_landmarks": {
+            "raw": {
+              "sync": 0.35714285714285715,
+              "earlier": 0.35714285714285715,
+              "later": 0.35714285714285715
+            },
+            "half_s1_pad": {
+              "sync": 1.0,
+              "earlier": 1.0,
+              "later": 1.0
+            },
+            "first_all_covered": {
+              "sync": 1.0,
+              "earlier": 1.0,
+              "later": 1.0
+            },
+            "s1_pad": {
+              "sync": 1.0,
+              "earlier": 1.0,
+              "later": 1.0
+            }
+          },
+          "interval_after_first_all_covered_to_s1_pad_m": 4.651419334297095,
+          "signed_difference_over_breakpoints": {
+            "earlier": {
+              "min": -0.1071428571428572,
+              "max": 0.05357142857142849,
+              "first_permanent_zero_pad_m": 3.41319599425786
+            },
+            "later": {
+              "min": -0.0892857142857143,
+              "max": 0.07142857142857151,
+              "first_permanent_zero_pad_m": 3.7212078214108137
+            }
+          }
+        }
+      }
+    },
+    "mask_only": {
+      "s1_pad_m": 10.636573306950218,
+      "groups": {
+        "all": {
+          "n": 26,
+          "first_pad_all_arms_covered_m": 3.474375070312108,
+          "coverage_at_landmarks": {
+            "raw": {
+              "sync": 0.34615384615384615,
+              "earlier": 0.3269230769230769,
+              "later": 0.33653846153846156
+            },
+            "half_s1_pad": {
+              "sync": 1.0,
+              "earlier": 1.0,
+              "later": 1.0
+            },
+            "first_all_covered": {
+              "sync": 1.0,
+              "earlier": 1.0,
+              "later": 1.0
+            },
+            "s1_pad": {
+              "sync": 1.0,
+              "earlier": 1.0,
+              "later": 1.0
+            }
+          },
+          "interval_after_first_all_covered_to_s1_pad_m": 7.16219823663811,
+          "signed_difference_over_breakpoints": {
+            "earlier": {
+              "min": -0.04487179487179482,
+              "max": 0.03846153846153855,
+              "first_permanent_zero_pad_m": 3.467330092970015
+            },
+            "later": {
+              "min": -0.03846153846153849,
+              "max": 0.03846153846153855,
+              "first_permanent_zero_pad_m": 3.474375070312108
+            }
+          }
+        },
+        "static": {
+          "n": 12,
+          "first_pad_all_arms_covered_m": 2.5834581221946253,
+          "coverage_at_landmarks": {
+            "raw": {
+              "sync": 0.3333333333333333,
+              "earlier": 0.2916666666666667,
+              "later": 0.3125
+            },
+            "half_s1_pad": {
+              "sync": 1.0,
+              "earlier": 1.0,
+              "later": 1.0
+            },
+            "first_all_covered": {
+              "sync": 1.0,
+              "earlier": 1.0,
+              "later": 1.0
+            },
+            "s1_pad": {
+              "sync": 1.0,
+              "earlier": 1.0,
+              "later": 1.0
+            }
+          },
+          "interval_after_first_all_covered_to_s1_pad_m": 8.053115184755594,
+          "signed_difference_over_breakpoints": {
+            "earlier": {
+              "min": -0.05555555555555558,
+              "max": 0.08333333333333337,
+              "first_permanent_zero_pad_m": 2.577458486582227
+            },
+            "later": {
+              "min": -0.08333333333333337,
+              "max": 0.08333333333333337,
+              "first_permanent_zero_pad_m": 2.5834581221946253
+            }
+          }
+        },
+        "moving": {
+          "n": 14,
+          "first_pad_all_arms_covered_m": 3.474375070312108,
+          "coverage_at_landmarks": {
+            "raw": {
+              "sync": 0.35714285714285715,
+              "earlier": 0.35714285714285715,
+              "later": 0.35714285714285715
+            },
+            "half_s1_pad": {
+              "sync": 1.0,
+              "earlier": 1.0,
+              "later": 1.0
+            },
+            "first_all_covered": {
+              "sync": 1.0,
+              "earlier": 1.0,
+              "later": 1.0
+            },
+            "s1_pad": {
+              "sync": 1.0,
+              "earlier": 1.0,
+              "later": 1.0
+            }
+          },
+          "interval_after_first_all_covered_to_s1_pad_m": 7.16219823663811,
+          "signed_difference_over_breakpoints": {
+            "earlier": {
+              "min": -0.0535714285714286,
+              "max": 0.0714285714285714,
+              "first_permanent_zero_pad_m": 3.467330092970015
+            },
+            "later": {
+              "min": -0.03571428571428581,
+              "max": 0.07142857142857151,
+              "first_permanent_zero_pad_m": 3.474375070312108
+            }
+          }
+        }
+      }
+    },
+    "a_only": {
+      "s1_pad_m": 9.474021776115478,
+      "groups": {
+        "all": {
+          "n": 26,
+          "first_pad_all_arms_covered_m": 3.2962698258684062,
+          "coverage_at_landmarks": {
+            "raw": {
+              "sync": 0.34615384615384615,
+              "earlier": 0.34615384615384615,
+              "later": 0.34615384615384615
+            },
+            "half_s1_pad": {
+              "sync": 1.0,
+              "earlier": 1.0,
+              "later": 1.0
+            },
+            "first_all_covered": {
+              "sync": 1.0,
+              "earlier": 1.0,
+              "later": 1.0
+            },
+            "s1_pad": {
+              "sync": 1.0,
+              "earlier": 1.0,
+              "later": 1.0
+            }
+          },
+          "interval_after_first_all_covered_to_s1_pad_m": 6.177751950247072,
+          "signed_difference_over_breakpoints": {
+            "earlier": {
+              "min": 0.0,
+              "max": 0.0,
+              "first_permanent_zero_pad_m": 0.0
+            },
+            "later": {
+              "min": 0.0,
+              "max": 0.0,
+              "first_permanent_zero_pad_m": 0.0
+            }
+          }
+        },
+        "static": {
+          "n": 12,
+          "first_pad_all_arms_covered_m": 2.4644454928067034,
+          "coverage_at_landmarks": {
+            "raw": {
+              "sync": 0.3333333333333333,
+              "earlier": 0.3333333333333333,
+              "later": 0.3333333333333333
+            },
+            "half_s1_pad": {
+              "sync": 1.0,
+              "earlier": 1.0,
+              "later": 1.0
+            },
+            "first_all_covered": {
+              "sync": 1.0,
+              "earlier": 1.0,
+              "later": 1.0
+            },
+            "s1_pad": {
+              "sync": 1.0,
+              "earlier": 1.0,
+              "later": 1.0
+            }
+          },
+          "interval_after_first_all_covered_to_s1_pad_m": 7.009576283308775,
+          "signed_difference_over_breakpoints": {
+            "earlier": {
+              "min": 0.0,
+              "max": 0.0,
+              "first_permanent_zero_pad_m": 0.0
+            },
+            "later": {
+              "min": 0.0,
+              "max": 0.0,
+              "first_permanent_zero_pad_m": 0.0
+            }
+          }
+        },
+        "moving": {
+          "n": 14,
+          "first_pad_all_arms_covered_m": 3.2962698258684062,
+          "coverage_at_landmarks": {
+            "raw": {
+              "sync": 0.35714285714285715,
+              "earlier": 0.35714285714285715,
+              "later": 0.35714285714285715
+            },
+            "half_s1_pad": {
+              "sync": 1.0,
+              "earlier": 1.0,
+              "later": 1.0
+            },
+            "first_all_covered": {
+              "sync": 1.0,
+              "earlier": 1.0,
+              "later": 1.0
+            },
+            "s1_pad": {
+              "sync": 1.0,
+              "earlier": 1.0,
+              "later": 1.0
+            }
+          },
+          "interval_after_first_all_covered_to_s1_pad_m": 6.177751950247072,
+          "signed_difference_over_breakpoints": {
+            "earlier": {
+              "min": 0.0,
+              "max": 0.0,
+              "first_permanent_zero_pad_m": 0.0
+            },
+            "later": {
+              "min": 0.0,
+              "max": 0.0,
+              "first_permanent_zero_pad_m": 0.0
+            }
+          }
+        }
+      }
+    }
+  }
+}
