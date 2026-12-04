@@ -17,6 +17,20 @@ a crossing. This can improve a **playback annotation**; it cannot
 establish original-clock rate for the full segment by itself. Interpret
 this branch using [the Shanghai boundary convention and lesson](pmsd_shanghai_boundary_registry.md).
 
+## Viewer follow-up: receiving threshold
+
+On a separate viewing pass, a reviewer located entry through the signed
+A6 doorway at **4:57 (297 s)** on the published player. This single
+playback locator is consistent with the independently inspected 295 s
+outside / 300 s descending preview states; it is not a before/after
+bracket supplied by the reviewer. The uploader's 292 s cue is retained
+as a description cue, not averaged with 297 s. No frame-level timestamp,
+footfall, edit audit, or capture-clock verification was supplied.
+The departing A2 threshold still has only the 130–135 s preview state
+pair. Do not subtract those values from 297 s for a measured street
+duration. This follow-up supports clip indexing and the receiving
+boundary convention, not trajectory or sensor-model scoring.
+
 ## Reproduction and evidence identity
 
 Public watch-page playerStoryboardSpecRenderer, level 3 (320×180 cells,
