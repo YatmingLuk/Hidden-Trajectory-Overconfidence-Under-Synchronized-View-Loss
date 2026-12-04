@@ -1,6 +1,7 @@
 """Bounded census of the six original User2/User3 preview days."""
 import argparse
 from collections import Counter
+from bisect import bisect_left
 from concurrent.futures import ThreadPoolExecutor
 from hashlib import sha256
 import json
@@ -104,6 +105,9 @@ def screen(seq):
 def metrics(pairs,t):
     out=Counter()
     gaps=[]
+    distinct_empty_gaps=set()
+    out.update({k:0 for k in ("event_candidates","event_bracketed","event_empty_24s","matched_bracketed","event_empty_matched","control_empty_matched","event_and_control_in_same_empty_gap","empty_event_only","empty_control_only")})
+    gap_id=lambda q: bisect_left(t,q)
     for a,b in pairs:
         out["event_candidates"]+=1
         x=snapshot(t,a)
@@ -111,11 +115,18 @@ def metrics(pairs,t):
             out["event_bracketed"]+=1
             out["event_empty_24s"]+=x["inside_arrivals"]==0
             gaps.append(x["centre_interarrival_s"])
+            if not x["inside_arrivals"]:
+                distinct_empty_gaps.add(gap_id(a))
         y=snapshot(t,b) if b is not None else None
         if x is not None and y is not None:
             out["matched_bracketed"]+=1
             out["event_empty_matched"]+=x["inside_arrivals"]==0
             out["control_empty_matched"]+=y["inside_arrivals"]==0
+            empty_x,empty_y=not x["inside_arrivals"],not y["inside_arrivals"]
+            out["event_and_control_in_same_empty_gap"]+=empty_x and empty_y and gap_id(a)==gap_id(b)
+            out["empty_event_only"]+=empty_x and not empty_y
+            out["empty_control_only"]+=empty_y and not empty_x
+    out["distinct_empty_event_gaps"]=len(distinct_empty_gaps)
     return dict(counts=dict(out),centre_gap_range_s=[min(gaps),max(gaps)] if gaps else None)
 
 
@@ -127,7 +138,8 @@ def main():
     a.raw.mkdir(parents=True,exist_ok=True)
     with ThreadPoolExecutor(max_workers=2) as pool:
         z=list(pool.map(lambda i:do_part(i,a.raw),ARCHIVES))
-    summary=dict(sum((Counter(d["counts"]) for r in z for d in r["days"].values()),Counter()))
+    summary={k:sum(d["counts"][k] for r in z for d in r["days"].values())
+             for k in ("strict_entry","strict_exit","incl_unknown_entry","incl_unknown_exit")}
     result=dict(scope="Six original preview participant-days; not native IMU, transfer or midpoint truth",parts=z,
                 aggregate_qualifying_boundaries=summary)
     a.output.write_text(json.dumps(result,indent=2,allow_nan=False)+"\n")
