@@ -1,0 +1,43 @@
+{
+  "archived_raw_wearable_tsv_count": 104,
+  "bounded_download_bytes": 23509959,
+  "checked_point_cloud": {
+    "declared_and_counted_points": 131072,
+    "height": 128,
+    "width": 1024
+  },
+  "files": 910,
+  "member_sha256_sorted": [
+    "1d483f8ba514e168d80fb700d13e473dbc9c0af68a75ec0851a00320ebe2fe5b",
+    "57102b384b9a2ad6d5f5bd2a4974f2fab00c814bd0f5e7f6895eb2c87007080d",
+    "91c362856fa3ef9348ddf6f6576532ddccde2a9a0e07ea12c3a9e6eb0002fbc0",
+    "e4ad09d65d8fb84c258a28815f7f7723e88052676bf0f43e4028e26c440b1c55"
+  ],
+  "physical_scenario_days": 5,
+  "public_lidar_day_count": 1,
+  "public_lidar_take_count": 1,
+  "public_point_cloud_frames": 581,
+  "reference": {
+    "accelerometer_columns_in_merged_table": 9,
+    "centroid_columns_in_merged_table": 27,
+    "declared_qtm_frames": 23967,
+    "parsed_reference_frame_rows": 23967
+  },
+  "safe_decision": "not_admitted_no_public_robot_camera_and_synchronized_lidar_only_one_take",
+  "scenario_csvs": 52,
+  "scope": "public archive and timing support only; no model score, no metro inference",
+  "synchronization": {
+    "exact_pcd_name_matches": 581,
+    "max_elapsed_difference_at_declared_100hz_seconds": 0.006,
+    "relative_span_seconds": 237.702,
+    "rows": 581,
+    "rows_with_scenario_frame": 581,
+    "unique_pcd_epochs": 581
+  },
+  "video_inventory": {
+    "same_take_wearable": 2,
+    "wearable": 122
+  },
+  "wearable_anchor_records_in_lidar_take": 2,
+  "zip64_central_directory_sha256": "a3524ce5d49c89443a764f7af7fa552f3c60bbdcf442a137ad9e0f3af730d97e"
+}
