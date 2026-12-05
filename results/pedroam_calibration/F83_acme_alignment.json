@@ -1,0 +1,92 @@
+{
+  "dataset_revision": "a0f117c11a1aee25413da95cf8612f5f8209c171",
+  "publisher_code_revision": "8ec39f0adce6bc24ea8ac805915b2b966cd93fcf",
+  "sha256": {
+    "sample.zip": "4f9b5349da949f5824cb0d5511c60688ee1524137dfed5ee926a7867aadb6fe2",
+    "326-2.target": "3122f584a5f56c092294396a495f7ee69127999aca1ade67842eef001d865703",
+    "326-1.H": "c3b4e89456b433ddf5b4407175ba40c148d9616cde6c9b95bc3684af63dbfa9f",
+    "326-1.ext": "0e65cc64c4c5c8d1169f99c89321ff681bb45e84e4bd310b056bba6dec66bc4d",
+    "326-1.toml": "7f943bba4c2b8744c2ab1e37f66c2c577a3e649b5fdf4bab038a01857ab918b7",
+    "326-2.H": "564de93238ca83f3ac91dc38f610c4d1701b3f78d369150ae60e4de493e99ccb",
+    "326-2.ext": "02ada242896beef5fac13a64e5ab539221e6abb410c1780fcd8f1924806b23f9",
+    "326-2.toml": "302126438566bf93a6871fcf8108719880f4afbdd37dcad7d44ab39bb252be51"
+  },
+  "onboard": {
+    "rgb_count": 13,
+    "lidar_count": 13,
+    "paired_sample_span_s": 3.102154493331909
+  },
+  "records": {
+    "326-1": {
+      "video": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "width": 1920,
+            "height": 1080,
+            "avg_frame_rate": "30000/1001",
+            "nb_frames": "61362"
+          }
+        ],
+        "format": {
+          "duration": "2047.445400",
+          "tags": {}
+        }
+      },
+      "toml_tracks_with_explicit_frame_indices": 247,
+      "toml_tracks_mismatched_index_coordinate_counts": 24,
+      "toml_last_compatible_index": 16957,
+      "toml_indexed_positions": 39965,
+      "toml_last_index": 16957,
+      "toml_last_nominal_s": 1695.7,
+      "qr_frames": 26,
+      "qr_unique_display_values": 22,
+      "qr_frame_zero_proxy_utc": "2025-03-26T16:49:55.895472+00:00",
+      "qr_proxy_peak_to_peak_ms": 114.49408531188965,
+      "onboard_candidate_relative_s": [
+        -4187.185239076614,
+        -4184.0830845832825
+      ],
+      "onboard_span_inside_proxy_video": false,
+      "video_end_minus_same_name_label_end_s": 351.7454,
+      "video_end_minus_crossed_label_end_s": 2.1454000000001088
+    },
+    "326-2": {
+      "video": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "width": 1920,
+            "height": 1080,
+            "avg_frame_rate": "30000/1001",
+            "nb_frames": "50874"
+          }
+        ],
+        "format": {
+          "duration": "1697.495800",
+          "tags": {}
+        }
+      },
+      "toml_tracks_with_explicit_frame_indices": 426,
+      "toml_tracks_mismatched_index_coordinate_counts": 40,
+      "toml_last_compatible_index": 20453,
+      "toml_indexed_positions": 75014,
+      "toml_last_index": 20453,
+      "toml_last_nominal_s": 2045.3,
+      "qr_frames": 16,
+      "qr_unique_display_values": 14,
+      "qr_frame_zero_proxy_utc": "2025-03-26T15:29:17.626132+00:00",
+      "qr_proxy_peak_to_peak_ms": 113.34586143493652,
+      "onboard_candidate_relative_s": [
+        651.0841007232666,
+        654.1862552165985
+      ],
+      "onboard_span_inside_proxy_video": true,
+      "video_end_minus_same_name_label_end_s": -347.80420000000004,
+      "video_end_minus_crossed_label_end_s": 1.795799999999872
+    }
+  },
+  "final_matched_pedestrian_score_count": 0
+}
