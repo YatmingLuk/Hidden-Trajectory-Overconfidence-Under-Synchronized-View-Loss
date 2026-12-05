@@ -58,6 +58,7 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     for k in ('uliss','archive','readme','vienna','out'):
         p.add_argument('--'+k,type=Path,required=True)
+    p.add_argument('--emit-fits',action='store_true',help='Include per-fit aggregate arm scores (F104).')
     a=p.parse_args()
     assert digest(a.archive)==ARCHIVE and digest(a.readme)==README
     keep=read(BASE/'results/pmsd_mirrored_real_scores.json')['symmetric_offsets_only']['cohorts']
@@ -91,7 +92,7 @@ def main():
     plans={'continuous_only':training(src),'three_arm':fit_inputs(src,extra)}
     v=0
     agg=defaultdict(list)
-    groups={}
+    fit=[]
     for h in read(pad)['results']:
         key=(h['seed'],h['architecture'],h['recipe'])
         m=model_fit(key[1],'full',key[0],*plans[key[2]])
@@ -112,6 +113,8 @@ def main():
                     for name,pd in [('raw',0.),('s1_p04',h['s1_p04_pad_m'])]:
                         means=np.mean([[paired_score(padded(z[j],pd),y) for j in (0,-1,1)] for z,y in after],axis=0)
                         agg[walk,key[2],k,branch,name,len(rr)].append(means)
+                        if a.emit_fits:
+                            fit.append([walk,*key,k,branch,name,len(rr),means.tolist()])
         print('verified frozen fit',*key,flush=True)
     assert v==144
     summary=[]
@@ -122,6 +125,9 @@ def main():
     result.update(verified_original_padded_groups=v,verified_model_states=12,
         summary_columns=['walk','recipe','k_s','branch','pad','windows','means','earlier_minus_later_point_mae_m'],
         summary=summary)
+    if a.emit_fits:
+        result['fit_columns']=['walk','seed','arch','recipe','k_s','branch','pad','n','means']
+        result['fit_rows']=fit
     a.out.write_text(json.dumps(result,allow_nan=False,separators=(',', ':'))+'\n')
 
 

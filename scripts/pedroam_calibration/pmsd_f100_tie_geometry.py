@@ -119,6 +119,7 @@ def main():
     for k in ('archive','data','vienna','out'):
         p.add_argument('--'+k,type=Path,required=True)
     p.add_argument('--support-only',action='store_true')
+    p.add_argument('--emit-fits',action='store_true',help='Include per-fit aggregate arm scores (F104).')
     a=p.parse_args()
     assert digest(a.archive)==P03_SHA
     checks=source(a.data,False)
@@ -169,6 +170,9 @@ def main():
     output.update(verified_model_states=12,
                   summary_columns=['panel','recipe','k_s','branch','pad','windows','arm_means','earlier_minus_later_mae_m'],
                   summary=summary)
+    if a.emit_fits:
+        output['fit_columns']=['walk','seed','arch','recipe','k_s','branch','pad','n','means']
+        output['fit_rows']=fit
     a.out.write_text(json.dumps(output,allow_nan=False,separators=(',', ':'))+'\n')
 
 
