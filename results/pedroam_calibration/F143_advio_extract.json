@@ -1,0 +1,158 @@
+{
+  "advio-20.zip": {
+    "archive_entries": 45,
+    "archive_size": 195538352,
+    "csv_members": [
+      "advio-20/iphone/accelerometer.csv",
+      "advio-20/iphone/barometer.csv",
+      "advio-20/iphone/gyro.csv",
+      "advio-20/iphone/magnetometer.csv",
+      "advio-20/iphone/frames.csv",
+      "advio-20/iphone/arkit.csv",
+      "advio-20/iphone/platform-locations.csv",
+      "advio-20/pixel/arcore.csv",
+      "advio-20/tango/area-learning.csv",
+      "advio-20/tango/raw.csv",
+      "advio-20/tango/point-cloud.csv",
+      "advio-20/tango/frames.csv",
+      "advio-20/ground-truth/pose.csv",
+      "advio-20/ground-truth/fixpoints.csv"
+    ],
+    "dense_pose_opened": false,
+    "range_bytes": 2582399,
+    "selected_members": {
+      "accelerometer.csv": {
+        "bytes": 1114202,
+        "crc32": "4a35dd9a",
+        "sha256": "86794efe666f170f12484c04e90f6e0d47182665f4efa3a4cdfbd621e7ef22ca"
+      },
+      "fixpoints.csv": {
+        "bytes": 1262,
+        "crc32": "1bdf1cf1",
+        "sha256": "fa9029ddd7047ccb540e614ba5809301a822880af6b740dae8339cf3232b9b05"
+      },
+      "platform-locations.csv": {
+        "bytes": 11992,
+        "crc32": "c071daea",
+        "sha256": "79166f8a4b766763e29e3e1c74bc0ddeaf07388a1af849122c687604065588ab"
+      }
+    }
+  },
+  "advio-21.zip": {
+    "archive_entries": 206,
+    "archive_size": 209791503,
+    "csv_members": [
+      "advio-21/iphone/accelerometer.csv",
+      "advio-21/iphone/barometer.csv",
+      "advio-21/iphone/frames.csv",
+      "advio-21/iphone/gyro.csv",
+      "advio-21/iphone/magnetometer.csv",
+      "advio-21/iphone/arkit.csv",
+      "advio-21/iphone/platform-locations.csv",
+      "advio-21/pixel/arcore.csv",
+      "advio-21/tango/area-learning.csv",
+      "advio-21/tango/raw.csv",
+      "advio-21/tango/point-cloud.csv",
+      "advio-21/tango/frames.csv",
+      "advio-21/ground-truth/pose.csv",
+      "advio-21/ground-truth/fixpoints.csv"
+    ],
+    "dense_pose_opened": false,
+    "range_bytes": 2601586,
+    "selected_members": {
+      "accelerometer.csv": {
+        "bytes": 1171885,
+        "crc32": "b69d388a",
+        "sha256": "20a419e081ec7780fe28e32fd501d9da43f690a523fe6c8f00c2b1a5504f9b13"
+      },
+      "fixpoints.csv": {
+        "bytes": 1375,
+        "crc32": "0bce23fc",
+        "sha256": "61a61d572bccc26d1a99fbc781c67ae5c54af5cfd3844ea401ba1970fa69bea5"
+      },
+      "platform-locations.csv": {
+        "bytes": 12679,
+        "crc32": "4a0a75fd",
+        "sha256": "308055de0aa40c6debee735c312c8dd93f090a907cfd54a25916e9ab2a33a027"
+      }
+    }
+  },
+  "advio-22.zip": {
+    "archive_entries": 329,
+    "archive_size": 254664089,
+    "csv_members": [
+      "advio-22/iphone/accelerometer.csv",
+      "advio-22/iphone/barometer.csv",
+      "advio-22/iphone/frames.csv",
+      "advio-22/iphone/gyro.csv",
+      "advio-22/iphone/magnetometer.csv",
+      "advio-22/iphone/arkit.csv",
+      "advio-22/iphone/platform-locations.csv",
+      "advio-22/pixel/arcore.csv",
+      "advio-22/tango/area-learning.csv",
+      "advio-22/tango/raw.csv",
+      "advio-22/tango/point-cloud.csv",
+      "advio-22/tango/frames.csv",
+      "advio-22/ground-truth/pose.csv",
+      "advio-22/ground-truth/fixpoints.csv"
+    ],
+    "dense_pose_opened": false,
+    "range_bytes": 2722988,
+    "selected_members": {
+      "accelerometer.csv": {
+        "bytes": 1426968,
+        "crc32": "69162e10",
+        "sha256": "88341ff0832ea4aad4460af9a577a4fae3794d4279da9b84b37eeb5a134506ab"
+      },
+      "fixpoints.csv": {
+        "bytes": 1049,
+        "crc32": "c6649460",
+        "sha256": "c58e0b6522a8ffc50701bc9585c51e51c1f70eaab61d4eb5f58f854cfae14f94"
+      },
+      "platform-locations.csv": {
+        "bytes": 16141,
+        "crc32": "92e8a7de",
+        "sha256": "83ad50067418c9fe60dfabc2afdf7d44ebff38eedb68244deb753a0617c08430"
+      }
+    }
+  },
+  "advio-23.zip": {
+    "archive_entries": 64,
+    "archive_size": 134340011,
+    "csv_members": [
+      "advio-23/iphone/accelerometer.csv",
+      "advio-23/iphone/barometer.csv",
+      "advio-23/iphone/frames.csv",
+      "advio-23/iphone/gyro.csv",
+      "advio-23/iphone/magnetometer.csv",
+      "advio-23/iphone/arkit.csv",
+      "advio-23/iphone/platform-locations.csv",
+      "advio-23/pixel/arcore.csv",
+      "advio-23/tango/area-learning.csv",
+      "advio-23/tango/raw.csv",
+      "advio-23/tango/point-cloud.csv",
+      "advio-23/tango/frames.csv",
+      "advio-23/ground-truth/pose.csv",
+      "advio-23/ground-truth/fixpoints.csv"
+    ],
+    "dense_pose_opened": false,
+    "range_bytes": 2432450,
+    "selected_members": {
+      "accelerometer.csv": {
+        "bytes": 761044,
+        "crc32": "72056f28",
+        "sha256": "0812c433f5de86716f05fdd67875a403962d6c5747bb1b61faa279120ce9e600"
+      },
+      "fixpoints.csv": {
+        "bytes": 1616,
+        "crc32": "d1a4d877",
+        "sha256": "ab6ed05986da2065a755901d229d0e5a216e84a6139e825338ef657306fddd0a"
+      },
+      "platform-locations.csv": {
+        "bytes": 8288,
+        "crc32": "3bcf8b5a",
+        "sha256": "5e9e4d83436938413e734a38456f5a4332db4701261a49fe5eb0cbb3b1b54007"
+      }
+    }
+  }
+}

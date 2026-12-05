@@ -1,0 +1,113 @@
+{
+  "advio-20": {
+    "also_have_manual_time_context": [
+      0,
+      0
+    ],
+    "counts": {
+      "both_native_endpoints": 11,
+      "input_windows": 11,
+      "manual_fix_time_support_before_input_checks": 0,
+      "no_exact_mirrored_mask": 3
+    },
+    "dense_pose_read": false,
+    "input_only_context": [
+      7,
+      1
+    ],
+    "input_overlap_s": 302.009419,
+    "manual_fix_positions_read": false,
+    "max_platform_gap_s": 3.009455,
+    "min_manual_fix_gap_s": 1.4989,
+    "n_acceleration_rows": 30967,
+    "n_manual_visual_fix_times": 28,
+    "n_platform_position_epochs": 301,
+    "native_counts": {
+      "position_rows": 301
+    },
+    "scores_computed": false
+  },
+  "advio-21": {
+    "also_have_manual_time_context": [
+      0,
+      0
+    ],
+    "counts": {
+      "both_native_endpoints": 11,
+      "input_windows": 11,
+      "manual_fix_time_support_before_input_checks": 0,
+      "no_exact_mirrored_mask": 4
+    },
+    "dense_pose_read": false,
+    "input_only_context": [
+      7,
+      0
+    ],
+    "input_overlap_s": 316.493423,
+    "manual_fix_positions_read": false,
+    "max_platform_gap_s": 1.000866,
+    "min_manual_fix_gap_s": 0.99966,
+    "n_acceleration_rows": 32447,
+    "n_manual_visual_fix_times": 31,
+    "n_platform_position_epochs": 318,
+    "native_counts": {
+      "position_rows": 318
+    },
+    "scores_computed": false
+  },
+  "advio-22": {
+    "also_have_manual_time_context": [
+      0,
+      0
+    ],
+    "counts": {
+      "both_native_endpoints": 14,
+      "input_windows": 14,
+      "manual_fix_time_support_before_input_checks": 0,
+      "no_exact_mirrored_mask": 2
+    },
+    "dense_pose_read": false,
+    "input_only_context": [
+      10,
+      2
+    ],
+    "input_overlap_s": 385.125765,
+    "manual_fix_positions_read": false,
+    "max_platform_gap_s": 1.459509,
+    "min_manual_fix_gap_s": 1.499,
+    "n_acceleration_rows": 39450,
+    "n_manual_visual_fix_times": 24,
+    "n_platform_position_epochs": 386,
+    "native_counts": {
+      "position_rows": 386
+    },
+    "scores_computed": false
+  },
+  "advio-23": {
+    "also_have_manual_time_context": [
+      1,
+      0
+    ],
+    "counts": {
+      "both_native_endpoints": 7,
+      "input_windows": 7,
+      "manual_fix_time_support_before_input_checks": 1
+    },
+    "dense_pose_read": false,
+    "input_only_context": [
+      7,
+      0
+    ],
+    "input_overlap_s": 203.506419,
+    "manual_fix_positions_read": false,
+    "max_platform_gap_s": 2.506405,
+    "min_manual_fix_gap_s": 0.49965,
+    "n_acceleration_rows": 21016,
+    "n_manual_visual_fix_times": 37,
+    "n_platform_position_epochs": 203,
+    "native_counts": {
+      "position_rows": 203
+    },
+    "scores_computed": false
+  }
+}

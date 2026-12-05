@@ -1,0 +1,24 @@
+Single optical feasibility probe: Dijon Scene 14, already supported last
+24-second input window, acquisition clock 14:57:01–14:57:25, query 14:57:13.
+Select five depth filenames nearest to its start, ±6 s about the query, query,
+and end. The only reason for taking the last supported window is availability
+of its full depth-member block already cached in F141. Do not read GPS pixel
+locations, coordinates or IMU values; do not register to them. Inventory the
+scene-specific camera calibration, surveyed/map landmarks, RGB–depth timing,
+and external frame/target relation. Decode only the five depth images for a
+payload sanity check, not a pose fit. Continue to a scored target only when
+independent metric registration and held-out error validation are possible.
+With only relative optical motion, leave the stream auxiliary; no color
+archive expansion, full SLAM project or score. No personal images published.
+
+Primary natural-handheld lane: the four outdoor ADVIO sequences (20–23)
+have separately released manual visual fix points and CoreLocation input.
+Inventory exact logs, test only timestamps and native input support. Dense
+reference poses are known to reuse the phone inertial input and are excluded.
+A visual fix point is only a time-support candidate before independent
+coordinate provenance/precision. No refits, phase offsets based on outcomes,
+or score without an eligible independent target and native position provenance.
+Keep the established F134 24 s disjoint 1 Hz screen, settle, 550 ms endpoints,
+two contexts and frozen 5/5 descriptive floor. Pilot B and field protocols stay
+unchanged. Neither an indoor metro log nor a nearby outdoor log creates a
+same-name outdoor transfer packet.

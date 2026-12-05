@@ -1,0 +1,88 @@
+{
+  "camera_reference_named_members": [],
+  "depth_frames": [
+    {
+      "frame_delta_ms": 0,
+      "hash": "4401d36be03095e66483f4ec485651f995151c0caaacaefe4ddeaf6fe291f53d",
+      "mode": "I;16",
+      "nonzero_fraction": 0.9783897569444444,
+      "offset_from_query_s": -12.0,
+      "p10_p50_p90_native_units": [
+        2286.0,
+        3490.0,
+        8539.0
+      ],
+      "shape": [
+        720,
+        1280
+      ]
+    },
+    {
+      "frame_delta_ms": -12,
+      "hash": "63b5a3b809bd38cd00f75854a75d1688adc27b7a77ad25ca7fcab11369b4bffa",
+      "mode": "I;16",
+      "nonzero_fraction": 0.8763216145833334,
+      "offset_from_query_s": -6.0,
+      "p10_p50_p90_native_units": [
+        1906.0,
+        3410.0,
+        12755.0
+      ],
+      "shape": [
+        720,
+        1280
+      ]
+    },
+    {
+      "frame_delta_ms": -11,
+      "hash": "2a535cb9d2568f308f891cdcf4f7310bfaa9b3c0d8455a41a6e3c4d25353a0b2",
+      "mode": "I;16",
+      "nonzero_fraction": 0.9810329861111111,
+      "offset_from_query_s": 0.0,
+      "p10_p50_p90_native_units": [
+        2596.0,
+        3757.0,
+        8200.0
+      ],
+      "shape": [
+        720,
+        1280
+      ]
+    },
+    {
+      "frame_delta_ms": 11,
+      "hash": "219b916c774bf9ccc5550afa697ab6cd73be1dad9958ba6af3259978954fba5d",
+      "mode": "I;16",
+      "nonzero_fraction": 0.96451171875,
+      "offset_from_query_s": 6.0,
+      "p10_p50_p90_native_units": [
+        2838.0,
+        4967.0,
+        19133.0
+      ],
+      "shape": [
+        720,
+        1280
+      ]
+    },
+    {
+      "frame_delta_ms": -1,
+      "hash": "1c8d648ed8a79937e7ff00876d865df6b907d3767952e7d11b5eab85241abc48",
+      "mode": "I;16",
+      "nonzero_fraction": 0.99234375,
+      "offset_from_query_s": 12.0,
+      "p10_p50_p90_native_units": [
+        2583.0,
+        3913.0,
+        14973.0
+      ],
+      "shape": [
+        720,
+        1280
+      ]
+    }
+  ],
+  "independent_target_certified": false,
+  "scope": "fixed final 24-second Scene 14 window; no pose estimated",
+  "source_position_or_imu_values_read": false
+}
