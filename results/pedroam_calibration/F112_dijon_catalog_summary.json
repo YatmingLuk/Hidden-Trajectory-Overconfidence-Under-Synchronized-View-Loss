@@ -1,0 +1,12 @@
+{
+  "version": "1.1",
+  "manifest_sha256": "f918a76140db7293b6ae2ad26b054795ea10536d35fdeaee7c83481bae4dc404",
+  "files": 42,
+  "size_bytes": 79877189803,
+  "smallest_standalone_archive": {
+    "filename": "10.7z",
+    "filesize": 1319673592,
+    "id": 8098720
+  },
+  "archive_members_opened": false
+}

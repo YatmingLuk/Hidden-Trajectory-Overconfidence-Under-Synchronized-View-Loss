@@ -1,0 +1,70 @@
+{
+  "guide_archives": {
+    "2187": {
+      "sha256": "fcd3d965d1d246fff5a1c9b0d97decde8f19d49688626458228372cf4f66c714",
+      "guide_point_count": 4,
+      "straight_gap_m": [
+        52.343,
+        71.681,
+        36.338
+      ],
+      "timed_track_tags": [],
+      "kml_LineString_count": 0,
+      "guide_point_types": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "audio_members": 0
+    },
+    "2184": {
+      "sha256": "98f277561e0214a877275ed3d666a5d36ef2f2221a9292ca2d48455dba299303",
+      "guide_point_count": 4,
+      "straight_gap_m": [
+        36.338,
+        71.681,
+        52.343
+      ],
+      "timed_track_tags": [],
+      "kml_LineString_count": 0,
+      "guide_point_types": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "audio_members": 0
+    }
+  },
+  "exact_four_guide_points_in_reverse_order": true,
+  "mirrored_guide_endpoint_discrepancy_m": [
+    0.0,
+    0.0
+  ],
+  "method_witnesses": {
+    "conditional_cdf": {
+      "coherent_conditional_cdf_residuals": [
+        0,
+        0
+      ],
+      "wrong_pooled_mean_residual": "0",
+      "wrong_pooled_binary_moment_residual": "0",
+      "wrong_context_conditional_residuals": [
+        "1/5",
+        "-1/5"
+      ]
+    },
+    "same_geometry_different_noise": {
+      "unit_prior_variance": 1,
+      "observation_noise_variance": [
+        "1/4",
+        "4"
+      ],
+      "exact_posterior_variance": [
+        "1/5",
+        "4/5"
+      ]
+    }
+  }
+}
