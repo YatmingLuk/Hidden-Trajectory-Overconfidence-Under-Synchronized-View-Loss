@@ -1,0 +1,1416 @@
+{
+  "support": {
+    "attempted": 31,
+    "supported": 31,
+    "missing": {},
+    "source_counts": {
+      "all_invalid": 72,
+      "all_nearest": 3576,
+      "valid_nearest": 3576,
+      "all_interpolated": 14
+    },
+    "selected_sources_assigned_to_different_cell_with_native_utc": 62,
+    "max_abs_nearest_timestamp_adjustment_s": 0.0966012,
+    "native_timestamp_boundary_guard_ns": 1000000,
+    "median_abs_seconds_to_midpoint": [
+      0.995684,
+      2.004327
+    ],
+    "same_reference_two_flank_linear_mae_m": 0.07469423073959044
+  },
+  "verified_padded_groups": 96,
+  "archive_sha256": "6ed2e413e4a76ee669e6d96754c0f2562a37ca7a2d0ea584d8defd81df044915",
+  "linear_mae_m": {
+    "endpoints": 3.6705887225737532,
+    "earlier_only": 0.3280053573037559,
+    "later_only": 0.6451137105666545,
+    "both": 0.07469423073959053
+  },
+  "neural_summary_by_recipe": {
+    "continuous_only": {
+      "earlier_only": {
+        "sync_mae_m": 3.8329510952496153,
+        "mae_m": 3.6094410091813263,
+        "delta_vs_sync_m": -0.22351008606828926,
+        "delta_vs_endpoint_m": -0.06114771339242705,
+        "delta_vs_matched_interpolation_m": 3.2814356518775702
+      },
+      "later_only": {
+        "sync_mae_m": 3.8329510952496153,
+        "mae_m": 3.56923865855025,
+        "delta_vs_sync_m": -0.2637124366993652,
+        "delta_vs_endpoint_m": -0.101350064023503,
+        "delta_vs_matched_interpolation_m": 2.924124947983595
+      },
+      "both": {
+        "sync_mae_m": 3.8329510952496153,
+        "mae_m": 3.367043453916071,
+        "delta_vs_sync_m": -0.4659076413335445,
+        "delta_vs_endpoint_m": -0.3035452686576823,
+        "delta_vs_matched_interpolation_m": 3.29234922317648
+      }
+    },
+    "three_arm": {
+      "earlier_only": {
+        "sync_mae_m": 3.8438390442334285,
+        "mae_m": 3.438846441027243,
+        "delta_vs_sync_m": -0.40499260320618585,
+        "delta_vs_endpoint_m": -0.23174228154651066,
+        "delta_vs_matched_interpolation_m": 3.110841083723486
+      },
+      "later_only": {
+        "sync_mae_m": 3.8438390442334285,
+        "mae_m": 3.54108427743496,
+        "delta_vs_sync_m": -0.30275476679846797,
+        "delta_vs_endpoint_m": -0.12950444513879278,
+        "delta_vs_matched_interpolation_m": 2.895970566868306
+      },
+      "both": {
+        "sync_mae_m": 3.8438390442334285,
+        "mae_m": 3.1523577734487422,
+        "delta_vs_sync_m": -0.6914812707846859,
+        "delta_vs_endpoint_m": -0.5182309491250108,
+        "delta_vs_matched_interpolation_m": 3.0776635427091517
+      }
+    }
+  },
+  "interval_columns": [
+    "coverage_fraction",
+    "width_m",
+    "interval_score_m"
+  ],
+  "neural_fits": [
+    {
+      "seed": 241001,
+      "architecture": "transformer",
+      "recipe": "continuous_only",
+      "arm": "earlier_only",
+      "sync_mae_m": 3.8515709950177883,
+      "mae_m": 3.7657526459344433,
+      "delta_vs_sync_m": -0.08581834908334507,
+      "delta_vs_endpoint_m": 0.09516392336069002,
+      "delta_vs_matched_interpolation_m": 3.4377472886306872,
+      "interval_original_pads": {
+        "s1_pad_m": {
+          "sync": [
+            1.0,
+            27.831994918128913,
+            27.831994918128913
+          ],
+          "reveal": [
+            1.0,
+            27.825232471233193,
+            27.825232471233193
+          ]
+        },
+        "s1_p04_pad_m": {
+          "sync": [
+            1.0,
+            22.552806698424675,
+            22.552806698424675
+          ],
+          "reveal": [
+            1.0,
+            22.546044251528954,
+            22.546044251528954
+          ]
+        }
+      }
+    },
+    {
+      "seed": 241001,
+      "architecture": "transformer",
+      "recipe": "continuous_only",
+      "arm": "later_only",
+      "sync_mae_m": 3.8515709950177883,
+      "mae_m": 3.748065641965018,
+      "delta_vs_sync_m": -0.10350535305277031,
+      "delta_vs_endpoint_m": 0.07747691939126478,
+      "delta_vs_matched_interpolation_m": 3.102951931398364,
+      "interval_original_pads": {
+        "s1_pad_m": {
+          "sync": [
+            1.0,
+            27.831994918128913,
+            27.831994918128913
+          ],
+          "reveal": [
+            1.0,
+            27.81923831667224,
+            27.81923831667224
+          ]
+        },
+        "s1_p04_pad_m": {
+          "sync": [
+            1.0,
+            22.552806698424675,
+            22.552806698424675
+          ],
+          "reveal": [
+            1.0,
+            22.540050096968002,
+            22.540050096968002
+          ]
+        }
+      }
+    },
+    {
+      "seed": 241001,
+      "architecture": "transformer",
+      "recipe": "continuous_only",
+      "arm": "both",
+      "sync_mae_m": 3.8515709950177883,
+      "mae_m": 3.6717671671801977,
+      "delta_vs_sync_m": -0.17980382783759064,
+      "delta_vs_endpoint_m": 0.001178444606444451,
+      "delta_vs_matched_interpolation_m": 3.597072936440607,
+      "interval_original_pads": {
+        "s1_pad_m": {
+          "sync": [
+            1.0,
+            27.831994918128913,
+            27.831994918128913
+          ],
+          "reveal": [
+            1.0,
+            27.80878907638766,
+            27.80878907638766
+          ]
+        },
+        "s1_p04_pad_m": {
+          "sync": [
+            1.0,
+            22.552806698424675,
+            22.552806698424675
+          ],
+          "reveal": [
+            1.0,
+            22.52960085668342,
+            22.52960085668342
+          ]
+        }
+      }
+    },
+    {
+      "seed": 241001,
+      "architecture": "transformer",
+      "recipe": "three_arm",
+      "arm": "earlier_only",
+      "sync_mae_m": 3.851521623625292,
+      "mae_m": 3.752931096054275,
+      "delta_vs_sync_m": -0.09859052757101683,
+      "delta_vs_endpoint_m": 0.08234237348052176,
+      "delta_vs_matched_interpolation_m": 3.424925738750519,
+      "interval_original_pads": {
+        "s1_pad_m": {
+          "sync": [
+            1.0,
+            27.628798915537875,
+            27.628798915537875
+          ],
+          "reveal": [
+            1.0,
+            27.616892910816755,
+            27.616892910816755
+          ]
+        },
+        "s1_p04_pad_m": {
+          "sync": [
+            1.0,
+            22.579976449007464,
+            22.579976449007464
+          ],
+          "reveal": [
+            1.0,
+            22.568070444286345,
+            22.568070444286345
+          ]
+        }
+      }
+    },
+    {
+      "seed": 241001,
+      "architecture": "transformer",
+      "recipe": "three_arm",
+      "arm": "later_only",
+      "sync_mae_m": 3.851521623625292,
+      "mae_m": 3.734994291932735,
+      "delta_vs_sync_m": -0.11652733169255702,
+      "delta_vs_endpoint_m": 0.06440556935898156,
+      "delta_vs_matched_interpolation_m": 3.0898805813660806,
+      "interval_original_pads": {
+        "s1_pad_m": {
+          "sync": [
+            1.0,
+            27.628798915537875,
+            27.628798915537875
+          ],
+          "reveal": [
+            1.0,
+            27.61054233201643,
+            27.61054233201643
+          ]
+        },
+        "s1_p04_pad_m": {
+          "sync": [
+            1.0,
+            22.579976449007464,
+            22.579976449007464
+          ],
+          "reveal": [
+            1.0,
+            22.56171986548602,
+            22.56171986548602
+          ]
+        }
+      }
+    },
+    {
+      "seed": 241001,
+      "architecture": "transformer",
+      "recipe": "three_arm",
+      "arm": "both",
+      "sync_mae_m": 3.851521623625292,
+      "mae_m": 3.6468447864155595,
+      "delta_vs_sync_m": -0.2046768372097323,
+      "delta_vs_endpoint_m": -0.0237439361581937,
+      "delta_vs_matched_interpolation_m": 3.572150555675969,
+      "interval_original_pads": {
+        "s1_pad_m": {
+          "sync": [
+            1.0,
+            27.628798915537875,
+            27.628798915537875
+          ],
+          "reveal": [
+            1.0,
+            27.594772815748346,
+            27.594772815748346
+          ]
+        },
+        "s1_p04_pad_m": {
+          "sync": [
+            1.0,
+            22.579976449007464,
+            22.579976449007464
+          ],
+          "reveal": [
+            1.0,
+            22.545950349217936,
+            22.545950349217936
+          ]
+        }
+      }
+    },
+    {
+      "seed": 241001,
+      "architecture": "bigru",
+      "recipe": "continuous_only",
+      "arm": "earlier_only",
+      "sync_mae_m": 3.8663093211289357,
+      "mae_m": 3.6605711097778793,
+      "delta_vs_sync_m": -0.2057382113510564,
+      "delta_vs_endpoint_m": -0.010017612795873987,
+      "delta_vs_matched_interpolation_m": 3.3325657524741232,
+      "interval_original_pads": {
+        "s1_pad_m": {
+          "sync": [
+            1.0,
+            28.393935568915037,
+            28.393935568915037
+          ],
+          "reveal": [
+            1.0,
+            28.794605943508465,
+            28.794605943508465
+          ]
+        },
+        "s1_p04_pad_m": {
+          "sync": [
+            1.0,
+            22.216510120817244,
+            22.216510120817244
+          ],
+          "reveal": [
+            1.0,
+            22.617180495410672,
+            22.617180495410672
+          ]
+        }
+      }
+    },
+    {
+      "seed": 241001,
+      "architecture": "bigru",
+      "recipe": "continuous_only",
+      "arm": "later_only",
+      "sync_mae_m": 3.8663093211289357,
+      "mae_m": 3.795646024240984,
+      "delta_vs_sync_m": -0.0706632968879517,
+      "delta_vs_endpoint_m": 0.12505730166723072,
+      "delta_vs_matched_interpolation_m": 3.1505323136743293,
+      "interval_original_pads": {
+        "s1_pad_m": {
+          "sync": [
+            1.0,
+            28.393935568915037,
+            28.393935568915037
+          ],
+          "reveal": [
+            1.0,
+            28.487733560267735,
+            28.487733560267735
+          ]
+        },
+        "s1_p04_pad_m": {
+          "sync": [
+            1.0,
+            22.216510120817244,
+            22.216510120817244
+          ],
+          "reveal": [
+            1.0,
+            22.310308112169942,
+            22.310308112169942
+          ]
+        }
+      }
+    },
+    {
+      "seed": 241001,
+      "architecture": "bigru",
+      "recipe": "continuous_only",
+      "arm": "both",
+      "sync_mae_m": 3.8663093211289357,
+      "mae_m": 3.589907798950132,
+      "delta_vs_sync_m": -0.27640152217880365,
+      "delta_vs_endpoint_m": -0.08068092362362123,
+      "delta_vs_matched_interpolation_m": 3.5152135682105414,
+      "interval_original_pads": {
+        "s1_pad_m": {
+          "sync": [
+            1.0,
+            28.393935568915037,
+            28.393935568915037
+          ],
+          "reveal": [
+            1.0,
+            28.888403834879178,
+            28.888403834879178
+          ]
+        },
+        "s1_p04_pad_m": {
+          "sync": [
+            1.0,
+            22.216510120817244,
+            22.216510120817244
+          ],
+          "reveal": [
+            1.0,
+            22.71097838678138,
+            22.71097838678138
+          ]
+        }
+      }
+    },
+    {
+      "seed": 241001,
+      "architecture": "bigru",
+      "recipe": "three_arm",
+      "arm": "earlier_only",
+      "sync_mae_m": 4.038266474595376,
+      "mae_m": 3.0372476778784088,
+      "delta_vs_sync_m": -1.0010187967169668,
+      "delta_vs_endpoint_m": -0.6333410446953445,
+      "delta_vs_matched_interpolation_m": 2.7092423205746528,
+      "interval_original_pads": {
+        "s1_pad_m": {
+          "sync": [
+            1.0,
+            26.200901769866643,
+            26.200901769866643
+          ],
+          "reveal": [
+            1.0,
+            26.722424084184407,
+            26.722424084184407
+          ]
+        },
+        "s1_p04_pad_m": {
+          "sync": [
+            1.0,
+            22.97154589421758,
+            22.97154589421758
+          ],
+          "reveal": [
+            1.0,
+            23.493068208535345,
+            23.493068208535345
+          ]
+        }
+      }
+    },
+    {
+      "seed": 241001,
+      "architecture": "bigru",
+      "recipe": "three_arm",
+      "arm": "later_only",
+      "sync_mae_m": 4.038266474595376,
+      "mae_m": 3.8097138639519272,
+      "delta_vs_sync_m": -0.22855261064344834,
+      "delta_vs_endpoint_m": 0.139125141378174,
+      "delta_vs_matched_interpolation_m": 3.1646001533852726,
+      "interval_original_pads": {
+        "s1_pad_m": {
+          "sync": [
+            1.0,
+            26.200901769866643,
+            26.200901769866643
+          ],
+          "reveal": [
+            1.0,
+            26.210363626524103,
+            26.210363626524103
+          ]
+        },
+        "s1_p04_pad_m": {
+          "sync": [
+            1.0,
+            22.97154589421758,
+            22.97154589421758
+          ],
+          "reveal": [
+            1.0,
+            22.98100775087504,
+            22.98100775087504
+          ]
+        }
+      }
+    },
+    {
+      "seed": 241001,
+      "architecture": "bigru",
+      "recipe": "three_arm",
+      "arm": "both",
+      "sync_mae_m": 4.038266474595376,
+      "mae_m": 2.82312829687749,
+      "delta_vs_sync_m": -1.2151381777178858,
+      "delta_vs_endpoint_m": -0.8474604256962635,
+      "delta_vs_matched_interpolation_m": 2.748434066137899,
+      "interval_original_pads": {
+        "s1_pad_m": {
+          "sync": [
+            1.0,
+            26.200901769866643,
+            26.200901769866643
+          ],
+          "reveal": [
+            1.0,
+            26.746319197883306,
+            26.746319197883306
+          ]
+        },
+        "s1_p04_pad_m": {
+          "sync": [
+            1.0,
+            22.97154589421758,
+            22.97154589421758
+          ],
+          "reveal": [
+            1.0,
+            23.516963322234243,
+            23.516963322234243
+          ]
+        }
+      }
+    },
+    {
+      "seed": 241002,
+      "architecture": "transformer",
+      "recipe": "continuous_only",
+      "arm": "earlier_only",
+      "sync_mae_m": 3.795495819094102,
+      "mae_m": 3.489769894183065,
+      "delta_vs_sync_m": -0.30572592491103734,
+      "delta_vs_endpoint_m": -0.1808188283906884,
+      "delta_vs_matched_interpolation_m": 3.161764536879309,
+      "interval_original_pads": {
+        "s1_pad_m": {
+          "sync": [
+            1.0,
+            27.460100581613055,
+            27.460100581613055
+          ],
+          "reveal": [
+            1.0,
+            27.403717119891574,
+            27.403717119891574
+          ]
+        },
+        "s1_p04_pad_m": {
+          "sync": [
+            1.0,
+            21.712690697480106,
+            21.712690697480106
+          ],
+          "reveal": [
+            1.0,
+            21.656307235758625,
+            21.656307235758625
+          ]
+        }
+      }
+    },
+    {
+      "seed": 241002,
+      "architecture": "transformer",
+      "recipe": "continuous_only",
+      "arm": "later_only",
+      "sync_mae_m": 3.795495819094102,
+      "mae_m": 3.3971693764871147,
+      "delta_vs_sync_m": -0.39832644260698746,
+      "delta_vs_endpoint_m": -0.27341934608663854,
+      "delta_vs_matched_interpolation_m": 2.7520556659204605,
+      "interval_original_pads": {
+        "s1_pad_m": {
+          "sync": [
+            1.0,
+            27.460100581613055,
+            27.460100581613055
+          ],
+          "reveal": [
+            1.0,
+            27.373565966127156,
+            27.373565966127156
+          ]
+        },
+        "s1_p04_pad_m": {
+          "sync": [
+            1.0,
+            21.712690697480106,
+            21.712690697480106
+          ],
+          "reveal": [
+            1.0,
+            21.626156081994207,
+            21.626156081994207
+          ]
+        }
+      }
+    },
+    {
+      "seed": 241002,
+      "architecture": "transformer",
+      "recipe": "continuous_only",
+      "arm": "both",
+      "sync_mae_m": 3.795495819094102,
+      "mae_m": 3.1803282772441044,
+      "delta_vs_sync_m": -0.6151675418499978,
+      "delta_vs_endpoint_m": -0.49026044532964885,
+      "delta_vs_matched_interpolation_m": 3.105634046504514,
+      "interval_original_pads": {
+        "s1_pad_m": {
+          "sync": [
+            1.0,
+            27.460100581613055,
+            27.460100581613055
+          ],
+          "reveal": [
+            1.0,
+            27.338082061703904,
+            27.338082061703904
+          ]
+        },
+        "s1_p04_pad_m": {
+          "sync": [
+            1.0,
+            21.712690697480106,
+            21.712690697480106
+          ],
+          "reveal": [
+            1.0,
+            21.590672177570955,
+            21.590672177570955
+          ]
+        }
+      }
+    },
+    {
+      "seed": 241002,
+      "architecture": "transformer",
+      "recipe": "three_arm",
+      "arm": "earlier_only",
+      "sync_mae_m": 3.7833181296725407,
+      "mae_m": 3.4772361208454234,
+      "delta_vs_sync_m": -0.3060820088271172,
+      "delta_vs_endpoint_m": -0.1933526017283298,
+      "delta_vs_matched_interpolation_m": 3.1492307635416674,
+      "interval_original_pads": {
+        "s1_pad_m": {
+          "sync": [
+            1.0,
+            26.894434275209683,
+            26.894434275209683
+          ],
+          "reveal": [
+            1.0,
+            26.878167267812614,
+            26.878167267812614
+          ]
+        },
+        "s1_p04_pad_m": {
+          "sync": [
+            1.0,
+            21.53373741903083,
+            21.53373741903083
+          ],
+          "reveal": [
+            1.0,
+            21.517470411633767,
+            21.517470411633767
+          ]
+        }
+      }
+    },
+    {
+      "seed": 241002,
+      "architecture": "transformer",
+      "recipe": "three_arm",
+      "arm": "later_only",
+      "sync_mae_m": 3.7833181296725407,
+      "mae_m": 3.4112202192606444,
+      "delta_vs_sync_m": -0.3720979104118962,
+      "delta_vs_endpoint_m": -0.2593685033131088,
+      "delta_vs_matched_interpolation_m": 2.7661065086939898,
+      "interval_original_pads": {
+        "s1_pad_m": {
+          "sync": [
+            1.0,
+            26.894434275209683,
+            26.894434275209683
+          ],
+          "reveal": [
+            1.0,
+            26.8683395059318,
+            26.8683395059318
+          ]
+        },
+        "s1_p04_pad_m": {
+          "sync": [
+            1.0,
+            21.53373741903083,
+            21.53373741903083
+          ],
+          "reveal": [
+            1.0,
+            21.507642649752952,
+            21.507642649752952
+          ]
+        }
+      }
+    },
+    {
+      "seed": 241002,
+      "architecture": "transformer",
+      "recipe": "three_arm",
+      "arm": "both",
+      "sync_mae_m": 3.7833181296725407,
+      "mae_m": 3.156643445367196,
+      "delta_vs_sync_m": -0.6266746843053448,
+      "delta_vs_endpoint_m": -0.5139452772065574,
+      "delta_vs_matched_interpolation_m": 3.0819492146276053,
+      "interval_original_pads": {
+        "s1_pad_m": {
+          "sync": [
+            1.0,
+            26.894434275209683,
+            26.894434275209683
+          ],
+          "reveal": [
+            1.0,
+            26.849272614569212,
+            26.849272614569212
+          ]
+        },
+        "s1_p04_pad_m": {
+          "sync": [
+            1.0,
+            21.53373741903083,
+            21.53373741903083
+          ],
+          "reveal": [
+            1.0,
+            21.48857575839036,
+            21.48857575839036
+          ]
+        }
+      }
+    },
+    {
+      "seed": 241002,
+      "architecture": "bigru",
+      "recipe": "continuous_only",
+      "arm": "earlier_only",
+      "sync_mae_m": 3.853763349508468,
+      "mae_m": 3.7059578678400267,
+      "delta_vs_sync_m": -0.14780548166844154,
+      "delta_vs_endpoint_m": 0.03536914526627344,
+      "delta_vs_matched_interpolation_m": 3.3779525105362707,
+      "interval_original_pads": {
+        "s1_pad_m": {
+          "sync": [
+            1.0,
+            28.37828936504334,
+            28.37828936504334
+          ],
+          "reveal": [
+            1.0,
+            28.46978832449237,
+            28.46978832449237
+          ]
+        },
+        "s1_p04_pad_m": {
+          "sync": [
+            1.0,
+            22.07547714787354,
+            22.07547714787354
+          ],
+          "reveal": [
+            1.0,
+            22.166976107322565,
+            22.166976107322565
+          ]
+        }
+      }
+    },
+    {
+      "seed": 241002,
+      "architecture": "bigru",
+      "recipe": "continuous_only",
+      "arm": "later_only",
+      "sync_mae_m": 3.853763349508468,
+      "mae_m": 3.816904379389361,
+      "delta_vs_sync_m": -0.036858970119107326,
+      "delta_vs_endpoint_m": 0.14631565681560765,
+      "delta_vs_matched_interpolation_m": 3.171790668822706,
+      "interval_original_pads": {
+        "s1_pad_m": {
+          "sync": [
+            1.0,
+            28.37828936504334,
+            28.37828936504334
+          ],
+          "reveal": [
+            1.0,
+            28.519024945118513,
+            28.519024945118513
+          ]
+        },
+        "s1_p04_pad_m": {
+          "sync": [
+            1.0,
+            22.07547714787354,
+            22.07547714787354
+          ],
+          "reveal": [
+            1.0,
+            22.216212727948708,
+            22.216212727948708
+          ]
+        }
+      }
+    },
+    {
+      "seed": 241002,
+      "architecture": "bigru",
+      "recipe": "continuous_only",
+      "arm": "both",
+      "sync_mae_m": 3.853763349508468,
+      "mae_m": 3.669098882819758,
+      "delta_vs_sync_m": -0.18466446668871006,
+      "delta_vs_endpoint_m": -0.0014898397539950814,
+      "delta_vs_matched_interpolation_m": 3.5944046520801676,
+      "interval_original_pads": {
+        "s1_pad_m": {
+          "sync": [
+            1.0,
+            28.37828936504334,
+            28.37828936504334
+          ],
+          "reveal": [
+            1.0,
+            28.6105238891857,
+            28.6105238891857
+          ]
+        },
+        "s1_p04_pad_m": {
+          "sync": [
+            1.0,
+            22.07547714787354,
+            22.07547714787354
+          ],
+          "reveal": [
+            1.0,
+            22.307711672015895,
+            22.307711672015895
+          ]
+        }
+      }
+    },
+    {
+      "seed": 241002,
+      "architecture": "bigru",
+      "recipe": "three_arm",
+      "arm": "earlier_only",
+      "sync_mae_m": 3.8461741895544894,
+      "mae_m": 3.4096330838437985,
+      "delta_vs_sync_m": -0.43654110571069094,
+      "delta_vs_endpoint_m": -0.26095563872995475,
+      "delta_vs_matched_interpolation_m": 3.0816277265400425,
+      "interval_original_pads": {
+        "s1_pad_m": {
+          "sync": [
+            1.0,
+            27.526948878886017,
+            27.526948878886017
+          ],
+          "reveal": [
+            1.0,
+            27.584199816993905,
+            27.584199816993905
+          ]
+        },
+        "s1_p04_pad_m": {
+          "sync": [
+            1.0,
+            21.86694753738612,
+            21.86694753738612
+          ],
+          "reveal": [
+            1.0,
+            21.924198475494013,
+            21.924198475494013
+          ]
+        }
+      }
+    },
+    {
+      "seed": 241002,
+      "architecture": "bigru",
+      "recipe": "three_arm",
+      "arm": "later_only",
+      "sync_mae_m": 3.8461741895544894,
+      "mae_m": 3.6301321215787223,
+      "delta_vs_sync_m": -0.21604206797576708,
+      "delta_vs_endpoint_m": -0.0404566009950309,
+      "delta_vs_matched_interpolation_m": 2.985018411012068,
+      "interval_original_pads": {
+        "s1_pad_m": {
+          "sync": [
+            1.0,
+            27.526948878886017,
+            27.526948878886017
+          ],
+          "reveal": [
+            1.0,
+            27.613043973566803,
+            27.613043973566803
+          ]
+        },
+        "s1_p04_pad_m": {
+          "sync": [
+            1.0,
+            21.86694753738612,
+            21.86694753738612
+          ],
+          "reveal": [
+            1.0,
+            21.953042632066907,
+            21.953042632066907
+          ]
+        }
+      }
+    },
+    {
+      "seed": 241002,
+      "architecture": "bigru",
+      "recipe": "three_arm",
+      "arm": "both",
+      "sync_mae_m": 3.8461741895544894,
+      "mae_m": 3.1935910432669403,
+      "delta_vs_sync_m": -0.6525831462875491,
+      "delta_vs_endpoint_m": -0.4769976793068129,
+      "delta_vs_matched_interpolation_m": 3.1188968125273497,
+      "interval_original_pads": {
+        "s1_pad_m": {
+          "sync": [
+            1.0,
+            27.526948878886017,
+            27.526948878886017
+          ],
+          "reveal": [
+            1.0,
+            27.670294804001784,
+            27.670294804001784
+          ]
+        },
+        "s1_p04_pad_m": {
+          "sync": [
+            1.0,
+            21.86694753738612,
+            21.86694753738612
+          ],
+          "reveal": [
+            1.0,
+            22.010293462501892,
+            22.010293462501892
+          ]
+        }
+      }
+    },
+    {
+      "seed": 241003,
+      "architecture": "transformer",
+      "recipe": "continuous_only",
+      "arm": "earlier_only",
+      "sync_mae_m": 3.866577789221518,
+      "mae_m": 3.3381390698261706,
+      "delta_vs_sync_m": -0.5284387193953473,
+      "delta_vs_endpoint_m": -0.33244965274758265,
+      "delta_vs_matched_interpolation_m": 3.0101337125224146,
+      "interval_original_pads": {
+        "s1_pad_m": {
+          "sync": [
+            1.0,
+            23.356954341978575,
+            23.356954341978575
+          ],
+          "reveal": [
+            1.0,
+            23.389188289205652,
+            23.389188289205652
+          ]
+        },
+        "s1_p04_pad_m": {
+          "sync": [
+            1.0,
+            20.22079581206315,
+            20.22079581206315
+          ],
+          "reveal": [
+            1.0,
+            20.253029759290232,
+            20.253029759290232
+          ]
+        }
+      }
+    },
+    {
+      "seed": 241003,
+      "architecture": "transformer",
+      "recipe": "continuous_only",
+      "arm": "later_only",
+      "sync_mae_m": 3.866577789221518,
+      "mae_m": 3.2921962821443143,
+      "delta_vs_sync_m": -0.5743815070772036,
+      "delta_vs_endpoint_m": -0.378392440429439,
+      "delta_vs_matched_interpolation_m": 2.64708257157766,
+      "interval_original_pads": {
+        "s1_pad_m": {
+          "sync": [
+            1.0,
+            23.356954341978575,
+            23.356954341978575
+          ],
+          "reveal": [
+            1.0,
+            23.403343441549588,
+            23.403343441549588
+          ]
+        },
+        "s1_p04_pad_m": {
+          "sync": [
+            1.0,
+            20.22079581206315,
+            20.22079581206315
+          ],
+          "reveal": [
+            1.0,
+            20.267184911634168,
+            20.267184911634168
+          ]
+        }
+      }
+    },
+    {
+      "seed": 241003,
+      "architecture": "transformer",
+      "recipe": "continuous_only",
+      "arm": "both",
+      "sync_mae_m": 3.866577789221518,
+      "mae_m": 2.7932421504257094,
+      "delta_vs_sync_m": -1.0733356387958084,
+      "delta_vs_endpoint_m": -0.8773465721480438,
+      "delta_vs_matched_interpolation_m": 2.718547919686119,
+      "interval_original_pads": {
+        "s1_pad_m": {
+          "sync": [
+            1.0,
+            23.356954341978575,
+            23.356954341978575
+          ],
+          "reveal": [
+            1.0,
+            23.410051648218563,
+            23.410051648218563
+          ]
+        },
+        "s1_p04_pad_m": {
+          "sync": [
+            1.0,
+            20.22079581206315,
+            20.22079581206315
+          ],
+          "reveal": [
+            1.0,
+            20.273893118303143,
+            20.273893118303143
+          ]
+        }
+      }
+    },
+    {
+      "seed": 241003,
+      "architecture": "transformer",
+      "recipe": "three_arm",
+      "arm": "earlier_only",
+      "sync_mae_m": 3.8074157798786947,
+      "mae_m": 3.3499238306780645,
+      "delta_vs_sync_m": -0.4574919492006302,
+      "delta_vs_endpoint_m": -0.3206648918956887,
+      "delta_vs_matched_interpolation_m": 3.0219184733743085,
+      "interval_original_pads": {
+        "s1_pad_m": {
+          "sync": [
+            1.0,
+            22.60370676512273,
+            22.60370676512273
+          ],
+          "reveal": [
+            1.0,
+            22.603895352296068,
+            22.603895352296068
+          ]
+        },
+        "s1_p04_pad_m": {
+          "sync": [
+            1.0,
+            19.937455995827428,
+            19.937455995827428
+          ],
+          "reveal": [
+            1.0,
+            19.937644583000765,
+            19.937644583000765
+          ]
+        }
+      }
+    },
+    {
+      "seed": 241003,
+      "architecture": "transformer",
+      "recipe": "three_arm",
+      "arm": "later_only",
+      "sync_mae_m": 3.8074157798786947,
+      "mae_m": 3.3063740074938974,
+      "delta_vs_sync_m": -0.5010417723847973,
+      "delta_vs_endpoint_m": -0.3642147150798558,
+      "delta_vs_matched_interpolation_m": 2.661260296927243,
+      "interval_original_pads": {
+        "s1_pad_m": {
+          "sync": [
+            1.0,
+            22.60370676512273,
+            22.60370676512273
+          ],
+          "reveal": [
+            1.0,
+            22.614106403767842,
+            22.614106403767842
+          ]
+        },
+        "s1_p04_pad_m": {
+          "sync": [
+            1.0,
+            19.937455995827428,
+            19.937455995827428
+          ],
+          "reveal": [
+            1.0,
+            19.947855634472536,
+            19.947855634472536
+          ]
+        }
+      }
+    },
+    {
+      "seed": 241003,
+      "architecture": "transformer",
+      "recipe": "three_arm",
+      "arm": "both",
+      "sync_mae_m": 3.8074157798786947,
+      "mae_m": 2.8700991254039887,
+      "delta_vs_sync_m": -0.937316654474706,
+      "delta_vs_endpoint_m": -0.8004895971697645,
+      "delta_vs_matched_interpolation_m": 2.795404894664398,
+      "interval_original_pads": {
+        "s1_pad_m": {
+          "sync": [
+            1.0,
+            22.60370676512273,
+            22.60370676512273
+          ],
+          "reveal": [
+            1.0,
+            22.59531986862014,
+            22.59531986862014
+          ]
+        },
+        "s1_p04_pad_m": {
+          "sync": [
+            1.0,
+            19.937455995827428,
+            19.937455995827428
+          ],
+          "reveal": [
+            1.0,
+            19.92906909932484,
+            19.92906909932484
+          ]
+        }
+      }
+    },
+    {
+      "seed": 241003,
+      "architecture": "bigru",
+      "recipe": "continuous_only",
+      "arm": "earlier_only",
+      "sync_mae_m": 3.7639892975268805,
+      "mae_m": 3.6964554675263726,
+      "delta_vs_sync_m": -0.06753383000050794,
+      "delta_vs_endpoint_m": 0.025866744952619314,
+      "delta_vs_matched_interpolation_m": 3.3684501102226165,
+      "interval_original_pads": {
+        "s1_pad_m": {
+          "sync": [
+            1.0,
+            28.58538632628011,
+            28.58538632628011
+          ],
+          "reveal": [
+            1.0,
+            28.333795082228576,
+            28.333795082228576
+          ]
+        },
+        "s1_p04_pad_m": {
+          "sync": [
+            1.0,
+            22.09312241462178,
+            22.09312241462178
+          ],
+          "reveal": [
+            1.0,
+            21.841531170570246,
+            21.841531170570246
+          ]
+        }
+      }
+    },
+    {
+      "seed": 241003,
+      "architecture": "bigru",
+      "recipe": "continuous_only",
+      "arm": "later_only",
+      "sync_mae_m": 3.7639892975268805,
+      "mae_m": 3.3654502470747096,
+      "delta_vs_sync_m": -0.39853905045217086,
+      "delta_vs_endpoint_m": -0.3051384754990436,
+      "delta_vs_matched_interpolation_m": 2.7203365365080554,
+      "interval_original_pads": {
+        "s1_pad_m": {
+          "sync": [
+            1.0,
+            28.58538632628011,
+            28.58538632628011
+          ],
+          "reveal": [
+            1.0,
+            28.564581221193816,
+            28.564581221193816
+          ]
+        },
+        "s1_p04_pad_m": {
+          "sync": [
+            1.0,
+            22.09312241462178,
+            22.09312241462178
+          ],
+          "reveal": [
+            1.0,
+            22.072317309535485,
+            22.072317309535485
+          ]
+        }
+      }
+    },
+    {
+      "seed": 241003,
+      "architecture": "bigru",
+      "recipe": "continuous_only",
+      "arm": "both",
+      "sync_mae_m": 3.7639892975268805,
+      "mae_m": 3.297916446876524,
+      "delta_vs_sync_m": -0.4660728506503564,
+      "delta_vs_endpoint_m": -0.37267227569722916,
+      "delta_vs_matched_interpolation_m": 3.2232222161369335,
+      "interval_original_pads": {
+        "s1_pad_m": {
+          "sync": [
+            1.0,
+            28.58538632628011,
+            28.58538632628011
+          ],
+          "reveal": [
+            1.0,
+            28.312989907923985,
+            28.312989907923985
+          ]
+        },
+        "s1_p04_pad_m": {
+          "sync": [
+            1.0,
+            22.09312241462178,
+            22.09312241462178
+          ],
+          "reveal": [
+            1.0,
+            21.820725996265654,
+            21.820725996265654
+          ]
+        }
+      }
+    },
+    {
+      "seed": 241003,
+      "architecture": "bigru",
+      "recipe": "three_arm",
+      "arm": "earlier_only",
+      "sync_mae_m": 3.7363380680741782,
+      "mae_m": 3.606106836863485,
+      "delta_vs_sync_m": -0.13023123121069302,
+      "delta_vs_endpoint_m": -0.06448188571026803,
+      "delta_vs_matched_interpolation_m": 3.278101479559729,
+      "interval_original_pads": {
+        "s1_pad_m": {
+          "sync": [
+            1.0,
+            28.26742213392043,
+            28.26742213392043
+          ],
+          "reveal": [
+            1.0,
+            28.05114201965425,
+            28.05114201965425
+          ]
+        },
+        "s1_p04_pad_m": {
+          "sync": [
+            1.0,
+            22.001621540133197,
+            22.001621540133197
+          ],
+          "reveal": [
+            1.0,
+            21.785341425867017,
+            21.785341425867017
+          ]
+        }
+      }
+    },
+    {
+      "seed": 241003,
+      "architecture": "bigru",
+      "recipe": "three_arm",
+      "arm": "later_only",
+      "sync_mae_m": 3.7363380680741782,
+      "mae_m": 3.3540711603918365,
+      "delta_vs_sync_m": -0.38226690768234173,
+      "delta_vs_endpoint_m": -0.31651756218191673,
+      "delta_vs_matched_interpolation_m": 2.7089574498251823,
+      "interval_original_pads": {
+        "s1_pad_m": {
+          "sync": [
+            1.0,
+            28.26742213392043,
+            28.26742213392043
+          ],
+          "reveal": [
+            1.0,
+            28.226631745259386,
+            28.226631745259386
+          ]
+        },
+        "s1_p04_pad_m": {
+          "sync": [
+            1.0,
+            22.001621540133197,
+            22.001621540133197
+          ],
+          "reveal": [
+            1.0,
+            21.96083115147215,
+            21.96083115147215
+          ]
+        }
+      }
+    },
+    {
+      "seed": 241003,
+      "architecture": "bigru",
+      "recipe": "three_arm",
+      "arm": "both",
+      "sync_mae_m": 3.7363380680741782,
+      "mae_m": 3.2238399433612805,
+      "delta_vs_sync_m": -0.5124981247128977,
+      "delta_vs_endpoint_m": -0.4467487792124727,
+      "delta_vs_matched_interpolation_m": 3.14914571262169,
+      "interval_original_pads": {
+        "s1_pad_m": {
+          "sync": [
+            1.0,
+            28.26742213392043,
+            28.26742213392043
+          ],
+          "reveal": [
+            1.0,
+            28.010351665602354,
+            28.010351665602354
+          ]
+        },
+        "s1_p04_pad_m": {
+          "sync": [
+            1.0,
+            22.001621540133197,
+            22.001621540133197
+          ],
+          "reveal": [
+            1.0,
+            21.744551071815117,
+            21.744551071815117
+          ]
+        }
+      }
+    }
+  ]
+}
