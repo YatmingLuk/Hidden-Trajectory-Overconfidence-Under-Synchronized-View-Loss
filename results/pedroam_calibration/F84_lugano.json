@@ -1,0 +1,72 @@
+{
+  "record": "https://zenodo.org/records/20044662",
+  "sample_md5": "4be1f3ad595e89ec43e077bf141aae6e",
+  "sqlite_sha256": "d343b59f9505472fa545fb93ffa4cc35dedbed8510ef84280501bd5da1278fc6",
+  "hat_reference_sample_count": 366,
+  "chair_mocap_sample_count": 370,
+  "reference_span_s": 12.333212416,
+  "platform_position_axis_span_m": [
+    0.005741119384765625,
+    0.004515796899795532,
+    0.001278519630432129
+  ],
+  "diagnostic_input_counts": {
+    "depth1": {
+      "native_records_within_reference_span": 183,
+      "pass_truth_conditioned_geometry_only": 163
+    },
+    "depth2": {
+      "native_records_within_reference_span": 183,
+      "pass_truth_conditioned_geometry_only": 183
+    },
+    "lidar": {
+      "native_records_within_reference_span": 186,
+      "pass_truth_conditioned_geometry_only": 186
+    }
+  },
+  "depth2_to_nearest_scan_header_separation_ms": {
+    "50": 1.711316,
+    "95": 5.4119658000000035,
+    "100": 22.616795
+  },
+  "readiness": {
+    "n_overlapping_windows": 22,
+    "feasibility": {
+      "consistent_geometry_all_cells": 22,
+      "any_signed_equal_counts": 22,
+      "both_signed_equal_counts": 22
+    },
+    "sides": {
+      "-1": 22,
+      "1": 22
+    },
+    "first_two_signed_candidate": {
+      "start_offset_s": 0.25,
+      "midpoint_offset_s": 1.85,
+      "end_offset_s": 3.45,
+      "depth_counts": [
+        5,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "lidar_counts": [
+        8,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ]
+    }
+  },
+  "scored_walks": 0
+}
