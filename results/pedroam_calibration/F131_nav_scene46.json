@@ -1,0 +1,220 @@
+{
+  "annotation_entity_log_minus_stamp_ms": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "annotation_frame_ids": [
+    "grs_rslidar"
+  ],
+  "annotation_identity_support": [
+    {
+      "all_reference_ticks": true,
+      "annotation_rows": 240,
+      "first_s": 0.047420307,
+      "last_s": 23.947310739,
+      "max_internal_gap_ms": 100.385024
+    },
+    {
+      "all_reference_ticks": true,
+      "annotation_rows": 240,
+      "first_s": 0.047420307,
+      "last_s": 23.947310739,
+      "max_internal_gap_ms": 100.385024
+    },
+    {
+      "all_reference_ticks": true,
+      "annotation_rows": 240,
+      "first_s": 0.047420307,
+      "last_s": 23.947310739,
+      "max_internal_gap_ms": 100.385024
+    },
+    {
+      "all_reference_ticks": true,
+      "annotation_rows": 240,
+      "first_s": 0.047420307,
+      "last_s": 23.947310739,
+      "max_internal_gap_ms": 100.385024
+    },
+    {
+      "all_reference_ticks": true,
+      "annotation_rows": 240,
+      "first_s": 0.047420307,
+      "last_s": 23.947310739,
+      "max_internal_gap_ms": 100.385024
+    }
+  ],
+  "decompressed_chunks": 482,
+  "full_duration_s": 249.868011485,
+  "full_message_count": 78053,
+  "mcap_summary_sha256": "b53e04f5356b12581cc5c56b887230737e6cefe497e219b570cf2940b9ef20df",
+  "nearest_log_annotation_to_grs_lidar_ms": [
+    1.702992,
+    1.927546,
+    2.716567,
+    3.676371,
+    4.399273
+  ],
+  "nearest_log_camera_to_onboard_lidar_ms": [
+    0.019105,
+    0.593969,
+    27.501134,
+    42.954217,
+    47.386604
+  ],
+  "nearest_native_camera_to_onboard_lidar_ms": [
+    0.013905,
+    0.963296,
+    29.385243,
+    41.570279,
+    43.808217
+  ],
+  "onboard_lidar_distinct_payloads_per_native_stamp": {
+    "1": 231,
+    "2": 9
+  },
+  "onboard_lidar_message_multiplicity_per_native_stamp": {
+    "2": 240
+  },
+  "onboard_lidar_unique_native_timestamps": 240,
+  "range_bytes": 403294221,
+  "range_end_exclusive": 487367971,
+  "range_sha256": "6d1657ba8a5a5b9f990d597abecf569903410ba873755d58d1257445babfa84d",
+  "range_start": 84073750,
+  "revision": "b878cbb202429a13c8e54525e9d6ff66605182bf",
+  "scene": 46,
+  "scope": "timestamp/topic and persistent external ID preflight only; no onboard identity visibility test, pose transform validation or scoring",
+  "source_bytes": 4178290093,
+  "telemetry_participant_counts": [
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0
+  ],
+  "topic_counts": {
+    "/annotations/pedestrians": 240,
+    "/annotations/robot_pose": 240,
+    "/grs/camera/color/camera_info": 720,
+    "/grs/camera/color/image_raw": 720,
+    "/grs/rslidar_points": 240,
+    "/robot/amcl_pose": 48,
+    "/robot/camera/color/camera_info": 719,
+    "/robot/camera/color/image_raw": 719,
+    "/robot/cmd_vel": 238,
+    "/robot/rslidar_points": 480,
+    "/robot/tf": 2855,
+    "/telemetry/positions": 240
+  },
+  "topics": {
+    "/grs/camera/color/image_raw": {
+      "frame_ids": [
+        "grs_camera_color_optical_frame"
+      ],
+      "log_minus_native_ms": [
+        40.432454,
+        42.239103,
+        52.756842,
+        58.46526,
+        62.002074
+      ],
+      "message_count": 720,
+      "native_interarrival_ms": [
+        33.298254,
+        33.300877,
+        33.308506,
+        33.578754,
+        33.799171
+      ],
+      "offset_drift_ms": -0.179035
+    },
+    "/grs/rslidar_points": {
+      "frame_ids": [
+        "grs_rslidar"
+      ],
+      "log_minus_native_ms": [
+        1.702932,
+        1.927653,
+        2.716598,
+        3.676279,
+        4.399287
+      ],
+      "message_count": 240,
+      "native_interarrival_ms": [
+        99.62821,
+        99.884034,
+        100.001812,
+        100.114203,
+        100.38495
+      ],
+      "offset_drift_ms": -0.402911
+    },
+    "/robot/amcl_pose": {
+      "frame_ids": [
+        "map"
+      ],
+      "log_minus_native_ms": [
+        -15719.509229,
+        -15713.653928,
+        -15711.069987,
+        -15708.367354,
+        -15703.877195
+      ],
+      "message_count": 48,
+      "native_interarrival_ms": [
+        199.652,
+        199.9381,
+        200.014,
+        2179.8264,
+        5799.619
+      ],
+      "offset_drift_ms": 1.208982
+    },
+    "/robot/camera/color/image_raw": {
+      "frame_ids": [
+        "robot_camera_color_optical_frame"
+      ],
+      "log_minus_native_ms": [
+        -15748.556914,
+        -15722.452911,
+        -15718.843901,
+        -15714.462035,
+        -15708.666807
+      ],
+      "message_count": 719,
+      "native_interarrival_ms": [
+        28.809071,
+        32.624948,
+        33.348322,
+        34.078252,
+        37.763834
+      ],
+      "offset_drift_ms": -2.709585
+    },
+    "/robot/rslidar_points": {
+      "frame_ids": [
+        "robot_rslidar"
+      ],
+      "log_minus_native_ms": [
+        -15746.66114,
+        -15745.35378,
+        -15743.318288,
+        -15739.630624,
+        -15733.664775
+      ],
+      "message_count": 480,
+      "native_interarrival_ms": [
+        0.0,
+        0.0,
+        0.0,
+        100.081,
+        101.374
+      ],
+      "offset_drift_ms": 3.957098
+    }
+  },
+  "window_duration_s": 24,
+  "window_start_s": 5
+}

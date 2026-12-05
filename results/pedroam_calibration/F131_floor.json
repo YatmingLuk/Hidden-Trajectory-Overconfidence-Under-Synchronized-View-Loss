@@ -1,0 +1,34 @@
+[
+  {
+    "centroid_height_m": -0.8446058630943298,
+    "chunk": 0,
+    "eligible_points": 8000,
+    "frame": "grs_rslidar",
+    "inliers": 1499,
+    "minus_15_deg_y_tilt_deg": 29.34924824289625,
+    "near_mount_height_counts_by_pitch": {
+      "-15": 261,
+      "0": 116,
+      "15": 1407
+    },
+    "plus_15_deg_y_tilt_deg": 1.2700339205975395,
+    "raw_tilt_deg": 14.370911598205566,
+    "residual_p95_m": 0.0109376460313797
+  },
+  {
+    "centroid_height_m": -0.8727455139160156,
+    "chunk": 250,
+    "eligible_points": 8000,
+    "frame": "grs_rslidar",
+    "inliers": 1440,
+    "minus_15_deg_y_tilt_deg": 29.3477254765188,
+    "near_mount_height_counts_by_pitch": {
+      "-15": 246,
+      "0": 87,
+      "15": 1345
+    },
+    "plus_15_deg_y_tilt_deg": 1.256003724314763,
+    "raw_tilt_deg": 14.3687105178833,
+    "residual_p95_m": 0.012261791154742241
+  }
+]

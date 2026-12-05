@@ -1,0 +1,63 @@
+{
+  "input_files": [
+    "F127_static_score_30ms.json",
+    "F127_dog_like_score_30ms.json",
+    "F129_scores.json"
+  ],
+  "nonnegative_reweighting_cannot_choose_outer": true,
+  "outer_minus_after_components": {
+    "curvature_proxy_m2": 0.20334053246337033,
+    "scatter_proxy_m2": 0.0015133185168993285
+  },
+  "scope": "prior scored cases, no fit or new independent data",
+  "three_recording_reference_sensitivity": [
+    {
+      "always_early_gain_m": 0.1261998850818777,
+      "always_late_gain_m": 0.007213775882622064,
+      "dynamic_outer_gain_vs_after_m": 0.13768433146850767,
+      "oracle_choices": [
+        "near_before",
+        "near_before",
+        "outer_only"
+      ],
+      "reference_shift_ms": -100,
+      "selection_oracle_gain_m": 0.2784381664425074
+    },
+    {
+      "always_early_gain_m": 0.12569542371756373,
+      "always_late_gain_m": 0.007203444884954206,
+      "dynamic_outer_gain_vs_after_m": 0.13778008862735303,
+      "oracle_choices": [
+        "near_before",
+        "near_before",
+        "outer_only"
+      ],
+      "reference_shift_ms": -50,
+      "selection_oracle_gain_m": 0.2779683931019539
+    },
+    {
+      "always_early_gain_m": 0.123954856591371,
+      "always_late_gain_m": 0.007067146668155925,
+      "dynamic_outer_gain_vs_after_m": 0.1382160509583945,
+      "oracle_choices": [
+        "near_before",
+        "near_before",
+        "outer_only"
+      ],
+      "reference_shift_ms": 50,
+      "selection_oracle_gain_m": 0.27638199010455033
+    },
+    {
+      "always_early_gain_m": 0.12261207681478543,
+      "always_late_gain_m": 0.006956136693558064,
+      "dynamic_outer_gain_vs_after_m": 0.13852350765362864,
+      "oracle_choices": [
+        "near_before",
+        "near_before",
+        "outer_only"
+      ],
+      "reference_shift_ms": 100,
+      "selection_oracle_gain_m": 0.27514639769819
+    }
+  ]
+}

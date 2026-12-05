@@ -1,0 +1,78 @@
+{
+  "/connector/tf_static": [
+    {
+      "child": "map",
+      "parent": "grs_rslidar",
+      "rpy_degrees": [
+        0.0,
+        0.0,
+        -18.0
+      ],
+      "translation_m": [
+        3.290594447644449,
+        -0.22800916896370882,
+        -2.0
+      ]
+    }
+  ],
+  "/grs/tf_static": [
+    {
+      "child": "grs_rslidar",
+      "parent": "grs_map",
+      "rpy_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "translation_m": [
+        0.0,
+        0.0,
+        2.17
+      ]
+    },
+    {
+      "child": "grs_camera_color",
+      "parent": "grs_rslidar",
+      "rpy_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "translation_m": [
+        0.04,
+        0.0,
+        -0.07
+      ]
+    },
+    {
+      "child": "grs_camera_color_optical_frame",
+      "parent": "grs_camera_color",
+      "rpy_degrees": [
+        -89.99999846476553,
+        0.0,
+        -89.99999846476553
+      ],
+      "translation_m": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "/robot/tf_static": [
+    {
+      "child": "robot_camera_color_optical_frame",
+      "parent": "camera_link",
+      "rpy_degrees": [
+        -89.99999846476553,
+        0.0,
+        -89.99999846476553
+      ],
+      "translation_m": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ]
+}
