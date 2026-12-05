@@ -1,0 +1,177 @@
+{
+  "source_windows": 9,
+  "source_archive_sha256": "4c8915b835707ba70c412241ecba212f80e595316d53f2593e94c823dedfcab1",
+  "source_readme_sha256": "01c599af45c1c318de52b3577d86892521617e71ddb65ff18616dd5a88e6e473",
+  "p03_archive_sha256": "6ed2e413e4a76ee669e6d96754c0f2562a37ca7a2d0ea584d8defd81df044915",
+  "archived_score_hashes": {
+    "F49_P03_grouped_scores.csv": "7783f5283bf2b1b8b2c9061dd09616599b71c4ff8024b0850f4879e789a2268b",
+    "F48_grouped_holdout_scores.csv": "884cae9fc9bb2c593fd107bc05e0a6d201026b67f3af06aedc6de26d0f4b6fcf",
+    "F67_endpoint_interval.json": "d38fc76ad4672b6079a05339aa20388ffed20c6fed59ba9361eaf017683e568c"
+  },
+  "nominal_coverage": 0.9,
+  "retained_radius_m": 10.201514622462765,
+  "endpoint_radius_m": 13.05064832589596,
+  "panels": {
+    "P03": {
+      "windows": 31,
+      "retained_symmetric": {
+        "coverage": 1.0,
+        "width_m": 20.40302924492553,
+        "median_mae_m": 3.641509064471037,
+        "interval_score_m": 20.40302924492553
+      },
+      "endpoint_symmetric": {
+        "coverage": 1.0,
+        "width_m": 26.10129665179192,
+        "median_mae_m": 3.6705887225737537,
+        "interval_score_m": 26.10129665179192
+      },
+      "f67_endpoint_residual_quantiles": {
+        "coverage": 0.4838709677419355,
+        "width_m": 14.577172224603718,
+        "median_mae_m": 10.201796600625405,
+        "interval_score_m": 44.53645807471669
+      },
+      "frozen_neural_recipe_arm": [
+        {
+          "arm": "sync",
+          "recipe": "continuous_only",
+          "metrics": {
+            "coverage": 1.0,
+            "width_m": 27.334443516993176,
+            "median_mae_m": 3.8329510952496153,
+            "interval_score_m": 27.334443516993176
+          }
+        },
+        {
+          "arm": "sync",
+          "recipe": "three_arm",
+          "metrics": {
+            "coverage": 1.0,
+            "width_m": 26.520368789757235,
+            "median_mae_m": 3.8438390442334285,
+            "interval_score_m": 26.520368789757235
+          }
+        },
+        {
+          "arm": "shifted",
+          "recipe": "continuous_only",
+          "metrics": {
+            "coverage": 1.0,
+            "width_m": 27.385874335901708,
+            "median_mae_m": 3.826417813829659,
+            "interval_score_m": 27.385874335901708
+          }
+        },
+        {
+          "arm": "shifted",
+          "recipe": "three_arm",
+          "metrics": {
+            "coverage": 1.0,
+            "width_m": 26.547012003670027,
+            "median_mae_m": 3.8406384371495306,
+            "interval_score_m": 26.547012003670027
+          }
+        }
+      ],
+      "same_holdout_neural_fit_arm_count": 48,
+      "neural_fits_lower_interval_score": 0,
+      "comparison_range_neural_minus_retained_m": [
+        6.1173395448317045,
+        6.982845090976177
+      ]
+    },
+    "ULISS_S2": {
+      "windows": 26,
+      "retained_symmetric": {
+        "coverage": 1.0,
+        "width_m": 20.40302924492553,
+        "median_mae_m": 1.585527979967128,
+        "interval_score_m": 20.40302924492553
+      },
+      "endpoint_symmetric": {
+        "coverage": 1.0,
+        "width_m": 26.10129665179192,
+        "median_mae_m": 1.7460180692081995,
+        "interval_score_m": 26.10129665179192
+      },
+      "f67_endpoint_residual_quantiles": {
+        "coverage": 0.6538461538461539,
+        "width_m": 14.577172224603718,
+        "median_mae_m": 9.973158684231295,
+        "interval_score_m": 24.397872299589665
+      },
+      "frozen_neural_recipe_arm": [
+        {
+          "arm": "sync",
+          "recipe": "continuous_only",
+          "metrics": {
+            "coverage": 1.0,
+            "width_m": 27.345857569774612,
+            "median_mae_m": 2.0511868081808826,
+            "interval_score_m": 27.345857569774612
+          }
+        },
+        {
+          "arm": "sync",
+          "recipe": "three_arm",
+          "metrics": {
+            "coverage": 1.0,
+            "width_m": 26.58372078622825,
+            "median_mae_m": 1.9918738563041418,
+            "interval_score_m": 26.58372078622825
+          }
+        },
+        {
+          "arm": "shifted",
+          "recipe": "continuous_only",
+          "metrics": {
+            "coverage": 1.0,
+            "width_m": 27.412256543343375,
+            "median_mae_m": 2.0425652598389936,
+            "interval_score_m": 27.412256543343375
+          }
+        },
+        {
+          "arm": "shifted",
+          "recipe": "three_arm",
+          "metrics": {
+            "coverage": 1.0,
+            "width_m": 26.617941298866228,
+            "median_mae_m": 1.9988741888312738,
+            "interval_score_m": 26.617941298866228
+          }
+        }
+      ],
+      "same_holdout_neural_fit_arm_count": 48,
+      "neural_fits_lower_interval_score": 0,
+      "comparison_range_neural_minus_retained_m": [
+        6.180691541302718,
+        7.009227298417844
+      ],
+      "retained_by_walk": {
+        "TEST_04": {
+          "windows": 7,
+          "coverage": 1.0,
+          "width_m": 20.40302924492553,
+          "median_mae_m": 1.8361859891744496,
+          "interval_score_m": 20.40302924492553
+        },
+        "TEST_05": {
+          "windows": 7,
+          "coverage": 1.0,
+          "width_m": 20.40302924492553,
+          "median_mae_m": 1.1319096686182344,
+          "interval_score_m": 20.40302924492553
+        },
+        "TEST_06": {
+          "windows": 12,
+          "coverage": 1.0,
+          "width_m": 20.40302924492553,
+          "median_mae_m": 1.7039214895497117,
+          "interval_score_m": 20.40302924492553
+        }
+      }
+    }
+  }
+}
