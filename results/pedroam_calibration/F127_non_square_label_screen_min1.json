@@ -1,0 +1,82 @@
+{
+  "centers_per_identity": 166,
+  "identities": {
+    "0": 510,
+    "1": 397
+  },
+  "identity_centers_also_index_supported": 4,
+  "identity_centers_with_label_support": 13,
+  "minimum_labels_each_region": 1,
+  "nearest": [
+    {
+      "class_id": 1,
+      "elapsed_center_s": 85.0,
+      "label_counts": [
+        19,
+        1,
+        3,
+        2
+      ],
+      "rig_indexed_counts": [
+        70,
+        136,
+        134,
+        67
+      ],
+      "target_indexed_near_midpoint": 53
+    },
+    {
+      "class_id": 1,
+      "elapsed_center_s": 85.5,
+      "label_counts": [
+        17,
+        1,
+        4,
+        1
+      ],
+      "rig_indexed_counts": [
+        72,
+        138,
+        133,
+        70
+      ],
+      "target_indexed_near_midpoint": 60
+    },
+    {
+      "class_id": 1,
+      "elapsed_center_s": 94.5,
+      "label_counts": [
+        2,
+        6,
+        5,
+        1
+      ],
+      "rig_indexed_counts": [
+        72,
+        138,
+        139,
+        69
+      ],
+      "target_indexed_near_midpoint": 59
+    },
+    {
+      "class_id": 1,
+      "elapsed_center_s": 95.0,
+      "label_counts": [
+        1,
+        3,
+        5,
+        1
+      ],
+      "rig_indexed_counts": [
+        70,
+        135,
+        138,
+        72
+      ],
+      "target_indexed_near_midpoint": 55
+    }
+  ],
+  "rgb_frames": 2984,
+  "scope": "camera label geometry and bag index only; no claim about LiDAR support or independent walks"
+}

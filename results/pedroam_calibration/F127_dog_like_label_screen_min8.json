@@ -1,0 +1,13 @@
+{
+  "centers_per_identity": 468,
+  "identities": {
+    "0": 890,
+    "1": 663
+  },
+  "identity_centers_also_index_supported": 0,
+  "identity_centers_with_label_support": 0,
+  "minimum_labels_each_region": 8,
+  "nearest": [],
+  "rgb_frames": 7382,
+  "scope": "camera label geometry and bag index only; no claim about LiDAR support or independent walks"
+}

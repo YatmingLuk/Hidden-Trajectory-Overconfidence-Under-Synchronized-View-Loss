@@ -1,0 +1,154 @@
+{
+  "anchors": {
+    "0": {
+      "anchors": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "stage_counts": [
+        {
+          "box_geometry": 0,
+          "candidate_cloud": 12,
+          "depth_run": 0,
+          "identity": 12,
+          "point_support": 0,
+          "time_pair": 12,
+          "window_time": 0
+        },
+        {
+          "box_geometry": 0,
+          "candidate_cloud": 11,
+          "depth_run": 0,
+          "identity": 11,
+          "point_support": 0,
+          "time_pair": 11,
+          "window_time": 0
+        },
+        {
+          "box_geometry": 0,
+          "candidate_cloud": 11,
+          "depth_run": 0,
+          "identity": 11,
+          "point_support": 0,
+          "time_pair": 11,
+          "window_time": 0
+        },
+        {
+          "box_geometry": 0,
+          "candidate_cloud": 12,
+          "depth_run": 0,
+          "identity": 12,
+          "point_support": 0,
+          "time_pair": 12,
+          "window_time": 0
+        }
+      ]
+    },
+    "1": {
+      "anchors": [
+        {
+          "cloud_to_label_ms": 11.084001,
+          "image_minus_cloud_header_after_epoch_ms": 51.518395,
+          "n": 198,
+          "point_offsets_ms": [
+            26.226456,
+            62.602396,
+            102.578712
+          ],
+          "t_s": -11.952726515,
+          "wanted_s": -12
+        },
+        {
+          "cloud_to_label_ms": -3.071676,
+          "image_minus_cloud_header_after_epoch_ms": 69.4429,
+          "n": 218,
+          "point_offsets_ms": [
+            26.400864,
+            66.371224,
+            102.770912
+          ],
+          "t_s": -4.063495192,
+          "wanted_s": -4
+        },
+        {
+          "cloud_to_label_ms": 10.120345,
+          "image_minus_cloud_header_after_epoch_ms": 49.047227,
+          "n": 136,
+          "point_offsets_ms": [
+            22.840224,
+            59.167572,
+            106.452624
+          ],
+          "t_s": 3.941947829,
+          "wanted_s": 4
+        },
+        {
+          "cloud_to_label_ms": 23.921889,
+          "image_minus_cloud_header_after_epoch_ms": 49.857431,
+          "n": 183,
+          "point_offsets_ms": [
+            19.262248,
+            73.77932,
+            110.172248
+          ],
+          "t_s": 11.969206373,
+          "wanted_s": 12
+        }
+      ],
+      "stage_counts": [
+        {
+          "box_geometry": 10,
+          "candidate_cloud": 12,
+          "depth_run": 10,
+          "identity": 12,
+          "point_support": 10,
+          "time_pair": 12,
+          "window_time": 5
+        },
+        {
+          "box_geometry": 5,
+          "candidate_cloud": 11,
+          "depth_run": 5,
+          "identity": 11,
+          "point_support": 5,
+          "time_pair": 11,
+          "window_time": 5
+        },
+        {
+          "box_geometry": 9,
+          "candidate_cloud": 11,
+          "depth_run": 9,
+          "identity": 9,
+          "point_support": 9,
+          "time_pair": 11,
+          "window_time": 8
+        },
+        {
+          "box_geometry": 10,
+          "candidate_cloud": 12,
+          "depth_run": 10,
+          "identity": 10,
+          "point_support": 10,
+          "time_pair": 12,
+          "window_time": 3
+        }
+      ]
+    }
+  },
+  "bag_name": "static",
+  "byte_range": [
+    227944976,
+    589146265
+  ],
+  "counts": {
+    "0": 0,
+    "1": 4
+  },
+  "position_lock_sha256": "340a48ea14328bde850c585610cfd6f1c86e1fa97fcb4c0a23e4675247e01ddb",
+  "selected_class": "1",
+  "target_elapsed_s": 28.0,
+  "target_subject_pose_accessed": false,
+  "vicon_median_receive_minus_header_ns": 6091920
+}

@@ -1,0 +1,182 @@
+{
+  "anchors": {
+    "0": {
+      "anchors": [
+        {
+          "cloud_to_label_ms": 8.432609,
+          "image_minus_cloud_header_after_epoch_ms": 68.863187,
+          "n": 220,
+          "point_offsets_ms": [
+            26.499248,
+            77.295796,
+            117.267064
+          ],
+          "t_s": -11.4476901,
+          "wanted_s": -12
+        },
+        {
+          "cloud_to_label_ms": 9.465306,
+          "image_minus_cloud_header_after_epoch_ms": 60.789966,
+          "n": 220,
+          "point_offsets_ms": [
+            19.391848,
+            70.255272,
+            110.343616
+          ],
+          "t_s": -4.459562403,
+          "wanted_s": -4
+        },
+        {
+          "cloud_to_label_ms": 0.239216,
+          "image_minus_cloud_header_after_epoch_ms": 62.566744,
+          "n": 168,
+          "point_offsets_ms": [
+            19.159376,
+            62.80596,
+            110.06
+          ],
+          "t_s": 4.054374507,
+          "wanted_s": 4
+        },
+        {
+          "cloud_to_label_ms": -6.672906,
+          "image_minus_cloud_header_after_epoch_ms": 69.65045,
+          "n": 352,
+          "point_offsets_ms": [
+            1.232416,
+            62.977544,
+            124.854928
+          ],
+          "t_s": 11.940008385,
+          "wanted_s": 12
+        }
+      ],
+      "stage_counts": [
+        {
+          "box_geometry": 6,
+          "candidate_cloud": 12,
+          "depth_run": 6,
+          "identity": 8,
+          "point_support": 6,
+          "time_pair": 12,
+          "window_time": 1
+        },
+        {
+          "box_geometry": 2,
+          "candidate_cloud": 12,
+          "depth_run": 2,
+          "identity": 4,
+          "point_support": 2,
+          "time_pair": 12,
+          "window_time": 2
+        },
+        {
+          "box_geometry": 3,
+          "candidate_cloud": 11,
+          "depth_run": 3,
+          "identity": 11,
+          "point_support": 3,
+          "time_pair": 11,
+          "window_time": 3
+        },
+        {
+          "box_geometry": 3,
+          "candidate_cloud": 11,
+          "depth_run": 3,
+          "identity": 10,
+          "point_support": 3,
+          "time_pair": 11,
+          "window_time": 3
+        }
+      ]
+    },
+    "1": {
+      "anchors": [
+        null,
+        {
+          "cloud_to_label_ms": 4.829089,
+          "image_minus_cloud_header_after_epoch_ms": 61.433687,
+          "n": 379,
+          "point_offsets_ms": [
+            11.716672,
+            66.262776,
+            117.204528
+          ],
+          "t_s": -3.95481562,
+          "wanted_s": -4
+        },
+        null,
+        null
+      ],
+      "stage_counts": [
+        {
+          "box_geometry": 1,
+          "candidate_cloud": 12,
+          "depth_run": 1,
+          "identity": 12,
+          "point_support": 1,
+          "time_pair": 12,
+          "window_time": 0
+        },
+        {
+          "box_geometry": 10,
+          "candidate_cloud": 12,
+          "depth_run": 10,
+          "identity": 12,
+          "point_support": 10,
+          "time_pair": 12,
+          "window_time": 8
+        },
+        {
+          "box_geometry": 0,
+          "candidate_cloud": 11,
+          "depth_run": 0,
+          "identity": 5,
+          "point_support": 0,
+          "time_pair": 11,
+          "window_time": 0
+        },
+        {
+          "box_geometry": 1,
+          "candidate_cloud": 11,
+          "depth_run": 1,
+          "identity": 11,
+          "point_support": 1,
+          "time_pair": 11,
+          "window_time": 0
+        }
+      ]
+    }
+  },
+  "bag_name": "dog_like",
+  "byte_range": [
+    [
+      [
+        4831307094,
+        4906335912
+      ],
+      [
+        5048620893,
+        5089043572
+      ],
+      [
+        5215776294,
+        5262306036
+      ],
+      [
+        5412813968,
+        5475955319
+      ]
+    ],
+    null
+  ],
+  "counts": {
+    "0": 4,
+    "1": 1
+  },
+  "position_lock_sha256": "b65e2e8a402630f5253359c12e4d0e75645f79536b5ff7201f1bcf5a98e7031d",
+  "selected_class": "0",
+  "target_elapsed_s": 194.0,
+  "target_subject_pose_accessed": false,
+  "vicon_median_receive_minus_header_ns": 5912642
+}

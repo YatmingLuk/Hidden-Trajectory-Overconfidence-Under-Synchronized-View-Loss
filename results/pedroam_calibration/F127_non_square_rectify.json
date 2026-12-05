@@ -1,0 +1,44 @@
+{
+  "image_pairs": [
+    {
+      "frame_ordinal": 50,
+      "raw_encoding": "rgb8",
+      "width": 346,
+      "height": 260,
+      "mae_same_pixels": 21.47166368389655,
+      "mae_pinhole_K_undistort": 1.8231434630402643
+    },
+    {
+      "frame_ordinal": 200,
+      "raw_encoding": "rgb8",
+      "width": 346,
+      "height": 260,
+      "mae_same_pixels": 19.208688633891285,
+      "mae_pinhole_K_undistort": 1.9112859791878056
+    },
+    {
+      "frame_ordinal": 350,
+      "raw_encoding": "rgb8",
+      "width": 346,
+      "height": 260,
+      "mae_same_pixels": 19.017071972488335,
+      "mae_pinhole_K_undistort": 1.7544026132038717
+    },
+    {
+      "frame_ordinal": 500,
+      "raw_encoding": "rgb8",
+      "width": 346,
+      "height": 260,
+      "mae_same_pixels": 23.383250868512473,
+      "mae_pinhole_K_undistort": 2.164713526780704
+    },
+    {
+      "frame_ordinal": 650,
+      "raw_encoding": "rgb8",
+      "width": 346,
+      "height": 260,
+      "mae_same_pixels": 18.588342632557815,
+      "mae_pinhole_K_undistort": 1.8453611396612781
+    }
+  ]
+}
