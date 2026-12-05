@@ -104,3 +104,4 @@ def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument("vienna",type=Path);p.add_argument("p04",type=Path);p.add_argument("out",type=Path);a=p.parse_args()
     a.out.write_text(json.dumps(run(*load_source(a.vienna,a.p04)),sort_keys=True,separators=(",",":"),allow_nan=False)+"\n")
 if __name__=="__main__":main()
+

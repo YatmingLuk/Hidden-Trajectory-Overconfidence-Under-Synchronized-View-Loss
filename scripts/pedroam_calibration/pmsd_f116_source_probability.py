@@ -114,3 +114,4 @@ def main():
     data=dict(scope="source-only: two training rigs, one left out per fit; no prospective holdout",source_walks=real(a.source),learned_control=control())
     a.output.write_text(json.dumps(data,sort_keys=True,separators=(",",":"))+"\n")
 if __name__=="__main__":main()
+

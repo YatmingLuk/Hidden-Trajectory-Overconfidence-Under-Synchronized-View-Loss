@@ -180,3 +180,4 @@ def main():
     args.output.write_text(json.dumps(result,separators=(",",":"),sort_keys=True)+"\n")
 if __name__=="__main__":
     main()
+
