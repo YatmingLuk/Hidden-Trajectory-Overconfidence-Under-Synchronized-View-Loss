@@ -1,0 +1,115 @@
+{
+  "f62_sha256": "4e3fd56131ee3313356a081180c0b1e64ea71d8fa5723547d83e1e90581c288c",
+  "archived_walks": 1,
+  "archived_windows": 9,
+  "common_windows": 8,
+  "reference_epoch_spacing_s": 1,
+  "smallest_positive_score_weight": 0.005208333333333333,
+  "coverage_and_width_by_branch": {
+    "nominal_robust_subset": {
+      "raw": {
+        "coverage_range": [
+          1.0,
+          1.0
+        ],
+        "width_range_m": [
+          6.254374,
+          7.204312
+        ]
+      },
+      "s1": {
+        "coverage_range": [
+          1.0,
+          1.0
+        ],
+        "width_range_m": [
+          26.496436,
+          27.489702
+        ]
+      },
+      "s1_p04": {
+        "coverage_range": [
+          1.0,
+          1.0
+        ],
+        "width_range_m": [
+          21.791281,
+          21.984828
+        ]
+      }
+    },
+    "rover_label_minus_1s": {
+      "raw": {
+        "coverage_range": [
+          0.784722,
+          0.8125
+        ],
+        "width_range_m": [
+          6.254374,
+          7.204312
+        ]
+      },
+      "s1": {
+        "coverage_range": [
+          1.0,
+          1.0
+        ],
+        "width_range_m": [
+          26.496436,
+          27.489702
+        ]
+      },
+      "s1_p04": {
+        "coverage_range": [
+          1.0,
+          1.0
+        ],
+        "width_range_m": [
+          21.791281,
+          21.984828
+        ]
+      }
+    },
+    "rover_label_plus_1s": {
+      "raw": {
+        "coverage_range": [
+          0.8125,
+          0.895833
+        ],
+        "width_range_m": [
+          6.254374,
+          7.204312
+        ]
+      },
+      "s1": {
+        "coverage_range": [
+          1.0,
+          1.0
+        ],
+        "width_range_m": [
+          26.496436,
+          27.489702
+        ]
+      },
+      "s1_p04": {
+        "coverage_range": [
+          1.0,
+          1.0
+        ],
+        "width_range_m": [
+          21.791281,
+          21.984828
+        ]
+      }
+    }
+  },
+  "reduction_in_width_and_proper_score_m": {
+    "continuous_only": 5.52254,
+    "three_arm": 4.70515
+  },
+  "all_targets_covered_for_every_constant_reference_label_shift_from_minus_1_to_plus_1_s": {
+    "s1": true,
+    "s1_p04": true
+  },
+  "interpretation": "Label-only stress with linear fixed-reference interpolation; not a verified bound on clock error."
+}
