@@ -1,0 +1,1109 @@
+{
+  "all_four_common_support": {
+    "-1/shift": {
+      "each_rig": {
+        "13": {
+          "diffs": {
+            "native_minus_coarse": {
+              "brier": -0.001466834816250162,
+              "log_loss": -0.00272575104095113
+            },
+            "native_minus_placebo": {
+              "brier": -0.0010406897191614695,
+              "log_loss": -0.0018123913488049316
+            },
+            "placebo_minus_coarse": {
+              "brier": -0.0004261450970886926,
+              "log_loss": -0.0009133596921461984
+            }
+          },
+          "donor_windows_total": 115,
+          "matched_windows": 5,
+          "mean_absolute_probability_movement": {
+            "native": 0.0039860841635341645,
+            "placebo": 0.005014073667771166
+          },
+          "one_donor_rig": 0,
+          "scores": {
+            "coarse": {
+              "brier": 0.12229163094106994,
+              "log_loss": 0.42356207417114805
+            },
+            "native": {
+              "brier": 0.12082479612481975,
+              "log_loss": 0.4208363231301969
+            },
+            "placebo": {
+              "brier": 0.12186548584398124,
+              "log_loss": 0.42264871447900176
+            }
+          },
+          "two_donor_rigs": 5
+        },
+        "24": {
+          "diffs": {
+            "native_minus_coarse": {
+              "brier": -0.0005706290750394231,
+              "log_loss": -9.662633418374264e-05
+            },
+            "native_minus_placebo": {
+              "brier": -0.0005691690643441613,
+              "log_loss": -0.0003550904852326501
+            },
+            "placebo_minus_coarse": {
+              "brier": -1.4600106952618913e-06,
+              "log_loss": 0.0002584641510489074
+            }
+          },
+          "donor_windows_total": 196,
+          "matched_windows": 14,
+          "mean_absolute_probability_movement": {
+            "native": 0.004323224601450999,
+            "placebo": 0.004437435899734427
+          },
+          "one_donor_rig": 0,
+          "scores": {
+            "coarse": {
+              "brier": 0.25747328293977595,
+              "log_loss": 0.717989090036666
+            },
+            "native": {
+              "brier": 0.2569026538647366,
+              "log_loss": 0.7178924637024823
+            },
+            "placebo": {
+              "brier": 0.25747182292908066,
+              "log_loss": 0.7182475541877148
+            }
+          },
+          "two_donor_rigs": 14
+        },
+        "33": {
+          "diffs": {
+            "native_minus_coarse": {
+              "brier": 0.002569155876470494,
+              "log_loss": 0.005598288931511193
+            },
+            "native_minus_placebo": {
+              "brier": 0.001661366140524527,
+              "log_loss": 0.0037844965968968883
+            },
+            "placebo_minus_coarse": {
+              "brier": 0.0009077897359459669,
+              "log_loss": 0.0018137923346143046
+            }
+          },
+          "donor_windows_total": 171,
+          "matched_windows": 9,
+          "mean_absolute_probability_movement": {
+            "native": 0.005294905344752838,
+            "placebo": 0.004247098215030218
+          },
+          "one_donor_rig": 0,
+          "scores": {
+            "coarse": {
+              "brier": 0.2426387350155126,
+              "log_loss": 0.6700700533580036
+            },
+            "native": {
+              "brier": 0.24520789089198308,
+              "log_loss": 0.6756683422895144
+            },
+            "placebo": {
+              "brier": 0.24354652475145855,
+              "log_loss": 0.6718838456926178
+            }
+          },
+          "two_donor_rigs": 9
+        }
+      },
+      "equal_rig": {
+        "diffs": {
+          "native_minus_coarse": {
+            "brier": 0.00017723066172696953,
+            "log_loss": 0.0009253038521254401
+          },
+          "native_minus_placebo": {
+            "brier": 1.7169119006298706e-05,
+            "log_loss": 0.0005390049209531021
+          },
+          "placebo_minus_coarse": {
+            "brier": 0.0001600615427206708,
+            "log_loss": 0.00038629893117233784
+          }
+        },
+        "rigs": 3,
+        "windows": 28
+      }
+    },
+    "-1/sync": {
+      "each_rig": {
+        "13": {
+          "diffs": {
+            "native_minus_coarse": {
+              "brier": -0.002588950302063417,
+              "log_loss": -0.006480897754032333
+            },
+            "native_minus_placebo": {
+              "brier": -0.00215341079487258,
+              "log_loss": -0.005551414355369444
+            },
+            "placebo_minus_coarse": {
+              "brier": -0.0004355395071908366,
+              "log_loss": -0.0009294833986628892
+            }
+          },
+          "donor_windows_total": 115,
+          "matched_windows": 5,
+          "mean_absolute_probability_movement": {
+            "native": 0.00463900179693687,
+            "placebo": 0.0042333800163555455
+          },
+          "one_donor_rig": 0,
+          "scores": {
+            "coarse": {
+              "brier": 0.12229163094106994,
+              "log_loss": 0.42356207417114805
+            },
+            "native": {
+              "brier": 0.1197026806390065,
+              "log_loss": 0.41708117641711573
+            },
+            "placebo": {
+              "brier": 0.1218560914338791,
+              "log_loss": 0.4226325907724851
+            }
+          },
+          "two_donor_rigs": 5
+        },
+        "24": {
+          "diffs": {
+            "native_minus_coarse": {
+              "brier": 0.001111103117980117,
+              "log_loss": 0.0034385164851105693
+            },
+            "native_minus_placebo": {
+              "brier": 0.001091538606978854,
+              "log_loss": 0.003319689357626082
+            },
+            "placebo_minus_coarse": {
+              "brier": 1.9564511001262823e-05,
+              "log_loss": 0.00011882712748448718
+            }
+          },
+          "donor_windows_total": 196,
+          "matched_windows": 14,
+          "mean_absolute_probability_movement": {
+            "native": 0.0053855700041037695,
+            "placebo": 0.0037683629168002324
+          },
+          "one_donor_rig": 0,
+          "scores": {
+            "coarse": {
+              "brier": 0.25747328293977595,
+              "log_loss": 0.717989090036666
+            },
+            "native": {
+              "brier": 0.2585843860577561,
+              "log_loss": 0.7214276065217764
+            },
+            "placebo": {
+              "brier": 0.2574928474507772,
+              "log_loss": 0.7181079171641503
+            }
+          },
+          "two_donor_rigs": 14
+        },
+        "33": {
+          "diffs": {
+            "native_minus_coarse": {
+              "brier": -0.0001449381291771234,
+              "log_loss": -0.0005260736971563299
+            },
+            "native_minus_placebo": {
+              "brier": -0.00019673334192365862,
+              "log_loss": -0.0006554342076564487
+            },
+            "placebo_minus_coarse": {
+              "brier": 5.1795212746535207e-05,
+              "log_loss": 0.00012936051050011868
+            }
+          },
+          "donor_windows_total": 171,
+          "matched_windows": 9,
+          "mean_absolute_probability_movement": {
+            "native": 0.0024427886712438274,
+            "placebo": 0.005400517160537025
+          },
+          "one_donor_rig": 0,
+          "scores": {
+            "coarse": {
+              "brier": 0.2426387350155126,
+              "log_loss": 0.6700700533580036
+            },
+            "native": {
+              "brier": 0.24249379688633546,
+              "log_loss": 0.6695439796608471
+            },
+            "placebo": {
+              "brier": 0.2426905302282591,
+              "log_loss": 0.6701994138685036
+            }
+          },
+          "two_donor_rigs": 9
+        }
+      },
+      "equal_rig": {
+        "diffs": {
+          "native_minus_coarse": {
+            "brier": -0.0005409284377534744,
+            "log_loss": -0.001189484988692698
+          },
+          "native_minus_placebo": {
+            "brier": -0.0004195351766057949,
+            "log_loss": -0.0009623864017999369
+          },
+          "placebo_minus_coarse": {
+            "brier": -0.00012139326114767953,
+            "log_loss": -0.0002270985868927611
+          }
+        },
+        "rigs": 3,
+        "windows": 28
+      }
+    },
+    "1/shift": {
+      "each_rig": {
+        "13": {
+          "diffs": {
+            "native_minus_coarse": {
+              "brier": -0.003959198015113895,
+              "log_loss": -0.009305929680708359
+            },
+            "native_minus_placebo": {
+              "brier": -0.0036745004823942355,
+              "log_loss": -0.008694227375783214
+            },
+            "placebo_minus_coarse": {
+              "brier": -0.00028469753271965906,
+              "log_loss": -0.0006117023049251435
+            }
+          },
+          "donor_windows_total": 115,
+          "matched_windows": 5,
+          "mean_absolute_probability_movement": {
+            "native": 0.006379156168825395,
+            "placebo": 0.004785736843899302
+          },
+          "one_donor_rig": 0,
+          "scores": {
+            "coarse": {
+              "brier": 0.12417717208868762,
+              "log_loss": 0.4290816602344445
+            },
+            "native": {
+              "brier": 0.12021797407357371,
+              "log_loss": 0.4197757305537362
+            },
+            "placebo": {
+              "brier": 0.12389247455596794,
+              "log_loss": 0.42846995792951936
+            }
+          },
+          "two_donor_rigs": 5
+        },
+        "24": {
+          "diffs": {
+            "native_minus_coarse": {
+              "brier": 0.0023009796678051717,
+              "log_loss": 0.006214642728752694
+            },
+            "native_minus_placebo": {
+              "brier": 0.0022982846112565756,
+              "log_loss": 0.005898765615086422
+            },
+            "placebo_minus_coarse": {
+              "brier": 2.695056548596142e-06,
+              "log_loss": 0.00031587711366627095
+            }
+          },
+          "donor_windows_total": 196,
+          "matched_windows": 14,
+          "mean_absolute_probability_movement": {
+            "native": 0.005426795532400737,
+            "placebo": 0.004982307972426945
+          },
+          "one_donor_rig": 0,
+          "scores": {
+            "coarse": {
+              "brier": 0.2498705014804583,
+              "log_loss": 0.702989975874523
+            },
+            "native": {
+              "brier": 0.25217148114826343,
+              "log_loss": 0.7092046186032757
+            },
+            "placebo": {
+              "brier": 0.24987319653700688,
+              "log_loss": 0.7033058529881894
+            }
+          },
+          "two_donor_rigs": 14
+        },
+        "33": {
+          "diffs": {
+            "native_minus_coarse": {
+              "brier": -0.00014397166821631066,
+              "log_loss": -0.0005395080851817724
+            },
+            "native_minus_placebo": {
+              "brier": -0.000590793353931883,
+              "log_loss": -0.0014623170578206834
+            },
+            "placebo_minus_coarse": {
+              "brier": 0.0004468216857155723,
+              "log_loss": 0.000922808972638911
+            }
+          },
+          "donor_windows_total": 171,
+          "matched_windows": 9,
+          "mean_absolute_probability_movement": {
+            "native": 0.0034814041177919828,
+            "placebo": 0.0060743126651788895
+          },
+          "one_donor_rig": 0,
+          "scores": {
+            "coarse": {
+              "brier": 0.24515118590154483,
+              "log_loss": 0.6747394505388917
+            },
+            "native": {
+              "brier": 0.2450072142333285,
+              "log_loss": 0.67419994245371
+            },
+            "placebo": {
+              "brier": 0.24559800758726036,
+              "log_loss": 0.6756622595115306
+            }
+          },
+          "two_donor_rigs": 9
+        }
+      },
+      "equal_rig": {
+        "diffs": {
+          "native_minus_coarse": {
+            "brier": -0.0006007300051750114,
+            "log_loss": -0.0012102650123791458
+          },
+          "native_minus_placebo": {
+            "brier": -0.0006556697416898477,
+            "log_loss": -0.0014192596061724917
+          },
+          "placebo_minus_coarse": {
+            "brier": 5.4939736514836455e-05,
+            "log_loss": 0.00020899459379334617
+          }
+        },
+        "rigs": 3,
+        "windows": 28
+      }
+    },
+    "1/sync": {
+      "each_rig": {
+        "13": {
+          "diffs": {
+            "native_minus_coarse": {
+              "brier": -0.00046269387082051723,
+              "log_loss": -0.0007673386383023506
+            },
+            "native_minus_placebo": {
+              "brier": 0.0006978682195203353,
+              "log_loss": 0.0016514316522964311
+            },
+            "placebo_minus_coarse": {
+              "brier": -0.0011605620903408526,
+              "log_loss": -0.002418770290598782
+            }
+          },
+          "donor_windows_total": 115,
+          "matched_windows": 5,
+          "mean_absolute_probability_movement": {
+            "native": 0.0031043178078055565,
+            "placebo": 0.004456337324867778
+          },
+          "one_donor_rig": 0,
+          "scores": {
+            "coarse": {
+              "brier": 0.12417717208868762,
+              "log_loss": 0.4290816602344445
+            },
+            "native": {
+              "brier": 0.1237144782178671,
+              "log_loss": 0.4283143215961422
+            },
+            "placebo": {
+              "brier": 0.12301660999834674,
+              "log_loss": 0.4266628899438457
+            }
+          },
+          "two_donor_rigs": 5
+        },
+        "24": {
+          "diffs": {
+            "native_minus_coarse": {
+              "brier": -0.0018688015164733882,
+              "log_loss": -0.0030845668904584795
+            },
+            "native_minus_placebo": {
+              "brier": -0.001869962021155133,
+              "log_loss": -0.0031987922900888316
+            },
+            "placebo_minus_coarse": {
+              "brier": 1.1605046817448578e-06,
+              "log_loss": 0.00011422539963035216
+            }
+          },
+          "donor_windows_total": 196,
+          "matched_windows": 14,
+          "mean_absolute_probability_movement": {
+            "native": 0.005361407285016902,
+            "placebo": 0.003064253890090304
+          },
+          "one_donor_rig": 0,
+          "scores": {
+            "coarse": {
+              "brier": 0.2498705014804583,
+              "log_loss": 0.702989975874523
+            },
+            "native": {
+              "brier": 0.24800169996398488,
+              "log_loss": 0.6999054089840645
+            },
+            "placebo": {
+              "brier": 0.24987166198514005,
+              "log_loss": 0.7031042012741535
+            }
+          },
+          "two_donor_rigs": 14
+        },
+        "33": {
+          "diffs": {
+            "native_minus_coarse": {
+              "brier": 0.00257996070934889,
+              "log_loss": 0.005807381886882176
+            },
+            "native_minus_placebo": {
+              "brier": 0.001555498629481112,
+              "log_loss": 0.0037446174757890588
+            },
+            "placebo_minus_coarse": {
+              "brier": 0.0010244620798677783,
+              "log_loss": 0.0020627644110931174
+            }
+          },
+          "donor_windows_total": 171,
+          "matched_windows": 9,
+          "mean_absolute_probability_movement": {
+            "native": 0.0034765591090315795,
+            "placebo": 0.004085644183334441
+          },
+          "one_donor_rig": 0,
+          "scores": {
+            "coarse": {
+              "brier": 0.24515118590154483,
+              "log_loss": 0.6747394505388917
+            },
+            "native": {
+              "brier": 0.24773114661089368,
+              "log_loss": 0.680546832425774
+            },
+            "placebo": {
+              "brier": 0.24617564798141256,
+              "log_loss": 0.6768022149499848
+            }
+          },
+          "two_donor_rigs": 9
+        }
+      },
+      "equal_rig": {
+        "diffs": {
+          "native_minus_coarse": {
+            "brier": 8.282177401832816e-05,
+            "log_loss": 0.0006518254527071151
+          },
+          "native_minus_placebo": {
+            "brier": 0.0001278016092821048,
+            "log_loss": 0.000732418945998886
+          },
+          "placebo_minus_coarse": {
+            "brier": -4.497983526377652e-05,
+            "log_loss": -8.059349329177076e-05
+          }
+        },
+        "rigs": 3,
+        "windows": 28
+      }
+    }
+  },
+  "branch_specific": {
+    "-1/shift": {
+      "each_rig": {
+        "13": {
+          "diffs": {
+            "native_minus_coarse": {
+              "brier": -0.001466834816250162,
+              "log_loss": -0.00272575104095113
+            },
+            "native_minus_placebo": {
+              "brier": -0.0010406897191614695,
+              "log_loss": -0.0018123913488049316
+            },
+            "placebo_minus_coarse": {
+              "brier": -0.0004261450970886926,
+              "log_loss": -0.0009133596921461984
+            }
+          },
+          "donor_windows_total": 115,
+          "matched_windows": 5,
+          "mean_absolute_probability_movement": {
+            "native": 0.0039860841635341645,
+            "placebo": 0.005014073667771166
+          },
+          "one_donor_rig": 0,
+          "scores": {
+            "coarse": {
+              "brier": 0.12229163094106994,
+              "log_loss": 0.42356207417114805
+            },
+            "native": {
+              "brier": 0.12082479612481975,
+              "log_loss": 0.4208363231301969
+            },
+            "placebo": {
+              "brier": 0.12186548584398124,
+              "log_loss": 0.42264871447900176
+            }
+          },
+          "two_donor_rigs": 5
+        },
+        "24": {
+          "diffs": {
+            "native_minus_coarse": {
+              "brier": -0.0005706290750394231,
+              "log_loss": -9.662633418374264e-05
+            },
+            "native_minus_placebo": {
+              "brier": -0.0005691690643441613,
+              "log_loss": -0.0003550904852326501
+            },
+            "placebo_minus_coarse": {
+              "brier": -1.4600106952618913e-06,
+              "log_loss": 0.0002584641510489074
+            }
+          },
+          "donor_windows_total": 196,
+          "matched_windows": 14,
+          "mean_absolute_probability_movement": {
+            "native": 0.004323224601450999,
+            "placebo": 0.004437435899734427
+          },
+          "one_donor_rig": 0,
+          "scores": {
+            "coarse": {
+              "brier": 0.25747328293977595,
+              "log_loss": 0.717989090036666
+            },
+            "native": {
+              "brier": 0.2569026538647366,
+              "log_loss": 0.7178924637024823
+            },
+            "placebo": {
+              "brier": 0.25747182292908066,
+              "log_loss": 0.7182475541877148
+            }
+          },
+          "two_donor_rigs": 14
+        },
+        "33": {
+          "diffs": {
+            "native_minus_coarse": {
+              "brier": 0.002569155876470494,
+              "log_loss": 0.005598288931511193
+            },
+            "native_minus_placebo": {
+              "brier": 0.001661366140524527,
+              "log_loss": 0.0037844965968968883
+            },
+            "placebo_minus_coarse": {
+              "brier": 0.0009077897359459669,
+              "log_loss": 0.0018137923346143046
+            }
+          },
+          "donor_windows_total": 171,
+          "matched_windows": 9,
+          "mean_absolute_probability_movement": {
+            "native": 0.005294905344752838,
+            "placebo": 0.004247098215030218
+          },
+          "one_donor_rig": 0,
+          "scores": {
+            "coarse": {
+              "brier": 0.2426387350155126,
+              "log_loss": 0.6700700533580036
+            },
+            "native": {
+              "brier": 0.24520789089198308,
+              "log_loss": 0.6756683422895144
+            },
+            "placebo": {
+              "brier": 0.24354652475145855,
+              "log_loss": 0.6718838456926178
+            }
+          },
+          "two_donor_rigs": 9
+        }
+      },
+      "equal_rig": {
+        "diffs": {
+          "native_minus_coarse": {
+            "brier": 0.00017723066172696953,
+            "log_loss": 0.0009253038521254401
+          },
+          "native_minus_placebo": {
+            "brier": 1.7169119006298706e-05,
+            "log_loss": 0.0005390049209531021
+          },
+          "placebo_minus_coarse": {
+            "brier": 0.0001600615427206708,
+            "log_loss": 0.00038629893117233784
+          }
+        },
+        "rigs": 3,
+        "windows": 28
+      }
+    },
+    "-1/sync": {
+      "each_rig": {
+        "13": {
+          "diffs": {
+            "native_minus_coarse": {
+              "brier": -0.002588950302063417,
+              "log_loss": -0.006480897754032333
+            },
+            "native_minus_placebo": {
+              "brier": -0.00215341079487258,
+              "log_loss": -0.005551414355369444
+            },
+            "placebo_minus_coarse": {
+              "brier": -0.0004355395071908366,
+              "log_loss": -0.0009294833986628892
+            }
+          },
+          "donor_windows_total": 115,
+          "matched_windows": 5,
+          "mean_absolute_probability_movement": {
+            "native": 0.00463900179693687,
+            "placebo": 0.0042333800163555455
+          },
+          "one_donor_rig": 0,
+          "scores": {
+            "coarse": {
+              "brier": 0.12229163094106994,
+              "log_loss": 0.42356207417114805
+            },
+            "native": {
+              "brier": 0.1197026806390065,
+              "log_loss": 0.41708117641711573
+            },
+            "placebo": {
+              "brier": 0.1218560914338791,
+              "log_loss": 0.4226325907724851
+            }
+          },
+          "two_donor_rigs": 5
+        },
+        "24": {
+          "diffs": {
+            "native_minus_coarse": {
+              "brier": 0.001111103117980117,
+              "log_loss": 0.0034385164851105693
+            },
+            "native_minus_placebo": {
+              "brier": 0.001091538606978854,
+              "log_loss": 0.003319689357626082
+            },
+            "placebo_minus_coarse": {
+              "brier": 1.9564511001262823e-05,
+              "log_loss": 0.00011882712748448718
+            }
+          },
+          "donor_windows_total": 196,
+          "matched_windows": 14,
+          "mean_absolute_probability_movement": {
+            "native": 0.0053855700041037695,
+            "placebo": 0.0037683629168002324
+          },
+          "one_donor_rig": 0,
+          "scores": {
+            "coarse": {
+              "brier": 0.25747328293977595,
+              "log_loss": 0.717989090036666
+            },
+            "native": {
+              "brier": 0.2585843860577561,
+              "log_loss": 0.7214276065217764
+            },
+            "placebo": {
+              "brier": 0.2574928474507772,
+              "log_loss": 0.7181079171641503
+            }
+          },
+          "two_donor_rigs": 14
+        },
+        "33": {
+          "diffs": {
+            "native_minus_coarse": {
+              "brier": -0.0001449381291771234,
+              "log_loss": -0.0005260736971563299
+            },
+            "native_minus_placebo": {
+              "brier": -0.00019673334192365862,
+              "log_loss": -0.0006554342076564487
+            },
+            "placebo_minus_coarse": {
+              "brier": 5.1795212746535207e-05,
+              "log_loss": 0.00012936051050011868
+            }
+          },
+          "donor_windows_total": 171,
+          "matched_windows": 9,
+          "mean_absolute_probability_movement": {
+            "native": 0.0024427886712438274,
+            "placebo": 0.005400517160537025
+          },
+          "one_donor_rig": 0,
+          "scores": {
+            "coarse": {
+              "brier": 0.2426387350155126,
+              "log_loss": 0.6700700533580036
+            },
+            "native": {
+              "brier": 0.24249379688633546,
+              "log_loss": 0.6695439796608471
+            },
+            "placebo": {
+              "brier": 0.2426905302282591,
+              "log_loss": 0.6701994138685036
+            }
+          },
+          "two_donor_rigs": 9
+        }
+      },
+      "equal_rig": {
+        "diffs": {
+          "native_minus_coarse": {
+            "brier": -0.0005409284377534744,
+            "log_loss": -0.001189484988692698
+          },
+          "native_minus_placebo": {
+            "brier": -0.0004195351766057949,
+            "log_loss": -0.0009623864017999369
+          },
+          "placebo_minus_coarse": {
+            "brier": -0.00012139326114767953,
+            "log_loss": -0.0002270985868927611
+          }
+        },
+        "rigs": 3,
+        "windows": 28
+      }
+    },
+    "1/shift": {
+      "each_rig": {
+        "13": {
+          "diffs": {
+            "native_minus_coarse": {
+              "brier": -0.003959198015113895,
+              "log_loss": -0.009305929680708359
+            },
+            "native_minus_placebo": {
+              "brier": -0.0036745004823942355,
+              "log_loss": -0.008694227375783214
+            },
+            "placebo_minus_coarse": {
+              "brier": -0.00028469753271965906,
+              "log_loss": -0.0006117023049251435
+            }
+          },
+          "donor_windows_total": 115,
+          "matched_windows": 5,
+          "mean_absolute_probability_movement": {
+            "native": 0.006379156168825395,
+            "placebo": 0.004785736843899302
+          },
+          "one_donor_rig": 0,
+          "scores": {
+            "coarse": {
+              "brier": 0.12417717208868762,
+              "log_loss": 0.4290816602344445
+            },
+            "native": {
+              "brier": 0.12021797407357371,
+              "log_loss": 0.4197757305537362
+            },
+            "placebo": {
+              "brier": 0.12389247455596794,
+              "log_loss": 0.42846995792951936
+            }
+          },
+          "two_donor_rigs": 5
+        },
+        "24": {
+          "diffs": {
+            "native_minus_coarse": {
+              "brier": 0.0023009796678051717,
+              "log_loss": 0.006214642728752694
+            },
+            "native_minus_placebo": {
+              "brier": 0.0022982846112565756,
+              "log_loss": 0.005898765615086422
+            },
+            "placebo_minus_coarse": {
+              "brier": 2.695056548596142e-06,
+              "log_loss": 0.00031587711366627095
+            }
+          },
+          "donor_windows_total": 196,
+          "matched_windows": 14,
+          "mean_absolute_probability_movement": {
+            "native": 0.005426795532400737,
+            "placebo": 0.004982307972426945
+          },
+          "one_donor_rig": 0,
+          "scores": {
+            "coarse": {
+              "brier": 0.2498705014804583,
+              "log_loss": 0.702989975874523
+            },
+            "native": {
+              "brier": 0.25217148114826343,
+              "log_loss": 0.7092046186032757
+            },
+            "placebo": {
+              "brier": 0.24987319653700688,
+              "log_loss": 0.7033058529881894
+            }
+          },
+          "two_donor_rigs": 14
+        },
+        "33": {
+          "diffs": {
+            "native_minus_coarse": {
+              "brier": -0.00014397166821631066,
+              "log_loss": -0.0005395080851817724
+            },
+            "native_minus_placebo": {
+              "brier": -0.000590793353931883,
+              "log_loss": -0.0014623170578206834
+            },
+            "placebo_minus_coarse": {
+              "brier": 0.0004468216857155723,
+              "log_loss": 0.000922808972638911
+            }
+          },
+          "donor_windows_total": 171,
+          "matched_windows": 9,
+          "mean_absolute_probability_movement": {
+            "native": 0.0034814041177919828,
+            "placebo": 0.0060743126651788895
+          },
+          "one_donor_rig": 0,
+          "scores": {
+            "coarse": {
+              "brier": 0.24515118590154483,
+              "log_loss": 0.6747394505388917
+            },
+            "native": {
+              "brier": 0.2450072142333285,
+              "log_loss": 0.67419994245371
+            },
+            "placebo": {
+              "brier": 0.24559800758726036,
+              "log_loss": 0.6756622595115306
+            }
+          },
+          "two_donor_rigs": 9
+        }
+      },
+      "equal_rig": {
+        "diffs": {
+          "native_minus_coarse": {
+            "brier": -0.0006007300051750114,
+            "log_loss": -0.0012102650123791458
+          },
+          "native_minus_placebo": {
+            "brier": -0.0006556697416898477,
+            "log_loss": -0.0014192596061724917
+          },
+          "placebo_minus_coarse": {
+            "brier": 5.4939736514836455e-05,
+            "log_loss": 0.00020899459379334617
+          }
+        },
+        "rigs": 3,
+        "windows": 28
+      }
+    },
+    "1/sync": {
+      "each_rig": {
+        "13": {
+          "diffs": {
+            "native_minus_coarse": {
+              "brier": -0.00046269387082051723,
+              "log_loss": -0.0007673386383023506
+            },
+            "native_minus_placebo": {
+              "brier": 0.0006978682195203353,
+              "log_loss": 0.0016514316522964311
+            },
+            "placebo_minus_coarse": {
+              "brier": -0.0011605620903408526,
+              "log_loss": -0.002418770290598782
+            }
+          },
+          "donor_windows_total": 115,
+          "matched_windows": 5,
+          "mean_absolute_probability_movement": {
+            "native": 0.0031043178078055565,
+            "placebo": 0.004456337324867778
+          },
+          "one_donor_rig": 0,
+          "scores": {
+            "coarse": {
+              "brier": 0.12417717208868762,
+              "log_loss": 0.4290816602344445
+            },
+            "native": {
+              "brier": 0.1237144782178671,
+              "log_loss": 0.4283143215961422
+            },
+            "placebo": {
+              "brier": 0.12301660999834674,
+              "log_loss": 0.4266628899438457
+            }
+          },
+          "two_donor_rigs": 5
+        },
+        "24": {
+          "diffs": {
+            "native_minus_coarse": {
+              "brier": -0.0018688015164733882,
+              "log_loss": -0.0030845668904584795
+            },
+            "native_minus_placebo": {
+              "brier": -0.001869962021155133,
+              "log_loss": -0.0031987922900888316
+            },
+            "placebo_minus_coarse": {
+              "brier": 1.1605046817448578e-06,
+              "log_loss": 0.00011422539963035216
+            }
+          },
+          "donor_windows_total": 196,
+          "matched_windows": 14,
+          "mean_absolute_probability_movement": {
+            "native": 0.005361407285016902,
+            "placebo": 0.003064253890090304
+          },
+          "one_donor_rig": 0,
+          "scores": {
+            "coarse": {
+              "brier": 0.2498705014804583,
+              "log_loss": 0.702989975874523
+            },
+            "native": {
+              "brier": 0.24800169996398488,
+              "log_loss": 0.6999054089840645
+            },
+            "placebo": {
+              "brier": 0.24987166198514005,
+              "log_loss": 0.7031042012741535
+            }
+          },
+          "two_donor_rigs": 14
+        },
+        "33": {
+          "diffs": {
+            "native_minus_coarse": {
+              "brier": 0.00257996070934889,
+              "log_loss": 0.005807381886882176
+            },
+            "native_minus_placebo": {
+              "brier": 0.001555498629481112,
+              "log_loss": 0.0037446174757890588
+            },
+            "placebo_minus_coarse": {
+              "brier": 0.0010244620798677783,
+              "log_loss": 0.0020627644110931174
+            }
+          },
+          "donor_windows_total": 171,
+          "matched_windows": 9,
+          "mean_absolute_probability_movement": {
+            "native": 0.0034765591090315795,
+            "placebo": 0.004085644183334441
+          },
+          "one_donor_rig": 0,
+          "scores": {
+            "coarse": {
+              "brier": 0.24515118590154483,
+              "log_loss": 0.6747394505388917
+            },
+            "native": {
+              "brier": 0.24773114661089368,
+              "log_loss": 0.680546832425774
+            },
+            "placebo": {
+              "brier": 0.24617564798141256,
+              "log_loss": 0.6768022149499848
+            }
+          },
+          "two_donor_rigs": 9
+        }
+      },
+      "equal_rig": {
+        "diffs": {
+          "native_minus_coarse": {
+            "brier": 8.282177401832816e-05,
+            "log_loss": 0.0006518254527071151
+          },
+          "native_minus_placebo": {
+            "brier": 0.0001278016092821048,
+            "log_loss": 0.000732418945998886
+          },
+          "placebo_minus_coarse": {
+            "brier": -4.497983526377652e-05,
+            "log_loss": -8.059349329177076e-05
+          }
+        },
+        "rigs": 3,
+        "windows": 28
+      }
+    }
+  },
+  "known_law_expected_native_minus_placebo": {
+    "brier": -0.18000000000000008,
+    "log_loss": -0.4158883083359673
+  },
+  "lock_sha256": "582740751434a15d01df2c30444cf0e1da0a9bc4fb2ca16e2c9f287c3062810a",
+  "numpy": "2.3.5",
+  "original_windows": {
+    "13": 5,
+    "24": 14,
+    "33": 9
+  },
+  "protocol_commit": "4e79d5bea6907ca20254f39116b583c4c93762da",
+  "scipy": "1.17.0",
+  "scope": "in-fit Vienna source diagnostic; no fitting, no holdout replay; foreign-device records not redistributed",
+  "source_member_digests_verified": 9
+}
