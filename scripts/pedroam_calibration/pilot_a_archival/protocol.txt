@@ -1,0 +1,12 @@
+Pilot A archival scoring amendment (2026-12-05; owner approved before opening outcome coordinates)
+Source plan: docs/pedroam_calibration/ML_PILOT_PLAN.md. Follow PILOT_A_ADMISSION_REVIEW.md.
+Fixed registry (include every eligible entry; do not rank or replace):
+Apr21-PM.zip P02 / 0421-PM-2026, same session as P03 F49
+Apr23-AM.zip P02 / 0423-AM-2026, same session as P04 F121
+Apr23-PM.zip P02 / 0423-PM-2026, same session as P04 F116 Pilot B calibration (not Pilot A)
+Apr22-AM2.zip P04 / 0422-AM2-2026, same session as P02 F120, distinct from reserved 0422-PM P02
+No evidence of prior exact-stream label parsing or scoring in repository ledger; shared sessions/participants limit claims. No role changes to any other stream.
+Require all 4 exact F136 member SHA-256 hashes per archive plus matching phone-clock witness, reference time/valid flags, and original F136 support. Archive repackaging is immaterial only if relevant members match exactly.
+Verify unchanged F134 probabilities/source-fit hash, F135 adapter, original F136 protocol, endpoints, 24s grid, reference brackets, both-sign exact mirrored masks, no label access until all available predictions and candidate dispositions are hashed together. Remove only 5+5 as a gate for marginal reporting. Same threshold (1.5144849474479147 m/s), per-walk contexts displayed; no high-vs-low inference. Retain the original frame sanity and clock stress.
+Report per walk and sign, Brier/log for frozen model and each baseline, separately both rich-minus-coarse changes. All-window nominal and lower-context summaries; equal-walk descriptive aggregation and denominators, no window-level inference. For clock stress report same-window intersection at -0.25,0,+0.25 s and bound or report separately; do not select an offset using outcomes.
+No new training, no Pilot B or field scores and no access to reserved labels. No raw coordinates, traces or outcome-per-row records in public repo.
