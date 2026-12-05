@@ -1,0 +1,23 @@
+# Source development: Does relative IMU time improve the neural readout?
+
+**Decision point.** F105 and F151 change which inertial samples survive by moving the gap. This ablation holds each resulting input mask and every retained value fixed, then tests whether giving the neural readout the inertial cells' signed times relative to the hidden query adds predictive value. This is a model-side comparison; the original [IdeaSpark field design](../pmsd_research_alignment.md), [approved ML plan](ML_PILOT_PLAN.md), F149 and F150 stay unchanged.
+
+**Design.** Three previously designated Vienna winter development rigs (13/24/33; 5/14/9 windows), with nine source files verified against the F134 lock. Train on two complete rigs and evaluate on the third, then cycle. Each of the 28 physical windows supplies synchronized and shifted arms for each signed nearest exact matched offset, not four independent examples. Both masks hide the midpoint and match inertial raw-row and occupied-cell budgets. The target is the independent projected midpoint in metres minus the endpoint chord's constant-speed midpoint. Location features are shared throughout: chord speed, the median retained chord residual and availability on either side. Per occupied IMU cell both inertial readouts get the same sample count and mean and standard deviation of acceleration magnitude. The timed one additionally sees signed cell offset; the value-set control receives zero in that coordinate and cannot recover ordering from array row. The position-only control bypasses the pooled IMU embedding. No arm label is supplied.
+
+**Model and score.** Same 251-parameter token MLP + mean pool + interval MLP graph, identical seeds (17/43/83), 180 Adam steps, learning rate .015, weight decay .002, training-rig-only feature normalization, equal training-rig weights. Controls deactivate the unavailable input path; the inertial encoders and heads have the same nominal parameter count. Predict ordered .05/.50/.95 quantiles by pinball loss. Compare raw intervals with no recalibration. Results average seeds, masks and signs equally within each physical rig and then weight the three rigs equally. Report signed branches and rig denominators in the JSON. This small source split is for development, not independent confirmation.
+
+| Raw readout | Proper interval score (m; lower is better) | Empirical coverage | Full width (m) | Median-prediction MAE (m) |
+|---|---:|---:|---:|---:|
+| Position only | 22.975 | 12.0% | 2.444 | 2.455 |
+| Same IMU values, no relative time | 25.909 | 20.3% | 1.480 | 1.972 |
+| Same IMU values, relative time | 28.213 | 18.6% | 1.428 | 2.066 |
+
+**Finding.** Adding inertial values without time lowers mean center error by 0.483 m relative to position-only; that improvement appears on all three rigs. The intervals are narrower and score worse overall, driven by the reversal on rig 33 (42.731 m versus 20.315 m); the value-set interval out-scores position-only on rigs 13 and 24. Relative time worsens interval score versus the same-value control on all three rigs (+4.217/+1.648/+1.048 m); the earlier/later averages worsen by +2.470/+2.138 m. Relative time also increases mean center error by 0.095 m in this implementation. Coverage for these raw nominal 90% intervals is 12–20% at equal-rig aggregate. The observed benefit is lower center error from the values, with a separate failure of the raw 90% intervals on these development folds. The estimated time benefit is specific to this reader, summaries and small sample; there is no new natural-held-out or street-transfer score.
+
+**Verification.** Swapping token row order preserves predictions; negating the timestamps changes the relative-time readout but leaves the controls invariant. The raw positional predictions are the same across mask arms to 1e-6 m (first bitwise comparison differed by 1.19e-7 m; tolerance only, no model change). Two CPU executions produced byte-identical aggregate files. No old test labels or raw observations were published. The next diagnostic should hold widths equal on the same masks, separately from comparing the raw interval heads; do not tune on an old test trip.
+
+```sh
+OPENBLAS_NUM_THREADS=1 PYTHONPATH=. python scripts/pedroam_calibration/pmsd_time_readout_source.py VIENNA_R16 /tmp/pmsd_time_readout.json
+```
+
+[Script](../../scripts/pedroam_calibration/pmsd_time_readout_source.py) SHA-256 `e7b7a76772b4c2ff97f5005eec8e9c6c9a41a7f6b87869936df0c732557788ce`. [Aggregate scores](../../results/pedroam_calibration/ML_TIME_READOUT_SOURCE.json) SHA-256 `2f9aef9dedf99218ff69cac1cfe4765adf8e9a962a4c8285aa5143408c288691`. Python, NumPy and CPU PyTorch versions are recorded in the aggregate.
