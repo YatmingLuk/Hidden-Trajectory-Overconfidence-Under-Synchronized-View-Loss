@@ -1,0 +1,123 @@
+{
+  "scope": "One same-index optical midpoint; independent image pixels, shared published calibration. No change to F70 input, predictions or mask budget.",
+  "camera_status": {
+    "C6": "same walker in all three frames; both ground shoe regions are visible at frame 30",
+    "C7": "same walker is visible; the companion obscures one ground shoe region at frame 30"
+  },
+  "absolute_error_tie_locations_m": {
+    "-1": 3.3184373923554205,
+    "1": 3.304848927434953
+  },
+  "results": {
+    "0.0": {
+      "per_camera_chord_bounds": {
+        "C4": [
+          2.2796885063540144,
+          3.68253254494354
+        ],
+        "C6": [
+          1.99884584005439,
+          3.909153999232042
+        ]
+      },
+      "intersection_chord_m": [
+        2.5708872709576895,
+        3.68253254494354
+      ],
+      "original_C4_width_m": 1.4028440385895258,
+      "intersection_width_m": 1.1116452739858507,
+      "per_camera_ground_area_m2": {
+        "C4": 0.6567116668211022,
+        "C6": 0.8514082735307757
+      },
+      "intersection_area_m2": 0.2814065230989945,
+      "sync_minus_shifted_bounds": {
+        "-1": {
+          "coverage_delta_range": [
+            -1,
+            1
+          ],
+          "width_delta_m": 0.0,
+          "median_error_delta_range_m": [
+            -0.09768452613856349,
+            0.09768452613856349
+          ],
+          "interval_score_delta_range_m": [
+            -1.9536905227712698,
+            0.25874831314802726
+          ]
+        },
+        "1": {
+          "coverage_delta_range": [
+            -1,
+            1
+          ],
+          "width_delta_m": 0.0,
+          "median_error_delta_range_m": [
+            -0.07050759629762826,
+            0.07050759629762826
+          ],
+          "interval_score_delta_range_m": [
+            -1.410151925952566,
+            0.25874831314802726
+          ]
+        }
+      }
+    },
+    "0.25": {
+      "per_camera_chord_bounds": {
+        "C4": [
+          2.0296885063540144,
+          3.93253254494354
+        ],
+        "C6": [
+          1.74884584005439,
+          4.159153999232042
+        ]
+      },
+      "intersection_chord_m": [
+        2.0296885063540144,
+        3.93253254494354
+      ],
+      "original_C4_width_m": 1.9028440385895258,
+      "intersection_width_m": 1.9028440385895258,
+      "per_camera_ground_area_m2": {
+        "C4": 2.0600211120870684,
+        "C6": 2.4523763684291713
+      },
+      "intersection_area_m2": 1.4479586129842943,
+      "sync_minus_shifted_bounds": {
+        "-1": {
+          "coverage_delta_range": [
+            -1,
+            1
+          ],
+          "width_delta_m": 0.0,
+          "median_error_delta_range_m": [
+            -0.09768452613856349,
+            0.09768452613856349
+          ],
+          "interval_score_delta_range_m": [
+            -1.9536905227712698,
+            1.9536905227712698
+          ]
+        },
+        "1": {
+          "coverage_delta_range": [
+            -1,
+            1
+          ],
+          "width_delta_m": 0.0,
+          "median_error_delta_range_m": [
+            -0.07050759629762826,
+            0.07050759629762826
+          ],
+          "interval_score_delta_range_m": [
+            -1.4101519259525652,
+            1.4101519259525652
+          ]
+        }
+      }
+    }
+  }
+}

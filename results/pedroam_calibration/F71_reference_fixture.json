@@ -1,0 +1,45 @@
+{
+  "projected_reference_polygons_m": {
+    "C4": [
+      [
+        2.2796885063540144,
+        -0.21566458923955614
+      ],
+      [
+        3.086695818488117,
+        -0.5277578096735539
+      ],
+      [
+        3.68253254494354,
+        0.08214776070181651
+      ],
+      [
+        2.933686145193378,
+        0.37601704226885285
+      ]
+    ],
+    "C6": [
+      [
+        1.99884584005439,
+        0.14766717630984713
+      ],
+      [
+        3.7699302945250954,
+        -0.16156841473269526
+      ],
+      [
+        3.909153999232042,
+        0.26543543914036727
+      ],
+      [
+        2.1518113161521897,
+        0.6300596158864442
+      ]
+    ]
+  },
+  "status_by_candidate": {
+    "C6": "same walker in all three frames; both ground shoe regions are visible at frame 30",
+    "C7": "same walker is visible; the companion obscures one ground shoe region at frame 30"
+  },
+  "input_f70_fixture_sha256": "37c60806b45dd2a8a73f9eb1c488a0fb1b41a9925399c553b7a55124c7daeee1"
+}
