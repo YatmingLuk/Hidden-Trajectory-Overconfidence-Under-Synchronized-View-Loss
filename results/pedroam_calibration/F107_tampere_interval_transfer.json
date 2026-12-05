@@ -1,0 +1,305 @@
+{
+  "calibration": {
+    "retained_radius_m": 10.201514622462765,
+    "endpoint_radius_m": 13.05064832589596
+  },
+  "parent_sha256": {
+    "F95_tampere_native_position.json": "ca8cfffdf374a09de88acb5156eb7303ddd64f282d552f016b37b324f8239722",
+    "F106_retained_interval.json": "73c0480fadfaab94e3d5275f7aa32e4d1382fc6f5b14a9806307610fd772c386"
+  },
+  "anchor_diagnostic_columns": [
+    "reference_path",
+    "phone_anchor",
+    "signed_error"
+  ],
+  "panels": {
+    "pixel7": {
+      "n": 7,
+      "retained": {
+        "coverage": 1.0,
+        "width_m": 20.40302924492553,
+        "median_mae_m": 0.5699256967165248,
+        "interval_score_m": 20.40302924492553
+      },
+      "endpoint": {
+        "coverage": 1.0,
+        "width_m": 26.10129665179192,
+        "median_mae_m": 1.4980589831410493,
+        "interval_score_m": 26.10129665179192
+      },
+      "retained_miss_penalty_mean_m": 0,
+      "retained_misses": [],
+      "neural_s1": [
+        {
+          "recipe": "continuous_only",
+          "arm": "earlier",
+          "coverage": 1.0,
+          "width_m": 27.434907578236256,
+          "mae_m": 1.6399286305324825,
+          "interval_score_m": 27.434907578236256,
+          "mean_miss_penalty_m": 0.0,
+          "retained_minus_neural_score_m": -7.0318783333107255,
+          "retained_minus_neural_width_m": -7.0318783333107255,
+          "retained_minus_neural_miss_penalty_m": 0.0
+        },
+        {
+          "recipe": "continuous_only",
+          "arm": "later",
+          "coverage": 1.0,
+          "width_m": 27.449320335156823,
+          "mae_m": 1.6035442356822642,
+          "interval_score_m": 27.449320335156823,
+          "mean_miss_penalty_m": 0.0,
+          "retained_minus_neural_score_m": -7.046291090231293,
+          "retained_minus_neural_width_m": -7.046291090231293,
+          "retained_minus_neural_miss_penalty_m": 0.0
+        },
+        {
+          "recipe": "continuous_only",
+          "arm": "sync",
+          "coverage": 1.0,
+          "width_m": 27.38892416571148,
+          "mae_m": 1.620678161959792,
+          "interval_score_m": 27.38892416571148,
+          "mean_miss_penalty_m": 0.0,
+          "retained_minus_neural_score_m": -6.985894920785949,
+          "retained_minus_neural_width_m": -6.985894920785949,
+          "retained_minus_neural_miss_penalty_m": 0.0
+        },
+        {
+          "recipe": "three_arm",
+          "arm": "earlier",
+          "coverage": 1.0,
+          "width_m": 26.7218772603493,
+          "mae_m": 1.4996891636371739,
+          "interval_score_m": 26.7218772603493,
+          "mean_miss_penalty_m": 0.0,
+          "retained_minus_neural_score_m": -6.318848015423768,
+          "retained_minus_neural_width_m": -6.318848015423768,
+          "retained_minus_neural_miss_penalty_m": 0.0
+        },
+        {
+          "recipe": "three_arm",
+          "arm": "later",
+          "coverage": 1.0,
+          "width_m": 26.544582474039387,
+          "mae_m": 1.6251143872796943,
+          "interval_score_m": 26.544582474039387,
+          "mean_miss_penalty_m": 0.0,
+          "retained_minus_neural_score_m": -6.141553229113857,
+          "retained_minus_neural_width_m": -6.141553229113857,
+          "retained_minus_neural_miss_penalty_m": 0.0
+        },
+        {
+          "recipe": "three_arm",
+          "arm": "sync",
+          "coverage": 1.0,
+          "width_m": 26.609546667269264,
+          "mae_m": 1.5218457146431523,
+          "interval_score_m": 26.609546667269264,
+          "mean_miss_penalty_m": 0.0,
+          "retained_minus_neural_score_m": -6.206517422343733,
+          "retained_minus_neural_width_m": -6.206517422343733,
+          "retained_minus_neural_miss_penalty_m": 0.0
+        }
+      ]
+    },
+    "samsung_a52": {
+      "n": 8,
+      "retained": {
+        "coverage": 1.0,
+        "width_m": 20.40302924492553,
+        "median_mae_m": 1.646989311578786,
+        "interval_score_m": 20.40302924492553
+      },
+      "endpoint": {
+        "coverage": 1.0,
+        "width_m": 26.10129665179192,
+        "median_mae_m": 2.0022637216871315,
+        "interval_score_m": 26.10129665179192
+      },
+      "retained_miss_penalty_mean_m": 0,
+      "retained_misses": [],
+      "neural_s1": [
+        {
+          "recipe": "continuous_only",
+          "arm": "earlier",
+          "coverage": 1.0,
+          "width_m": 27.362885634408784,
+          "mae_m": 2.4615163723761793,
+          "interval_score_m": 27.362885634408784,
+          "mean_miss_penalty_m": 0.0,
+          "retained_minus_neural_score_m": -6.959856389483253,
+          "retained_minus_neural_width_m": -6.959856389483253,
+          "retained_minus_neural_miss_penalty_m": 0.0
+        },
+        {
+          "recipe": "continuous_only",
+          "arm": "later",
+          "coverage": 1.0,
+          "width_m": 27.36835048833462,
+          "mae_m": 2.4376467331136222,
+          "interval_score_m": 27.36835048833462,
+          "mean_miss_penalty_m": 0.0,
+          "retained_minus_neural_score_m": -6.96532124340909,
+          "retained_minus_neural_width_m": -6.96532124340909,
+          "retained_minus_neural_miss_penalty_m": 0.0
+        },
+        {
+          "recipe": "continuous_only",
+          "arm": "sync",
+          "coverage": 1.0,
+          "width_m": 27.30588036992291,
+          "mae_m": 2.457673745988305,
+          "interval_score_m": 27.30588036992291,
+          "mean_miss_penalty_m": 0.0,
+          "retained_minus_neural_score_m": -6.90285112499738,
+          "retained_minus_neural_width_m": -6.90285112499738,
+          "retained_minus_neural_miss_penalty_m": 0.0
+        },
+        {
+          "recipe": "three_arm",
+          "arm": "earlier",
+          "coverage": 1.0,
+          "width_m": 26.58417787309129,
+          "mae_m": 2.3539461212366772,
+          "interval_score_m": 26.58417787309129,
+          "mean_miss_penalty_m": 0.0,
+          "retained_minus_neural_score_m": -6.181148628165758,
+          "retained_minus_neural_width_m": -6.181148628165758,
+          "retained_minus_neural_miss_penalty_m": 0.0
+        },
+        {
+          "recipe": "three_arm",
+          "arm": "later",
+          "coverage": 1.0,
+          "width_m": 26.45213704938497,
+          "mae_m": 2.452404517611029,
+          "interval_score_m": 26.45213704938497,
+          "mean_miss_penalty_m": 0.0,
+          "retained_minus_neural_score_m": -6.049107804459439,
+          "retained_minus_neural_width_m": -6.049107804459439,
+          "retained_minus_neural_miss_penalty_m": 0.0
+        },
+        {
+          "recipe": "three_arm",
+          "arm": "sync",
+          "coverage": 1.0,
+          "width_m": 26.482341277407002,
+          "mae_m": 2.4037384696438866,
+          "interval_score_m": 26.482341277407002,
+          "mean_miss_penalty_m": 0.0,
+          "retained_minus_neural_score_m": -6.079312032481472,
+          "retained_minus_neural_width_m": -6.079312032481472,
+          "retained_minus_neural_miss_penalty_m": 0.0
+        }
+      ]
+    },
+    "oneplus_nord2": {
+      "n": 7,
+      "retained": {
+        "coverage": 0.8571428571428571,
+        "width_m": 20.40302924492553,
+        "median_mae_m": 3.476489081406518,
+        "interval_score_m": 28.702636140318734
+      },
+      "endpoint": {
+        "coverage": 1.0,
+        "width_m": 26.10129665179192,
+        "median_mae_m": 2.4316002435276958,
+        "interval_score_m": 26.10129665179192
+      },
+      "retained_miss_penalty_mean_m": 8.299606895393202,
+      "retained_misses": [
+        {
+          "window_ordinal": 7,
+          "absolute_cell_error_m": 13.106377035850386,
+          "endpoint_error_m": 8.642641601862422,
+          "distance_outside_m": 2.9048624133876206,
+          "interval_score_penalty_m": 58.09724826775241,
+          "anchor_diagnostics_m": {
+            "retained": [
+              -0.09436213056001463,
+              -13.012014905290373,
+              -13.106377035850388
+            ]
+          }
+        }
+      ],
+      "neural_s1": [
+        {
+          "recipe": "continuous_only",
+          "arm": "earlier",
+          "coverage": 0.9761904761904762,
+          "width_m": 27.556159028437364,
+          "mae_m": 2.9919707078212605,
+          "interval_score_m": 28.05626895439158,
+          "mean_miss_penalty_m": 0.5001099259542165,
+          "retained_minus_neural_score_m": 0.6463671859271543,
+          "retained_minus_neural_width_m": -7.153129783511833,
+          "retained_minus_neural_miss_penalty_m": 7.7994969694389855
+        },
+        {
+          "recipe": "continuous_only",
+          "arm": "later",
+          "coverage": 0.9761904761904762,
+          "width_m": 27.578554477462653,
+          "mae_m": 2.9802533103023405,
+          "interval_score_m": 28.089700118247542,
+          "mean_miss_penalty_m": 0.5111456407848891,
+          "retained_minus_neural_score_m": 0.6129360220711924,
+          "retained_minus_neural_width_m": -7.175525232537122,
+          "retained_minus_neural_miss_penalty_m": 7.788461254608313
+        },
+        {
+          "recipe": "continuous_only",
+          "arm": "sync",
+          "coverage": 0.9761904761904762,
+          "width_m": 27.513295127383266,
+          "mae_m": 2.981654047683639,
+          "interval_score_m": 28.010978784775045,
+          "mean_miss_penalty_m": 0.49768365739177867,
+          "retained_minus_neural_score_m": 0.6916573555436898,
+          "retained_minus_neural_width_m": -7.110265882457735,
+          "retained_minus_neural_miss_penalty_m": 7.801923238001423
+        },
+        {
+          "recipe": "three_arm",
+          "arm": "earlier",
+          "coverage": 0.9761904761904762,
+          "width_m": 26.910956796178702,
+          "mae_m": 3.121515822259289,
+          "interval_score_m": 27.696765862590798,
+          "mean_miss_penalty_m": 0.7858090664120958,
+          "retained_minus_neural_score_m": 1.0058702777279365,
+          "retained_minus_neural_width_m": -6.507927551253172,
+          "retained_minus_neural_miss_penalty_m": 7.513797828981106
+        },
+        {
+          "recipe": "three_arm",
+          "arm": "later",
+          "coverage": 0.9761904761904762,
+          "width_m": 26.743659638438864,
+          "mae_m": 3.1625461644574564,
+          "interval_score_m": 27.574232133675252,
+          "mean_miss_penalty_m": 0.8305724952363889,
+          "retained_minus_neural_score_m": 1.128404006643482,
+          "retained_minus_neural_width_m": -6.340630393513333,
+          "retained_minus_neural_miss_penalty_m": 7.469034400156813
+        },
+        {
+          "recipe": "three_arm",
+          "arm": "sync",
+          "coverage": 0.9761904761904762,
+          "width_m": 26.809471401291198,
+          "mae_m": 3.1398830689878348,
+          "interval_score_m": 27.648888128329904,
+          "mean_miss_penalty_m": 0.8394167270387065,
+          "retained_minus_neural_score_m": 1.05374801198883,
+          "retained_minus_neural_width_m": -6.406442156365667,
+          "retained_minus_neural_miss_penalty_m": 7.4601901683544956
+        }
+      ]
+    }
+  }
+}
