@@ -1,0 +1,217 @@
+{
+  "lock_sha256": "e6c47bf32c6901e7465a6f208f744ad1947b09c6eaa4e1d4c83a7260f7835cc8",
+  "k": 21,
+  "protocol": "Point and probability comparison on the same archived windows. kNN has no calibration pad and cannot respond to the masks.",
+  "heldout_sha256": {
+    "p03": "6ed2e413e4a76ee669e6d96754c0f2562a37ca7a2d0ea584d8defd81df044915",
+    "uliss": "4c8915b835707ba70c412241ecba212f80e595316d53f2593e94c823dedfcab1",
+    "uliss_readme": "01c599af45c1c318de52b3577d86892521617e71ddb65ff18616dd5a88e6e473"
+  },
+  "predecessor_sha256": {
+    "F61_point_endpoint.json": "36e9aa410bce8014ba283849cb63abbadfa0a00d3f015138de43af8f8f9085a8",
+    "F67_endpoint_interval.json": "d38fc76ad4672b6079a05339aa20388ffed20c6fed59ba9361eaf017683e568c"
+  },
+  "panels": {
+    "P03": {
+      "windows": 31,
+      "knn": {
+        "coverage": 0.6451612903225806,
+        "width_m": 13.688324184250336,
+        "median_mae_m": 9.087018006149286,
+        "interval_score_m": 31.314782695498558
+      },
+      "f67_same_support": {
+        "s1": {
+          "endpoint": {
+            "coverage": 0.4838709677419355,
+            "width_m": 14.577172224603718,
+            "median_mae_m": 10.201796600625405,
+            "interval_score_m": 44.53645807471669
+          },
+          "neural": {
+            "sync": {
+              "continuous_only": {
+                "coverage": 1.0,
+                "width_m": 27.334443516993176,
+                "median_mae_m": 3.8329510952496153,
+                "interval_score_m": 27.334443516993176
+              },
+              "three_arm": {
+                "coverage": 1.0,
+                "width_m": 26.520368789757235,
+                "median_mae_m": 3.8438390442334285,
+                "interval_score_m": 26.520368789757235
+              }
+            },
+            "shifted": {
+              "continuous_only": {
+                "coverage": 1.0,
+                "width_m": 27.385874335901708,
+                "median_mae_m": 3.826417813829659,
+                "interval_score_m": 27.385874335901708
+              },
+              "three_arm": {
+                "coverage": 1.0,
+                "width_m": 26.547012003670027,
+                "median_mae_m": 3.8406384371495306,
+                "interval_score_m": 26.547012003670027
+              }
+            }
+          }
+        },
+        "s1_p04": {
+          "endpoint": {
+            "coverage": 1.0,
+            "width_m": 26.055559830300382,
+            "median_mae_m": 3.5613860637439854,
+            "interval_score_m": 26.055559830300382
+          },
+          "neural": {
+            "sync": {
+              "continuous_only": {
+                "coverage": 1.0,
+                "width_m": 21.811900481880095,
+                "median_mae_m": 3.8329510952496153,
+                "interval_score_m": 21.811900481880095
+              },
+              "three_arm": {
+                "coverage": 1.0,
+                "width_m": 21.815214139267116,
+                "median_mae_m": 3.8438390442334285,
+                "interval_score_m": 21.815214139267116
+              }
+            },
+            "shifted": {
+              "continuous_only": {
+                "coverage": 1.0,
+                "width_m": 21.863331300788623,
+                "median_mae_m": 3.826417813829659,
+                "interval_score_m": 21.863331300788623
+              },
+              "three_arm": {
+                "coverage": 1.0,
+                "width_m": 21.841857353179904,
+                "median_mae_m": 3.8406384371495306,
+                "interval_score_m": 21.841857353179904
+              }
+            }
+          }
+        }
+      }
+    },
+    "TEST_04": {
+      "windows": 7,
+      "knn": {
+        "coverage": 1.0,
+        "width_m": 9.917373825057528,
+        "median_mae_m": 5.592420643850716,
+        "interval_score_m": 9.917373825057528
+      }
+    },
+    "TEST_05": {
+      "windows": 7,
+      "knn": {
+        "coverage": 0.5714285714285714,
+        "width_m": 5.21257207850672,
+        "median_mae_m": 3.618147481934016,
+        "interval_score_m": 8.793017595735737
+      }
+    },
+    "TEST_06": {
+      "windows": 12,
+      "knn": {
+        "coverage": 0.9166666666666666,
+        "width_m": 12.648116811373301,
+        "median_mae_m": 7.037836714833915,
+        "interval_score_m": 13.607025924513005
+      }
+    },
+    "ULISS_S2": {
+      "windows": 26,
+      "knn": {
+        "coverage": 0.8461538461538461,
+        "width_m": 9.911039348516514,
+        "median_mae_m": 5.728000671480772,
+        "interval_score_m": 11.317578886142655
+      },
+      "f67_same_support": {
+        "s1": {
+          "endpoint": {
+            "coverage": 0.6538461538461539,
+            "width_m": 14.577172224603718,
+            "median_mae_m": 9.973158684231295,
+            "interval_score_m": 24.397872299589665
+          },
+          "neural": {
+            "sync": {
+              "continuous_only": {
+                "coverage": 1.0,
+                "width_m": 27.345857569774612,
+                "median_mae_m": 2.0511868081808826,
+                "interval_score_m": 27.345857569774612
+              },
+              "three_arm": {
+                "coverage": 1.0,
+                "width_m": 26.58372078622825,
+                "median_mae_m": 1.9918738563041418,
+                "interval_score_m": 26.58372078622825
+              }
+            },
+            "shifted": {
+              "continuous_only": {
+                "coverage": 1.0,
+                "width_m": 27.412256543343375,
+                "median_mae_m": 2.0425652598389936,
+                "interval_score_m": 27.412256543343375
+              },
+              "three_arm": {
+                "coverage": 1.0,
+                "width_m": 26.617941298866228,
+                "median_mae_m": 1.9988741888312738,
+                "interval_score_m": 26.617941298866228
+              }
+            }
+          }
+        },
+        "s1_p04": {
+          "endpoint": {
+            "coverage": 1.0,
+            "width_m": 26.05555983030039,
+            "median_mae_m": 1.5830061099507173,
+            "interval_score_m": 26.05555983030039
+          },
+          "neural": {
+            "sync": {
+              "continuous_only": {
+                "coverage": 1.0,
+                "width_m": 21.82331453466153,
+                "median_mae_m": 2.0511868081808826,
+                "interval_score_m": 21.82331453466153
+              },
+              "three_arm": {
+                "coverage": 1.0,
+                "width_m": 21.87856613573813,
+                "median_mae_m": 1.9918738563041418,
+                "interval_score_m": 21.87856613573813
+              }
+            },
+            "shifted": {
+              "continuous_only": {
+                "coverage": 1.0,
+                "width_m": 21.88971350823029,
+                "median_mae_m": 2.0425652598389936,
+                "interval_score_m": 21.88971350823029
+              },
+              "three_arm": {
+                "coverage": 1.0,
+                "width_m": 21.912786648376105,
+                "median_mae_m": 1.9988741888312738,
+                "interval_score_m": 21.912786648376105
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

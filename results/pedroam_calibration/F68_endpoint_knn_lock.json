@@ -1,0 +1,21 @@
+{
+  "k": 21,
+  "quantile_order_statistics": [
+    2,
+    11,
+    20
+  ],
+  "selection": "Smallest k whose empirical 5th and 95th percentile ranks are not extrema. No fitted validation loss or holdout target used.",
+  "training_member_manifest_sha256": "5c557f98a3a26eef68225f38f3e587e3fde57b63a395d6939ca85cd0b054b1e3",
+  "source_windows": 28,
+  "source_windows_by_date": {
+    "16_12_2025": 5,
+    "18_12_2025": 14,
+    "15_01_2026": 9
+  },
+  "fixed_duration_s": 24,
+  "active_features": [
+    "endpoint_chord_length_m"
+  ],
+  "model_payload_sha256": "bb9bb3d15b8a5dda2c37e78f463592ce10ab0af493172ce8aabeceb470746a30"
+}
