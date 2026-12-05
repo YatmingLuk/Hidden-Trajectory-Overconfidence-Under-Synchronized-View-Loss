@@ -1,0 +1,76 @@
+{
+  "calibration_sha256": "bbd5416610098a183cc6da9fc53c0b9e69ab3c3ccd99a6a1af9245f5c80e48b9",
+  "static": {
+    "3": {
+      "n": 6,
+      "abs_row_residual_px": [
+        1,
+        0,
+        0,
+        1,
+        2,
+        0
+      ],
+      "all_positive_depth": true
+    },
+    "2": {
+      "n": 4,
+      "abs_row_residual_px": [
+        0,
+        2,
+        0,
+        6
+      ],
+      "all_positive_depth": true
+    }
+  },
+  "heldout_left_depth_m": 10.129778848830258,
+  "heldout_left_depth_box_corner_stress_m": [
+    9.8559785781531,
+    10.419091221241422
+  ],
+  "heldout_row_disparity_px": 0,
+  "shared_frame_check": {
+    "1": {
+      "image_size_px": [
+        1920,
+        1216
+      ],
+      "archive_roi_xywh": [
+        0,
+        0,
+        1920,
+        1213
+      ],
+      "archive_projection_px": [
+        1139.7555305880312,
+        814.6995645647593
+      ],
+      "positive_depth": true,
+      "in_decoded_image": true,
+      "in_candidate_bbox": true,
+      "vertical_delta_from_box_bottom_px": -16.51043543524065
+    },
+    "2": {
+      "image_size_px": [
+        1521,
+        691
+      ],
+      "archive_roi_xywh": [
+        0,
+        0,
+        1920,
+        1200
+      ],
+      "archive_projection_px": [
+        579.8721867402123,
+        691.0275468235106
+      ],
+      "positive_depth": true,
+      "in_decoded_image": false,
+      "in_candidate_bbox": false,
+      "vertical_delta_from_box_bottom_px": 359.54854682351066
+    }
+  },
+  "scope": "Local stereo geometry and candidate-box correspondence audit; no midpoint score."
+}
