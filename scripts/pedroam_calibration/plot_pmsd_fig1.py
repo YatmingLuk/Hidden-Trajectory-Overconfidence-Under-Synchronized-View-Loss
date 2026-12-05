@@ -54,68 +54,107 @@ def extract(folder):
                         rows.append(row)
     return rows, labels
 
-def plot(rows, labels, out):
-    plt.rcParams.update({"font.size": 9.5, "font.family": "DejaVu Sans", "svg.fonttype": "none",
-                         "axes.spines.top": False, "axes.spines.right": False})
-    fig = plt.figure(figsize=(10, 7.15), layout="constrained")
-    gs = fig.add_gridspec(2, 2, height_ratios=[2.25, 1.05])
-    a, b, c = fig.add_subplot(gs[0, 0]), fig.add_subplot(gs[0, 1]), fig.add_subplot(gs[1, :])
-    fig.suptitle("Forecast skill and the value of restoring observations separate", fontsize=16, weight="bold")
+def plot(rows, labels, out, qa_module=None):
+    from matplotlib import font_manager
+    font = "Arial" if any(f.name == "Arial" for f in font_manager.fontManager.ttflist) else "DejaVu Sans"
+    plt.rcParams.update({
+        "font.size": 8, "font.family": "sans-serif", "font.sans-serif": [font],
+        "svg.fonttype": "none", "pdf.fonttype": 42, "text.color": "#222222",
+        "axes.labelcolor": "#222222", "axes.spines.top": False,
+        "axes.spines.right": False, "axes.linewidth": 0.55,
+        "xtick.major.width": 0.55, "ytick.major.width": 0.55,
+        "xtick.major.size": 2.5, "ytick.major.size": 2.5,
+    })
+    ink, neutral, accent = "#20272b", "#7b8388", "#1f697a"
+    fig = plt.figure(figsize=(183/25.4, 124/25.4), facecolor="white")
+    gs = fig.add_gridspec(2, 2, left=.167, right=.972, top=.875, bottom=.116,
+                          height_ratios=[2.45, 1], hspace=.70, wspace=.22)
+    a, b, c = fig.add_subplot(gs[0, 0], label="a"), fig.add_subplot(gs[0, 1], label="b"), fig.add_subplot(gs[1, :], label="c")
     nominal = [r for r in rows if r["clock"] == "nominal"]
-    ys = [0, 1, 2, 3, 4.45, 5.45, 6.45, 7.45]
-    for ax, title, xl in [(a, "a  Frozen forecast vs. simple baselines", "Rich minus baseline Brier"),
-                          (b, "b  Same-window value of restored IMU data", "Rich minus coarse Brier")]:
-        ax.axvline(0, c="#222222", lw=0.9)
-        ax.axhline(3.73, c="#b8bdc4", lw=0.8)
-        ax.axhspan(-0.5, 3.5, color="#eef6f7", zorder=0)
-        ax.axhspan(3.95, 7.95, color="#f6f5f2", zorder=0)
-        ax.set(ylim=(7.95, -0.5), xlabel=xl + "  (×10⁻³)", yticks=ys)
-        ax.set_title(title, loc="left", weight="bold", pad=10)
-        ax.grid(axis="x", color="#e0e4e9", linewidth=0.65)
-    a.set_yticklabels([f"{w} | {labels[w][0]}" for w in labels])
-    a.set_ylabel("Hong Kong (H) / Vienna (V) • nominal windows")
+    ys = [0, 1, 2, 3, 4.7, 5.7, 6.7, 7.7]
+    for lab, ax, title, xlabel in (
+        ("a", a, "Skill against baselines", "(Rich − baseline) Brier × 1000"),
+        ("b", b, "Effect of restoring IMU data", "(Rich − coarse) Brier × 1000"),
+        ("c", c, "Reference-time sensitivity", "Reference time shift (ms)"),
+    ):
+        ax.text(0, 1.25 if lab=="c" else 1.12, lab, weight="bold", fontsize=10,
+                transform=ax.transAxes, ha="left", va="bottom")
+        ax.text(.069 if lab=="c" else .085, 1.25 if lab=="c" else 1.12, title, weight="bold",
+                transform=ax.transAxes, ha="left", va="bottom")
+        ax.set_xlabel(xlabel, labelpad=3)
+    for ax in (a, b):
+        ax.set_ylim(8.15, -1.15)
+        ax.set_yticks(ys)
+        ax.tick_params(axis="y", length=0, pad=4)
+        ax.spines["left"].set_visible(False)
+        ax.axvline(0, lw=.65, c="#777e82", zorder=0)
+        ax.axhline(3.85, lw=.4, c="#dedfe1", zorder=0)
+    a.set_yticklabels([f"{w}  |  {labels[w][0]}" for w in labels])
+    a.text(-.015, 1.03, "Walk | windows", transform=a.transAxes, ha="right", va="bottom", fontsize=7)
     b.set_yticklabels([])
-    def strip(ax, vals, y, color, markers):
-        ax.hlines(y, min(vals), max(vals), color=color, alpha=0.75, linewidth=1.1, zorder=2)
-        for k, (v, marker) in enumerate(zip(vals, markers)):
-            ax.plot(v, y + (-.09 if k < 2 else .09), marker=marker, ms=5, mfc="white" if k % 2 else color,
-                    mec=color, mew=.95, ls="", zorder=3)
+    a.set(xlim=(-188, 72), xticks=[-150, -100, -50, 0, 50])
+    b.set(xlim=(-3.8, 4.65), xticks=[-3, -2, -1, 0, 1, 2, 3, 4])
+    for y, txt in [(-.72, "Hong Kong · handheld"), (4.25, "Vienna · instrumented")]:
+        a.text(-183, y, txt, va="center", ha="left", fontsize=7, color=ink, weight="bold")
+    for y, txt in [(-.72, "13/16 improved"), (4.25, "7/16 improved")]:
+        b.text(-3.67, y, txt, va="center", ha="left", fontsize=7, color=ink)
+    def line_point(ax, x, y, v, marker, color, filled):
+        ax.plot(x, y, ls="", marker=marker, ms=v, mec=color, mew=.65,
+                mfc=color if filled else "white", zorder=3)
     for wid, y in zip(labels, ys):
         rr = [r for r in nominal if r["walk"] == wid]
-        mk = ["o", "o", "^", "^"]
-        for k, key in enumerate(("prevalence", "endpoint_speed")):
-            strip(a, [r[f"brier_d_{key}"] * 1e3 for r in rr], y + (-.19 if k == 0 else .19), COLORS[k], mk)
-        strip(b, [r["brier_d_coarse"] * 1e3 for r in rr], y, COLORS[2], mk)
-    a.legend(handles=[Line2D([0],[0],color=COLORS[0],label="Source prevalence"),
-                      Line2D([0],[0],color=COLORS[1],label="Endpoint speed")], loc="lower right", fontsize=8)
-    b.text(.025, .975, "Below zero favors rich", transform=b.transAxes, va="top", fontsize=8)
-    c.axhline(0, c="#222222", lw=.9)
-    c.grid(axis="y", color="#e0e4e9", linewidth=.65)
-    for group, color, xoff in [("Hong Kong", COLORS[0], -.018), ("Vienna", COLORS[1], .018)]:
-        for j, co in enumerate(CLOCKS):
+        for k, base in enumerate(("prevalence", "endpoint_speed")):
+            vals = [1e3 * r[f"brier_d_{base}"] for r in rr]
+            yy, col, mk = y + (-.18 if k==0 else .18), [ink, neutral][k], ["s","o"][k]
+            a.hlines(yy, min(vals), max(vals), color=col, lw=.8)
+            line_point(a, mean(vals), yy, 3.3, mk, col, k==0)
+        vals = [1e3 * r["brier_d_coarse"] for r in rr]
+        b.hlines(y, min(vals), max(vals), color=accent, alpha=.65, lw=.75)
+        for k, val in enumerate(vals):
+            line_point(b, val, y+(-.13 if k<2 else .13), 3.45,
+                       "o" if k<2 else "^", accent, k%2==0)
+    a.legend(handles=[Line2D([0],[0], marker="s", color=ink, ms=3.4, label="Prevalence"),
+                      Line2D([0],[0], marker="o", mfc="white", color=neutral, ms=3.4, label="Endpoint speed")],
+             loc="lower left", bbox_to_anchor=(0, 1.006), frameon=False, ncol=2,
+             columnspacing=1.0, handlelength=1.15, borderaxespad=0, fontsize=7)
+    b.legend(handles=[Line2D([0],[0], marker="o", color=accent, ls="", ms=3.5, label="Earlier gap"),
+                      Line2D([0],[0], marker="^", color=accent, ls="", ms=3.5, label="Later gap")],
+             loc="lower left", bbox_to_anchor=(0, 1.006), frameon=False, ncol=2,
+             columnspacing=.85, handlelength=1, borderaxespad=0, fontsize=7)
+    c.axhline(0, c="#777e82", lw=.65, zorder=0)
+    for group, color, xoff, marker in [("Hong Kong", accent, -.019, "o"), ("Vienna", ink, .019, "s")]:
+        for co in CLOCKS:
             rr = [r for r in rows if r["panel"] == group and r["clock"] == co]
             vals = [1e3 * mean(r["brier_d_coarse"] for r in rr if (r["sign"], r["arm"]) == (s, arm))
                     for s in (-1,1) for arm in ("restored_1", "restored_2")]
             x = float(co) + xoff
-            c.vlines(x, min(vals), max(vals), color=color, linewidth=1.2)
-            for k, v in enumerate(vals):
-                c.plot(x + (-.005 if k < 2 else .005), v, marker="o" if k < 2 else "^",
-                       ms=5, mfc="white" if k % 2 else color, mec=color, mew=.95, ls="")
-    c.set(title="", xlabel="Reference time shift (ms)", ylabel="Δ Brier (×10⁻³)",
-          xlim=(-.33,.33), xticks=[-.25,0,.25], xticklabels=["−250","0","+250"])
-    c.set_title("c  Restoration under reference-time sensitivity • equal walk weights", loc="left", weight="bold")
-    c.legend(handles=[Line2D([0],[0],color=COLORS[0], label="Hong Kong · 152 windows"),
-                      Line2D([0],[0],color=COLORS[1], label="Vienna · 23 windows")], loc="upper right", fontsize=8)
-    fig.supxlabel("Circle / triangle: mask sign − / +. Filled / hollow: restored arm 1 / 2. Lines span arms, not confidence intervals.", fontsize=9)
-    for ext in ("svg", "png", "pdf"):
-        meta = {"Date": None} if ext == "svg" else ({"CreationDate": None} if ext == "pdf" else None)
-        fig.savefig(out / f"PMSD_Fig1.{ext}", dpi=230, metadata=meta)
+            c.vlines(x, min(vals), max(vals), color=color, lw=.9)
+            line_point(c, x, mean(vals), 3.55, marker, color, group=="Hong Kong")
+    c.set(ylabel="(Rich − coarse)\nBrier × 1000", xlim=(-.35,.35), ylim=(-1.45,3.03),
+          yticks=[-1,0,1,2], xticks=[-.25,0,.25], xticklabels=["−250","0","+250"])
+    c.legend(handles=[Line2D([0],[0], marker="o", color=accent, ms=3.5, label="Hong Kong (152 windows)"),
+                      Line2D([0],[0], marker="s", mfc="white", color=ink, ms=3.5, label="Vienna (23 windows)")],
+             loc="lower left", bbox_to_anchor=(0,1.024), frameon=False, ncol=2,
+             columnspacing=1.3, handlelength=1.15, borderaxespad=0, fontsize=7)
+    fig.text(.167,.031,"Negative values favor rich inputs. Segments show the range across four arms, not confidence intervals.", fontsize=7)
+    fig.canvas.draw()
+    if qa_module:
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("audit_panel_alignment", qa_module)
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        module.require_matplotlib_panel_alignment(fig, json_out=out/"PMSD_Fig1_v2_alignment.json")
+    fig.savefig(out / "PMSD_Fig1_v2.svg", metadata={"Date": None})
+    fig.savefig(out / "PMSD_Fig1_v2.pdf", metadata={"CreationDate": None})
+    fig.savefig(out / "PMSD_Fig1_v2.png", dpi=450)
     plt.close(fig)
+
 
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("aggregates", type=Path)
     p.add_argument("output", type=Path)
+    p.add_argument("--qa-module", type=Path)
     args = p.parse_args()
     args.output.mkdir(parents=True, exist_ok=True)
     rows, labels = extract(args.aggregates)
@@ -137,7 +176,7 @@ def main():
         writer = csv.DictWriter(f, rows[0])
         writer.writeheader()
         writer.writerows(rows)
-    plot(rows, labels, args.output)
+    plot(rows, labels, args.output, args.qa_module)
 
 if __name__ == "__main__":
     main()
