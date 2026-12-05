@@ -1,0 +1,48 @@
+{
+  "asset_count": 24,
+  "checked_manifest_paths": [
+    {
+      "blob_sha": "7ed6d8137df0a84c9939962951e468c800c1b73a",
+      "bytes": 133987,
+      "path": "wuhan_dataset_2026/0804walk/collection.jpg"
+    },
+    {
+      "blob_sha": "d29ad209d12bbcd82ded314666d453c1d4021f92",
+      "bytes": 819,
+      "path": "wuhan_dataset_2026/0804walk/log/README.md"
+    },
+    {
+      "blob_sha": "677ae8be60848bb043335995b559124f50569bc0",
+      "bytes": 582786,
+      "path": "wuhan_dataset_2026/0813walk/collection.png"
+    },
+    {
+      "blob_sha": "60bce0a7ac219ed94bdf3177996271b661a08b76",
+      "bytes": 940,
+      "path": "wuhan_dataset_2026/0813walk/log/README.md"
+    }
+  ],
+  "independent_reference_companion_identified": false,
+  "large_archives_downloaded": false,
+  "manifests": {
+    "0804walk": "edd3c597848a896431be6469fedcf9f224e86df03835b0e13a508e9bdc3e8750",
+    "0813walk": "ea4adb40b52cc77cbae3dce953199f8ebad36eae9920be368414f76b80f4d9e2"
+  },
+  "public_walk_assets": [
+    {
+      "bytes": 172303865,
+      "name": "wuhan_dataset_2026_0804walk.tar.zst",
+      "release": "v1.0.0",
+      "url": "https://github.com/curlyVero/WHU-Baidu-Dataset/releases/download/v1.0.0/wuhan_dataset_2026_0804walk.tar.zst"
+    },
+    {
+      "bytes": 94188892,
+      "name": "wuhan_dataset_2026_0813walk.tar.zst",
+      "release": "v1.0.0",
+      "url": "https://github.com/curlyVero/WHU-Baidu-Dataset/releases/download/v1.0.0/wuhan_dataset_2026_0813walk.tar.zst"
+    }
+  ],
+  "repo": "curlyVero/WHU-Baidu-Dataset",
+  "tree_sha": "434f8680e2b0443207b2f93acfaf61ae4e4e7b17",
+  "tree_truncated": false
+}
