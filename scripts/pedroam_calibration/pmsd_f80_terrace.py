@@ -62,6 +62,19 @@ def run(root, marks):
     lo=min(pos[0] for pos in ref.values())
     hi=max(pos[1] for pos in ref.values())
     bounds={'heldout_view_envelope':(lo,hi),'envelope_plus_0p30m':(lo-.30,hi+.30)}
+    adjacent = {}
+    for c, by_index in marks.get('adjacent_reference_boxes', {}).items():
+        adjacent[c] = {}
+        for f, (x1,y1,x2,y2) in by_index.items():
+            xy = [project(cams[int(c)].ground(p)/1000)
+                  for p in product((x1,x2),(y1,y2))]
+            adjacent[c][f] = [min(xy),max(xy)]
+    if adjacent:
+        assert set(adjacent)==set(ref)
+        assert all(set(r)=={'148','149','150','151','152'} for r in adjacent.values())
+        assert all(r['150']==ref[c] for c,r in adjacent.items())
+        spans=[v for by_frame in adjacent.values() for v in by_frame.values()]
+        bounds['heldout_plus_minus_2_frames']=(min(v[0] for v in spans),max(v[1] for v in spans))
     lock=dict(endpoints=[s,e],target=at,sync_hide=[65,70,75,80,85],
               signed_index_shifts=[-1,1],half_width_m=.4)
     result=score_fixture(dict(chord_m=length,input_A_along_m={f:project(x) for f,x in a.items()},
@@ -77,7 +90,7 @@ def run(root, marks):
     result['sensitivities']='The extra 0.30 m along-chord expansion is a stress case, not a validated bound.'
     return dict(input_sha256={x.name:sha256(x.read_bytes()).hexdigest() for x in sorted(root.glob('cam?.avi'))+ [root/'tsai.zip']},
                 static_tripod=discrepancy(marks['tripod']),same_index_foot_proxies=discrepancy(marks['support']),
-                heldout_chord_spans_m=ref, results=result)
+                heldout_chord_spans_m=ref, adjacent_reference_chord_spans_m=adjacent, results=result)
 
 
 if __name__=='__main__':
