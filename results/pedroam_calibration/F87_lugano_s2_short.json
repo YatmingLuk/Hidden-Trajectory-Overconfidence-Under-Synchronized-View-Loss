@@ -1,0 +1,325 @@
+{
+  "window_support": [
+    {
+      "offset_ms": 400,
+      "native": [
+        [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      ],
+      "valid": [
+        [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      ],
+      "separation_m": [
+        0.10257890682505794,
+        0.10871972660265106,
+        0.030316740108427796,
+        0.013651232161115391,
+        0.13622839423821687,
+        0.08083918461241509,
+        0.09982766936089275
+      ],
+      "B_deleted_native": [
+        18,
+        18,
+        18
+      ],
+      "B_deleted_valid": [
+        18,
+        18,
+        18
+      ]
+    }
+  ],
+  "mode": "s2_trim",
+  "arms_without_centers": {
+    "endpoints": {
+      "brackets": [
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          6
+        ]
+      ]
+    },
+    "sync": {
+      "brackets": [
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "delete_native": [
+        18,
+        18
+      ],
+      "delete_valid": [
+        18,
+        18
+      ],
+      "delete_cells": [
+        3,
+        3
+      ]
+    },
+    "early": {
+      "brackets": [
+        [
+          1,
+          5
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "delete_native": [
+        18,
+        18
+      ],
+      "delete_valid": [
+        18,
+        18
+      ],
+      "delete_cells": [
+        3,
+        3
+      ]
+    },
+    "late": {
+      "brackets": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "delete_native": [
+        18,
+        18
+      ],
+      "delete_valid": [
+        18,
+        18
+      ],
+      "delete_cells": [
+        3,
+        3
+      ]
+    }
+  },
+  "scores_by_reference_stress_ms": {
+    "-200": {
+      "arms": {
+        "endpoints": {
+          "point_error_m": 0.6254863388856569,
+          "covers": false,
+          "width_m": 0.8,
+          "interval_score_m": 5.309726777713137
+        },
+        "sync": {
+          "point_error_m": 0.34413195785006384,
+          "covers": true,
+          "width_m": 0.8,
+          "interval_score_m": 0.8
+        },
+        "early": {
+          "point_error_m": 0.373574408536056,
+          "covers": true,
+          "width_m": 0.8,
+          "interval_score_m": 0.8
+        },
+        "late": {
+          "point_error_m": 0.32094602345310924,
+          "covers": true,
+          "width_m": 0.8,
+          "interval_score_m": 0.8
+        }
+      },
+      "delta_vs_sync_m": {
+        "early": 0.02944245068599216,
+        "late": -0.0231859343969546,
+        "endpoints": 0.281354381035593
+      },
+      "separate_flank_delta_vs_sync_m": -0.08115035243259094
+    },
+    "-67": {
+      "arms": {
+        "endpoints": {
+          "point_error_m": 0.46704494201276503,
+          "covers": false,
+          "width_m": 0.8,
+          "interval_score_m": 2.1408988402553
+        },
+        "sync": {
+          "point_error_m": 0.18569056097717196,
+          "covers": true,
+          "width_m": 0.8,
+          "interval_score_m": 0.8
+        },
+        "early": {
+          "point_error_m": 0.21513301166316412,
+          "covers": true,
+          "width_m": 0.8,
+          "interval_score_m": 0.8
+        },
+        "late": {
+          "point_error_m": 0.16250462658021736,
+          "covers": true,
+          "width_m": 0.8,
+          "interval_score_m": 0.8
+        }
+      },
+      "delta_vs_sync_m": {
+        "early": 0.02944245068599216,
+        "late": -0.0231859343969546,
+        "endpoints": 0.28135438103559307
+      },
+      "separate_flank_delta_vs_sync_m": -0.08115035243259094
+    },
+    "0": {
+      "arms": {
+        "endpoints": {
+          "point_error_m": 0.39112665626407606,
+          "covers": true,
+          "width_m": 0.8,
+          "interval_score_m": 0.8
+        },
+        "sync": {
+          "point_error_m": 0.10977227522848299,
+          "covers": true,
+          "width_m": 0.8,
+          "interval_score_m": 0.8
+        },
+        "early": {
+          "point_error_m": 0.13921472591447515,
+          "covers": true,
+          "width_m": 0.8,
+          "interval_score_m": 0.8
+        },
+        "late": {
+          "point_error_m": 0.08658634083152839,
+          "covers": true,
+          "width_m": 0.8,
+          "interval_score_m": 0.8
+        }
+      },
+      "delta_vs_sync_m": {
+        "early": 0.02944245068599216,
+        "late": -0.0231859343969546,
+        "endpoints": 0.28135438103559307
+      },
+      "separate_flank_delta_vs_sync_m": -0.08115035243259094
+    },
+    "67": {
+      "arms": {
+        "endpoints": {
+          "point_error_m": 0.3144665569371289,
+          "covers": true,
+          "width_m": 0.8,
+          "interval_score_m": 0.8
+        },
+        "sync": {
+          "point_error_m": 0.03311217590153581,
+          "covers": true,
+          "width_m": 0.8,
+          "interval_score_m": 0.8
+        },
+        "early": {
+          "point_error_m": 0.06255462658752797,
+          "covers": true,
+          "width_m": 0.8,
+          "interval_score_m": 0.8
+        },
+        "late": {
+          "point_error_m": 0.009926241504581212,
+          "covers": true,
+          "width_m": 0.8,
+          "interval_score_m": 0.8
+        }
+      },
+      "delta_vs_sync_m": {
+        "early": 0.02944245068599216,
+        "late": -0.0231859343969546,
+        "endpoints": 0.28135438103559307
+      },
+      "separate_flank_delta_vs_sync_m": 0.01492600062951932
+    },
+    "200": {
+      "arms": {
+        "endpoints": {
+          "point_error_m": 0.16631710108030118,
+          "covers": true,
+          "width_m": 0.8,
+          "interval_score_m": 0.8
+        },
+        "sync": {
+          "point_error_m": 0.1150372799552919,
+          "covers": true,
+          "width_m": 0.8,
+          "interval_score_m": 0.8
+        },
+        "early": {
+          "point_error_m": 0.08559482926929973,
+          "covers": true,
+          "width_m": 0.8,
+          "interval_score_m": 0.8
+        },
+        "late": {
+          "point_error_m": 0.1382232143522465,
+          "covers": true,
+          "width_m": 0.8,
+          "interval_score_m": 0.8
+        }
+      },
+      "delta_vs_sync_m": {
+        "early": -0.02944245068599216,
+        "late": 0.0231859343969546,
+        "endpoints": 0.051279821125009284
+      },
+      "separate_flank_delta_vs_sync_m": 0.08115035243259094
+    }
+  }
+}
