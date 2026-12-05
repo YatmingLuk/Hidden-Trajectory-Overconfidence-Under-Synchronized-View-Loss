@@ -1,0 +1,570 @@
+{
+  "archive_checks": {
+    "Android_GNSS_Dataset_Hervanta/S2_dynamic_campus/raw/log_GooglePixel7_20230801110405.txt": {
+      "bytes": 108471468,
+      "crc32": "c531c46e",
+      "path": "Android_GNSS_Dataset_Hervanta/S2_dynamic_campus/raw/log_GooglePixel7_20230801110405.txt",
+      "sha256": "b7126e567d8e1699a21ce7e0874baf2351d3efa54bc98abc7720e8f959396f4e"
+    },
+    "Android_GNSS_Dataset_Hervanta/S2_dynamic_campus/_reference/rover/NMND17420010S_2023-08-01_08-14-05.pos": {
+      "bytes": 97725,
+      "crc32": "353a2a26",
+      "path": "Android_GNSS_Dataset_Hervanta/S2_dynamic_campus/_reference/rover/NMND17420010S_2023-08-01_08-14-05.pos",
+      "sha256": "28eefc89fcf57d5b8913b0ff3240d71c691deeec7c347eef41121021ce6dd284"
+    },
+    "Android_GNSS_Dataset_Hervanta/S2_dynamic_campus/raw/log_SamsungA52_20230811101903.txt": {
+      "bytes": 7726420,
+      "crc32": "435b8fdf",
+      "path": "Android_GNSS_Dataset_Hervanta/S2_dynamic_campus/raw/log_SamsungA52_20230811101903.txt",
+      "sha256": "4cfcc91181c6def6fa94ae77dd2582b10a1f09bf4f2b22cbfbc0844a34af4611"
+    },
+    "Android_GNSS_Dataset_Hervanta/S2_dynamic_campus/_reference/rover/NMND17420010S_2023-08-11_07-29-33.pos": {
+      "bytes": 97581,
+      "crc32": "74b7c3da",
+      "path": "Android_GNSS_Dataset_Hervanta/S2_dynamic_campus/_reference/rover/NMND17420010S_2023-08-11_07-29-33.pos",
+      "sha256": "517cd20ff23fb4aa7f53b2ac31eb13cccc99da804daeb72b4a1b19de2a3e1b67"
+    },
+    "Android_GNSS_Dataset_Hervanta/S2_dynamic_campus/raw/log_OnePlusNord2_20230811103018.txt": {
+      "bytes": 20018820,
+      "crc32": "645d9be1",
+      "path": "Android_GNSS_Dataset_Hervanta/S2_dynamic_campus/raw/log_OnePlusNord2_20230811103018.txt",
+      "sha256": "7e1d885cc828a04bba0a0403f94e30c3fefa7f4c9fdd14d88bf4bdbd7eb795fb"
+    },
+    "Android_GNSS_Dataset_Hervanta/S2_dynamic_campus/_reference/rover/NMND17420010S_2023-08-11_07-40-20.pos": {
+      "bytes": 86791,
+      "crc32": "6ecb2877",
+      "path": "Android_GNSS_Dataset_Hervanta/S2_dynamic_campus/_reference/rover/NMND17420010S_2023-08-11_07-40-20.pos",
+      "sha256": "dd5a0e19257732b6b28c0b49ba939775d73e190feec933e9b7b78c41f7fa5141"
+    }
+  },
+  "panels": {
+    "pixel7": {
+      "all_scored_windows": 7,
+      "support": {
+        "retained": 3,
+        "endpoints": 3,
+        "common": 3
+      },
+      "component_diagnostics_on_each_support": {
+        "retained": {
+          "windows": 3,
+          "mean_abs_m": {
+            "reference_path": 0.15098610030855042,
+            "phone_anchor": 0.361107831642661,
+            "result": 0.49099731317141665
+          },
+          "mean_signed_m": {
+            "reference_path": -0.0802095691664088,
+            "phone_anchor": -0.1613700839721369,
+            "result": -0.24157965313854568
+          },
+          "anchor_abs_larger": 3,
+          "mse_components_m2": {
+            "reference_path_sq": 0.04227344895018378,
+            "phone_anchor_sq": 0.13237771518208719,
+            "twice_cross_term": 0.09432067379901787
+          },
+          "paired_absolute_component_min_max_m": {
+            "reference_path": [
+              0.03164492816969222,
+              0.3467935042124388
+            ],
+            "phone_anchor": [
+              0.2996066215057862,
+              0.4033246708971401
+            ],
+            "result": [
+              0.37167974272744786,
+              0.7271857067374956
+            ]
+          }
+        },
+        "endpoints": {
+          "windows": 3,
+          "mean_abs_m": {
+            "reference_path": 2.802154914301233,
+            "phone_anchor": 0.48601703384193523,
+            "result": 2.9855067627709886
+          },
+          "mean_signed_m": {
+            "reference_path": -0.13561174601310277,
+            "phone_anchor": -0.24933428687129164,
+            "result": -0.3849460328843944
+          },
+          "anchor_abs_larger": 0,
+          "mse_components_m2": {
+            "reference_path_sq": 9.530334066159822,
+            "phone_anchor_sq": 0.25113167164973743,
+            "twice_cross_term": 2.1878194896336174
+          },
+          "paired_absolute_component_min_max_m": {
+            "reference_path": [
+              1.234016054594731,
+              4.406649990471504
+            ],
+            "phone_anchor": [
+              0.35502412045596543,
+              0.6490292030115707
+            ],
+            "result": [
+              0.7800182765364614,
+              5.0556791934830745
+            ]
+          }
+        }
+      },
+      "component_diagnostics_on_common_support": {
+        "retained": {
+          "windows": 3,
+          "mean_abs_m": {
+            "reference_path": 0.15098610030855042,
+            "phone_anchor": 0.361107831642661,
+            "result": 0.49099731317141665
+          },
+          "mean_signed_m": {
+            "reference_path": -0.0802095691664088,
+            "phone_anchor": -0.1613700839721369,
+            "result": -0.24157965313854568
+          },
+          "anchor_abs_larger": 3,
+          "mse_components_m2": {
+            "reference_path_sq": 0.04227344895018378,
+            "phone_anchor_sq": 0.13237771518208719,
+            "twice_cross_term": 0.09432067379901787
+          },
+          "paired_absolute_component_min_max_m": {
+            "reference_path": [
+              0.03164492816969222,
+              0.3467935042124388
+            ],
+            "phone_anchor": [
+              0.2996066215057862,
+              0.4033246708971401
+            ],
+            "result": [
+              0.37167974272744786,
+              0.7271857067374956
+            ]
+          }
+        },
+        "endpoints": {
+          "windows": 3,
+          "mean_abs_m": {
+            "reference_path": 2.802154914301233,
+            "phone_anchor": 0.48601703384193523,
+            "result": 2.9855067627709886
+          },
+          "mean_signed_m": {
+            "reference_path": -0.13561174601310277,
+            "phone_anchor": -0.24933428687129164,
+            "result": -0.3849460328843944
+          },
+          "anchor_abs_larger": 0,
+          "mse_components_m2": {
+            "reference_path_sq": 9.530334066159822,
+            "phone_anchor_sq": 0.25113167164973743,
+            "twice_cross_term": 2.1878194896336174
+          },
+          "paired_absolute_component_min_max_m": {
+            "reference_path": [
+              1.234016054594731,
+              4.406649990471504
+            ],
+            "phone_anchor": [
+              0.35502412045596543,
+              0.6490292030115707
+            ],
+            "result": [
+              0.7800182765364614,
+              5.0556791934830745
+            ]
+          }
+        }
+      },
+      "original_actual_ranks": {
+        "all": {
+          "windows": 7,
+          "endpoint_mae_m": 1.4980589831410493,
+          "retained_mae_m": 0.5186205919463064,
+          "retained_wins": 5
+        },
+        "retained_has_reference": {
+          "windows": 3,
+          "endpoint_mae_m": 2.9855067627709886,
+          "retained_mae_m": 0.49099731317141665,
+          "retained_wins": 3
+        },
+        "retained_lacks_reference": {
+          "windows": 4,
+          "endpoint_mae_m": 0.3824731484185948,
+          "retained_mae_m": 0.5393380510274737,
+          "retained_wins": 2
+        },
+        "both_have_reference": {
+          "windows": 3,
+          "endpoint_mae_m": 2.9855067627709886,
+          "retained_mae_m": 0.49099731317141665,
+          "retained_wins": 3
+        },
+        "both_not_supported": {
+          "windows": 4,
+          "endpoint_mae_m": 0.3824731484185948,
+          "retained_mae_m": 0.5393380510274737,
+          "retained_wins": 2
+        }
+      }
+    },
+    "samsung_a52": {
+      "all_scored_windows": 8,
+      "support": {
+        "retained": 5,
+        "endpoints": 4,
+        "common": 4
+      },
+      "component_diagnostics_on_each_support": {
+        "retained": {
+          "windows": 5,
+          "mean_abs_m": {
+            "reference_path": 0.6048999331070496,
+            "phone_anchor": 2.101187071476179,
+            "result": 2.2631167752877914
+          },
+          "mean_signed_m": {
+            "reference_path": -0.4642736103506957,
+            "phone_anchor": 1.0569078562728442,
+            "result": 0.5926342459221485
+          },
+          "anchor_abs_larger": 3,
+          "mse_components_m2": {
+            "reference_path_sq": 1.3000163412522652,
+            "phone_anchor_sq": 7.238274190941512,
+            "twice_cross_term": -1.059105368477764
+          },
+          "paired_absolute_component_min_max_m": {
+            "reference_path": [
+              0.02459569191975497,
+              2.5260065650021506
+            ],
+            "phone_anchor": [
+              0.041144877256698464,
+              4.901771824832018
+            ],
+            "result": [
+              0.16347647897915607,
+              4.932635245979618
+            ]
+          }
+        },
+        "endpoints": {
+          "windows": 4,
+          "mean_abs_m": {
+            "reference_path": 3.2927833304830996,
+            "phone_anchor": 1.1473351158626925,
+            "result": 2.3197603885256175
+          },
+          "mean_signed_m": {
+            "reference_path": -0.8681949864141476,
+            "phone_anchor": -0.026880136877563077,
+            "result": -0.8950751232917107
+          },
+          "anchor_abs_larger": 1,
+          "mse_components_m2": {
+            "reference_path_sq": 18.247941798835363,
+            "phone_anchor_sq": 2.0271702558062485,
+            "twice_cross_term": -8.736369633135723
+          },
+          "paired_absolute_component_min_max_m": {
+            "reference_path": [
+              0.2571059602098096,
+              6.938474284605876
+            ],
+            "phone_anchor": [
+              0.13333535744714453,
+              2.3484305054805112
+            ],
+            "result": [
+              0.12377060276266505,
+              6.305900420871992
+            ]
+          }
+        }
+      },
+      "component_diagnostics_on_common_support": {
+        "retained": {
+          "windows": 4,
+          "mean_abs_m": {
+            "reference_path": 0.7484090610969119,
+            "phone_anchor": 1.4010408831372194,
+            "result": 1.595737157614835
+          },
+          "mean_signed_m": {
+            "reference_path": -0.5880578682252697,
+            "phone_anchor": 0.09569186413305086,
+            "result": -0.49236600409221887
+          },
+          "anchor_abs_larger": 2,
+          "mse_components_m2": {
+            "reference_path_sq": 1.624782288874098,
+            "phone_anchor_sq": 3.041000982997636,
+            "twice_cross_term": -1.3995244346968212
+          },
+          "paired_absolute_component_min_max_m": {
+            "reference_path": [
+              0.02459569191975497,
+              2.5260065650021506
+            ],
+            "phone_anchor": [
+              0.041144877256698464,
+              2.5695531607516386
+            ],
+            "result": [
+              0.16347647897915607,
+              2.2488507750083544
+            ]
+          }
+        },
+        "endpoints": {
+          "windows": 4,
+          "mean_abs_m": {
+            "reference_path": 3.2927833304830996,
+            "phone_anchor": 1.1473351158626925,
+            "result": 2.3197603885256175
+          },
+          "mean_signed_m": {
+            "reference_path": -0.8681949864141476,
+            "phone_anchor": -0.026880136877563077,
+            "result": -0.8950751232917107
+          },
+          "anchor_abs_larger": 1,
+          "mse_components_m2": {
+            "reference_path_sq": 18.247941798835363,
+            "phone_anchor_sq": 2.0271702558062485,
+            "twice_cross_term": -8.736369633135723
+          },
+          "paired_absolute_component_min_max_m": {
+            "reference_path": [
+              0.2571059602098096,
+              6.938474284605876
+            ],
+            "phone_anchor": [
+              0.13333535744714453,
+              2.3484305054805112
+            ],
+            "result": [
+              0.12377060276266505,
+              6.305900420871992
+            ]
+          }
+        }
+      },
+      "original_actual_ranks": {
+        "all": {
+          "windows": 8,
+          "endpoint_mae_m": 2.0022637216871315,
+          "retained_mae_m": 1.6469893115787881,
+          "retained_wins": 5
+        },
+        "retained_has_reference": {
+          "windows": 5,
+          "endpoint_mae_m": 2.857989817566048,
+          "retained_mae_m": 2.2631167752877914,
+          "retained_wins": 3
+        },
+        "retained_lacks_reference": {
+          "windows": 3,
+          "endpoint_mae_m": 0.5760535618889371,
+          "retained_mae_m": 0.620110205397116,
+          "retained_wins": 2
+        },
+        "both_have_reference": {
+          "windows": 4,
+          "endpoint_mae_m": 2.3197603885256175,
+          "retained_mae_m": 1.595737157614835,
+          "retained_wins": 2
+        },
+        "both_not_supported": {
+          "windows": 4,
+          "endpoint_mae_m": 1.6847670548486455,
+          "retained_mae_m": 1.6982414655427416,
+          "retained_wins": 3
+        }
+      }
+    },
+    "oneplus_nord2": {
+      "all_scored_windows": 7,
+      "support": {
+        "retained": 4,
+        "endpoints": 2,
+        "common": 1
+      },
+      "component_diagnostics_on_each_support": {
+        "retained": {
+          "windows": 4,
+          "mean_abs_m": {
+            "reference_path": 0.06722393409289884,
+            "phone_anchor": 4.614700846890406,
+            "result": 4.6030513096647345
+          },
+          "mean_signed_m": {
+            "reference_path": 0.020042868812891523,
+            "phone_anchor": -3.401853685723705,
+            "result": -3.3818108169108134
+          },
+          "anchor_abs_larger": 4,
+          "mse_components_m2": {
+            "reference_path_sq": 0.007542508023252611,
+            "phone_anchor_sq": 44.947303809224955,
+            "twice_cross_term": 0.5230329299176911
+          },
+          "paired_absolute_component_min_max_m": {
+            "reference_path": [
+              0.01352066191847534,
+              0.14422628071866583
+            ],
+            "phone_anchor": [
+              1.389746760442872,
+              13.012014905290373
+            ],
+            "result": [
+              1.245520479724206,
+              13.106377035850388
+            ]
+          }
+        },
+        "endpoints": {
+          "windows": 2,
+          "mean_abs_m": {
+            "reference_path": 0.14111414262142308,
+            "phone_anchor": 1.6189715741804944,
+            "result": 1.480057201768755
+          },
+          "mean_signed_m": {
+            "reference_path": -0.14111414262142308,
+            "phone_anchor": -0.5337444494345993,
+            "result": -0.6748585920560224
+          },
+          "anchor_abs_larger": 2,
+          "mse_components_m2": {
+            "reference_path_sq": 0.039210404110326766,
+            "phone_anchor_sq": 2.9059520953067115,
+            "twice_cross_term": -0.2991590596376445
+          },
+          "paired_absolute_component_min_max_m": {
+            "reference_path": [
+              0.002199770209683649,
+              0.2800285150331625
+            ],
+            "phone_anchor": [
+              1.085227124745895,
+              2.1527160236150937
+            ],
+            "result": [
+              0.8051986097127326,
+              2.1549157938247774
+            ]
+          }
+        }
+      },
+      "component_diagnostics_on_common_support": {
+        "retained": {
+          "windows": 1,
+          "mean_abs_m": {
+            "reference_path": 0.01352066191847534,
+            "phone_anchor": 1.6313473994949776,
+            "result": 1.6178267375765023
+          },
+          "mean_signed_m": {
+            "reference_path": 0.01352066191847534,
+            "phone_anchor": -1.6313473994949776,
+            "result": -1.6178267375765023
+          },
+          "anchor_abs_larger": 1,
+          "mse_components_m2": {
+            "reference_path_sq": 0.00018280829871370927,
+            "phone_anchor_sq": 2.6612943378390264,
+            "twice_cross_term": -0.04411379332031105
+          },
+          "paired_absolute_component_min_max_m": {
+            "reference_path": [
+              0.01352066191847534,
+              0.01352066191847534
+            ],
+            "phone_anchor": [
+              1.6313473994949776,
+              1.6313473994949776
+            ],
+            "result": [
+              1.6178267375765023,
+              1.6178267375765023
+            ]
+          }
+        },
+        "endpoints": {
+          "windows": 1,
+          "mean_abs_m": {
+            "reference_path": 0.002199770209683649,
+            "phone_anchor": 2.1527160236150937,
+            "result": 2.1549157938247774
+          },
+          "mean_signed_m": {
+            "reference_path": -0.002199770209683649,
+            "phone_anchor": -2.1527160236150937,
+            "result": -2.1549157938247774
+          },
+          "anchor_abs_larger": 1,
+          "mse_components_m2": {
+            "reference_path_sq": 4.838988975411645e-06,
+            "phone_anchor_sq": 4.634186278329181,
+            "twice_cross_term": 0.009470961157314252
+          },
+          "paired_absolute_component_min_max_m": {
+            "reference_path": [
+              0.002199770209683649,
+              0.002199770209683649
+            ],
+            "phone_anchor": [
+              2.1527160236150937,
+              2.1527160236150937
+            ],
+            "result": [
+              2.1549157938247774,
+              2.1549157938247774
+            ]
+          }
+        }
+      },
+      "original_actual_ranks": {
+        "all": {
+          "windows": 7,
+          "endpoint_mae_m": 2.4316002435276958,
+          "retained_mae_m": 3.4764890814065224,
+          "retained_wins": 3
+        },
+        "retained_has_reference": {
+          "windows": 4,
+          "endpoint_mae_m": 3.603519692463479,
+          "retained_mae_m": 4.6030513096647345,
+          "retained_wins": 2
+        },
+        "retained_lacks_reference": {
+          "windows": 3,
+          "endpoint_mae_m": 0.8690409782799845,
+          "retained_mae_m": 1.9744061103955726,
+          "retained_wins": 1
+        },
+        "both_have_reference": {
+          "windows": 1,
+          "endpoint_mae_m": 2.1549157938247774,
+          "retained_mae_m": 1.6178267375765023,
+          "retained_wins": 1
+        },
+        "both_not_supported": {
+          "windows": 6,
+          "endpoint_mae_m": 2.477714318478182,
+          "retained_mae_m": 3.7862661387115253,
+          "retained_wins": 2
+        }
+      }
+    }
+  }
+}
