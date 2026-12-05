@@ -164,6 +164,15 @@ strict field. Evidence does not automatically transfer between those levels.
 
 > **Alignment checkpoint after F141:** [Original IdeaSpark and approved ML plan review](pedroam_calibration/ALIGNMENT_REVIEW_F141.md). The frozen science is unchanged; distinguish scored forecasts from input/reference feasibility, and keep the optical work bounded.
 
+### Model-input ablation: inertial values versus their timestamps
+
+This extends [F105](pedroam_calibration/F105.md) in a different direction. The paired mask experiment changes which records survive for a fixed model. The [source input ablation](pedroam_calibration/ML_TIME_READOUT_SOURCE.md) instead holds the location input, retained inertial samples and mask fixed within each comparison, and gives relative time to only one of two otherwise matched neural readers. A position-only reader anchors the value comparison.
+
+| Evidence | Question → Finding | Decision it changed → Next question |
+| --- | --- | --- |
+| **Three Vienna development rigs, 28 physical windows, leave one rig out** | Inertial values without timestamps reduce midpoint MAE from 2.455 to 1.972 m; adding timestamps raises it to 2.066 m. The raw nominal 90% intervals cover only about 12–20%, so their ranking mixes placement and scale. | Keep the predictive medians, check all readers at the same widths. |
+| **Same source folds, unchanged forecasts** | The [common-width replay](pedroam_calibration/ML_TIME_READOUT_EQUAL_WIDTH.md) at 4.10 m reverses the raw score ordering of position-only versus values-only: 19.382 versus 14.353 m, now favoring values-only on each rig. The timestamp reader scores 15.202 m, remaining behind values-only at every nonsaturated tested width in the equal-rig aggregate. At 8 m, position-only has a better score than either inertial reader despite lower coverage; at the widest band all cover and tie. | Report value and timestamp effects separately; keep both signed shifts and all widths, without choosing a width by rank. The next evidence would be one new complete, independently referenced handheld acquisition disjoint from all development and prior scored walks; keep the source model choices and main 4.10 m diagnostic width fixed before opening targets. This is separate from the original field pair and the F149/F150 checks. |
+
 ## The field-evidence chain
 
 The model chain addresses what the diagnostic measures. This separate
