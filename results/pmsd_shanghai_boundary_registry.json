@@ -58,5 +58,17 @@
   "same_run_independent_timed_midpoint_verified": false,
   "scoreable_trips_added": 0,
   "reported_playback_point_difference_s": 133,
-  "reported_playback_point_difference_scope": "Subtraction of playback locators only; not a measured street duration"
+  "reported_playback_point_difference_scope": "Nominal single-clip interval from approximate viewer locators. Viewer attests continuity and normal speed; not an independently capture-clocked crossing measurement or a repeat.",
+  "viewer_followup_2026_12_05": {
+    "continuity": "Local reviewer reports normal-speed continuous playback, with no cuts from A to B; no independent frame-by-frame or source-clock verification.",
+    "elapsed_s_nominal_under_viewer_report": 133,
+    "midpoint_playback_s_nominal": 249.5,
+    "midpoint_map_annotation": "On North Maoming Road beside the Fujian Huntun Wang (福建馄饨王) frontage, on the shop side, before the Wujiang Road junction in the reported walking direction. Use the annotated road-edge area, not the shop POI.",
+    "midpoint_map_provenance": "Local reviewer viewed the same clip and marked a reference map. The map mark is not a calibrated geometric bound or a surveyed coordinate; map image not redistributed.",
+    "midpoint_position_error_bound_m": null,
+    "capture_clock_alignment": null,
+    "other_doorway_playback_locator_s": 297,
+    "same_take_companion": "No verified public native position/IMU companion; prior exact watch-page description and public rendition inventory also yield no original or sidecar.",
+    "next_trigger": "Same-take native position and IMU with a verifiable clock; then check a reference bound and masked-pair eligibility before scoring."
+  }
 }
