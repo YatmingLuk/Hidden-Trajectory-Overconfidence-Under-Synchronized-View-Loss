@@ -1,0 +1,84 @@
+{
+  "chord_m": 6.562033377559308,
+  "input_A_along_m": {
+    "10": -0.16304248333784702,
+    "15": 0.7027397811066647,
+    "20": 1.4632101689032935,
+    "25": 2.2093151671918396,
+    "30": 3.1044328904961236,
+    "35": 3.948401236107809,
+    "50": 6.386345032142556
+  },
+  "input_B_along_m": {
+    "10": 0.16304248333784702,
+    "15": 1.0407548085248428,
+    "20": 1.9435914107944872,
+    "25": 2.5023353956169108,
+    "30": 3.4490465312368728,
+    "35": 4.380223654442749,
+    "40": 5.3124618201364,
+    "45": 5.760484502661332,
+    "50": 6.737721722976059
+  },
+  "lock": {
+    "source_frames": [
+      10,
+      15,
+      20,
+      25,
+      30,
+      35,
+      40,
+      45,
+      50
+    ],
+    "input_views": [
+      "C1",
+      "C3"
+    ],
+    "heldout_view": "C4",
+    "subject_rule": "One visibly matched, continuously moving person selected by visibility in the same strip, before any mask score.",
+    "endpoints": [
+      10,
+      50
+    ],
+    "target": 30,
+    "sync_hide": [
+      20,
+      25,
+      30,
+      35,
+      40
+    ],
+    "signed_index_shifts": [
+      -1,
+      1
+    ],
+    "half_width_m": 0.4,
+    "reserve_reason": "C2 foreground made ground contacts ambiguous. C1 near frame 60 clips the subject. The reserve C4 and symmetric 10-to-50 strip were locked for visibility before scoring, with all proposed mask signs retained.",
+    "field_of_view_evidence": "Same walking pair and matching projected contact vicinity in C1, C3 and C4 at the target; continuous C1/C3 observation with explicit occlusions. C4 foot bounds were drawn from C4 pixels without using outputs from the predictor or the dataset's fused position annotations."
+  },
+  "target_ranges_m": {
+    "nominal_foot_support": [
+      2.2796885063540144,
+      3.6825325449435398
+    ],
+    "plus_0p25m_reference_sensitivity": [
+      2.0296885063540144,
+      3.9325325449435398
+    ],
+    "adjacent_index_envelope_sensitivity": [
+      1.3744860009425597,
+      4.737437243215336
+    ]
+  },
+  "matching_view_distances_m": [
+    0.44705834615199075,
+    0.39924679360277154,
+    0.3533932384761857,
+    0.3777278997225504,
+    0.4875021572731009,
+    0.4034999112660259,
+    0.3538525959405357
+  ]
+}
