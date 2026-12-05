@@ -1,0 +1,368 @@
+{
+  "calibration_sha256": "bbd5416610098a183cc6da9fc53c0b9e69ab3c3ccd99a6a1af9245f5c80e48b9",
+  "image_digest_by_member": {
+    "view1/0001/left/000039.png": "42e7716521f26d598a60664ec2988676e7ee0fb1e167a0952c01ef7bce571a7f",
+    "view1/0001/left/000059.png": "013b0fb20f06505055d23719db10a22b00dfa252b6be3beba34ff4abc5e04763",
+    "view1/0001/left/000079.png": "f3c33c3f73ab95f83314014e010810666219ed4e8a5aa352a321d48164065214",
+    "view1/0001/left/000200.png": "0764b74fdf008cc47f410bfe6413a0f4ec3f29009749bd305bcd785ca294c388",
+    "view1/0001/left/000220.png": "00c9e5fb89ef744cd68b016d98b49af1d5f9bf617b3f658c012e63aac868ec5e",
+    "view1/0001/left/000240.png": "93ff84d47cf10daf6d11b93d5909c84b990b8febe85062b5bbe218c119fd078b",
+    "view2/0001/left/000039.png": "bb8927b794a3ea49ebf1bde5e89bbd12c51cb3bc16d5199945f07f1f45803e38",
+    "view2/0001/left/000059.png": "55c776a38ef21f25e2b5f18f133fc3fc4d4e77f2f7048df96d500e24faea8179",
+    "view2/0001/left/000079.png": "7626bfa1909d7551b1f1fbe4462ccda77127633276a2ec352e17a532b60d9a9f",
+    "view2/0001/left/000200.png": "346bb8bd55604e61320162967463e84d32f7dc5cf7237e4c2c3833052d6414e6",
+    "view2/0001/left/000220.png": "7d2112f9284ded08574e6ead3a5b5182723f9978275e0b4cb4cc1bfcc939b960",
+    "view2/0001/left/000240.png": "595f1d525c67fbc7067bcc4138196846f320fa20a865ab9ed23a23160848207e",
+    "view3/0001/left/000039.png": "30172f2acefeaeab10b20d8a5263b237e6db309c9c3e0c204242d5b34e891f3c",
+    "view3/0001/left/000059.png": "c37ab55156ab60269e03edfb8c698863793b26f822164dcd10fe59f9dc07f3f1",
+    "view3/0001/left/000079.png": "c98531110bfe620c636f41683d4462671a7b7d00e12642a6c8f2d38b35a9c3e7",
+    "view3/0001/left/000200.png": "e07a569993ece9f74088bc3420f244c0827f2cdf6a27f5310a9cc024e3e32053",
+    "view3/0001/left/000220.png": "5c787e9e79225a95b3723981f661bff4dd1e5498d6252051a702687b3e54e5f5",
+    "view3/0001/left/000240.png": "071f1348f3da452be6a9ce7314f2180d2330e1028b8fa528770166976e639b5f"
+  },
+  "fit_world_box_xy": [
+    2.2,
+    9.5,
+    6.2,
+    12.6
+  ],
+  "heldout_world_box_xy": [
+    2.0,
+    6.1,
+    6.7,
+    9.0
+  ],
+  "height_branches": {
+    "-1.83": {
+      "fit_points": 1309,
+      "heldout_points": 1440,
+      "view1_vs_view3_control": {
+        "fit": 0.002570935638404022,
+        "heldout": 0.0757154419977429
+      },
+      "optimizer_objectives": {
+        "translation": [
+          -0.6257320718850865,
+          -0.29728628376932187,
+          -0.62573207143464
+        ],
+        "axis_scale_plus_translation": [
+          -0.745106034658747,
+          -0.756039503728116,
+          -0.7560394981362795
+        ]
+      },
+      "transforms": {
+        "archive_as_is": {
+          "translation_xy_px": [
+            0,
+            0
+          ],
+          "scale_xy": [
+            1,
+            1
+          ],
+          "fit_view3": {
+            "correlation": null,
+            "in_raster_fraction": 0.3254392666157372
+          },
+          "heldout_view3": {
+            "correlation": null,
+            "in_raster_fraction": 0.0
+          },
+          "heldout_view1": {
+            "correlation": null,
+            "in_raster_fraction": 0.0
+          }
+        },
+        "extent_ratio_only": {
+          "translation_xy_px": [
+            0,
+            0
+          ],
+          "scale_xy": [
+            0.7921875,
+            0.5758333333333333
+          ],
+          "fit_view3": {
+            "correlation": 0.06525657560002847,
+            "in_raster_fraction": 1.0
+          },
+          "heldout_view3": {
+            "correlation": 0.20906093565556447,
+            "in_raster_fraction": 1.0
+          },
+          "heldout_view1": {
+            "correlation": 0.024799221768520032,
+            "in_raster_fraction": 1.0
+          }
+        },
+        "translation": {
+          "translation_xy_px": [
+            -181.08194155461047,
+            -308.44132624488253
+          ],
+          "scale_xy": [
+            1.0,
+            1.0
+          ],
+          "fit_view3": {
+            "correlation": 0.6257320718850865,
+            "in_raster_fraction": 1.0
+          },
+          "heldout_view3": {
+            "correlation": 0.4146545068321398,
+            "in_raster_fraction": 1.0
+          },
+          "heldout_view1": {
+            "correlation": -0.29603976105711566,
+            "in_raster_fraction": 1.0
+          }
+        },
+        "axis_scale_plus_translation": {
+          "translation_xy_px": [
+            -162.43455922326336,
+            -50.05457171303618
+          ],
+          "scale_xy": [
+            0.9720145145937066,
+            0.624783381685877
+          ],
+          "fit_view3": {
+            "correlation": 0.756039503728116,
+            "in_raster_fraction": 1.0
+          },
+          "heldout_view3": {
+            "correlation": 0.3509869455784741,
+            "in_raster_fraction": 1.0
+          },
+          "heldout_view1": {
+            "correlation": -0.22724732524096528,
+            "in_raster_fraction": 1.0
+          }
+        }
+      }
+    },
+    "-1.73": {
+      "fit_points": 1312,
+      "heldout_points": 1440,
+      "view1_vs_view3_control": {
+        "fit": 0.029608824954986727,
+        "heldout": 0.1213121605784496
+      },
+      "optimizer_objectives": {
+        "translation": [
+          -0.6904725405100564,
+          -0.6904725400284049,
+          -0.6904725422949343
+        ],
+        "axis_scale_plus_translation": [
+          -0.6747995255750824,
+          -0.7774247199953318,
+          -0.7380820203407849
+        ]
+      },
+      "transforms": {
+        "archive_as_is": {
+          "translation_xy_px": [
+            0,
+            0
+          ],
+          "scale_xy": [
+            1,
+            1
+          ],
+          "fit_view3": {
+            "correlation": null,
+            "in_raster_fraction": 0.7644817073170732
+          },
+          "heldout_view3": {
+            "correlation": null,
+            "in_raster_fraction": 0.041666666666666664
+          },
+          "heldout_view1": {
+            "correlation": null,
+            "in_raster_fraction": 0.041666666666666664
+          }
+        },
+        "extent_ratio_only": {
+          "translation_xy_px": [
+            0,
+            0
+          ],
+          "scale_xy": [
+            0.7921875,
+            0.5758333333333333
+          ],
+          "fit_view3": {
+            "correlation": 0.12118418806656155,
+            "in_raster_fraction": 1.0
+          },
+          "heldout_view3": {
+            "correlation": 0.12662511845609709,
+            "in_raster_fraction": 1.0
+          },
+          "heldout_view1": {
+            "correlation": 0.049137768474007776,
+            "in_raster_fraction": 1.0
+          }
+        },
+        "translation": {
+          "translation_xy_px": [
+            -207.11406609495498,
+            -302.2553854966478
+          ],
+          "scale_xy": [
+            1.0,
+            1.0
+          ],
+          "fit_view3": {
+            "correlation": 0.6904725422949343,
+            "in_raster_fraction": 1.0
+          },
+          "heldout_view3": {
+            "correlation": -0.04701030542343573,
+            "in_raster_fraction": 1.0
+          },
+          "heldout_view1": {
+            "correlation": 0.1906203051487032,
+            "in_raster_fraction": 1.0
+          }
+        },
+        "axis_scale_plus_translation": {
+          "translation_xy_px": [
+            -257.9148311210494,
+            -201.25406286345577
+          ],
+          "scale_xy": [
+            1.0782547613862068,
+            0.8532262397713507
+          ],
+          "fit_view3": {
+            "correlation": 0.7774247199953318,
+            "in_raster_fraction": 1.0
+          },
+          "heldout_view3": {
+            "correlation": 0.2694195466697845,
+            "in_raster_fraction": 1.0
+          },
+          "heldout_view1": {
+            "correlation": -0.057142501218982886,
+            "in_raster_fraction": 1.0
+          }
+        }
+      }
+    },
+    "-1.93": {
+      "fit_points": 1272,
+      "heldout_points": 1440,
+      "view1_vs_view3_control": {
+        "fit": 0.06777907115476636,
+        "heldout": -0.07929671933307275
+      },
+      "optimizer_objectives": {
+        "translation": [
+          -0.6248108512008974,
+          -0.6248108486350725,
+          -0.6248108432024523
+        ],
+        "axis_scale_plus_translation": [
+          -0.74387424379814,
+          -0.7258747514066902,
+          -0.3947107539322632
+        ]
+      },
+      "transforms": {
+        "archive_as_is": {
+          "translation_xy_px": [
+            0,
+            0
+          ],
+          "scale_xy": [
+            1,
+            1
+          ],
+          "fit_view3": {
+            "correlation": null,
+            "in_raster_fraction": 0.018867924528301886
+          },
+          "heldout_view3": {
+            "correlation": null,
+            "in_raster_fraction": 0.0
+          },
+          "heldout_view1": {
+            "correlation": null,
+            "in_raster_fraction": 0.0
+          }
+        },
+        "extent_ratio_only": {
+          "translation_xy_px": [
+            0,
+            0
+          ],
+          "scale_xy": [
+            0.7921875,
+            0.5758333333333333
+          ],
+          "fit_view3": {
+            "correlation": 0.06927566124575157,
+            "in_raster_fraction": 1.0
+          },
+          "heldout_view3": {
+            "correlation": 0.05097334666949136,
+            "in_raster_fraction": 1.0
+          },
+          "heldout_view1": {
+            "correlation": -0.1057419756372429,
+            "in_raster_fraction": 1.0
+          }
+        },
+        "translation": {
+          "translation_xy_px": [
+            -223.71379556417443,
+            -313.3881009923816
+          ],
+          "scale_xy": [
+            1.0,
+            1.0
+          ],
+          "fit_view3": {
+            "correlation": 0.6248108512008974,
+            "in_raster_fraction": 1.0
+          },
+          "heldout_view3": {
+            "correlation": 0.5365254426249314,
+            "in_raster_fraction": 1.0
+          },
+          "heldout_view1": {
+            "correlation": -0.05739405004973081,
+            "in_raster_fraction": 1.0
+          }
+        },
+        "axis_scale_plus_translation": {
+          "translation_xy_px": [
+            -187.29424858165538,
+            -99.76024397386483
+          ],
+          "scale_xy": [
+            0.9418322268705925,
+            0.6914693309571401
+          ],
+          "fit_view3": {
+            "correlation": 0.74387424379814,
+            "in_raster_fraction": 1.0
+          },
+          "heldout_view3": {
+            "correlation": 0.59702192452721,
+            "in_raster_fraction": 1.0
+          },
+          "heldout_view1": {
+            "correlation": -0.2237267314829791,
+            "in_raster_fraction": 1.0
+          }
+        }
+      }
+    }
+  },
+  "scope": "Static scene only. Photometric agreement tests are not geometric calibration certificates."
+}
