@@ -1,0 +1,95 @@
+{
+  "GPS_UTC_conversion_sensitivity": {
+    "GPVT_only_plus_s": 18,
+    "lower_and_higher_context_counts": [
+      1,
+      1
+    ],
+    "not_selected_on_scores": true,
+    "supported_windows": [
+      {
+        "context": 1,
+        "observed_chord_mps": 3.5497234454480946,
+        "offset_cells": 1,
+        "relative_start_s": 150.999645
+      },
+      {
+        "context": 0,
+        "observed_chord_mps": 0.7368378213041171,
+        "offset_cells": 2,
+        "relative_start_s": 606.999645
+      }
+    ],
+    "window_rejections": {
+      "candidate": 29,
+      "eligible_input_and_reference_time": 2,
+      "native_query_cell_missing": 3,
+      "no_input_endpoint_550ms": 22,
+      "short_chord": 2
+    }
+  },
+  "context_cut_mps": 1.5144849474479147,
+  "fit_sha256": "582740751434a15d01df2c30444cf0e1da0a9bc4fb2ca16e2c9f287c3062810a",
+  "frozen_floor_met": false,
+  "gps_minus_nmea_utc_ms_mod_day": {
+    "0": 660
+  },
+  "inertial_rows": 151156,
+  "lower_and_higher_context_counts": [
+    1,
+    2
+  ],
+  "median_DT_reference_s": 0.016666667,
+  "native_fix_unique": 660,
+  "native_tags": {
+    "GPVT": 764,
+    "no_fix": 104,
+    "quality_1": 643,
+    "quality_2": 17
+  },
+  "raw_sha256": "0c96752664e0074b809d0c5f05aeab4f950b3070f3580ff22b081081defd0178",
+  "reference_coordinates_opened": false,
+  "reference_members": [
+    "GroundTruth_Python/GT_floor.npy",
+    "GroundTruth_Python/GT_lat.npy",
+    "GroundTruth_Python/GT_lon.npy",
+    "GroundTruth_Python/GT_time.npy"
+  ],
+  "reference_quality_provenance_verified": false,
+  "reference_time_bounds_s": [
+    137764.822702025,
+    138509.489368692
+  ],
+  "reference_time_rows": 44681,
+  "reference_zip_sha256": "f3ba0139a2d3bb8e746ae81d23bb6f30614851df2819a81bde4994cf50b816d3",
+  "scores_computed": false,
+  "supported_windows": [
+    {
+      "context": 1,
+      "observed_chord_mps": 2.0317600900385915,
+      "offset_cells": 2,
+      "relative_start_s": 198.999645
+    },
+    {
+      "context": 1,
+      "observed_chord_mps": 1.5246318317840923,
+      "offset_cells": 2,
+      "relative_start_s": 558.999645
+    },
+    {
+      "context": 0,
+      "observed_chord_mps": 0.5665739917509378,
+      "offset_cells": 2,
+      "relative_start_s": 606.999645
+    }
+  ],
+  "waypoint_time_rows": 34,
+  "window_rejections": {
+    "candidate": 29,
+    "eligible_input_and_reference_time": 3,
+    "native_query_cell_missing": 4,
+    "no_exact_mirrored_pair": 1,
+    "no_input_endpoint_550ms": 16,
+    "short_chord": 5
+  }
+}

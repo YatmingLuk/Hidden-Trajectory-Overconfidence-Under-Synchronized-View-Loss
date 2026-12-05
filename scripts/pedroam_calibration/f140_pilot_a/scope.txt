@@ -1,0 +1,18 @@
+Outcome-blind F140 staging. Reuse F134 weights/contexts, 24-second anchored disjoint
+windows, 30-second settling convention, 1 Hz, 10-cell gap, 550 ms endpoints, at
+least 2 m chord, both native views at query, exact matched mirrored shifts, 1.25 s
+reference bracket, and five eligible windows each context. First interpret the
+2025 testing trial as a foot-worn instrumented analogue; no substitution for
+a fresh naturally held phone take or a qualifying street transfer. Use checksum-
+valid nonzero-quality native NMEA fixes and raw ACCE; use published reference
+time file only, not coordinate columns. Use the named POSI start/end as
+time bounds, no POSI positions or same-reference data as model inputs. No
+fixed-RTK quality flags are published in the time array; time-only screening is
+an upper bound before reference provenance or quality is established. Do not
+open target coordinates just to diagnose an input support failure.
+If HKB21 is public, a second, separate instrumented availability check uses the
+published checkpoint times and frozen F137 exact-query variant, no target
+coordinates or re-tuning. Count support before overlap, retain the first-finish
+nonoverlap set, and calculate an outcome-blind upper bound over every possible
+disjoint set. It remains a foot-mounted analogue rather than natural phone
+evidence and must never be pooled with the 2025 trial.

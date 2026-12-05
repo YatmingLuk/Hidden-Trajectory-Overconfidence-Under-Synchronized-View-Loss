@@ -1,0 +1,43 @@
+{
+  "checkpoints": 66,
+  "context_cut_mps": 1.5144849474479147,
+  "eligible_all_contexts": [
+    18,
+    0
+  ],
+  "eligible_chord_speed_quartiles_mps": [
+    0.16078844641582216,
+    0.3359175015509118,
+    0.5606111711473258,
+    0.8013121716088047,
+    1.4108449414079889
+  ],
+  "eligible_nonoverlap_contexts": [
+    12,
+    0
+  ],
+  "hard_counts": {
+    "missing_either_view_in_query_cell": 3,
+    "no_endpoints_550ms": 45
+  },
+  "input_fix_count": 3598,
+  "max_possible_smaller_context_nonoverlap": 0,
+  "n_inertial": 199435,
+  "pass_both_contexts": false,
+  "reference_positions_opened": false,
+  "scope": "foot-mounted independent archive; not handheld, exact checkpoint time/coordinate provenance still distinct",
+  "selected_ids": [
+    3,
+    19,
+    20,
+    21,
+    24,
+    36,
+    38,
+    39,
+    42,
+    56,
+    65,
+    68
+  ]
+}
