@@ -1,0 +1,19 @@
+F137 pace-first source search, frozen view and outcome-blind gates
+- Preserve F134 readout and predictors, 1.514484947... m/s context threshold,
+  24-second window, 1 Hz grid, 10-cell hole, 550 ms phone endpoints, >=2m
+  chord, both raw-row and occupied-cell equal deletion budgets and minimum
+  mirrored offset. Both contexts need >=5 nonoverlapping feasible windows.
+- Prioritize same-run varied walking pace with a separate timed reference
+  and independently observed position+inertial inputs. Separate different
+  speed trials, treadmill sessions, estimated paths, scalar distance, and
+  a shared sensor used for ground truth cannot substitute for these.
+- Audit data provenance, archive member types and time support before any
+  reference positions. For HKB43 foot-mounted analogue, use pre-existing
+  official checkpoint timestamps as queries, never change their times.
+  Enumerate all eligible queries but select nonoverlap by earliest finish
+  independent of context/labels. Resolve speed context from observed A chord,
+  not from reference. Report this separately from natural handheld evidence.
+- If neither context has five supports, do not open true coordinates or score.
+- If a complete eligible walk passes identity, time and origin checks, lock
+  predictions and report Brier/log vs the original simple baselines, plus
+  matched rich-minus-coarse gains and signed revisions separately.

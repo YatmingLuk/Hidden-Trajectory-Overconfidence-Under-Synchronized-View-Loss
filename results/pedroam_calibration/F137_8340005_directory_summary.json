@@ -1,0 +1,18 @@
+[
+  {
+    "file_count": 85,
+    "footer_sha256": "730e7dbf2654d289f186ea875f6de56765cece3de89fd4f6a9a6f2cc87bbfb58",
+    "long_variable_pace_members_count": 0,
+    "member_groups": {
+      "LICENSE.txt": 1,
+      "S1_static": 18,
+      "S2_dynamic_campus": 29,
+      "S3_dynamic_hervanta": 15,
+      "S4_dynamic_lake": 12,
+      "_misc": 9,
+      "readme.md": 1
+    },
+    "name": "Android_GNSS_Dataset_Hervanta.zip",
+    "source_bytes": 670530684
+  }
+]

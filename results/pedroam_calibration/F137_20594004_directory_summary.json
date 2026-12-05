@@ -1,0 +1,26 @@
+[
+  {
+    "file_count": 183,
+    "footer_sha256": "6f88f2a60652808fc7f66b9bd6223584057c2bef64e8b2999debc34543942cce",
+    "long_variable_pace_members_count": 12,
+    "member_groups": {
+      "Ground-truth": 35,
+      "IMU": 143,
+      "iPhone IMU": 5
+    },
+    "name": "Exported data.zip",
+    "source_bytes": 126417659
+  },
+  {
+    "file_count": 75,
+    "footer_sha256": "89bcf815924ada7b5472f0e6cfc56caaebe8357cd6b5359119f7c3d01c2d2992",
+    "long_variable_pace_members_count": 6,
+    "member_groups": {
+      "IMU data": 35,
+      "iPhone Ground-truth data": 35,
+      "iPhone IMU data": 5
+    },
+    "name": "Raw data.zip",
+    "source_bytes": 6007034714
+  }
+]

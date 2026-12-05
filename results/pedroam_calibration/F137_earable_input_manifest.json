@@ -1,0 +1,39 @@
+{
+  "contains_position_column": false,
+  "data_header": [
+    "seconds_elapsed",
+    "acc_time",
+    "acc_z",
+    "acc_y",
+    "acc_x",
+    "un_acc_time",
+    "un_acc_z",
+    "un_acc_y",
+    "un_acc_x",
+    "gyro_time",
+    "gyro_z",
+    "gyro_y",
+    "gyro_x",
+    "un_gyro_time",
+    "un_gyro_z",
+    "un_gyro_y",
+    "un_gyro_x",
+    "mag_time",
+    "mag_z",
+    "mag_y",
+    "mag_x",
+    "un_mag_time",
+    "un_mag_z",
+    "un_mag_y",
+    "un_mag_x"
+  ],
+  "downloaded_bytes": 12412313,
+  "member_checks": [
+    {
+      "bytes": 31403927,
+      "crc32": "5e0b938d",
+      "path": "Exported data/iPhone IMU/long_head_all_yes_GT_all_speed_all_direction_all_001.csv",
+      "sha256": "e98a0ecdd97f50dd6cafc20ce30bc1cda75e486efa26a18f298ea08000e7dd67"
+    }
+  ]
+}
