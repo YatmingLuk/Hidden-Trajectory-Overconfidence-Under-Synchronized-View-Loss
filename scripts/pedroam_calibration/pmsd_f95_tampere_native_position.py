@@ -16,6 +16,10 @@ from scripts.pmsd_tampere_shared_support import actual_phone, device_panel, embe
 from scripts.pmsd_three_arm_fit import fit_inputs
 from scripts.pmsd_vienna_sparse_fit_support import preflight
 
+from statistics import mean
+from pmsd.design import paired_score
+from .pmsd_f106_retained_interval import center, FROZEN_RADIUS
+
 LABELS=('endpoints','retained_position_cell_centers','retained_position_native_times')
 
 
@@ -76,6 +80,7 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     for k in ('data','vienna','out'):
         p.add_argument('--'+k,type=Path,required=True)
+    p.add_argument('--emit-equal-width',action='store_true')
     a=p.parse_args()
     checks=source(a.data,False)
     records={}
@@ -102,6 +107,7 @@ def main():
     plans={'continuous_only':training(src),'three_arm':fit_inputs(src,sparse)}
     v=0
     fits=[]
+    same_width=[]
     for h in read(pad)['results']:
         key=(h['seed'],h['architecture'],h['recipe'])
         m=model_fit(key[1],'full',key[0],*plans[key[2]])
@@ -118,6 +124,19 @@ def main():
                         np.testing.assert_allclose(sc[side][mode],[float(z[f'{tag}_{q}']) for q in METRICS],atol=1e-8,rtol=0)
                         v+=1
                 padded[tag]=sc
+            for mode,side in ([('sync',0),('earlier',-1),('later',1)] if a.emit_equal_width else []):
+                for estimator in ('retained_cell','neural_median','endpoint'):
+                    cells=[]
+                    for (z,y),(payload,truth) in zip(orig,old,strict=True):
+                        assert y==truth
+                        metrics=[]
+                        for k,(_,median_pred,_) in z.items():
+                            if not (k==0 if not side else k*side>0):
+                                continue
+                            c=median_pred if estimator=='neural_median' else center(payload) if estimator=='retained_cell' else 0.
+                            metrics.append(paired_score((c-FROZEN_RADIUS,c,c+FROZEN_RADIUS),y))
+                        cells.append(list(map(mean,zip(*metrics))))
+                    same_width.append([name,*key,mode,estimator,list(map(mean,zip(*cells)))])
             arms={'sync':np.asarray([abs(z[0][1]-y) for z,y in orig])}
             for mode,s in [('earlier',-1),('later',1)]:
                 arms[mode]=np.array([np.mean([abs(q[1]-y) for k,q in z.items() if k*s>0]) for z,y in orig])
@@ -143,7 +162,7 @@ def main():
                     fits_beating_native=int(sum(x['delta_vs_retained_native_m']<0 for x in f))))
     keys=list(fits[0])
     head=json.dumps(dict(controls=controls,fixed_archive_members=checks,verified_padded_groups=v,
-                         summary=summary,fit_columns=keys),indent=2,allow_nan=False)
+                         summary=summary,fit_columns=keys,**({'same_width_rows':same_width} if a.emit_equal_width else {})),indent=2,allow_nan=False)
     lines=[json.dumps([f[k] for k in keys],separators=(',', ':'),allow_nan=False) for f in fits]
     a.out.write_text(head[:-2]+',\n  "fit_rows": [\n    '+',\n    '.join(lines)+'\n  ]\n}\n')
 
