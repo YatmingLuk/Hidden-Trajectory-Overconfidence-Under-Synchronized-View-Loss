@@ -1,0 +1,6 @@
+F147: instrumented acquisition control, 2026-12-05. Register before parsing reference coordinates.
+Use the six exact F138 candidates and one instrument per acquisition; no outcome selection.
+The ultimate external population remains natural handheld walks; this November archive is a separate instrumented data regime. Do not pool with F146, refit, change field rules, or reopen prior scored trips.
+Reuse F134 weights and both baselines with exact F138 support, mask, clock, feature, and endpoint rules. Remove 5+5 solely for descriptive marginal scoring of previously screened instrumented walks.
+Check member hashes and prior roles, exact original F138 support, and no overlap of distinct phone time spans on the single shared height reference. Report all eligible walks, not only the best; treat unknown participants as unknown.
+Before opening any numeric reference positions, bind all forecast rows and hashes in one lock. Freeze signed and sync/shift arms. Compare paired restoration against its own coarse input, and frozen model against simple baselines separately. Report nominal and -250/0/+250 ms on the same eligible fixed-RTK support using the original coordinate transform and target; summarize equal walk weights descriptively. No context contrast at sparse support and no row-level reference or forecast releases.
