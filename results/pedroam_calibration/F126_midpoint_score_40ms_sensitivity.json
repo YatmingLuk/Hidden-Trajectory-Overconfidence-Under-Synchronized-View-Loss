@@ -1,0 +1,71 @@
+{
+  "max_reference_bracket_ms": 40.0,
+  "nominal_both_minus_outer_m": -0.15115647515897557,
+  "nonzero_subject_reference_in_400ms": 28,
+  "reference_brackets": {
+    "-100": {
+      "nearest_nonzero_ms": 7.66477,
+      "span_ms": 20.587961,
+      "valid": true
+    },
+    "-50": {
+      "nearest_nonzero_ms": 2.384327,
+      "span_ms": 19.886021,
+      "valid": true
+    },
+    "0": {
+      "nearest_nonzero_ms": 12.228808,
+      "span_ms": 30.157142,
+      "valid": true
+    },
+    "100": {
+      "nearest_nonzero_ms": 3.86882,
+      "span_ms": 10.156737,
+      "valid": true
+    },
+    "50": {
+      "nearest_nonzero_ms": 2.474838,
+      "span_ms": 19.187609,
+      "valid": true
+    }
+  },
+  "reference_offsets_ms": [
+    -100,
+    -50,
+    0,
+    50,
+    100
+  ],
+  "scope": "one indoor mechanism window, horizontal helmet proxy, point scores",
+  "scores_m_by_arm": {
+    "near_after": {
+      "-100": 1.6493596806640107,
+      "-50": 1.6867029403472245,
+      "0": 1.7182092267681877,
+      "100": 1.769362856358611,
+      "50": 1.7457227455161628
+    },
+    "near_before": {
+      "-100": 1.4609514638005903,
+      "-50": 1.4980955025737774,
+      "0": 1.5294643971005495,
+      "100": 1.580425479526232,
+      "50": 1.556873984503628
+    },
+    "near_both": {
+      "-100": 1.5188290273519844,
+      "-50": 1.5559186991267635,
+      "0": 1.5872420402296517,
+      "100": 1.6381241691261004,
+      "50": 1.614611550467617
+    },
+    "outer_only": {
+      "-100": 1.6689705147595109,
+      "-50": 1.7066439752755478,
+      "0": 1.7383985153886272,
+      "100": 1.7899404228204747,
+      "50": 1.766114415069559
+    }
+  },
+  "source_lock_sha256": "6caa316a6a91f769333a04a9b0c40d884f376d6ff902ba93fddffd805e5bc474"
+}

@@ -1,0 +1,32 @@
+{
+  "centers_per_identity": 166,
+  "identities": {
+    "0": 276,
+    "1": 491
+  },
+  "identity_centers_with_eight_labels_each_region": 2,
+  "nearest": [
+    {
+      "class_id": 1,
+      "elapsed_center_s": 28.0,
+      "label_counts": [
+        19,
+        20,
+        28,
+        13
+      ]
+    },
+    {
+      "class_id": 1,
+      "elapsed_center_s": 27.5,
+      "label_counts": [
+        14,
+        32,
+        32,
+        18
+      ]
+    }
+  ],
+  "rgb_frames": 3034,
+  "scope": "camera label geometry only; no claim about LiDAR support or independent walks"
+}
