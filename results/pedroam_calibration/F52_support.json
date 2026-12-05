@@ -1,0 +1,53 @@
+{
+  "members": {
+    "Android_GNSS_Dataset_Hervanta/S2_dynamic_campus/_reference/rover/NMND17420010S_2023-08-11_07-29-33.pos": {
+      "bytes": 97581,
+      "crc32": "74b7c3da",
+      "path": "Android_GNSS_Dataset_Hervanta/S2_dynamic_campus/_reference/rover/NMND17420010S_2023-08-11_07-29-33.pos",
+      "sha256": "517cd20ff23fb4aa7f53b2ac31eb13cccc99da804daeb72b4a1b19de2a3e1b67"
+    },
+    "Android_GNSS_Dataset_Hervanta/S2_dynamic_campus/_reference/rover/NMND17420010S_2023-08-11_07-40-20.pos": {
+      "bytes": 86791,
+      "crc32": "6ecb2877",
+      "path": "Android_GNSS_Dataset_Hervanta/S2_dynamic_campus/_reference/rover/NMND17420010S_2023-08-11_07-40-20.pos",
+      "sha256": "dd5a0e19257732b6b28c0b49ba939775d73e190feec933e9b7b78c41f7fa5141"
+    },
+    "Android_GNSS_Dataset_Hervanta/S2_dynamic_campus/raw/log_OnePlusNord2_20230811103018.txt": {
+      "bytes": 20018820,
+      "crc32": "645d9be1",
+      "path": "Android_GNSS_Dataset_Hervanta/S2_dynamic_campus/raw/log_OnePlusNord2_20230811103018.txt",
+      "sha256": "7e1d885cc828a04bba0a0403f94e30c3fefa7f4c9fdd14d88bf4bdbd7eb795fb"
+    },
+    "Android_GNSS_Dataset_Hervanta/S2_dynamic_campus/raw/log_SamsungA52_20230811101903.txt": {
+      "bytes": 7726420,
+      "crc32": "435b8fdf",
+      "path": "Android_GNSS_Dataset_Hervanta/S2_dynamic_campus/raw/log_SamsungA52_20230811101903.txt",
+      "sha256": "4cfcc91181c6def6fa94ae77dd2582b10a1f09bf4f2b22cbfbc0844a34af4611"
+    }
+  },
+  "panels": {
+    "samsung_a52": {
+      "counts": {
+        "attempts": 22,
+        "phone_chord_below_2m": 2,
+        "admitted": 8,
+        "signed_offsets": 36,
+        "nonfixed_rover_midpoint_bracket": 9,
+        "no_equal_magnitude_mirrored_pair": 1,
+        "no_rover_midpoint_bracket": 2
+      },
+      "gps_anchor_max_residual_ms": 40.308501
+    },
+    "oneplus_nord2": {
+      "counts": {
+        "attempts": 22,
+        "admitted": 7,
+        "signed_offsets": 50,
+        "phone_chord_below_2m": 2,
+        "nonfixed_rover_midpoint_bracket": 12,
+        "no_rover_midpoint_bracket": 1
+      },
+      "gps_anchor_max_residual_ms": 8.0
+    }
+  }
+}

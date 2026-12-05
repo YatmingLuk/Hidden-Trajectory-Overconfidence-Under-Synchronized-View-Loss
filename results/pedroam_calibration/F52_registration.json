@@ -1,0 +1,20 @@
+{
+  "date": "2023-08-11",
+  "assessment_only": {
+    "samsung_a52": [
+      "Android_GNSS_Dataset_Hervanta/S2_dynamic_campus/raw/log_SamsungA52_20230811101903.txt",
+      "Android_GNSS_Dataset_Hervanta/S2_dynamic_campus/_reference/rover/NMND17420010S_2023-08-11_07-29-33.pos"
+    ],
+    "oneplus_nord2": [
+      "Android_GNSS_Dataset_Hervanta/S2_dynamic_campus/raw/log_OnePlusNord2_20230811103018.txt",
+      "Android_GNSS_Dataset_Hervanta/S2_dynamic_campus/_reference/rover/NMND17420010S_2023-08-11_07-40-20.pos"
+    ]
+  },
+  "design": "F51 unchanged; same campus route different walks/date from F51; date shared with historical S3/S4, not a new independent day relative to F48",
+  "parameter_selection": "none",
+  "planned_comparisons": [
+    "s1",
+    "s1_p04",
+    "three_block"
+  ]
+}
