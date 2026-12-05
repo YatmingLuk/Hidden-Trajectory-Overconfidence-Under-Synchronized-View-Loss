@@ -1,0 +1,1734 @@
+{
+  "dog_like": {
+    "holdout_midpoint_arm_cells_verified": 20,
+    "input_lock_sha256": "b65e2e8a402630f5253359c12e4d0e75645f79536b5ff7201f1bcf5a98e7031d",
+    "runs": [
+      {
+        "all_vicon_messages_in_anchor_neighborhood": [
+          50,
+          50,
+          50,
+          0
+        ],
+        "anchor_brackets_ms": [
+          9.808192,
+          10.320647,
+          9.919214,
+          null
+        ],
+        "anchor_nearest_nonzero_ms": [
+          2.383248,
+          1.5157950000009537,
+          3.722170999999523,
+          6811.934223
+        ],
+        "anchor_proxy_discrepancies_m": [
+          0.3507174892207106,
+          0.4345742775210987,
+          0.38232766976006405,
+          null
+        ],
+        "arms": {
+          "near_after": {
+            "far_corrected_only_error_m": 1.2539427674566823,
+            "geometry_only_error_m": 1.2596765304015816,
+            "geometry_sq_m2": 1.5867849612445666,
+            "interaction_m2": -0.14900926010378487,
+            "near_corrected_only_error_m": 1.241094128935236,
+            "observed_error_m": 1.255945965615921,
+            "observed_sq_m2": 1.5774002685469086,
+            "projected_anchor_error_sq_m2": 0.13962456740612667
+          },
+          "near_both": {
+            "far_corrected_only_error_m": 0.8627743818120241,
+            "geometry_only_error_m": 0.7575352007056888,
+            "geometry_sq_m2": 0.5738595803082082,
+            "interaction_m2": 0.00576924681152176,
+            "near_corrected_only_error_m": 0.7575352007056888,
+            "observed_error_m": 0.8627743818120241,
+            "observed_sq_m2": 0.7443796339111205,
+            "projected_anchor_error_sq_m2": 0.16475080679139045
+          }
+        },
+        "clock_shift_ms": -100,
+        "full_after_minus_before": null,
+        "midpoint_bracket_ms": 10.098633,
+        "near_only_replacements": {
+          "after_corrected": {
+            "after_m": 1.241094128935236,
+            "after_minus_before_m": 0.4808207994732109,
+            "before_m": 0.7602733294620251
+          },
+          "before_corrected": {
+            "after_m": 1.255945965615921,
+            "after_minus_before_m": 0.6672882307016496,
+            "before_m": 0.5886577349142715
+          },
+          "both_near_corrected": {
+            "after_m": 1.241094128935236,
+            "after_minus_before_m": 0.6524363940209644,
+            "before_m": 0.5886577349142715
+          },
+          "unchanged": {
+            "after_m": 1.255945965615921,
+            "after_minus_before_m": 0.495672636153896,
+            "before_m": 0.7602733294620251
+          }
+        },
+        "protocol": "joint_clock",
+        "reference_samples_in_anchor_neighborhood": [
+          50,
+          50,
+          50,
+          0
+        ],
+        "shared_arm_comparisons": {
+          "near_after_minus_outer_only": null,
+          "near_both_minus_near_after": {
+            "far_corrected_only_error_m": -0.39116838564465817,
+            "geometry_only_error_m": -0.5021413296958928,
+            "geometry_sq_m2": -1.0129253809363585,
+            "interaction_m2": 0.15477850691530665,
+            "near_corrected_only_error_m": -0.48355892822954716,
+            "observed_error_m": -0.39317158380389694,
+            "observed_sq_m2": -0.8330206346357881,
+            "projected_anchor_error_sq_m2": 0.025126239385263788
+          }
+        }
+      },
+      {
+        "all_vicon_messages_in_anchor_neighborhood": [
+          50,
+          50,
+          50,
+          0
+        ],
+        "anchor_brackets_ms": [
+          9.915938,
+          9.460571,
+          10.253146,
+          null
+        ],
+        "anchor_nearest_nonzero_ms": [
+          2.391173,
+          1.152759,
+          3.927434999999523,
+          6911.934223
+        ],
+        "anchor_proxy_discrepancies_m": [
+          0.3966180077607613,
+          0.4494528523581345,
+          0.38872226155766826,
+          null
+        ],
+        "arms": {
+          "near_after": {
+            "far_corrected_only_error_m": 1.2586479652126217,
+            "geometry_only_error_m": 1.2833844035054018,
+            "geometry_sq_m2": 1.6470755271609163,
+            "interaction_m2": -0.22212540208823797,
+            "near_corrected_only_error_m": 1.2573752617724923,
+            "observed_error_m": 1.255945965615921,
+            "observed_sq_m2": 1.5774002685469086,
+            "projected_anchor_error_sq_m2": 0.1524501434742313
+          },
+          "near_both": {
+            "far_corrected_only_error_m": 0.8627743818120241,
+            "geometry_only_error_m": 0.7566127027277658,
+            "geometry_sq_m2": 0.5724627819290145,
+            "interaction_m2": 0.0007103014163052927,
+            "near_corrected_only_error_m": 0.7566127027277658,
+            "observed_error_m": 0.8627743818120241,
+            "observed_sq_m2": 0.7443796339111205,
+            "projected_anchor_error_sq_m2": 0.17120655056580117
+          }
+        },
+        "clock_shift_ms": -100,
+        "full_after_minus_before": null,
+        "midpoint_bracket_ms": 10.098633,
+        "near_only_replacements": {
+          "after_corrected": {
+            "after_m": 1.2573752617724923,
+            "after_minus_before_m": 0.4971019323104672,
+            "before_m": 0.7602733294620251
+          },
+          "before_corrected": {
+            "after_m": 1.255945965615921,
+            "after_minus_before_m": 0.6880658956667759,
+            "before_m": 0.5678800699491452
+          },
+          "both_near_corrected": {
+            "after_m": 1.2573752617724923,
+            "after_minus_before_m": 0.6894951918233471,
+            "before_m": 0.5678800699491452
+          },
+          "unchanged": {
+            "after_m": 1.255945965615921,
+            "after_minus_before_m": 0.495672636153896,
+            "before_m": 0.7602733294620251
+          }
+        },
+        "protocol": "midpoint_only_clock",
+        "reference_samples_in_anchor_neighborhood": [
+          50,
+          50,
+          50,
+          0
+        ],
+        "shared_arm_comparisons": {
+          "near_after_minus_outer_only": null,
+          "near_both_minus_near_after": {
+            "far_corrected_only_error_m": -0.39587358340059753,
+            "geometry_only_error_m": -0.526771700777636,
+            "geometry_sq_m2": -1.0746127452319019,
+            "interaction_m2": 0.22283570350454326,
+            "near_corrected_only_error_m": -0.5007625590447264,
+            "observed_error_m": -0.39317158380389694,
+            "observed_sq_m2": -0.8330206346357881,
+            "projected_anchor_error_sq_m2": 0.018756407091569866
+          }
+        }
+      },
+      {
+        "all_vicon_messages_in_anchor_neighborhood": [
+          50,
+          50,
+          50,
+          0
+        ],
+        "anchor_brackets_ms": [
+          9.983332,
+          10.251371,
+          10.504818,
+          null
+        ],
+        "anchor_nearest_nonzero_ms": [
+          2.2913409999980927,
+          1.5462520000009536,
+          4.022050999999523,
+          6861.934223
+        ],
+        "anchor_proxy_discrepancies_m": [
+          0.3707673674588541,
+          0.43998190715914576,
+          0.3851116549291372,
+          null
+        ],
+        "arms": {
+          "near_after": {
+            "far_corrected_only_error_m": 1.2560835094619878,
+            "geometry_only_error_m": 1.2701912525150794,
+            "geometry_sq_m2": 1.6133858179658263,
+            "interaction_m2": -0.1815944187070764,
+            "near_corrected_only_error_m": 1.2480835173076883,
+            "observed_error_m": 1.2557551784479897,
+            "observed_sq_m2": 1.5769210681989425,
+            "projected_anchor_error_sq_m2": 0.14512966894019289
+          },
+          "near_both": {
+            "far_corrected_only_error_m": 0.8636421569307636,
+            "geometry_only_error_m": 0.7547665526446352,
+            "geometry_sq_m2": 0.5696725489910669,
+            "interaction_m2": 0.009180813314629731,
+            "near_corrected_only_error_m": 0.7547665526446352,
+            "observed_error_m": 0.8636421569307636,
+            "observed_sq_m2": 0.7458777752280217,
+            "projected_anchor_error_sq_m2": 0.1670244129223253
+          }
+        },
+        "clock_shift_ms": -50,
+        "full_after_minus_before": null,
+        "midpoint_bracket_ms": 10.327188,
+        "near_only_replacements": {
+          "after_corrected": {
+            "after_m": 1.2480835173076883,
+            "after_minus_before_m": 0.48620874512139456,
+            "before_m": 0.7618747721862937
+          },
+          "before_corrected": {
+            "after_m": 1.2557551784479897,
+            "after_minus_before_m": 0.6787148439573066,
+            "before_m": 0.577040334490683
+          },
+          "both_near_corrected": {
+            "after_m": 1.2480835173076883,
+            "after_minus_before_m": 0.6710431828170053,
+            "before_m": 0.577040334490683
+          },
+          "unchanged": {
+            "after_m": 1.2557551784479897,
+            "after_minus_before_m": 0.49388040626169594,
+            "before_m": 0.7618747721862937
+          }
+        },
+        "protocol": "joint_clock",
+        "reference_samples_in_anchor_neighborhood": [
+          50,
+          50,
+          50,
+          0
+        ],
+        "shared_arm_comparisons": {
+          "near_after_minus_outer_only": null,
+          "near_both_minus_near_after": {
+            "far_corrected_only_error_m": -0.39244135253122414,
+            "geometry_only_error_m": -0.5154246998704441,
+            "geometry_sq_m2": -1.0437132689747592,
+            "interaction_m2": 0.19077523202170613,
+            "near_corrected_only_error_m": -0.4933169646630531,
+            "observed_error_m": -0.39211302151722605,
+            "observed_sq_m2": -0.8310432929709208,
+            "projected_anchor_error_sq_m2": 0.021894743982132425
+          }
+        }
+      },
+      {
+        "all_vicon_messages_in_anchor_neighborhood": [
+          50,
+          50,
+          50,
+          0
+        ],
+        "anchor_brackets_ms": [
+          9.915938,
+          9.460571,
+          10.253146,
+          null
+        ],
+        "anchor_nearest_nonzero_ms": [
+          2.391173,
+          1.152759,
+          3.927434999999523,
+          6911.934223
+        ],
+        "anchor_proxy_discrepancies_m": [
+          0.3966180077607613,
+          0.4494528523581345,
+          0.38872226155766826,
+          null
+        ],
+        "arms": {
+          "near_after": {
+            "far_corrected_only_error_m": 1.258110975327723,
+            "geometry_only_error_m": 1.2819263092827053,
+            "geometry_sq_m2": 1.6433350624311784,
+            "interaction_m2": -0.2188641377064665,
+            "near_corrected_only_error_m": 1.2562341970880821,
+            "observed_error_m": 1.2557551784479897,
+            "observed_sq_m2": 1.5769210681989425,
+            "projected_anchor_error_sq_m2": 0.1524501434742313
+          },
+          "near_both": {
+            "far_corrected_only_error_m": 0.8636421569307636,
+            "geometry_only_error_m": 0.7553983079760148,
+            "geometry_sq_m2": 0.5706266036930262,
+            "interaction_m2": 0.004044620969194637,
+            "near_corrected_only_error_m": 0.7553983079760148,
+            "observed_error_m": 0.8636421569307636,
+            "observed_sq_m2": 0.7458777752280217,
+            "projected_anchor_error_sq_m2": 0.17120655056580117
+          }
+        },
+        "clock_shift_ms": -50,
+        "full_after_minus_before": null,
+        "midpoint_bracket_ms": 10.327188,
+        "near_only_replacements": {
+          "after_corrected": {
+            "after_m": 1.2562341970880821,
+            "after_minus_before_m": 0.4943594249017884,
+            "before_m": 0.7618747721862937
+          },
+          "before_corrected": {
+            "after_m": 1.2557551784479897,
+            "after_minus_before_m": 0.6879362576238935,
+            "before_m": 0.5678189208240961
+          },
+          "both_near_corrected": {
+            "after_m": 1.2562341970880821,
+            "after_minus_before_m": 0.688415276263986,
+            "before_m": 0.5678189208240961
+          },
+          "unchanged": {
+            "after_m": 1.2557551784479897,
+            "after_minus_before_m": 0.49388040626169594,
+            "before_m": 0.7618747721862937
+          }
+        },
+        "protocol": "midpoint_only_clock",
+        "reference_samples_in_anchor_neighborhood": [
+          50,
+          50,
+          50,
+          0
+        ],
+        "shared_arm_comparisons": {
+          "near_after_minus_outer_only": null,
+          "near_both_minus_near_after": {
+            "far_corrected_only_error_m": -0.39446881839695946,
+            "geometry_only_error_m": -0.5265280013066905,
+            "geometry_sq_m2": -1.0727084587381523,
+            "interaction_m2": 0.22290875867566115,
+            "near_corrected_only_error_m": -0.5008358891120673,
+            "observed_error_m": -0.39211302151722605,
+            "observed_sq_m2": -0.8310432929709208,
+            "projected_anchor_error_sq_m2": 0.018756407091569866
+          }
+        }
+      },
+      {
+        "all_vicon_messages_in_anchor_neighborhood": [
+          50,
+          50,
+          50,
+          0
+        ],
+        "anchor_brackets_ms": [
+          9.915938,
+          9.460571,
+          10.253146,
+          null
+        ],
+        "anchor_nearest_nonzero_ms": [
+          2.391173,
+          1.152759,
+          3.927434999999523,
+          6911.934223
+        ],
+        "anchor_proxy_discrepancies_m": [
+          0.3966180077607613,
+          0.4494528523581345,
+          0.38872226155766826,
+          null
+        ],
+        "arms": {
+          "near_after": {
+            "far_corrected_only_error_m": 1.254779413999552,
+            "geometry_only_error_m": 1.277759304177893,
+            "geometry_sq_m2": 1.6326688394131732,
+            "interaction_m2": -0.21567674555102226,
+            "near_corrected_only_error_m": 1.2523382739882971,
+            "observed_error_m": 1.252773817309566,
+            "observed_sq_m2": 1.5694422373363817,
+            "projected_anchor_error_sq_m2": 0.1524501434742313
+          },
+          "near_both": {
+            "far_corrected_only_error_m": 0.8618566862868492,
+            "geometry_only_error_m": 0.7514451017454359,
+            "geometry_sq_m2": 0.5646697409372086,
+            "interaction_m2": 0.006920656194338924,
+            "near_corrected_only_error_m": 0.7514451017454359,
+            "observed_error_m": 0.8618566862868492,
+            "observed_sq_m2": 0.7427969476973484,
+            "projected_anchor_error_sq_m2": 0.17120655056580117
+          }
+        },
+        "clock_shift_ms": 0,
+        "full_after_minus_before": null,
+        "midpoint_bracket_ms": 10.107315,
+        "near_only_replacements": {
+          "after_corrected": {
+            "after_m": 1.2523382739882971,
+            "after_minus_before_m": 0.49131257754840585,
+            "before_m": 0.7610256964398913
+          },
+          "before_corrected": {
+            "after_m": 1.252773817309566,
+            "after_minus_before_m": 0.6877815586984609,
+            "before_m": 0.564992258611105
+          },
+          "both_near_corrected": {
+            "after_m": 1.2523382739882971,
+            "after_minus_before_m": 0.6873460153771921,
+            "before_m": 0.564992258611105
+          },
+          "unchanged": {
+            "after_m": 1.252773817309566,
+            "after_minus_before_m": 0.4917481208696747,
+            "before_m": 0.7610256964398913
+          }
+        },
+        "protocol": "joint_clock",
+        "reference_samples_in_anchor_neighborhood": [
+          50,
+          50,
+          50,
+          0
+        ],
+        "shared_arm_comparisons": {
+          "near_after_minus_outer_only": null,
+          "near_both_minus_near_after": {
+            "far_corrected_only_error_m": -0.39292272771270287,
+            "geometry_only_error_m": -0.5263142024324571,
+            "geometry_sq_m2": -1.0679990984759646,
+            "interaction_m2": 0.2225974017453612,
+            "near_corrected_only_error_m": -0.5008931722428612,
+            "observed_error_m": -0.39091713102271675,
+            "observed_sq_m2": -0.8266452896390333,
+            "projected_anchor_error_sq_m2": 0.018756407091569866
+          }
+        }
+      },
+      {
+        "all_vicon_messages_in_anchor_neighborhood": [
+          50,
+          50,
+          50,
+          0
+        ],
+        "anchor_brackets_ms": [
+          9.915938,
+          9.460571,
+          10.253146,
+          null
+        ],
+        "anchor_nearest_nonzero_ms": [
+          2.391173,
+          1.152759,
+          3.927434999999523,
+          6911.934223
+        ],
+        "anchor_proxy_discrepancies_m": [
+          0.3966180077607613,
+          0.4494528523581345,
+          0.38872226155766826,
+          null
+        ],
+        "arms": {
+          "near_after": {
+            "far_corrected_only_error_m": 1.254779413999552,
+            "geometry_only_error_m": 1.277759304177893,
+            "geometry_sq_m2": 1.6326688394131732,
+            "interaction_m2": -0.21567674555102226,
+            "near_corrected_only_error_m": 1.2523382739882971,
+            "observed_error_m": 1.252773817309566,
+            "observed_sq_m2": 1.5694422373363817,
+            "projected_anchor_error_sq_m2": 0.1524501434742313
+          },
+          "near_both": {
+            "far_corrected_only_error_m": 0.8618566862868492,
+            "geometry_only_error_m": 0.7514451017454359,
+            "geometry_sq_m2": 0.5646697409372086,
+            "interaction_m2": 0.006920656194338924,
+            "near_corrected_only_error_m": 0.7514451017454359,
+            "observed_error_m": 0.8618566862868492,
+            "observed_sq_m2": 0.7427969476973484,
+            "projected_anchor_error_sq_m2": 0.17120655056580117
+          }
+        },
+        "clock_shift_ms": 0,
+        "full_after_minus_before": null,
+        "midpoint_bracket_ms": 10.107315,
+        "near_only_replacements": {
+          "after_corrected": {
+            "after_m": 1.2523382739882971,
+            "after_minus_before_m": 0.49131257754840585,
+            "before_m": 0.7610256964398913
+          },
+          "before_corrected": {
+            "after_m": 1.252773817309566,
+            "after_minus_before_m": 0.6877815586984609,
+            "before_m": 0.564992258611105
+          },
+          "both_near_corrected": {
+            "after_m": 1.2523382739882971,
+            "after_minus_before_m": 0.6873460153771921,
+            "before_m": 0.564992258611105
+          },
+          "unchanged": {
+            "after_m": 1.252773817309566,
+            "after_minus_before_m": 0.4917481208696747,
+            "before_m": 0.7610256964398913
+          }
+        },
+        "protocol": "midpoint_only_clock",
+        "reference_samples_in_anchor_neighborhood": [
+          50,
+          50,
+          50,
+          0
+        ],
+        "shared_arm_comparisons": {
+          "near_after_minus_outer_only": null,
+          "near_both_minus_near_after": {
+            "far_corrected_only_error_m": -0.39292272771270287,
+            "geometry_only_error_m": -0.5263142024324571,
+            "geometry_sq_m2": -1.0679990984759646,
+            "interaction_m2": 0.2225974017453612,
+            "near_corrected_only_error_m": -0.5008931722428612,
+            "observed_error_m": -0.39091713102271675,
+            "observed_sq_m2": -0.8266452896390333,
+            "projected_anchor_error_sq_m2": 0.018756407091569866
+          }
+        }
+      },
+      {
+        "all_vicon_messages_in_anchor_neighborhood": [
+          50,
+          50,
+          50,
+          0
+        ],
+        "anchor_brackets_ms": [
+          9.778573,
+          9.962442,
+          10.042651,
+          null
+        ],
+        "anchor_nearest_nonzero_ms": [
+          2.205106,
+          1.26453,
+          3.717176,
+          6961.934223000002
+        ],
+        "anchor_proxy_discrepancies_m": [
+          0.42039579696460305,
+          0.4639616837654702,
+          0.39278899236995773,
+          null
+        ],
+        "arms": {
+          "near_after": {
+            "far_corrected_only_error_m": 1.2508364016496032,
+            "geometry_only_error_m": 1.2815082176010357,
+            "geometry_sq_m2": 1.6422633117789835,
+            "interaction_m2": -0.24638475357813466,
+            "near_corrected_only_error_m": 1.2529061210504868,
+            "observed_error_m": 1.2472583224034521,
+            "observed_sq_m2": 1.5556533228046736,
+            "projected_anchor_error_sq_m2": 0.15977476460382486
+          },
+          "near_both": {
+            "far_corrected_only_error_m": 0.8580287875163237,
+            "geometry_only_error_m": 0.7445153439589314,
+            "geometry_sq_m2": 0.5543030973902859,
+            "interaction_m2": 0.004373554623549513,
+            "near_corrected_only_error_m": 0.7445153439589314,
+            "observed_error_m": 0.8580287875163237,
+            "observed_sq_m2": 0.7362134002067325,
+            "projected_anchor_error_sq_m2": 0.17753674819289697
+          }
+        },
+        "clock_shift_ms": 50,
+        "full_after_minus_before": null,
+        "midpoint_bracket_ms": 9.923168,
+        "near_only_replacements": {
+          "after_corrected": {
+            "after_m": 1.2529061210504868,
+            "after_minus_before_m": 0.4943356774694112,
+            "before_m": 0.7585704435810756
+          },
+          "before_corrected": {
+            "after_m": 1.2472583224034521,
+            "after_minus_before_m": 0.698032319756646,
+            "before_m": 0.5492260026468061
+          },
+          "both_near_corrected": {
+            "after_m": 1.2529061210504868,
+            "after_minus_before_m": 0.7036801184036807,
+            "before_m": 0.5492260026468061
+          },
+          "unchanged": {
+            "after_m": 1.2472583224034521,
+            "after_minus_before_m": 0.4886878788223765,
+            "before_m": 0.7585704435810756
+          }
+        },
+        "protocol": "joint_clock",
+        "reference_samples_in_anchor_neighborhood": [
+          50,
+          50,
+          50,
+          0
+        ],
+        "shared_arm_comparisons": {
+          "near_after_minus_outer_only": null,
+          "near_both_minus_near_after": {
+            "far_corrected_only_error_m": -0.39280761413327947,
+            "geometry_only_error_m": -0.5369928736421044,
+            "geometry_sq_m2": -1.0879602143886977,
+            "interaction_m2": 0.25075830820168415,
+            "near_corrected_only_error_m": -0.5083907770915554,
+            "observed_error_m": -0.3892295348871284,
+            "observed_sq_m2": -0.8194399225979411,
+            "projected_anchor_error_sq_m2": 0.017761983589072106
+          }
+        }
+      },
+      {
+        "all_vicon_messages_in_anchor_neighborhood": [
+          50,
+          50,
+          50,
+          0
+        ],
+        "anchor_brackets_ms": [
+          9.915938,
+          9.460571,
+          10.253146,
+          null
+        ],
+        "anchor_nearest_nonzero_ms": [
+          2.391173,
+          1.152759,
+          3.927434999999523,
+          6911.934223
+        ],
+        "anchor_proxy_discrepancies_m": [
+          0.3966180077607613,
+          0.4494528523581345,
+          0.38872226155766826,
+          null
+        ],
+        "arms": {
+          "near_after": {
+            "far_corrected_only_error_m": 1.2487931868576236,
+            "geometry_only_error_m": 1.2707033882946768,
+            "geometry_sq_m2": 1.6146871010235722,
+            "interaction_m2": -0.211483921693129,
+            "near_corrected_only_error_m": 1.245619305337597,
+            "observed_error_m": 1.2472583224034521,
+            "observed_sq_m2": 1.5556533228046736,
+            "projected_anchor_error_sq_m2": 0.1524501434742313
+          },
+          "near_both": {
+            "far_corrected_only_error_m": 0.8580287875163237,
+            "geometry_only_error_m": 0.7446632812827041,
+            "geometry_sq_m2": 0.5545234024907236,
+            "interaction_m2": 0.010483447150208079,
+            "near_corrected_only_error_m": 0.7446632812827041,
+            "observed_error_m": 0.8580287875163237,
+            "observed_sq_m2": 0.7362134002067325,
+            "projected_anchor_error_sq_m2": 0.17120655056580117
+          }
+        },
+        "clock_shift_ms": 50,
+        "full_after_minus_before": null,
+        "midpoint_bracket_ms": 9.923168,
+        "near_only_replacements": {
+          "after_corrected": {
+            "after_m": 1.245619305337597,
+            "after_minus_before_m": 0.4870488617565214,
+            "before_m": 0.7585704435810756
+          },
+          "before_corrected": {
+            "after_m": 1.2472583224034521,
+            "after_minus_before_m": 0.6875389045715189,
+            "before_m": 0.5597194178319332
+          },
+          "both_near_corrected": {
+            "after_m": 1.245619305337597,
+            "after_minus_before_m": 0.6858998875056638,
+            "before_m": 0.5597194178319332
+          },
+          "unchanged": {
+            "after_m": 1.2472583224034521,
+            "after_minus_before_m": 0.4886878788223765,
+            "before_m": 0.7585704435810756
+          }
+        },
+        "protocol": "midpoint_only_clock",
+        "reference_samples_in_anchor_neighborhood": [
+          50,
+          50,
+          50,
+          0
+        ],
+        "shared_arm_comparisons": {
+          "near_after_minus_outer_only": null,
+          "near_both_minus_near_after": {
+            "far_corrected_only_error_m": -0.3907643993412999,
+            "geometry_only_error_m": -0.5260401070119727,
+            "geometry_sq_m2": -1.0601636985328486,
+            "interaction_m2": 0.22196736884333707,
+            "near_corrected_only_error_m": -0.5009560240548929,
+            "observed_error_m": -0.3892295348871284,
+            "observed_sq_m2": -0.8194399225979411,
+            "projected_anchor_error_sq_m2": 0.018756407091569866
+          }
+        }
+      },
+      {
+        "all_vicon_messages_in_anchor_neighborhood": [
+          50,
+          50,
+          50,
+          0
+        ],
+        "anchor_brackets_ms": [
+          9.927445,
+          9.720037,
+          9.924273,
+          null
+        ],
+        "anchor_nearest_nonzero_ms": [
+          2.3279139999980925,
+          1.321328,
+          3.514242,
+          7011.934223
+        ],
+        "anchor_proxy_discrepancies_m": [
+          0.4409079968083891,
+          0.4792228993712207,
+          0.396418872672812,
+          null
+        ],
+        "arms": {
+          "near_after": {
+            "far_corrected_only_error_m": 1.2436793985155157,
+            "geometry_only_error_m": 1.2805412439218267,
+            "geometry_sq_m2": 1.6397858773848593,
+            "interaction_m2": -0.2730669277077339,
+            "near_corrected_only_error_m": 1.2485033639616037,
+            "observed_error_m": 1.2381386703121313,
+            "observed_sq_m2": 1.5329873669222924,
+            "projected_anchor_error_sq_m2": 0.16626841724516708
+          },
+          "near_both": {
+            "far_corrected_only_error_m": 0.8509707312295892,
+            "geometry_only_error_m": 0.7321314570174295,
+            "geometry_sq_m2": 0.5360164703544643,
+            "interaction_m2": 0.004195788602433776,
+            "near_corrected_only_error_m": 0.7321314570174295,
+            "observed_error_m": 0.8509707312295892,
+            "observed_sq_m2": 0.7241511854094218,
+            "projected_anchor_error_sq_m2": 0.18393892645252383
+          }
+        },
+        "clock_shift_ms": 100,
+        "full_after_minus_before": null,
+        "midpoint_bracket_ms": 10.295492,
+        "near_only_replacements": {
+          "after_corrected": {
+            "after_m": 1.2485033639616037,
+            "after_minus_before_m": 0.49521398565688224,
+            "before_m": 0.7532893783047214
+          },
+          "before_corrected": {
+            "after_m": 1.2381386703121313,
+            "after_minus_before_m": 0.7095935198650805,
+            "before_m": 0.5285451504470509
+          },
+          "both_near_corrected": {
+            "after_m": 1.2485033639616037,
+            "after_minus_before_m": 0.7199582135145528,
+            "before_m": 0.5285451504470509
+          },
+          "unchanged": {
+            "after_m": 1.2381386703121313,
+            "after_minus_before_m": 0.4848492920074099,
+            "before_m": 0.7532893783047214
+          }
+        },
+        "protocol": "joint_clock",
+        "reference_samples_in_anchor_neighborhood": [
+          50,
+          50,
+          50,
+          0
+        ],
+        "shared_arm_comparisons": {
+          "near_after_minus_outer_only": null,
+          "near_both_minus_near_after": {
+            "far_corrected_only_error_m": -0.39270866728592646,
+            "geometry_only_error_m": -0.5484097869043971,
+            "geometry_sq_m2": -1.103769407030395,
+            "interaction_m2": 0.2772627163101677,
+            "near_corrected_only_error_m": -0.5163719069441741,
+            "observed_error_m": -0.3871679390825421,
+            "observed_sq_m2": -0.8088361815128706,
+            "projected_anchor_error_sq_m2": 0.017670509207356744
+          }
+        }
+      },
+      {
+        "all_vicon_messages_in_anchor_neighborhood": [
+          50,
+          50,
+          50,
+          0
+        ],
+        "anchor_brackets_ms": [
+          9.915938,
+          9.460571,
+          10.253146,
+          null
+        ],
+        "anchor_nearest_nonzero_ms": [
+          2.391173,
+          1.152759,
+          3.927434999999523,
+          6911.934223
+        ],
+        "anchor_proxy_discrepancies_m": [
+          0.3966180077607613,
+          0.4494528523581345,
+          0.38872226155766826,
+          null
+        ],
+        "arms": {
+          "near_after": {
+            "far_corrected_only_error_m": 1.2391414463009875,
+            "geometry_only_error_m": 1.2599471684740076,
+            "geometry_sq_m2": 1.587466867345669,
+            "interaction_m2": -0.20692964389760723,
+            "near_corrected_only_error_m": 1.2351899302822014,
+            "observed_error_m": 1.2381386703121313,
+            "observed_sq_m2": 1.5329873669222924,
+            "projected_anchor_error_sq_m2": 0.1524501434742313
+          },
+          "near_both": {
+            "far_corrected_only_error_m": 0.8509707312295892,
+            "geometry_only_error_m": 0.7341814589866756,
+            "geometry_sq_m2": 0.5390224147198036,
+            "interaction_m2": 0.013922220123817343,
+            "near_corrected_only_error_m": 0.7341814589866756,
+            "observed_error_m": 0.8509707312295892,
+            "observed_sq_m2": 0.7241511854094218,
+            "projected_anchor_error_sq_m2": 0.17120655056580117
+          }
+        },
+        "clock_shift_ms": 100,
+        "full_after_minus_before": null,
+        "midpoint_bracket_ms": 10.295492,
+        "near_only_replacements": {
+          "after_corrected": {
+            "after_m": 1.2351899302822014,
+            "after_minus_before_m": 0.48190055197747994,
+            "before_m": 0.7532893783047214
+          },
+          "before_corrected": {
+            "after_m": 1.2381386703121313,
+            "after_minus_before_m": 0.6872101126891365,
+            "before_m": 0.5509285576229949
+          },
+          "both_near_corrected": {
+            "after_m": 1.2351899302822014,
+            "after_minus_before_m": 0.6842613726592065,
+            "before_m": 0.5509285576229949
+          },
+          "unchanged": {
+            "after_m": 1.2381386703121313,
+            "after_minus_before_m": 0.4848492920074099,
+            "before_m": 0.7532893783047214
+          }
+        },
+        "protocol": "midpoint_only_clock",
+        "reference_samples_in_anchor_neighborhood": [
+          50,
+          50,
+          50,
+          0
+        ],
+        "shared_arm_comparisons": {
+          "near_after_minus_outer_only": null,
+          "near_both_minus_near_after": {
+            "far_corrected_only_error_m": -0.38817071507139833,
+            "geometry_only_error_m": -0.5257657094873319,
+            "geometry_sq_m2": -1.0484444526258656,
+            "interaction_m2": 0.22085186402142457,
+            "near_corrected_only_error_m": -0.5010084712955257,
+            "observed_error_m": -0.3871679390825421,
+            "observed_sq_m2": -0.8088361815128706,
+            "projected_anchor_error_sq_m2": 0.018756407091569866
+          }
+        }
+      }
+    ],
+    "source_side": [
+      {
+        "cloud_to_label_ms": 8.432609,
+        "point_span_ms": 90.76781600000001,
+        "points": 220,
+        "time_s": -11.4476901
+      },
+      {
+        "cloud_to_label_ms": 9.465306,
+        "point_span_ms": 90.951768,
+        "points": 220,
+        "time_s": -4.459562403
+      },
+      {
+        "cloud_to_label_ms": 0.239216,
+        "point_span_ms": 90.900624,
+        "points": 168,
+        "time_s": 4.054374507
+      },
+      {
+        "cloud_to_label_ms": -6.672906,
+        "point_span_ms": 123.622512,
+        "points": 352,
+        "time_s": 11.940008385
+      }
+    ]
+  },
+  "static": {
+    "holdout_midpoint_arm_cells_verified": 20,
+    "input_lock_sha256": "340a48ea14328bde850c585610cfd6f1c86e1fa97fcb4c0a23e4675247e01ddb",
+    "runs": [
+      {
+        "all_vicon_messages_in_anchor_neighborhood": [
+          50,
+          0,
+          50,
+          50
+        ],
+        "anchor_brackets_ms": [
+          10.351017,
+          5338.816942,
+          9.915575,
+          10.16982
+        ],
+        "anchor_nearest_nonzero_ms": [
+          0.724358,
+          1489.935527,
+          4.191041,
+          3.96826
+        ],
+        "anchor_proxy_discrepancies_m": [
+          0.32091492488382106,
+          null,
+          0.28013181981632107,
+          0.27013843559574685
+        ],
+        "arms": {
+          "near_after": {
+            "far_corrected_only_error_m": 1.6096725691282447,
+            "geometry_only_error_m": 1.4986477230509312,
+            "geometry_sq_m2": 2.2459449978057404,
+            "interaction_m2": 0.3819049744497485,
+            "near_corrected_only_error_m": 1.5275667725716506,
+            "observed_error_m": 1.646730230967155,
+            "observed_sq_m2": 2.71172045358114,
+            "projected_anchor_error_sq_m2": 0.08387048132565043
+          },
+          "outer_only": {
+            "far_corrected_only_error_m": 1.5517148579191222,
+            "geometry_only_error_m": 1.5517148579191222,
+            "geometry_sq_m2": 2.4078190002869615,
+            "interaction_m2": 0.28777659670251216,
+            "near_corrected_only_error_m": 1.6682120324144523,
+            "observed_error_m": 1.6682120324144523,
+            "observed_sq_m2": 2.782931385092357,
+            "projected_anchor_error_sq_m2": 0.08733578810288288
+          }
+        },
+        "clock_shift_ms": -100,
+        "full_after_minus_before": null,
+        "midpoint_bracket_ms": 20.587961,
+        "near_only_replacements": {
+          "after_corrected": {
+            "after_m": 1.5275667725716506,
+            "after_minus_before_m": 0.061152745661748,
+            "before_m": 1.4664140269099026
+          },
+          "before_corrected": null,
+          "both_near_corrected": null,
+          "unchanged": {
+            "after_m": 1.646730230967155,
+            "after_minus_before_m": 0.18031620405725235,
+            "before_m": 1.4664140269099026
+          }
+        },
+        "protocol": "joint_clock",
+        "reference_samples_in_anchor_neighborhood": [
+          50,
+          0,
+          50,
+          50
+        ],
+        "shared_arm_comparisons": {
+          "near_after_minus_outer_only": {
+            "far_corrected_only_error_m": 0.05795771120912252,
+            "geometry_only_error_m": -0.053067134868191035,
+            "geometry_sq_m2": -0.16187400248122108,
+            "interaction_m2": 0.09412837774723637,
+            "near_corrected_only_error_m": -0.14064525984280163,
+            "observed_error_m": -0.021481801447297277,
+            "observed_sq_m2": -0.07121093151121727,
+            "projected_anchor_error_sq_m2": -0.0034653067772324464
+          },
+          "near_both_minus_near_after": null
+        }
+      },
+      {
+        "all_vicon_messages_in_anchor_neighborhood": [
+          50,
+          0,
+          50,
+          50
+        ],
+        "anchor_brackets_ms": [
+          9.765049,
+          5338.816942,
+          10.156863,
+          9.486545
+        ],
+        "anchor_nearest_nonzero_ms": [
+          0.395122,
+          1389.9355270000005,
+          4.186355,
+          3.667291
+        ],
+        "anchor_proxy_discrepancies_m": [
+          0.31388495909378944,
+          null,
+          0.2871277134547882,
+          0.25799892621611237
+        ],
+        "arms": {
+          "near_after": {
+            "far_corrected_only_error_m": 1.6092778134837995,
+            "geometry_only_error_m": 1.5478570011059147,
+            "geometry_sq_m2": 2.3958612958725958,
+            "interaction_m2": 0.22983458612067112,
+            "near_corrected_only_error_m": 1.5762178917899952,
+            "observed_error_m": 1.646730230967155,
+            "observed_sq_m2": 2.71172045358114,
+            "projected_anchor_error_sq_m2": 0.08602457158787216
+          },
+          "outer_only": {
+            "far_corrected_only_error_m": 1.538677744999848,
+            "geometry_only_error_m": 1.538677744999848,
+            "geometry_sq_m2": 2.367529202957818,
+            "interaction_m2": 0.33373834069200853,
+            "near_corrected_only_error_m": 1.6682120324144523,
+            "observed_error_m": 1.6682120324144523,
+            "observed_sq_m2": 2.782931385092357,
+            "projected_anchor_error_sq_m2": 0.08166384144252999
+          }
+        },
+        "clock_shift_ms": -100,
+        "full_after_minus_before": null,
+        "midpoint_bracket_ms": 20.587961,
+        "near_only_replacements": {
+          "after_corrected": {
+            "after_m": 1.5762178917899952,
+            "after_minus_before_m": 0.10980386488009253,
+            "before_m": 1.4664140269099026
+          },
+          "before_corrected": null,
+          "both_near_corrected": null,
+          "unchanged": {
+            "after_m": 1.646730230967155,
+            "after_minus_before_m": 0.18031620405725235,
+            "before_m": 1.4664140269099026
+          }
+        },
+        "protocol": "midpoint_only_clock",
+        "reference_samples_in_anchor_neighborhood": [
+          50,
+          0,
+          50,
+          50
+        ],
+        "shared_arm_comparisons": {
+          "near_after_minus_outer_only": {
+            "far_corrected_only_error_m": 0.0706000684839514,
+            "geometry_only_error_m": 0.009179256106066624,
+            "geometry_sq_m2": 0.028332092914777895,
+            "interaction_m2": -0.10390375457133741,
+            "near_corrected_only_error_m": -0.0919941406244571,
+            "observed_error_m": -0.021481801447297277,
+            "observed_sq_m2": -0.07121093151121727,
+            "projected_anchor_error_sq_m2": 0.004360730145342176
+          },
+          "near_both_minus_near_after": null
+        }
+      },
+      {
+        "all_vicon_messages_in_anchor_neighborhood": [
+          50,
+          0,
+          50,
+          50
+        ],
+        "anchor_brackets_ms": [
+          10.090298,
+          5338.816942,
+          9.918443,
+          9.985048
+        ],
+        "anchor_nearest_nonzero_ms": [
+          0.553979,
+          1439.9355270000005,
+          4.042271999999524,
+          3.792889
+        ],
+        "anchor_proxy_discrepancies_m": [
+          0.32563384473593593,
+          null,
+          0.2829954437038031,
+          0.26294463740225854
+        ],
+        "arms": {
+          "near_after": {
+            "far_corrected_only_error_m": 1.6527155182688078,
+            "geometry_only_error_m": 1.5708928423865254,
+            "geometry_sq_m2": 2.4677043222612167,
+            "interaction_m2": 0.28273352638123367,
+            "near_corrected_only_error_m": 1.593262128329561,
+            "observed_error_m": 1.6841970687696077,
+            "observed_sq_m2": 2.8365197664521387,
+            "projected_anchor_error_sq_m2": 0.08608191780968935
+          },
+          "outer_only": {
+            "far_corrected_only_error_m": 1.5961100950109894,
+            "geometry_only_error_m": 1.5961100950109894,
+            "geometry_sq_m2": 2.54756743539599,
+            "interaction_m2": 0.2757973065289498,
+            "near_corrected_only_error_m": 1.705793427458848,
+            "observed_error_m": 1.705793427458848,
+            "observed_sq_m2": 2.909731217161804,
+            "projected_anchor_error_sq_m2": 0.0863664752368629
+          }
+        },
+        "clock_shift_ms": -50,
+        "full_after_minus_before": null,
+        "midpoint_bracket_ms": 19.886021,
+        "near_only_replacements": {
+          "after_corrected": {
+            "after_m": 1.593262128329561,
+            "after_minus_before_m": 0.08969940932190346,
+            "before_m": 1.5035627190076575
+          },
+          "before_corrected": null,
+          "both_near_corrected": null,
+          "unchanged": {
+            "after_m": 1.6841970687696077,
+            "after_minus_before_m": 0.18063434976195025,
+            "before_m": 1.5035627190076575
+          }
+        },
+        "protocol": "joint_clock",
+        "reference_samples_in_anchor_neighborhood": [
+          50,
+          0,
+          50,
+          50
+        ],
+        "shared_arm_comparisons": {
+          "near_after_minus_outer_only": {
+            "far_corrected_only_error_m": 0.056605423257818366,
+            "geometry_only_error_m": -0.02521725262446406,
+            "geometry_sq_m2": -0.07986311313477312,
+            "interaction_m2": 0.006936219852283876,
+            "near_corrected_only_error_m": -0.11253129912928705,
+            "observed_error_m": -0.021596358689240258,
+            "observed_sq_m2": -0.07321145070966528,
+            "projected_anchor_error_sq_m2": -0.00028455742717355126
+          },
+          "near_both_minus_near_after": null
+        }
+      },
+      {
+        "all_vicon_messages_in_anchor_neighborhood": [
+          50,
+          0,
+          50,
+          50
+        ],
+        "anchor_brackets_ms": [
+          9.765049,
+          5338.816942,
+          10.156863,
+          9.486545
+        ],
+        "anchor_nearest_nonzero_ms": [
+          0.395122,
+          1389.9355270000005,
+          4.186355,
+          3.667291
+        ],
+        "anchor_proxy_discrepancies_m": [
+          0.31388495909378944,
+          null,
+          0.2871277134547882,
+          0.25799892621611237
+        ],
+        "arms": {
+          "near_after": {
+            "far_corrected_only_error_m": 1.6473577693245665,
+            "geometry_only_error_m": 1.5874248462468628,
+            "geometry_sq_m2": 2.5199176424818757,
+            "interaction_m2": 0.2305775523823905,
+            "near_corrected_only_error_m": 1.61533462870588,
+            "observed_error_m": 1.6841970687696077,
+            "observed_sq_m2": 2.8365197664521387,
+            "projected_anchor_error_sq_m2": 0.08602457158787216
+          },
+          "outer_only": {
+            "far_corrected_only_error_m": 1.578188262107246,
+            "geometry_only_error_m": 1.578188262107246,
+            "geometry_sq_m2": 2.4906781906530897,
+            "interaction_m2": 0.33738918506618293,
+            "near_corrected_only_error_m": 1.705793427458848,
+            "observed_error_m": 1.705793427458848,
+            "observed_sq_m2": 2.909731217161804,
+            "projected_anchor_error_sq_m2": 0.08166384144252999
+          }
+        },
+        "clock_shift_ms": -50,
+        "full_after_minus_before": null,
+        "midpoint_bracket_ms": 19.886021,
+        "near_only_replacements": {
+          "after_corrected": {
+            "after_m": 1.61533462870588,
+            "after_minus_before_m": 0.1117719096982226,
+            "before_m": 1.5035627190076575
+          },
+          "before_corrected": null,
+          "both_near_corrected": null,
+          "unchanged": {
+            "after_m": 1.6841970687696077,
+            "after_minus_before_m": 0.18063434976195025,
+            "before_m": 1.5035627190076575
+          }
+        },
+        "protocol": "midpoint_only_clock",
+        "reference_samples_in_anchor_neighborhood": [
+          50,
+          0,
+          50,
+          50
+        ],
+        "shared_arm_comparisons": {
+          "near_after_minus_outer_only": {
+            "far_corrected_only_error_m": 0.0691695072173204,
+            "geometry_only_error_m": 0.0092365841396167,
+            "geometry_sq_m2": 0.029239451828785956,
+            "interaction_m2": -0.10681163268379243,
+            "near_corrected_only_error_m": -0.09045879875296792,
+            "observed_error_m": -0.021596358689240258,
+            "observed_sq_m2": -0.07321145070966528,
+            "projected_anchor_error_sq_m2": 0.004360730145342176
+          },
+          "near_both_minus_near_after": null
+        }
+      },
+      {
+        "all_vicon_messages_in_anchor_neighborhood": [
+          50,
+          0,
+          50,
+          50
+        ],
+        "anchor_brackets_ms": [
+          9.765049,
+          5338.816942,
+          10.156863,
+          9.486545
+        ],
+        "anchor_nearest_nonzero_ms": [
+          0.395122,
+          1389.9355270000005,
+          4.186355,
+          3.667291
+        ],
+        "clock_shift_ms": 0,
+        "midpoint_bracket_ms": 30.157142,
+        "protocol": "joint_clock",
+        "reference_samples_in_anchor_neighborhood": [
+          50,
+          0,
+          50,
+          50
+        ]
+      },
+      {
+        "all_vicon_messages_in_anchor_neighborhood": [
+          50,
+          0,
+          50,
+          50
+        ],
+        "anchor_brackets_ms": [
+          9.765049,
+          5338.816942,
+          10.156863,
+          9.486545
+        ],
+        "anchor_nearest_nonzero_ms": [
+          0.395122,
+          1389.9355270000005,
+          4.186355,
+          3.667291
+        ],
+        "clock_shift_ms": 0,
+        "midpoint_bracket_ms": 30.157142,
+        "protocol": "midpoint_only_clock",
+        "reference_samples_in_anchor_neighborhood": [
+          50,
+          0,
+          50,
+          50
+        ]
+      },
+      {
+        "all_vicon_messages_in_anchor_neighborhood": [
+          50,
+          0,
+          50,
+          50
+        ],
+        "anchor_brackets_ms": [
+          10.043814,
+          5338.816942,
+          9.815025,
+          9.912654
+        ],
+        "anchor_nearest_nonzero_ms": [
+          0.531528,
+          1339.9355270000005,
+          4.040349,
+          3.8916730000019073
+        ],
+        "anchor_proxy_discrepancies_m": [
+          0.3050752543375314,
+          null,
+          0.2959423666392474,
+          0.2606617328602277
+        ],
+        "arms": {
+          "near_after": {
+            "far_corrected_only_error_m": 1.7051311869597732,
+            "geometry_only_error_m": 1.6682816074113982,
+            "geometry_sq_m2": 2.783163521627159,
+            "interaction_m2": 0.16861868764742982,
+            "near_corrected_only_error_m": 1.6978589859514448,
+            "observed_error_m": 1.7433871026342453,
+            "observed_sq_m2": 3.039398589631429,
+            "projected_anchor_error_sq_m2": 0.08761638035684056
+          },
+          "outer_only": {
+            "far_corrected_only_error_m": 1.626585011549043,
+            "geometry_only_error_m": 1.626585011549043,
+            "geometry_sq_m2": 2.645778799796,
+            "interaction_m2": 0.39007166517462505,
+            "near_corrected_only_error_m": 1.7651377450078043,
+            "observed_error_m": 1.7651377450078043,
+            "observed_sq_m2": 3.1157112588512366,
+            "projected_anchor_error_sq_m2": 0.0798607938806121
+          }
+        },
+        "clock_shift_ms": 50,
+        "full_after_minus_before": null,
+        "midpoint_bracket_ms": 19.187609,
+        "near_only_replacements": {
+          "after_corrected": {
+            "after_m": 1.6978589859514448,
+            "after_minus_before_m": 0.13551248384561165,
+            "before_m": 1.5623465021058331
+          },
+          "before_corrected": null,
+          "both_near_corrected": null,
+          "unchanged": {
+            "after_m": 1.7433871026342453,
+            "after_minus_before_m": 0.1810406005284122,
+            "before_m": 1.5623465021058331
+          }
+        },
+        "protocol": "joint_clock",
+        "reference_samples_in_anchor_neighborhood": [
+          50,
+          0,
+          50,
+          50
+        ],
+        "shared_arm_comparisons": {
+          "near_after_minus_outer_only": {
+            "far_corrected_only_error_m": 0.07854617541073017,
+            "geometry_only_error_m": 0.04169659586235519,
+            "geometry_sq_m2": 0.1373847218311588,
+            "interaction_m2": -0.22145297752719523,
+            "near_corrected_only_error_m": -0.0672787590563595,
+            "observed_error_m": -0.021750642373558948,
+            "observed_sq_m2": -0.07631266921980773,
+            "projected_anchor_error_sq_m2": 0.007755586476228468
+          },
+          "near_both_minus_near_after": null
+        }
+      },
+      {
+        "all_vicon_messages_in_anchor_neighborhood": [
+          50,
+          0,
+          50,
+          50
+        ],
+        "anchor_brackets_ms": [
+          9.765049,
+          5338.816942,
+          10.156863,
+          9.486545
+        ],
+        "anchor_nearest_nonzero_ms": [
+          0.395122,
+          1389.9355270000005,
+          4.186355,
+          3.667291
+        ],
+        "anchor_proxy_discrepancies_m": [
+          0.31388495909378944,
+          null,
+          0.2871277134547882,
+          0.25799892621611237
+        ],
+        "arms": {
+          "near_after": {
+            "far_corrected_only_error_m": 1.7073900662528205,
+            "geometry_only_error_m": 1.6494387142477989,
+            "geometry_sq_m2": 2.720648072059432,
+            "interaction_m2": 0.23272594598412427,
+            "near_corrected_only_error_m": 1.6767593736933184,
+            "observed_error_m": 1.7433871026342453,
+            "observed_sq_m2": 3.039398589631429,
+            "projected_anchor_error_sq_m2": 0.08602457158787216
+          },
+          "outer_only": {
+            "far_corrected_only_error_m": 1.6401288343172418,
+            "geometry_only_error_m": 1.6401288343172418,
+            "geometry_sq_m2": 2.690022593158834,
+            "interaction_m2": 0.34402482424987185,
+            "near_corrected_only_error_m": 1.7651377450078043,
+            "observed_error_m": 1.7651377450078043,
+            "observed_sq_m2": 3.1157112588512366,
+            "projected_anchor_error_sq_m2": 0.08166384144252999
+          }
+        },
+        "clock_shift_ms": 50,
+        "full_after_minus_before": null,
+        "midpoint_bracket_ms": 19.187609,
+        "near_only_replacements": {
+          "after_corrected": {
+            "after_m": 1.6767593736933184,
+            "after_minus_before_m": 0.11441287158748525,
+            "before_m": 1.5623465021058331
+          },
+          "before_corrected": null,
+          "both_near_corrected": null,
+          "unchanged": {
+            "after_m": 1.7433871026342453,
+            "after_minus_before_m": 0.1810406005284122,
+            "before_m": 1.5623465021058331
+          }
+        },
+        "protocol": "midpoint_only_clock",
+        "reference_samples_in_anchor_neighborhood": [
+          50,
+          0,
+          50,
+          50
+        ],
+        "shared_arm_comparisons": {
+          "near_after_minus_outer_only": {
+            "far_corrected_only_error_m": 0.06726123193557876,
+            "geometry_only_error_m": 0.009309879930557097,
+            "geometry_sq_m2": 0.03062547890059797,
+            "interaction_m2": -0.11129887826574758,
+            "near_corrected_only_error_m": -0.08837837131448589,
+            "observed_error_m": -0.021750642373558948,
+            "observed_sq_m2": -0.07631266921980773,
+            "projected_anchor_error_sq_m2": 0.004360730145342176
+          },
+          "near_both_minus_near_after": null
+        }
+      },
+      {
+        "all_vicon_messages_in_anchor_neighborhood": [
+          50,
+          0,
+          50,
+          50
+        ],
+        "anchor_brackets_ms": [
+          10.010182,
+          5338.816942,
+          10.078837,
+          9.861155
+        ],
+        "anchor_nearest_nonzero_ms": [
+          0.409189,
+          1289.9355270000005,
+          4.114268000000477,
+          3.70894
+        ],
+        "anchor_proxy_discrepancies_m": [
+          0.2935612727959189,
+          null,
+          0.3129109885855412,
+          0.26658281733983
+        ],
+        "arms": {
+          "near_after": {
+            "far_corrected_only_error_m": 1.7255292465693013,
+            "geometry_only_error_m": 1.711074465499262,
+            "geometry_sq_m2": 2.927775826483585,
+            "interaction_m2": 0.10349849013942587,
+            "near_corrected_only_error_m": 1.7442101857101409,
+            "observed_error_m": 1.7670977978283784,
+            "observed_sq_m2": 3.1226346270899046,
+            "projected_anchor_error_sq_m2": 0.09136031046689315
+          },
+          "outer_only": {
+            "far_corrected_only_error_m": 1.6230598620816032,
+            "geometry_only_error_m": 1.6230598620816032,
+            "geometry_sq_m2": 2.6343233159003527,
+            "interaction_m2": 0.4880276873433855,
+            "near_corrected_only_error_m": 1.7889114061764404,
+            "observed_error_m": 1.7889114061764404,
+            "observed_sq_m2": 3.2002040191481695,
+            "projected_anchor_error_sq_m2": 0.07785301590443089
+          }
+        },
+        "clock_shift_ms": 100,
+        "full_after_minus_before": null,
+        "midpoint_bracket_ms": 10.156737,
+        "near_only_replacements": {
+          "after_corrected": {
+            "after_m": 1.7442101857101409,
+            "after_minus_before_m": 0.15831037123461966,
+            "before_m": 1.5858998144755212
+          },
+          "before_corrected": null,
+          "both_near_corrected": null,
+          "unchanged": {
+            "after_m": 1.7670977978283784,
+            "after_minus_before_m": 0.1811979833528572,
+            "before_m": 1.5858998144755212
+          }
+        },
+        "protocol": "joint_clock",
+        "reference_samples_in_anchor_neighborhood": [
+          50,
+          0,
+          50,
+          50
+        ],
+        "shared_arm_comparisons": {
+          "near_after_minus_outer_only": {
+            "far_corrected_only_error_m": 0.10246938448769805,
+            "geometry_only_error_m": 0.08801460341765877,
+            "geometry_sq_m2": 0.2934525105832324,
+            "interaction_m2": -0.3845291972039596,
+            "near_corrected_only_error_m": -0.04470122046629954,
+            "observed_error_m": -0.021813608348062008,
+            "observed_sq_m2": -0.07756939205826496,
+            "projected_anchor_error_sq_m2": 0.01350729456246226
+          },
+          "near_both_minus_near_after": null
+        }
+      },
+      {
+        "all_vicon_messages_in_anchor_neighborhood": [
+          50,
+          0,
+          50,
+          50
+        ],
+        "anchor_brackets_ms": [
+          9.765049,
+          5338.816942,
+          10.156863,
+          9.486545
+        ],
+        "anchor_nearest_nonzero_ms": [
+          0.395122,
+          1389.9355270000005,
+          4.186355,
+          3.667291
+        ],
+        "anchor_proxy_discrepancies_m": [
+          0.31388495909378944,
+          null,
+          0.2871277134547882,
+          0.25799892621611237
+        ],
+        "arms": {
+          "near_after": {
+            "far_corrected_only_error_m": 1.731452636181184,
+            "geometry_only_error_m": 1.6743471522550097,
+            "geometry_sq_m2": 2.8034383862644607,
+            "interaction_m2": 0.23317166923757093,
+            "near_corrected_only_error_m": 1.7014114599155472,
+            "observed_error_m": 1.7670977978283784,
+            "observed_sq_m2": 3.1226346270899046,
+            "projected_anchor_error_sq_m2": 0.08602457158787216
+          },
+          "outer_only": {
+            "far_corrected_only_error_m": 1.6650052469880914,
+            "geometry_only_error_m": 1.6650052469880914,
+            "geometry_sq_m2": 2.7722424724978754,
+            "interaction_m2": 0.34629770520776326,
+            "near_corrected_only_error_m": 1.7889114061764404,
+            "observed_error_m": 1.7889114061764404,
+            "observed_sq_m2": 3.2002040191481695,
+            "projected_anchor_error_sq_m2": 0.08166384144252999
+          }
+        },
+        "clock_shift_ms": 100,
+        "full_after_minus_before": null,
+        "midpoint_bracket_ms": 10.156737,
+        "near_only_replacements": {
+          "after_corrected": {
+            "after_m": 1.7014114599155472,
+            "after_minus_before_m": 0.11551164544002601,
+            "before_m": 1.5858998144755212
+          },
+          "before_corrected": null,
+          "both_near_corrected": null,
+          "unchanged": {
+            "after_m": 1.7670977978283784,
+            "after_minus_before_m": 0.1811979833528572,
+            "before_m": 1.5858998144755212
+          }
+        },
+        "protocol": "midpoint_only_clock",
+        "reference_samples_in_anchor_neighborhood": [
+          50,
+          0,
+          50,
+          50
+        ],
+        "shared_arm_comparisons": {
+          "near_after_minus_outer_only": {
+            "far_corrected_only_error_m": 0.06644738919309257,
+            "geometry_only_error_m": 0.00934190526691836,
+            "geometry_sq_m2": 0.03119591376658537,
+            "interaction_m2": -0.11312603597019233,
+            "near_corrected_only_error_m": -0.08749994626089319,
+            "observed_error_m": -0.021813608348062008,
+            "observed_sq_m2": -0.07756939205826496,
+            "projected_anchor_error_sq_m2": 0.004360730145342176
+          },
+          "near_both_minus_near_after": null
+        }
+      }
+    ],
+    "source_side": [
+      {
+        "cloud_to_label_ms": 11.084001,
+        "point_span_ms": 76.352256,
+        "points": 198,
+        "time_s": -11.952726515
+      },
+      {
+        "cloud_to_label_ms": -3.071676,
+        "point_span_ms": 76.370048,
+        "points": 218,
+        "time_s": -4.063495192
+      },
+      {
+        "cloud_to_label_ms": 10.120345,
+        "point_span_ms": 83.61240000000001,
+        "points": 136,
+        "time_s": 3.941947829
+      },
+      {
+        "cloud_to_label_ms": 23.921889,
+        "point_span_ms": 90.91,
+        "points": 183,
+        "time_s": 11.969206373
+      }
+    ]
+  }
+}
