@@ -1,0 +1,21 @@
+F129 source-only selection protocol (fixed before scoring)
+- Session-1 dynamic REveL is a separate recording, unused in F125–F128.
+- Search 24 s windows with centre every 0.5 s; four intervals, camera box eligibility,
+  LiDAR cluster, pose interpolation and score-reference bracket as in F127.
+- Sort supported candidates by highest minimum RGB support across the four regions,
+  then closeness to recording midtime, then earlier time, then lower class ID.
+- First screen with 8 boxes per region. If none, record that and screen at 1.
+- Try up to three nonoverlapping windows (centres separated by >=24 s), in rank
+  order, source-side only. Score the first with all four anchors for its screened
+  identity. No reselection based on Vicon scores or reference validity.
+- Compare two single-near placement arms. All selection rules can see the same
+  four measured inputs. Closest near anchor, most near returns (closest breaks
+  count ties), frozen spread+curvature rule and its component ablations decide
+  before scoring. Both-near and outer-endpoints are descriptive controls.
+- Spread is 1.4826 times the median 2D radial distance from the coordinatewise
+  median of retained world points; do not divide it by sqrt(number of returns).
+- Score the five fixed reference time shifts at 30 ms bracket; no interpolation
+  across longer missingness. Primary score at shift 0 if supported. No parameter
+  fitting on F126/127 or this recording.
+- Turn comparisons into paired loss contrasts; the result is one independent
+  recording, not five independent observations.

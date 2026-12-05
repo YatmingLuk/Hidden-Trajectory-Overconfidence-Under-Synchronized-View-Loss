@@ -1,0 +1,271 @@
+{
+  "centers_per_identity": 692,
+  "identities": {
+    "0": 3501,
+    "1": 2246
+  },
+  "identity_centers_also_index_supported": 42,
+  "identity_centers_with_label_support": 48,
+  "minimum_labels_each_region": 8,
+  "planned_separated": [
+    {
+      "class_id": 0,
+      "elapsed_center_s": 181.5,
+      "label_counts": [
+        15,
+        30,
+        30,
+        15
+      ],
+      "rig_indexed_counts": [
+        70,
+        136,
+        129,
+        69
+      ],
+      "target_indexed_near_midpoint": 57
+    },
+    {
+      "class_id": 0,
+      "elapsed_center_s": 294.5,
+      "label_counts": [
+        15,
+        29,
+        20,
+        15
+      ],
+      "rig_indexed_counts": [
+        69,
+        124,
+        133,
+        54
+      ],
+      "target_indexed_near_midpoint": 55
+    },
+    {
+      "class_id": 0,
+      "elapsed_center_s": 67.5,
+      "label_counts": [
+        15,
+        30,
+        21,
+        15
+      ],
+      "rig_indexed_counts": [
+        70,
+        142,
+        115,
+        62
+      ],
+      "target_indexed_near_midpoint": 53
+    }
+  ],
+  "ranked": [
+    {
+      "class_id": 0,
+      "elapsed_center_s": 181.5,
+      "label_counts": [
+        15,
+        30,
+        30,
+        15
+      ],
+      "rig_indexed_counts": [
+        70,
+        136,
+        129,
+        69
+      ],
+      "target_indexed_near_midpoint": 57
+    },
+    {
+      "class_id": 0,
+      "elapsed_center_s": 181.0,
+      "label_counts": [
+        15,
+        30,
+        25,
+        15
+      ],
+      "rig_indexed_counts": [
+        70,
+        143,
+        130,
+        69
+      ],
+      "target_indexed_near_midpoint": 61
+    },
+    {
+      "class_id": 0,
+      "elapsed_center_s": 202.0,
+      "label_counts": [
+        15,
+        25,
+        23,
+        15
+      ],
+      "rig_indexed_counts": [
+        60,
+        135,
+        121,
+        69
+      ],
+      "target_indexed_near_midpoint": 59
+    },
+    {
+      "class_id": 0,
+      "elapsed_center_s": 203.5,
+      "label_counts": [
+        15,
+        23,
+        20,
+        15
+      ],
+      "rig_indexed_counts": [
+        70,
+        138,
+        122,
+        71
+      ],
+      "target_indexed_near_midpoint": 64
+    },
+    {
+      "class_id": 0,
+      "elapsed_center_s": 204.0,
+      "label_counts": [
+        15,
+        30,
+        21,
+        15
+      ],
+      "rig_indexed_counts": [
+        70,
+        135,
+        133,
+        67
+      ],
+      "target_indexed_near_midpoint": 56
+    },
+    {
+      "class_id": 0,
+      "elapsed_center_s": 294.5,
+      "label_counts": [
+        15,
+        29,
+        20,
+        15
+      ],
+      "rig_indexed_counts": [
+        69,
+        124,
+        133,
+        54
+      ],
+      "target_indexed_near_midpoint": 55
+    },
+    {
+      "class_id": 0,
+      "elapsed_center_s": 67.5,
+      "label_counts": [
+        15,
+        30,
+        21,
+        15
+      ],
+      "rig_indexed_counts": [
+        70,
+        142,
+        115,
+        62
+      ],
+      "target_indexed_near_midpoint": 53
+    },
+    {
+      "class_id": 0,
+      "elapsed_center_s": 338.0,
+      "label_counts": [
+        15,
+        19,
+        18,
+        15
+      ],
+      "rig_indexed_counts": [
+        71,
+        132,
+        132,
+        73
+      ],
+      "target_indexed_near_midpoint": 47
+    },
+    {
+      "class_id": 0,
+      "elapsed_center_s": 339.5,
+      "label_counts": [
+        15,
+        30,
+        24,
+        15
+      ],
+      "rig_indexed_counts": [
+        69,
+        132,
+        138,
+        65
+      ],
+      "target_indexed_near_midpoint": 56
+    },
+    {
+      "class_id": 0,
+      "elapsed_center_s": 28.0,
+      "label_counts": [
+        15,
+        30,
+        23,
+        15
+      ],
+      "rig_indexed_counts": [
+        82,
+        120,
+        136,
+        57
+      ],
+      "target_indexed_near_midpoint": 55
+    },
+    {
+      "class_id": 0,
+      "elapsed_center_s": 347.5,
+      "label_counts": [
+        15,
+        24,
+        22,
+        15
+      ],
+      "rig_indexed_counts": [
+        67,
+        138,
+        131,
+        63
+      ],
+      "target_indexed_near_midpoint": 56
+    },
+    {
+      "class_id": 0,
+      "elapsed_center_s": 270.0,
+      "label_counts": [
+        13,
+        27,
+        18,
+        15
+      ],
+      "rig_indexed_counts": [
+        69,
+        136,
+        111,
+        50
+      ],
+      "target_indexed_near_midpoint": 50
+    }
+  ],
+  "rgb_frames": 8579,
+  "scope": "camera label geometry and bag index only; no claim about LiDAR support or independent walks"
+}
