@@ -1,0 +1,347 @@
+{
+  "archive_sha256": "6ed2e413e4a76ee669e6d96754c0f2562a37ca7a2d0ea584d8defd81df044915",
+  "all_scored_windows": 31,
+  "four_way_common_windows": 29,
+  "original_rank_all": {
+    "windows": 31,
+    "endpoint_mae_m": 3.6705887225737532,
+    "retained_mae_m": 3.641509064471036,
+    "retained_wins": 18
+  },
+  "original_rank_four_way_common": {
+    "windows": 29,
+    "endpoint_mae_m": 3.6593636644667815,
+    "retained_mae_m": 3.6655821450907906,
+    "retained_wins": 16
+  },
+  "original_rank_outside_common": {
+    "windows": 2,
+    "endpoint_mae_m": 3.8333520651248403,
+    "retained_mae_m": 3.2924493954846,
+    "retained_wins": 2
+  },
+  "endpoints": {
+    "arm_support": {
+      "native_ref": 30,
+      "matched_ref": 31
+    },
+    "arm_common": {
+      "windows": 30,
+      "native_ref": {
+        "windows": 30,
+        "mean_abs_m": {
+          "reference_path": 0.8919704628360615,
+          "phone_anchor": 3.638300087448117,
+          "result": 3.693861433904864
+        },
+        "mean_signed_m": {
+          "reference_path": -0.5160120346041152,
+          "phone_anchor": 1.7115246318118613,
+          "result": 1.195512597207746
+        },
+        "anchor_abs_larger": 27,
+        "mse_components_m2": {
+          "reference_path_sq": 2.7889189428469683,
+          "phone_anchor_sq": 17.689614169415798,
+          "twice_cross_term": -2.3276846794032346
+        },
+        "paired_absolute_component_min_max_m": {
+          "reference_path": [
+            0.048299575092695335,
+            5.551213786939846
+          ],
+          "phone_anchor": [
+            0.23443212041462225,
+            7.625152617751921
+          ],
+          "result": [
+            0.1696324427158551,
+            8.814743759893947
+          ]
+        }
+      },
+      "matched_ref": {
+        "windows": 30,
+        "mean_abs_m": {
+          "reference_path": 0.8901921025641075,
+          "phone_anchor": 3.6334185199646907,
+          "result": 3.693861433904864
+        },
+        "mean_signed_m": {
+          "reference_path": -0.5057166391598609,
+          "phone_anchor": 1.701229236367607,
+          "result": 1.195512597207746
+        },
+        "anchor_abs_larger": 27,
+        "mse_components_m2": {
+          "reference_path_sq": 2.7822159707846454,
+          "phone_anchor_sq": 17.64375453755515,
+          "twice_cross_term": -2.275122075480261
+        },
+        "paired_absolute_component_min_max_m": {
+          "reference_path": [
+            0.04098141097535546,
+            5.541986111276315
+          ],
+          "phone_anchor": [
+            0.23196790628002972,
+            7.637714850111385
+          ],
+          "result": [
+            0.1696324427158551,
+            8.814743759893947
+          ]
+        }
+      },
+      "mean_abs_component_delta_m": {
+        "reference_path": 0.010459676386560401,
+        "phone_anchor": 0.010459676386560401
+      },
+      "max_abs_component_delta_m": {
+        "reference_path": 0.019302437232555647,
+        "phone_anchor": 0.019302437232555647
+      },
+      "dominance_changed_windows": 0
+    },
+    "four_way_common": {
+      "windows": 29,
+      "native_ref": {
+        "windows": 29,
+        "mean_abs_m": {
+          "reference_path": 0.895181363627342,
+          "phone_anchor": 3.6294331108870077,
+          "result": 3.6593636644667824
+        },
+        "mean_signed_m": {
+          "reference_path": -0.56135225441422,
+          "phone_anchor": 1.6362171222977768,
+          "result": 1.074864867883557
+        },
+        "anchor_abs_larger": 26,
+        "mse_components_m2": {
+          "reference_path_sq": 2.8630827596224027,
+          "phone_anchor_sq": 17.776343225193386,
+          "twice_cross_term": -2.62256284580988
+        },
+        "paired_absolute_component_min_max_m": {
+          "reference_path": [
+            0.048299575092695335,
+            5.551213786939846
+          ],
+          "phone_anchor": [
+            0.23443212041462225,
+            7.625152617751921
+          ],
+          "result": [
+            0.1696324427158551,
+            8.814743759893947
+          ]
+        }
+      },
+      "matched_ref": {
+        "windows": 29,
+        "mean_abs_m": {
+          "reference_path": 0.8930469589633804,
+          "phone_anchor": 3.6246779351143688,
+          "result": 3.6593636644667824
+        },
+        "mean_signed_m": {
+          "reference_path": -0.5509965669579663,
+          "phone_anchor": 1.6258614348415232,
+          "result": 1.074864867883557
+        },
+        "anchor_abs_larger": 26,
+        "mse_components_m2": {
+          "reference_path_sq": 2.8556752523313813,
+          "phone_anchor_sq": 17.731195849977897,
+          "twice_cross_term": -2.5700079633033646
+        },
+        "paired_absolute_component_min_max_m": {
+          "reference_path": [
+            0.04098141097535546,
+            5.541986111276315
+          ],
+          "phone_anchor": [
+            0.23196790628002972,
+            7.637714850111385
+          ],
+          "result": [
+            0.1696324427158551,
+            8.814743759893947
+          ]
+        }
+      },
+      "mean_abs_component_delta_m": {
+        "reference_path": 0.010525633258639507,
+        "phone_anchor": 0.010525633258639507
+      },
+      "max_abs_component_delta_m": {
+        "reference_path": 0.019302437232555647,
+        "phone_anchor": 0.019302437232555647
+      },
+      "dominance_changed_windows": 0
+    }
+  },
+  "retained": {
+    "arm_support": {
+      "native_ref": 30,
+      "matched_ref": 30
+    },
+    "arm_common": {
+      "windows": 30,
+      "native_ref": {
+        "windows": 30,
+        "mean_abs_m": {
+          "reference_path": 0.33950880064169303,
+          "phone_anchor": 3.883767718693919,
+          "result": 3.6402755826104953
+        },
+        "mean_signed_m": {
+          "reference_path": -0.20923656889462502,
+          "phone_anchor": 1.3534832207953207,
+          "result": 1.1442466519006953
+        },
+        "anchor_abs_larger": 30,
+        "mse_components_m2": {
+          "reference_path_sq": 0.452161045259758,
+          "phone_anchor_sq": 18.64531163231737,
+          "twice_cross_term": -1.7664573867343016
+        },
+        "paired_absolute_component_min_max_m": {
+          "reference_path": [
+            0.004324201113922399,
+            2.201110967871637
+          ],
+          "phone_anchor": [
+            0.21637687497275948,
+            7.407862593950142
+          ],
+          "result": [
+            0.3223688115910388,
+            6.5440311562612585
+          ]
+        }
+      },
+      "matched_ref": {
+        "windows": 30,
+        "mean_abs_m": {
+          "reference_path": 0.3374676528387535,
+          "phone_anchor": 3.878382878810113,
+          "result": 3.6402755826104953
+        },
+        "mean_signed_m": {
+          "reference_path": -0.19906157916388895,
+          "phone_anchor": 1.3433082310645843,
+          "result": 1.1442466519006953
+        },
+        "anchor_abs_larger": 30,
+        "mse_components_m2": {
+          "reference_path_sq": 0.4496002038613431,
+          "phone_anchor_sq": 18.604999420261244,
+          "twice_cross_term": -1.7235843332797585
+        },
+        "paired_absolute_component_min_max_m": {
+          "reference_path": [
+            0.0018262833261184497,
+            2.1940845158991857
+          ],
+          "phone_anchor": [
+            0.20439289144623984,
+            7.400213334762374
+          ],
+          "result": [
+            0.3223688115910388,
+            6.5440311562612585
+          ]
+        }
+      },
+      "mean_abs_component_delta_m": {
+        "reference_path": 0.010210047132078721,
+        "phone_anchor": 0.010210047132078752
+      },
+      "max_abs_component_delta_m": {
+        "reference_path": 0.0185730065342522,
+        "phone_anchor": 0.0185730065342522
+      },
+      "dominance_changed_windows": 0
+    },
+    "four_way_common": {
+      "windows": 29,
+      "native_ref": {
+        "windows": 29,
+        "mean_abs_m": {
+          "reference_path": 0.3452827503716961,
+          "phone_anchor": 3.9115373114366903,
+          "result": 3.6655821450907906
+        },
+        "mean_signed_m": {
+          "reference_path": -0.22238487328656398,
+          "phone_anchor": 1.5063084880349362,
+          "result": 1.2839236147483721
+        },
+        "anchor_abs_larger": 29,
+        "mse_components_m2": {
+          "reference_path_sq": 0.46673190512928814,
+          "phone_anchor_sq": 18.961465429861224,
+          "twice_cross_term": -1.7908392872785144
+        },
+        "paired_absolute_component_min_max_m": {
+          "reference_path": [
+            0.004324201113922399,
+            2.201110967871637
+          ],
+          "phone_anchor": [
+            0.21637687497275948,
+            7.407862593950142
+          ],
+          "result": [
+            0.3223688115910388,
+            6.5440311562612585
+          ]
+        }
+      },
+      "matched_ref": {
+        "windows": 29,
+        "mean_abs_m": {
+          "reference_path": 0.34318280553042396,
+          "phone_anchor": 3.905978374787626,
+          "result": 3.6655821450907906
+        },
+        "mean_signed_m": {
+          "reference_path": -0.21184743447230958,
+          "phone_anchor": 1.4957710492206817,
+          "result": 1.2839236147483721
+        },
+        "anchor_abs_larger": 29,
+        "mse_components_m2": {
+          "reference_path_sq": 0.4640867425053136,
+          "phone_anchor_sq": 18.919834479892778,
+          "twice_cross_term": -1.7465631746860921
+        },
+        "paired_absolute_component_min_max_m": {
+          "reference_path": [
+            0.0018262833261184497,
+            2.1940845158991857
+          ],
+          "phone_anchor": [
+            0.20439289144623984,
+            7.400213334762374
+          ],
+          "result": [
+            0.3223688115910388,
+            6.5440311562612585
+          ]
+        }
+      },
+      "mean_abs_component_delta_m": {
+        "reference_path": 0.010550530354174682,
+        "phone_anchor": 0.010550530354174713
+      },
+      "max_abs_component_delta_m": {
+        "reference_path": 0.0185730065342522,
+        "phone_anchor": 0.0185730065342522
+      },
+      "dominance_changed_windows": 0
+    }
+  }
+}
