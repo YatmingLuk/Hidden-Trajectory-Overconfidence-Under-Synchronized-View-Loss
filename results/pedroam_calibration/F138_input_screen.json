@@ -1,0 +1,303 @@
+{
+  "cambridge": {
+    "counts": {
+      ".dat": 15,
+      ".out": 117,
+      ".py": 1,
+      ".txt": 3
+    },
+    "distinct_run_codes": 86,
+    "phone_position_input_in_release_schema": false,
+    "separate_position_target_in_release_schema": false,
+    "sha256": "cf022e37597a6805bf73b909ad87dcdb43dd4423518e0538dfe1c11c67772ff3"
+  },
+  "vienna": {
+    "archive_md5": "5436ed4db6b21d10347bd4c10158ea9e",
+    "candidates": {
+      "backpack02": {
+        "counts": {
+          "candidate": 10,
+          "eligible": 8,
+          "no_fixed_rtk_bracket": 1,
+          "no_native_center_support": 1
+        },
+        "frozen_floor_met": false,
+        "metadata": {
+          "clock": "Vienna_civil_local_time",
+          "n_fixed": 263,
+          "n_imu": 28943,
+          "n_phone": 294,
+          "n_ref": 273,
+          "overlap": {
+            "Vienna_civil_local_time": [
+              273,
+              273
+            ],
+            "literal_CET_UTC_plus_1": [
+              0,
+              0
+            ]
+          }
+        },
+        "native_speed_context": {
+          "0": {
+            "median_window_reported_speed_uncertainty_mps": 0.2,
+            "median_window_speed_mps": 1.3549999750000001,
+            "windows_with_native_speed": 8
+          },
+          "1": {
+            "median_window_reported_speed_uncertainty_mps": null,
+            "median_window_speed_mps": null,
+            "windows_with_native_speed": 0
+          }
+        },
+        "phone": "dataset_backpack/dataset_02/9pro/gnss_log_2026_09_10_15_27_12.txt",
+        "phone_sha256": "602b124bf31ab20bbc11355145f92c7d75ea6729523dd159dcc131158b7fc1b8",
+        "reference": "dataset_backpack/dataset_02/RTK.txt",
+        "reference_encoding": "utf-8-sig",
+        "reference_member_sha256": "ff14633779851bf63600b20691d89172f4565d1b9f23bc566dd379c659e68cc0",
+        "support": [
+          8,
+          0
+        ]
+      },
+      "backpack03": {
+        "counts": {
+          "candidate": 12,
+          "eligible": 9,
+          "no_mirrored_pair": 2,
+          "short_chord": 1
+        },
+        "frozen_floor_met": false,
+        "metadata": {
+          "clock": "Vienna_civil_local_time",
+          "n_fixed": 308,
+          "n_imu": 40165,
+          "n_phone": 341,
+          "n_ref": 336,
+          "overlap": {
+            "Vienna_civil_local_time": [
+              335,
+              336
+            ],
+            "literal_CET_UTC_plus_1": [
+              0,
+              0
+            ]
+          }
+        },
+        "native_speed_context": {
+          "0": {
+            "median_window_reported_speed_uncertainty_mps": 0.0215092005,
+            "median_window_speed_mps": 1.2630006,
+            "windows_with_native_speed": 9
+          },
+          "1": {
+            "median_window_reported_speed_uncertainty_mps": null,
+            "median_window_speed_mps": null,
+            "windows_with_native_speed": 0
+          }
+        },
+        "phone": "dataset_backpack/dataset_03/7pro/gnss_log_2026_09_10_15_33_46.txt",
+        "phone_sha256": "aa61fcb3001db504b2db4f628bdd8fb7060d9bf11f4b3c41518077ce1b99e0b7",
+        "reference": "dataset_backpack/dataset_03/RTK.txt",
+        "reference_encoding": "utf-8-sig",
+        "reference_member_sha256": "d1d300e2cedaf172c204320266ce56d6d6792baddfb418416970d97176bf6195",
+        "support": [
+          9,
+          0
+        ]
+      },
+      "forest10": {
+        "counts": {
+          "candidate": 8,
+          "eligible": 5,
+          "no_fixed_rtk_bracket": 2,
+          "short_chord": 1
+        },
+        "frozen_floor_met": false,
+        "metadata": {
+          "clock": "Vienna_civil_local_time",
+          "n_fixed": 174,
+          "n_imu": 24700,
+          "n_phone": 244,
+          "n_ref": 236,
+          "overlap": {
+            "Vienna_civil_local_time": [
+              236,
+              236
+            ],
+            "literal_CET_UTC_plus_1": [
+              0,
+              0
+            ]
+          }
+        },
+        "native_speed_context": {
+          "0": {
+            "median_window_reported_speed_uncertainty_mps": 0.16,
+            "median_window_speed_mps": 1.29,
+            "windows_with_native_speed": 5
+          },
+          "1": {
+            "median_window_reported_speed_uncertainty_mps": null,
+            "median_window_speed_mps": null,
+            "windows_with_native_speed": 0
+          }
+        },
+        "phone": "dataset_forest_area/dataset_10/Google Pixel 9 Pro/gnss_log_2026_09_22_13_47_37.txt",
+        "phone_sha256": "c1d3c1f546204741e1ec0b4a0f0237403011538bd4f5faa18c9a8cd218719372",
+        "reference": "dataset_forest_area/dataset_10/RTK_points.txt",
+        "reference_encoding": "utf-8-sig",
+        "reference_member_sha256": "27deac192d12dff2be0a6f71a0d7961620e2d0628fda5080ee288ad9c0d0984d",
+        "support": [
+          5,
+          0
+        ]
+      },
+      "forest14": {
+        "counts": {
+          "candidate": 7,
+          "eligible": 3,
+          "no_fixed_rtk_bracket": 3,
+          "short_chord": 1
+        },
+        "frozen_floor_met": false,
+        "metadata": {
+          "clock": "Vienna_civil_local_time",
+          "n_fixed": 151,
+          "n_imu": 22750,
+          "n_phone": 225,
+          "n_ref": 213,
+          "overlap": {
+            "Vienna_civil_local_time": [
+              213,
+              213
+            ],
+            "literal_CET_UTC_plus_1": [
+              0,
+              0
+            ]
+          }
+        },
+        "native_speed_context": {
+          "0": {
+            "median_window_reported_speed_uncertainty_mps": 0.275,
+            "median_window_speed_mps": 1.019999975,
+            "windows_with_native_speed": 2
+          },
+          "1": {
+            "median_window_reported_speed_uncertainty_mps": 0.29000000000000004,
+            "median_window_speed_mps": 1.4,
+            "windows_with_native_speed": 1
+          }
+        },
+        "phone": "dataset_forest_area/dataset_14/Google Pixel 9 Pro/gnss_log_2026_09_22_15_34_09.txt",
+        "phone_sha256": "ebfb207d0668141ce82925d5e1240b5b2df3c74e34283564e0fda4a18ac3121e",
+        "reference": "dataset_forest_area/dataset_14/RTK_points.txt",
+        "reference_encoding": "utf-8-sig",
+        "reference_member_sha256": "2142e74fce706960f718017c7301f5f1a22eb812ab9bc8c4b8a18eea5d90ef6a",
+        "support": [
+          2,
+          1
+        ]
+      },
+      "height15": {
+        "counts": {
+          "candidate": 10,
+          "eligible": 9,
+          "no_mirrored_pair": 1
+        },
+        "frozen_floor_met": false,
+        "metadata": {
+          "clock": "Vienna_civil_local_time",
+          "n_fixed": 479,
+          "n_imu": 28488,
+          "n_phone": 280,
+          "n_ref": 491,
+          "overlap": {
+            "Vienna_civil_local_time": [
+              274,
+              275
+            ],
+            "literal_CET_UTC_plus_1": [
+              0,
+              0
+            ]
+          }
+        },
+        "native_speed_context": {
+          "0": {
+            "median_window_reported_speed_uncertainty_mps": 0.195,
+            "median_window_speed_mps": 1.27,
+            "windows_with_native_speed": 9
+          },
+          "1": {
+            "median_window_reported_speed_uncertainty_mps": null,
+            "median_window_speed_mps": null,
+            "windows_with_native_speed": 0
+          }
+        },
+        "phone": "dataset_top_bottom_comparison/dataset_15/9pro_TOP/gnss_log_2026_08_12_15_52_27.txt",
+        "phone_sha256": "b5d2b0e932928528ebc1a77086250b8e5a990a7c7e6db4b0589e88c0bac4cafa",
+        "reference": "dataset_top_bottom_comparison/RTK.txt",
+        "reference_encoding": "utf-16",
+        "reference_member_sha256": "289e636a5177c6c315a0bb2e422c8bb80903981f9c7095dd79ef08ab28c35163",
+        "support": [
+          9,
+          0
+        ]
+      },
+      "height16": {
+        "counts": {
+          "candidate": 8,
+          "eligible": 6,
+          "no_mirrored_pair": 2
+        },
+        "frozen_floor_met": false,
+        "metadata": {
+          "clock": "Vienna_civil_local_time",
+          "n_fixed": 479,
+          "n_imu": 23729,
+          "n_phone": 234,
+          "n_ref": 491,
+          "overlap": {
+            "Vienna_civil_local_time": [
+              229,
+              216
+            ],
+            "literal_CET_UTC_plus_1": [
+              0,
+              0
+            ]
+          }
+        },
+        "native_speed_context": {
+          "0": {
+            "median_window_reported_speed_uncertainty_mps": 0.23,
+            "median_window_speed_mps": 1.304999975,
+            "windows_with_native_speed": 6
+          },
+          "1": {
+            "median_window_reported_speed_uncertainty_mps": null,
+            "median_window_speed_mps": null,
+            "windows_with_native_speed": 0
+          }
+        },
+        "phone": "dataset_top_bottom_comparison/dataset_16/9pro_BOTTOM/gnss_log_2026_08_12_15_44_41.txt",
+        "phone_sha256": "2254e6c24a6b5d093a270d686ae8fb80f2761f81d6e58f7317843205f4438b6f",
+        "reference": "dataset_top_bottom_comparison/RTK.txt",
+        "reference_encoding": "utf-16",
+        "reference_member_sha256": "289e636a5177c6c315a0bb2e422c8bb80903981f9c7095dd79ef08ab28c35163",
+        "support": [
+          6,
+          0
+        ]
+      }
+    },
+    "lock_sha256": "582740751434a15d01df2c30444cf0e1da0a9bc4fb2ca16e2c9f287c3062810a",
+    "outcome_scores_computed": false,
+    "reference_coordinates_parsed": false,
+    "scope_sha256": "25aa3d7c4ed5e3c7d8ccc87452f974d7f2512f203af644b64bddb5f39b0ea592"
+  }
+}

@@ -1,0 +1,16 @@
+F138, successor to F137. Freeze before opening any new coordinates in reference files.
+Use the exact F134 model JSON and F134 frozen features/mask/clock plus the F136 floor of
+five nonoverlapping windows per observed endpoint-chord speed context. New TU Wien
+physical acquisitions only: forest 10/14; backpack 02/03 (exposed Pixel 9 in 02,
+exposed Pixel 7 in 03); split top/bottom 15/16 (Pixel 9, shared reference file only
+if clock support in each run). Exclude cycling, previous rounds' acquisitions, and
+multiple phones on the same take. The newer release is an instrumented ordinary-
+walking candidate, subject to collection mode. Compare phone-reported SpeedMps on
+the same supported windows as a descriptive corroboration of real variation, not
+a new score gate, threshold fit, or reference proxy. Report if phone speed does
+not support a claim of clearly marked pace epochs; reference coordinates stay
+sealed until the frozen screen and selection are complete. Score both tasks
+separately if the requested population and frozen support both verified.
+Cambridge archive: member inventory and documented release schema only, no
+individual demographics are reproduced. Literature candidates checked for released
+distinct views and same-acquisition pace variation, not selected using outcomes.
