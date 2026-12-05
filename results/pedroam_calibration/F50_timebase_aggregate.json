@@ -1,0 +1,254 @@
+{
+  "P02": {
+    "participant_code": "P02",
+    "metadata_time_fields": [
+      "recording epoch time",
+      "recording time",
+      "recording timezone"
+    ],
+    "metadata_recording_epoch_minus_motion_start_ms": 0.0,
+    "gnss_inertial_header_and_actual_counts": {
+      "declared": [
+        "UncalAccel",
+        "Accel",
+        "UncalGyro",
+        "Gyro"
+      ],
+      "actual_rows": {
+        "UncalAccel": 0,
+        "Accel": 0,
+        "UncalGyro": 0,
+        "Gyro": 0
+      }
+    },
+    "phone_metadata_candidate_names": [
+      "sensorlogger/AccelerometerUncalibrated.csv",
+      "sensorlogger/GyroscopeUncalibrated.csv",
+      "sensorlogger/MagnetometerUncalibrated.csv",
+      "sensorlogger/Metadata.csv"
+    ],
+    "sensorlogger_inventory_names": [
+      "sensorlogger/Accelerometer.csv",
+      "sensorlogger/AccelerometerUncalibrated.csv",
+      "sensorlogger/Barometer.csv",
+      "sensorlogger/Compass.csv",
+      "sensorlogger/Gravity.csv",
+      "sensorlogger/Gyroscope.csv",
+      "sensorlogger/GyroscopeUncalibrated.csv",
+      "sensorlogger/Location.csv",
+      "sensorlogger/Magnetometer.csv",
+      "sensorlogger/MagnetometerUncalibrated.csv",
+      "sensorlogger/Metadata.csv",
+      "sensorlogger/Orientation.csv",
+      "sensorlogger/Pedometer.csv",
+      "sensorlogger/TotalAcceleration.csv"
+    ],
+    "gnss_clock_fields": {
+      "Raw": [
+        "utcTimeMillis",
+        "TimeNanos",
+        "TimeUncertaintyNanos",
+        "FullBiasNanos",
+        "BiasNanos",
+        "BiasUncertaintyNanos",
+        "HardwareClockDiscontinuityCount",
+        "TimeOffsetNanos",
+        "ReceivedSvTimeNanos",
+        "ReceivedSvTimeUncertaintyNanos",
+        "FullInterSignalBiasNanos",
+        "FullInterSignalBiasUncertaintyNanos",
+        "SatelliteInterSignalBiasNanos",
+        "SatelliteInterSignalBiasUncertaintyNanos",
+        "ChipsetElapsedRealtimeNanos",
+        "SvClockBiasMeters",
+        "SvClockDriftMetersPerSecond"
+      ],
+      "Fix": [
+        "UnixTimeMillis",
+        "elapsedRealtimeNanos"
+      ]
+    },
+    "gnss_numeric_record_kinds": {
+      "Fix": 11919,
+      "Status": 123048,
+      "Raw": 123103,
+      "Agc": 31042
+    },
+    "sensorlogger_motion_clock_fields": [
+      "time",
+      "seconds_elapsed"
+    ],
+    "sensorlogger_location_clock_fields": [
+      "time",
+      "seconds_elapsed"
+    ],
+    "gnss_gps_fix_boot_consistency": {
+      "rows": 3921,
+      "nonincreasing_source_utc_steps": 0,
+      "decreasing_elapsed_steps": 0,
+      "elapsed_min_seconds": 340154.973626011,
+      "record_span_seconds": 3920.0,
+      "absolute_anchor_residual_p95_max_ms": [
+        4.611482,
+        5.987046
+      ]
+    },
+    "sensorlogger_motion_session_consistency": {
+      "rows": 390815,
+      "nonincreasing_source_utc_steps": 0,
+      "decreasing_elapsed_steps": 0,
+      "elapsed_min_seconds": 0.156246337,
+      "record_span_seconds": 3913.9928038,
+      "absolute_anchor_residual_p95_max_ms": [
+        0.000153,
+        0.00025
+      ]
+    },
+    "sensorlogger_location_session_consistency": {
+      "rows": 9377,
+      "nonincreasing_source_utc_steps": 0,
+      "decreasing_elapsed_steps": 0,
+      "elapsed_min_seconds": 3.463680175,
+      "record_span_seconds": 3910.1007629,
+      "absolute_anchor_residual_p95_max_ms": [
+        0.000151,
+        0.000247
+      ]
+    },
+    "sensorlogger_location_minus_motion_start_ns": 3,
+    "gnss_first_fix_minus_sensorlogger_start_seconds": -1.274,
+    "actual_utc_overlap_seconds": 3910.1007629,
+    "member_sha256": {
+      "gnss_fix": "3f6a6f38c1c5350736b7411bfc14eccf295dd3b5737624e0261e0f1237f692ec",
+      "motion": "db488b8af5c34d7e3815bfc1cbd72123190197f5231e93b8bf8fe131f1e569f1",
+      "sensorlogger_location": "39ca79bf18d3f416b392e78312954225d57b3a172134bee34ef5a07d805154ba",
+      "metadata": "c96b07cbb51ce387f586779f6b17b60ff78e2a8f76ca0258c2c2d58f16d38939"
+    }
+  },
+  "P04": {
+    "participant_code": "P04",
+    "metadata_time_fields": [
+      "recording epoch time",
+      "recording time",
+      "recording timezone"
+    ],
+    "metadata_recording_epoch_minus_motion_start_ms": 0.0,
+    "gnss_inertial_header_and_actual_counts": {
+      "declared": [
+        "UncalAccel",
+        "Accel",
+        "UncalGyro",
+        "Gyro"
+      ],
+      "actual_rows": {
+        "UncalAccel": 0,
+        "Accel": 0,
+        "UncalGyro": 0,
+        "Gyro": 0
+      }
+    },
+    "phone_metadata_candidate_names": [
+      "sensorlogger/AccelerometerUncalibrated.csv",
+      "sensorlogger/GyroscopeUncalibrated.csv",
+      "sensorlogger/MagnetometerUncalibrated.csv",
+      "sensorlogger/Metadata.csv"
+    ],
+    "sensorlogger_inventory_names": [
+      "sensorlogger/Accelerometer.csv",
+      "sensorlogger/AccelerometerUncalibrated.csv",
+      "sensorlogger/Barometer.csv",
+      "sensorlogger/Compass.csv",
+      "sensorlogger/Gravity.csv",
+      "sensorlogger/Gyroscope.csv",
+      "sensorlogger/GyroscopeUncalibrated.csv",
+      "sensorlogger/Location.csv",
+      "sensorlogger/Magnetometer.csv",
+      "sensorlogger/MagnetometerUncalibrated.csv",
+      "sensorlogger/Metadata.csv",
+      "sensorlogger/Orientation.csv",
+      "sensorlogger/Pedometer.csv",
+      "sensorlogger/TotalAcceleration.csv"
+    ],
+    "gnss_clock_fields": {
+      "Raw": [
+        "utcTimeMillis",
+        "TimeNanos",
+        "TimeUncertaintyNanos",
+        "FullBiasNanos",
+        "BiasNanos",
+        "BiasUncertaintyNanos",
+        "HardwareClockDiscontinuityCount",
+        "TimeOffsetNanos",
+        "ReceivedSvTimeNanos",
+        "ReceivedSvTimeUncertaintyNanos",
+        "FullInterSignalBiasNanos",
+        "FullInterSignalBiasUncertaintyNanos",
+        "SatelliteInterSignalBiasNanos",
+        "SatelliteInterSignalBiasUncertaintyNanos",
+        "ChipsetElapsedRealtimeNanos",
+        "SvClockBiasMeters",
+        "SvClockDriftMetersPerSecond"
+      ],
+      "Fix": [
+        "UnixTimeMillis",
+        "elapsedRealtimeNanos"
+      ]
+    },
+    "gnss_numeric_record_kinds": {
+      "Fix": 4798,
+      "Status": 46156,
+      "Raw": 46166,
+      "Agc": 12825
+    },
+    "sensorlogger_motion_clock_fields": [
+      "time",
+      "seconds_elapsed"
+    ],
+    "sensorlogger_location_clock_fields": [
+      "time",
+      "seconds_elapsed"
+    ],
+    "gnss_gps_fix_boot_consistency": {
+      "rows": 1558,
+      "nonincreasing_source_utc_steps": 0,
+      "decreasing_elapsed_steps": 0,
+      "elapsed_min_seconds": 417660.441540009,
+      "record_span_seconds": 1557.0,
+      "absolute_anchor_residual_p95_max_ms": [
+        1.9897817999999996,
+        3.275901
+      ]
+    },
+    "sensorlogger_motion_session_consistency": {
+      "rows": 154178,
+      "nonincreasing_source_utc_steps": 0,
+      "decreasing_elapsed_steps": 0,
+      "elapsed_min_seconds": -1.632781005,
+      "record_span_seconds": 1539.7007325,
+      "absolute_anchor_residual_p95_max_ms": [
+        0.000152,
+        0.00025
+      ]
+    },
+    "sensorlogger_location_session_consistency": {
+      "rows": 3709,
+      "nonincreasing_source_utc_steps": 0,
+      "decreasing_elapsed_steps": 0,
+      "elapsed_min_seconds": 0.27450708,
+      "record_span_seconds": 1539.0033329,
+      "absolute_anchor_residual_p95_max_ms": [
+        0.000154,
+        0.000249
+      ]
+    },
+    "sensorlogger_location_minus_motion_start_ns": -1,
+    "gnss_first_fix_minus_sensorlogger_start_seconds": -16.65,
+    "actual_utc_overlap_seconds": 1537.7934444,
+    "member_sha256": {
+      "gnss_fix": "17b6f56d4cf423c63242977579edc14351183229a3e452201486f9623e6f2b56",
+      "motion": "6d40ddae39c08ba7246c5f2abe7c82e9b9da20a837207e2b47713cee21ad5f33",
+      "sensorlogger_location": "3e88053e6ad097473fbe33188794add65f78aa719f0872e1f726c9654485af22",
+      "metadata": "d89ffc70abf24999570d4f9ddd079cc86f8db24b5c7b34c19e67000936dda3f1"
+    }
+  }
+}
