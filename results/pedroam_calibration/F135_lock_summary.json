@@ -1,0 +1,57 @@
+{
+  "archive_sha": "78c3b5ce76d6bfc89f535927de95132b5f4c7f21b4390e395d6196d0db41a33e",
+  "code_sha": "60da6044abcb177c39b749a51924a3e78b28cebfb92773fe41e7a926fe316c50",
+  "coordinates_opened": false,
+  "f134_builder_sha": "ac89d38febeca34d9269958993ec0f7e33671c43ce4fa6d07978ce033694f92e",
+  "f134_fit_hash": "582740751434a15d01df2c30444cf0e1da0a9bc4fb2ca16e2c9f287c3062810a",
+  "member_hashes": {
+    "phones/P02/gnsslogger/gnss_log_2026_04_22_10_42_01.txt": "21bfef9f39e2f268b778c698d5c1d2ce4c52bf352429e0fdc167372ee79aa121",
+    "phones/P02/sensorlogger/AccelerometerUncalibrated.csv": "15e8dd46eda4a9abf5a2b05d937d867bf4588f19bdc1f2fd90bd578b0f2ba58f",
+    "phones/P02/sensorlogger/Location.csv": "cdaf5d5a6ffb44c3abfb946d08fe8a3373007db28f1c278b97e78e0cb3c5f236",
+    "reference/P02/trajectory-gt.csv": "05d43f0891a4c96f69ca1f309855e70eebab6c3d1f20490decb69307728673a6"
+  },
+  "metadata": {
+    "n_imu": 216165,
+    "n_phone": 2189,
+    "n_ref": 2188,
+    "n_valid": 2134,
+    "ref_utc_vs_gps_max_ms": 0.0
+  },
+  "phone_clock": {
+    "absolute_ms_p95_max": [
+      1.88963,
+      1.9994
+    ],
+    "n": 4588,
+    "signed_ms_p05_p50_p95": [
+      0.095975,
+      0.854,
+      1.88963
+    ]
+  },
+  "private_sha256": "990f0471e04e27ad8739688e69877bd182f8e88da719f6f250ba0c6658b5dc66",
+  "protocol_hash": "92944c9dde9368d55bfc3b9c7e381af2a1078b6a0e833a8c5d9051d64a22f791",
+  "sensor_frame_health": {
+    "motion_relative_to_utc_anchor_residual_abs_ms": [
+      6.4e-05,
+      0.000154,
+      0.000251
+    ],
+    "phone_fix_anchor_abs_ms": [
+      0.300363,
+      0.901933,
+      30.472293
+    ],
+    "phone_raw_hardware_vs_app_utc_abs_ms": [
+      3.99994,
+      6.999977,
+      30.247578
+    ],
+    "raw_clock_epochs": 2190
+  },
+  "support": {
+    "candidate": 87,
+    "eligible": 12,
+    "no_mirrored_pair": 75
+  }
+}

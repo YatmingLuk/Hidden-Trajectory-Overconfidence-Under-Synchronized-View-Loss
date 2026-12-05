@@ -1,0 +1,22 @@
+F135A: apply the serialized F134 Pilot A readout without fitting
+- Archive/control roles unchanged: no Pilot B, NavWareSet, or original field test.
+- Candidate exactly the unused PedROAM P02 0422-AM1 entire recording, not AM2
+  or the reserved PM. Audit identifies no prior scored or training use of AM1
+  in the repository at F134. Same person/campaign as earlier other-session
+  projects, but no PedROAM was used to fit these probabilities.
+- Use identical F134 coefficients, prevalence, endpoint-speed comparator,
+  speed cut, A/B union-mask nested features, 1 Hz / 24 s / 10-cell masks,
+  550 ms endpoints, >=2 m chord, matching mirrored B pair and event.
+- Adapt file format only: use native GNSS fixes, native uncalibrated IMU with
+  documented clock from companion SensorLogger, and independent same-person
+  GT bracketing. Confirm <=5 ms maximum discrepancy on >=100 exact common
+  FLP fixes across apps; independently timed reference flags and <=1.25 s
+  bracket. Use the documented UTC times, no best-lag search.
+- Use the F134 nonoverlapping sequence and start convention. Lock bytes,
+  mask/input membership and every forecast before parsing reference
+  coordinates. Then test registered event and grouped revisions separately
+  from Brier/log scores, both shift signs. Optional reference stress is a
+  common -250/0/+250 ms with no dynamic reselection; report common support.
+- Use no raw trajectories in repository. This is one ordinary handheld
+  acquisition, not a new participant/campaign relative to earlier projects,
+  a test of a full CDF, or a real street-transfer result.
