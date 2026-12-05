@@ -1,0 +1,21 @@
+# F147 alignment checkpoint and a public RuDaCoP inventory
+
+## Alignment decision
+
+Reread the original English IdeaSpark and technical detail, the [approved two-pilot plan](ML_PILOT_PLAN.md), the [findings ledger](../FINDINGS.md), [F146](F146.md), and [F147](F147.md). The original question compares the joint coverage/error/width result of synchronized and signed shifted losses on the same transfer and budget. Pilot A has the separate, nested coarse-to-rich probability diagnosis.
+
+F146 tests outcome-blind, covariate-informed ordinary handheld records from one campaign, reporting baseline skill and added-inertia gain separately. F147 stays on-plan **as a bounded instrumented control** with the same frozen predictions, not a second natural-handheld cohort. Its mixed result is sufficient for that contrast. Adding more instrumented sessions or rescuing their map projection would not fill the natural-handheld gap. Keep Pilot B and the street-transfer lane frozen; do not pool the two campaigns or select a reference time offset by outcome. The next priority remains a distinct natural handset acquisition with a same-trip, independently timed reference; a valid marginal pair does not require the 5+5 context reporting floor. An independently bounded event can be reported as bounded scores under the admission review.
+
+## One concrete public companion recheck
+
+The [RuDaCoP author's page](https://sites.google.com/site/gartseev/projects/ipin2019) exposes a working [public RuDaCoP ZIP](https://disk.yandex.ru/d/-OuvhNFSF1CvfA). This resolves an earlier payload-access failure without an email or whole-archive download. Yandex public API metadata lists `rudacop-public-2019-10-25.zip`, 5,675,599,193 bytes, MD5 `85f657f50347b5ee92e19216c7e8dbf8` and SHA-256 `56f2efcec7b85a8169b174fdab203528f2858449169ef0b17f4292ee0da234ab` (publisher-supplied whole-file digests, not locally recomputed). Used HTTP 206 to read the last 8,388,608 bytes; the byte range was `5667210585–5675599192`, measured tail SHA-256 `119e5c315b0ca70f349daca3c3fefd368d9f8f66d43678b9450286cd5e8de060`.
+
+The ZIP central directory lists 9,135 files: 1,059 accelerometer, 1,058 gyroscope, 958 uncalibrated gyroscope, 1,059 magnetic field and 955 uncalibrated magnetic field files; 597 each of trajectory, image, left-steps and right-steps files; 1,656 metadata entries, one README and one editor lock file. These counts account for all entries; they are file counts, not counts of independent walkers. The [authors' Table I/II and synchronization section](https://arxiv.org/pdf/1908.03609) distinguish native phone inertial inputs from the foot-mounted reference trajectory. No separate native phone position file is in the central directory or described under the phone schema. There is no defensible location-view substitution using the reference trajectory. No participant identifier, coordinates, or raw observation streams were exported. This metadata check yields **zero new scorable natural handheld acquisitions**. The decisive missing item is the original phone location stream for a matched walk, not email access, pace, or the availability of an inertial reference.
+
+### Reproduce the read-only inventory
+
+Query `https://cloud-api.yandex.net/v1/disk/public/resources` and its `/download` endpoint with `public_key=https://disk.yandex.ru/d/-OuvhNFSF1CvfA`; use the response's temporary `href` for `Range: bytes=5667210585-5675599192` and require HTTP 206 with matching `Content-Range`. Put this range at offset 5667210585 of a sparse temporary file and read its central directory with Python's `zipfile.ZipFile.infolist()`. Enumerate non-directory members by basename; reduce numeric suffixes immediately before `.csv` to `*` and tally, without printing participant or device folder names.
+
+## Operational decision
+
+Do not reopen Nantes on a rephrased query: [N2](../nantes_clock_followup_results.md) already found zero of four phone logs pass the timing check. Do not repeat F147 or lower a validity requirement just to produce a count. Prioritize public same-session companions that add the missing native location or independently timed reference. No new scoring, raw redistribution, outreach, or paid API search took place in this round.
