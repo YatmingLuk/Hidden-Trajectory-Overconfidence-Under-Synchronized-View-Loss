@@ -1,0 +1,1033 @@
+{
+  "intervals": [
+    {
+      "elapsed_log_s": 7.550387874,
+      "n": 1194,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 7.648639817,
+      "n": 1252,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 7.751339024,
+      "n": 1310,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 7.847947717,
+      "n": 1406,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 7.947614547,
+      "n": 1488,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 8.048321622,
+      "n": 1515,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 8.150311833,
+      "n": 1654,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 8.249271684,
+      "n": 1780,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 8.349299332,
+      "n": 1835,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 8.448598624,
+      "n": 1845,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 8.551924102,
+      "n": 1800,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 8.650704776,
+      "n": 0,
+      "near_candidates": 0,
+      "status": "missing"
+    },
+    {
+      "elapsed_log_s": 8.750201294,
+      "n": 0,
+      "near_candidates": 0,
+      "status": "missing"
+    },
+    {
+      "elapsed_log_s": 8.848519033,
+      "n": 1929,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 8.950183179,
+      "n": 1962,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 9.05119715,
+      "n": 2058,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 9.147842452,
+      "n": 1982,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 9.250268717,
+      "n": 1804,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 9.349381824,
+      "n": 1440,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 9.449609354,
+      "n": 0,
+      "near_candidates": 0,
+      "status": "missing"
+    },
+    {
+      "elapsed_log_s": 9.55078198,
+      "n": 2111,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 9.649829578,
+      "n": 2081,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 9.750283999,
+      "n": 0,
+      "near_candidates": 0,
+      "status": "missing"
+    },
+    {
+      "elapsed_log_s": 9.853338999,
+      "n": 0,
+      "near_candidates": 0,
+      "status": "missing"
+    },
+    {
+      "elapsed_log_s": 9.951060482,
+      "n": 0,
+      "near_candidates": 0,
+      "status": "missing"
+    },
+    {
+      "elapsed_log_s": 10.051317806,
+      "n": 2463,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 10.151020829,
+      "n": 2660,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 10.250681098,
+      "n": 2741,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 10.349512973,
+      "n": 2718,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 10.449534829,
+      "n": 2483,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 10.55145022,
+      "n": 2342,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 10.64648952,
+      "n": 2108,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 10.748527797,
+      "n": 1964,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 10.848963946,
+      "n": 1871,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 10.948669465,
+      "n": 1758,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 11.048655063,
+      "n": 1637,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 11.147638466,
+      "n": 1604,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 11.247214059,
+      "n": 1453,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 11.346476132,
+      "n": 1327,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 11.447888266,
+      "n": 1273,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 11.549632032,
+      "n": 1119,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 11.648166292,
+      "n": 1019,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 11.749305068,
+      "n": 147,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 11.849846054,
+      "n": 0,
+      "near_candidates": 0,
+      "status": "missing"
+    },
+    {
+      "elapsed_log_s": 11.948751469,
+      "n": 0,
+      "near_candidates": 0,
+      "status": "missing"
+    },
+    {
+      "elapsed_log_s": 12.050980028,
+      "n": 854,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 12.152037456,
+      "n": 837,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 12.248790922,
+      "n": 750,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 12.350355512,
+      "n": 750,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 12.448393459,
+      "n": 713,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 12.549688883,
+      "n": 650,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 12.647483138,
+      "n": 616,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 12.751099735,
+      "n": 526,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 12.849434305,
+      "n": 468,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 12.947583522,
+      "n": 437,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 13.049354106,
+      "n": 465,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 13.147913648,
+      "n": 460,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 13.25092679,
+      "n": 474,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 13.348107126,
+      "n": 434,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 13.446671372,
+      "n": 404,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 13.548445476,
+      "n": 362,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 13.647836804,
+      "n": 340,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 13.748888535,
+      "n": 0,
+      "near_candidates": 0,
+      "status": "missing"
+    },
+    {
+      "elapsed_log_s": 13.848651818,
+      "n": 0,
+      "near_candidates": 0,
+      "status": "missing"
+    },
+    {
+      "elapsed_log_s": 13.946381077,
+      "n": 298,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 14.048359992,
+      "n": 286,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 14.149721403,
+      "n": 226,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 14.249559665,
+      "n": 214,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 14.348290159,
+      "n": 226,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 14.449027507,
+      "n": 240,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 14.547438145,
+      "n": 195,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 14.648304555,
+      "n": 178,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 14.746307141,
+      "n": 156,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 14.848034427,
+      "n": 164,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 14.951161111,
+      "n": 170,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 15.04737727,
+      "n": 170,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 15.147198731,
+      "n": 176,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 15.248511084,
+      "n": 174,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 15.349331252,
+      "n": 182,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 15.446232022,
+      "n": 164,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 15.547145666,
+      "n": 176,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 15.647133376,
+      "n": 168,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 15.747768639,
+      "n": 162,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 15.849446482,
+      "n": 182,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 15.948192209,
+      "n": 158,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 16.048032679,
+      "n": 192,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 16.147992804,
+      "n": 206,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 16.250389755,
+      "n": 212,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 16.346578009,
+      "n": 215,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 16.449038228,
+      "n": 214,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 16.548890475,
+      "n": 210,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 16.648633244,
+      "n": 196,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 16.750238315,
+      "n": 194,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 16.849602026,
+      "n": 204,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 16.948786879,
+      "n": 202,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 17.051026766,
+      "n": 206,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 17.149010983,
+      "n": 212,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 17.252412209,
+      "n": 210,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 17.347050209,
+      "n": 208,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 17.451030696,
+      "n": 218,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 17.547959115,
+      "n": 214,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 17.647490418,
+      "n": 216,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 17.748874166,
+      "n": 208,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 17.847679128,
+      "n": 208,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 17.948967704,
+      "n": 206,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 18.050063726,
+      "n": 220,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 18.148065895,
+      "n": 218,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 18.249063064,
+      "n": 214,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 18.347094707,
+      "n": 206,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 18.448899949,
+      "n": 224,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 18.548036639,
+      "n": 219,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 18.648869992,
+      "n": 198,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 18.748048349,
+      "n": 182,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 18.848794081,
+      "n": 174,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 18.948372618,
+      "n": 195,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 19.048160638,
+      "n": 180,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 19.149852241,
+      "n": 202,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 19.248492331,
+      "n": 210,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 19.348100118,
+      "n": 212,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 19.448474567,
+      "n": 216,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 19.54754447,
+      "n": 210,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 19.646943318,
+      "n": 194,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 19.74807003,
+      "n": 198,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 19.847886211,
+      "n": 198,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 19.948705067,
+      "n": 189,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 20.048234289,
+      "n": 191,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 20.148368982,
+      "n": 194,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 20.247718484,
+      "n": 184,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 20.348352754,
+      "n": 178,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 20.448689794,
+      "n": 166,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 20.54713397,
+      "n": 170,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 20.646722491,
+      "n": 180,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 20.747576229,
+      "n": 174,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 20.84811155,
+      "n": 180,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 20.94810758,
+      "n": 188,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 21.048720378,
+      "n": 196,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 21.147803786,
+      "n": 244,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 21.247391955,
+      "n": 240,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 21.347379793,
+      "n": 238,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 21.447774852,
+      "n": 208,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 21.547575288,
+      "n": 175,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 21.651325396,
+      "n": 176,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 21.746830319,
+      "n": 156,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 21.846771466,
+      "n": 186,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 21.946190443,
+      "n": 198,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 22.047291906,
+      "n": 271,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 22.149778782,
+      "n": 354,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 22.248854509,
+      "n": 334,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 22.34744106,
+      "n": 199,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 22.448087811,
+      "n": 136,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 22.549306015,
+      "n": 142,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 22.64867283,
+      "n": 206,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 22.748725311,
+      "n": 148,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 22.847523744,
+      "n": 130,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 22.947247473,
+      "n": 134,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 23.048742747,
+      "n": 193,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 23.147939057,
+      "n": 200,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 23.246746963,
+      "n": 226,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 23.345435055,
+      "n": 246,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 23.449166634,
+      "n": 269,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 23.547526837,
+      "n": 322,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 23.647346667,
+      "n": 379,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 23.748155058,
+      "n": 0,
+      "near_candidates": 0,
+      "status": "missing"
+    },
+    {
+      "elapsed_log_s": 23.84952431,
+      "n": 168,
+      "near_candidates": 1,
+      "status": "observed"
+    },
+    {
+      "elapsed_log_s": 23.947149756,
+      "n": 0,
+      "near_candidates": 0,
+      "status": "missing"
+    },
+    {
+      "elapsed_log_s": 24.046683427,
+      "n": 0,
+      "near_candidates": 0,
+      "status": "missing"
+    },
+    {
+      "elapsed_log_s": 24.148143051,
+      "n": 0,
+      "near_candidates": 0,
+      "status": "missing"
+    },
+    {
+      "elapsed_log_s": 24.249762715,
+      "n": 0,
+      "near_candidates": 0,
+      "status": "missing"
+    },
+    {
+      "elapsed_log_s": 24.348725509,
+      "n": 0,
+      "near_candidates": 0,
+      "status": "missing"
+    }
+  ],
+  "last_accepted_elapsed_s": 23.84952431,
+  "longest_contiguous_run": {
+    "begin_s": 13.946381077,
+    "duration_s": 9.700965590000001,
+    "end_s": 23.647346667,
+    "n": 98
+  },
+  "permanent_stop_elapsed_s": 24.348725509,
+  "seed_count": 12,
+  "source_static_voxels": 2316,
+  "status_counts": {
+    "missing": 16,
+    "observed": 153
+  },
+  "track_sha256": "406599fa68ee4f78154d004ed7b4a65054573f5bad0b52281f2c035c5218bf12"
+}

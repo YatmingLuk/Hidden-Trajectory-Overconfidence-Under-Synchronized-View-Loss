@@ -1,0 +1,11 @@
+Use the F132 anonymous source-only seed, not GRS person coordinates.
+Stop permanently after five consecutive misses at the native unique 10 Hz rate.
+No retrospective relabeling; do not bridge an unobserved interval with forecasts.
+Subtract recurring world-voxel background built from fixed structural frames.
+At each frame require a leg-and-body envelope and separation from a competing
+strong candidate. Freeze exact gates and diagnostics in the executable.
+Deduplicate native timestamps; use the first chronological payload, retain counts.
+Bind one external track from the seed only after hashing onboard positions.
+Use external post-seed positions only to validate whether the locked association
+persists. Compare the bound ID to the next closest ID with a spatial margin.
+Do not use an external ID or midpoint to resume or extend the onboard output.
