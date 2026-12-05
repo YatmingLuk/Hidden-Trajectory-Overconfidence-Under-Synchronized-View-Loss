@@ -1,0 +1,110 @@
+{
+  "scope": "Point interpolation only. No endpoint probability intervals or models fitted.",
+  "source_sha256": {
+    "F49_P03_support.json": "def30b60a0d79d81782b19b64db288637e0310b7577e947ce982d2f80f537ee5",
+    "F49_P03_grouped_scores.csv": "7783f5283bf2b1b8b2c9061dd09616599b71c4ff8024b0850f4879e789a2268b",
+    "F48_grouped_holdout_scores.csv": "884cae9fc9bb2c593fd107bc05e0a6d201026b67f3af06aedc6de26d0f4b6fcf",
+    "F59_p03_sparse_sensitivity.json": "ac900557d148fb16dd2254ece7bc78b4ad61e14d448c0b86d1f86b2a38be90e5",
+    "F60_uliss_s2_sparse.json": "abe72756625d7a65b4ba8673a1a26221550d6105da1d747911e0b3cf0c6e5a9d"
+  },
+  "p03_archive_sha256": "6ed2e413e4a76ee669e6d96754c0f2562a37ca7a2d0ea584d8defd81df044915",
+  "uliss_archive_sha256": "4c8915b835707ba70c412241ecba212f80e595316d53f2593e94c823dedfcab1",
+  "uliss_readme_sha256": "01c599af45c1c318de52b3577d86892521617e71ddb65ff18616dd5a88e6e473",
+  "panels": {
+    "P03": {
+      "windows": 31,
+      "signed_offsets": 78,
+      "endpoint_mae_m": 3.670588722573758,
+      "published_same_support": {
+        "continuous_only": {
+          "neural_synchronized_mae_m": 3.8329510952496153,
+          "neural_sparse_mean_across_five_ranks_m": 3.8135202630406813,
+          "sync_minus_endpoint_m": 0.16236237267585718,
+          "sparse_minus_endpoint_m": 0.14293154046692313
+        },
+        "three_arm": {
+          "neural_synchronized_mae_m": 3.8438390442334285,
+          "neural_sparse_mean_across_five_ranks_m": 3.829664793145415,
+          "sync_minus_endpoint_m": 0.17325032165967036,
+          "sparse_minus_endpoint_m": 0.15907607057165674
+        }
+      }
+    },
+    "TEST_04": {
+      "windows": 7,
+      "signed_offsets": 52,
+      "endpoint_mae_m": 2.559657200605257,
+      "published_same_support": {
+        "continuous_only": {
+          "neural_synchronized_mae_m": 2.48804496347452,
+          "neural_sparse_mean_across_five_ranks_m": 2.374494700330818,
+          "sync_minus_endpoint_m": -0.07161223713073683,
+          "sparse_minus_endpoint_m": -0.1851625002744388
+        },
+        "three_arm": {
+          "neural_synchronized_mae_m": 2.3963955894974256,
+          "neural_sparse_mean_across_five_ranks_m": 2.3377770242016007,
+          "sync_minus_endpoint_m": -0.16326161110783133,
+          "sparse_minus_endpoint_m": -0.2218801764036562
+        }
+      }
+    },
+    "TEST_05": {
+      "windows": 7,
+      "signed_offsets": 34,
+      "endpoint_mae_m": 1.3704069894097188,
+      "published_same_support": {
+        "continuous_only": {
+          "neural_synchronized_mae_m": 2.1154785254284536,
+          "neural_sparse_mean_across_five_ranks_m": 2.061438126766874,
+          "sync_minus_endpoint_m": 0.7450715360187348,
+          "sparse_minus_endpoint_m": 0.6910311373571554
+        },
+        "three_arm": {
+          "neural_synchronized_mae_m": 2.115475734299046,
+          "neural_sparse_mean_across_five_ranks_m": 2.1144819110034985,
+          "sync_minus_endpoint_m": 0.7450687448893272,
+          "sparse_minus_endpoint_m": 0.7440749215937796
+        }
+      }
+    },
+    "TEST_06": {
+      "windows": 12,
+      "signed_offsets": 60,
+      "endpoint_mae_m": 1.4905017057756966,
+      "published_same_support": {
+        "continuous_only": {
+          "neural_synchronized_mae_m": 1.7588493825318443,
+          "neural_sparse_mean_across_five_ranks_m": 1.7759680962815128,
+          "sync_minus_endpoint_m": 0.2683476767561477,
+          "sparse_minus_endpoint_m": 0.2854663905058161
+        },
+        "three_arm": {
+          "neural_synchronized_mae_m": 1.6838017497776991,
+          "neural_sparse_mean_across_five_ranks_m": 1.7500899275571724,
+          "sync_minus_endpoint_m": 0.1933000440020025,
+          "sparse_minus_endpoint_m": 0.2595882217814758
+        }
+      }
+    },
+    "ULISS_S2": {
+      "windows": 26,
+      "signed_offsets": 146,
+      "endpoint_mae_m": 1.7460180692081992,
+      "published_same_support": {
+        "continuous_only": {
+          "neural_synchronized_mae_m": 2.0511868081808826,
+          "neural_sparse_mean_across_five_ranks_m": 2.0139671901946925,
+          "sync_minus_endpoint_m": 0.3051687389726834,
+          "sparse_minus_endpoint_m": 0.26794912098649326
+        },
+        "three_arm": {
+          "neural_synchronized_mae_m": 1.9918738563041416,
+          "neural_sparse_mean_across_five_ranks_m": 2.0064189106585295,
+          "sync_minus_endpoint_m": 0.24585578709594236,
+          "sparse_minus_endpoint_m": 0.26040084145033027
+        }
+      }
+    }
+  }
+}
