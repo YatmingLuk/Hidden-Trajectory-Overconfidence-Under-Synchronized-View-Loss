@@ -1,4 +1,4 @@
-# Independent calibration and fixed-holdout comparisons (F37–F57)
+# Independent calibration and fixed-holdout comparisons (F37–F58)
 
 This release contains English experiment records, grouped numerical results and the available replay scripts. **These are ordinary pedestrian recordings, not sensor measurements on mandatory street transfers.** The [main findings ledger](../FINDINGS.md) traces the scientific decisions. All added blocks affect calibration only; the fitting source, models, masks, original S1 calibration and test roles were preserved.
 
@@ -20,6 +20,7 @@ This release contains English experiment records, grouped numerical results and 
 - [F55: check whether calibration changes the signed mask comparison](F55.md)
 - [F56: reveal two independent flank positions on fixed campus holdouts](F56.md)
 - [F57: check the same reference reveal on the fixed P03 holdout](F57.md)
+- [F58: assess the fixed equal-budget native sparse draw on P03](F58.md)
 
 ## Data attribution and use
 

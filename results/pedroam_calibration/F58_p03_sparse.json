@@ -1,0 +1,720 @@
+{
+  "archive_sha256": "6ed2e413e4a76ee669e6d96754c0f2562a37ca7a2d0ea584d8defd81df044915",
+  "baseline_padded_groups_verified": 96,
+  "support": {
+    "attempted": 31,
+    "eligible": 31,
+    "missing": {},
+    "legal_masks_min_max": [
+      4719440,
+      19819800
+    ],
+    "fixed_rank_policy": {
+      "namespace": "S5-public-r1",
+      "walk": "PedROAM-0421-PM-2026",
+      "device": "P03",
+      "draw_index": 0,
+      "per_window_key": "grid.start_ns"
+    }
+  },
+  "summary_by_recipe": {
+    "continuous_only": {
+      "s1": {
+        "fit_means": 6,
+        "fit_means_improving_median_error": 3,
+        "fit_means_worsening_median_error": 3,
+        "n_repeated_window_fit_pairs": 186,
+        "improved_window_fit_pairs": 89,
+        "worsened_window_fit_pairs": 97,
+        "sync": {
+          "coverage": 1.0,
+          "width_m": 27.334443516993176,
+          "median_mae_m": 3.8329510952496153,
+          "interval_score_m": 27.334443516993176
+        },
+        "sparse": {
+          "coverage": 1.0,
+          "width_m": 27.520573587471223,
+          "median_mae_m": 3.8344571076858713,
+          "interval_score_m": 27.520573587471223
+        },
+        "sparse_minus_sync": {
+          "coverage": 0.0,
+          "width_m": 0.18613007047804567,
+          "median_mae_m": 0.0015060124362564025,
+          "interval_score_m": 0.18613007047804567
+        }
+      },
+      "s1_p04": {
+        "fit_means": 6,
+        "fit_means_improving_median_error": 3,
+        "fit_means_worsening_median_error": 3,
+        "n_repeated_window_fit_pairs": 186,
+        "improved_window_fit_pairs": 89,
+        "worsened_window_fit_pairs": 97,
+        "sync": {
+          "coverage": 1.0,
+          "width_m": 21.811900481880087,
+          "median_mae_m": 3.8329510952496153,
+          "interval_score_m": 21.811900481880087
+        },
+        "sparse": {
+          "coverage": 1.0,
+          "width_m": 21.998030552358134,
+          "median_mae_m": 3.8344571076858713,
+          "interval_score_m": 21.998030552358134
+        },
+        "sparse_minus_sync": {
+          "coverage": 0.0,
+          "width_m": 0.1861300704780439,
+          "median_mae_m": 0.0015060124362564025,
+          "interval_score_m": 0.1861300704780439
+        }
+      }
+    },
+    "three_arm": {
+      "s1": {
+        "fit_means": 6,
+        "fit_means_improving_median_error": 2,
+        "fit_means_worsening_median_error": 4,
+        "n_repeated_window_fit_pairs": 186,
+        "improved_window_fit_pairs": 84,
+        "worsened_window_fit_pairs": 102,
+        "sync": {
+          "coverage": 1.0,
+          "width_m": 26.52036878975723,
+          "median_mae_m": 3.8438390442334285,
+          "interval_score_m": 26.52036878975723
+        },
+        "sparse": {
+          "coverage": 1.0,
+          "width_m": 26.530915975975194,
+          "median_mae_m": 3.850921257835935,
+          "interval_score_m": 26.530915975975194
+        },
+        "sparse_minus_sync": {
+          "coverage": 0.0,
+          "width_m": 0.010547186217961505,
+          "median_mae_m": 0.007082213602506456,
+          "interval_score_m": 0.010547186217961505
+        }
+      },
+      "s1_p04": {
+        "fit_means": 6,
+        "fit_means_improving_median_error": 2,
+        "fit_means_worsening_median_error": 4,
+        "n_repeated_window_fit_pairs": 186,
+        "improved_window_fit_pairs": 84,
+        "worsened_window_fit_pairs": 102,
+        "sync": {
+          "coverage": 1.0,
+          "width_m": 21.815214139267116,
+          "median_mae_m": 3.8438390442334285,
+          "interval_score_m": 21.815214139267116
+        },
+        "sparse": {
+          "coverage": 1.0,
+          "width_m": 21.825761325485075,
+          "median_mae_m": 3.850921257835935,
+          "interval_score_m": 21.825761325485075
+        },
+        "sparse_minus_sync": {
+          "coverage": 0.0,
+          "width_m": 0.010547186217961505,
+          "median_mae_m": 0.007082213602506456,
+          "interval_score_m": 0.010547186217961505
+        }
+      }
+    }
+  },
+  "fit_aggregates": [
+    {
+      "seed": 241001,
+      "architecture": "transformer",
+      "recipe": "continuous_only",
+      "s1": {
+        "sync": [
+          1.0,
+          27.831994918128917,
+          3.8515709950177883,
+          27.831994918128917
+        ],
+        "sparse": [
+          1.0,
+          27.694821127043397,
+          3.8481464137573376,
+          27.694821127043397
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.13717379108551953,
+          -0.003424581260450754,
+          -0.13717379108551953
+        ],
+        "window_median_error_improved": 16,
+        "window_median_error_worsened": 15
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          22.552806698424686,
+          3.8515709950177883,
+          22.552806698424686
+        ],
+        "sparse": [
+          1.0,
+          22.415632907339166,
+          3.8481464137573376,
+          22.415632907339166
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.13717379108551953,
+          -0.003424581260450754,
+          -0.13717379108551953
+        ],
+        "window_median_error_improved": 16,
+        "window_median_error_worsened": 15
+      }
+    },
+    {
+      "seed": 241001,
+      "architecture": "transformer",
+      "recipe": "three_arm",
+      "s1": {
+        "sync": [
+          1.0,
+          27.628798915537878,
+          3.851521623625292,
+          27.628798915537878
+        ],
+        "sparse": [
+          1.0,
+          27.406169172300228,
+          3.8396536485902706,
+          27.406169172300228
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.2226297432376505,
+          -0.011867975035021239,
+          -0.2226297432376505
+        ],
+        "window_median_error_improved": 16,
+        "window_median_error_worsened": 15
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          22.579976449007475,
+          3.851521623625292,
+          22.579976449007475
+        ],
+        "sparse": [
+          1.0,
+          22.357346705769825,
+          3.8396536485902706,
+          22.357346705769825
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.2226297432376505,
+          -0.011867975035021239,
+          -0.2226297432376505
+        ],
+        "window_median_error_improved": 16,
+        "window_median_error_worsened": 15
+      }
+    },
+    {
+      "seed": 241001,
+      "architecture": "bigru",
+      "recipe": "continuous_only",
+      "s1": {
+        "sync": [
+          1.0,
+          28.39393556891504,
+          3.8663093211289357,
+          28.39393556891504
+        ],
+        "sparse": [
+          1.0,
+          29.25450976053147,
+          3.767585162588087,
+          29.25450976053147
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.8605741916164291,
+          -0.0987241585408487,
+          0.8605741916164291
+        ],
+        "window_median_error_improved": 19,
+        "window_median_error_worsened": 12
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          22.216510120817254,
+          3.8663093211289357,
+          22.216510120817254
+        ],
+        "sparse": [
+          1.0,
+          23.077084312433684,
+          3.767585162588087,
+          23.077084312433684
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.8605741916164291,
+          -0.0987241585408487,
+          0.8605741916164291
+        ],
+        "window_median_error_improved": 19,
+        "window_median_error_worsened": 12
+      }
+    },
+    {
+      "seed": 241001,
+      "architecture": "bigru",
+      "recipe": "three_arm",
+      "s1": {
+        "sync": [
+          1.0,
+          26.200901769866647,
+          4.038266474595376,
+          26.200901769866647
+        ],
+        "sparse": [
+          1.0,
+          26.607421750787548,
+          4.068172270165719,
+          26.607421750787548
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.40651998092090125,
+          0.02990579557034323,
+          0.40651998092090125
+        ],
+        "window_median_error_improved": 16,
+        "window_median_error_worsened": 15
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          22.97154589421759,
+          4.038266474595376,
+          22.97154589421759
+        ],
+        "sparse": [
+          1.0,
+          23.378065875138493,
+          4.068172270165719,
+          23.378065875138493
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.40651998092090125,
+          0.02990579557034323,
+          0.40651998092090125
+        ],
+        "window_median_error_improved": 16,
+        "window_median_error_worsened": 15
+      }
+    },
+    {
+      "seed": 241002,
+      "architecture": "transformer",
+      "recipe": "continuous_only",
+      "s1": {
+        "sync": [
+          1.0,
+          27.46010058161306,
+          3.795495819094102,
+          27.46010058161306
+        ],
+        "sparse": [
+          1.0,
+          27.3528120345125,
+          3.8328415620811507,
+          27.3528120345125
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.10728854710055913,
+          0.037345742987048514,
+          -0.10728854710055913
+        ],
+        "window_median_error_improved": 13,
+        "window_median_error_worsened": 18
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          21.712690697480117,
+          3.795495819094102,
+          21.712690697480117
+        ],
+        "sparse": [
+          1.0,
+          21.605402150379557,
+          3.8328415620811507,
+          21.605402150379557
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.10728854710055913,
+          0.037345742987048514,
+          -0.10728854710055913
+        ],
+        "window_median_error_improved": 13,
+        "window_median_error_worsened": 18
+      }
+    },
+    {
+      "seed": 241002,
+      "architecture": "transformer",
+      "recipe": "three_arm",
+      "s1": {
+        "sync": [
+          1.0,
+          26.894434275209687,
+          3.7833181296725407,
+          26.894434275209687
+        ],
+        "sparse": [
+          1.0,
+          26.828900194019823,
+          3.8061141276078185,
+          26.828900194019823
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.06553408118986326,
+          0.022795997935277867,
+          -0.06553408118986326
+        ],
+        "window_median_error_improved": 13,
+        "window_median_error_worsened": 18
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          21.533737419030846,
+          3.7833181296725407,
+          21.533737419030846
+        ],
+        "sparse": [
+          1.0,
+          21.468203337840983,
+          3.8061141276078185,
+          21.468203337840983
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.06553408118986326,
+          0.022795997935277867,
+          -0.06553408118986326
+        ],
+        "window_median_error_improved": 13,
+        "window_median_error_worsened": 18
+      }
+    },
+    {
+      "seed": 241002,
+      "architecture": "bigru",
+      "recipe": "continuous_only",
+      "s1": {
+        "sync": [
+          1.0,
+          28.378289365043344,
+          3.853763349508468,
+          28.378289365043344
+        ],
+        "sparse": [
+          1.0,
+          28.79477497074467,
+          3.888670297313504,
+          28.79477497074467
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.4164856057013253,
+          0.03490694780503567,
+          0.4164856057013253
+        ],
+        "window_median_error_improved": 13,
+        "window_median_error_worsened": 18
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          22.075477147873546,
+          3.853763349508468,
+          22.075477147873546
+        ],
+        "sparse": [
+          1.0,
+          22.491962753574864,
+          3.888670297313504,
+          22.491962753574864
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.4164856057013182,
+          0.03490694780503567,
+          0.4164856057013182
+        ],
+        "window_median_error_improved": 13,
+        "window_median_error_worsened": 18
+      }
+    },
+    {
+      "seed": 241002,
+      "architecture": "bigru",
+      "recipe": "three_arm",
+      "s1": {
+        "sync": [
+          1.0,
+          27.52694887888602,
+          3.8461741895544894,
+          27.52694887888602
+        ],
+        "sparse": [
+          1.0,
+          27.580014386528703,
+          3.8807538809414814,
+          27.580014386528703
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.05306550764268181,
+          0.03457969138699202,
+          0.05306550764268181
+        ],
+        "window_median_error_improved": 13,
+        "window_median_error_worsened": 18
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          21.866947537386135,
+          3.8461741895544894,
+          21.866947537386135
+        ],
+        "sparse": [
+          1.0,
+          21.920013045028817,
+          3.8807538809414814,
+          21.920013045028817
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.05306550764268181,
+          0.03457969138699202,
+          0.05306550764268181
+        ],
+        "window_median_error_improved": 13,
+        "window_median_error_worsened": 18
+      }
+    },
+    {
+      "seed": 241003,
+      "architecture": "transformer",
+      "recipe": "continuous_only",
+      "s1": {
+        "sync": [
+          1.0,
+          23.35695434197858,
+          3.866577789221518,
+          23.35695434197858
+        ],
+        "sparse": [
+          1.0,
+          23.480872484508804,
+          3.850034510585368,
+          23.480872484508804
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.1239181425302256,
+          -0.016543278636149683,
+          0.1239181425302256
+        ],
+        "window_median_error_improved": 16,
+        "window_median_error_worsened": 15
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          20.220795812063166,
+          3.866577789221518,
+          20.220795812063166
+        ],
+        "sparse": [
+          1.0,
+          20.34471395459339,
+          3.850034510585368,
+          20.34471395459339
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.1239181425302256,
+          -0.016543278636149683,
+          0.1239181425302256
+        ],
+        "window_median_error_improved": 16,
+        "window_median_error_worsened": 15
+      }
+    },
+    {
+      "seed": 241003,
+      "architecture": "transformer",
+      "recipe": "three_arm",
+      "s1": {
+        "sync": [
+          1.0,
+          22.603706765122734,
+          3.8074157798786956,
+          22.603706765122734
+        ],
+        "sparse": [
+          1.0,
+          22.583404230057976,
+          3.8141618368337236,
+          22.583404230057976
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.020302535064757876,
+          0.006746056955027946,
+          -0.020302535064757876
+        ],
+        "window_median_error_improved": 14,
+        "window_median_error_worsened": 17
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          19.937455995827438,
+          3.8074157798786956,
+          19.937455995827438
+        ],
+        "sparse": [
+          1.0,
+          19.91715346076268,
+          3.8141618368337236,
+          19.91715346076268
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.020302535064757876,
+          0.006746056955027946,
+          -0.020302535064757876
+        ],
+        "window_median_error_improved": 14,
+        "window_median_error_worsened": 17
+      }
+    },
+    {
+      "seed": 241003,
+      "architecture": "bigru",
+      "recipe": "continuous_only",
+      "s1": {
+        "sync": [
+          1.0,
+          28.585386326280112,
+          3.7639892975268805,
+          28.585386326280112
+        ],
+        "sparse": [
+          1.0,
+          28.545651147486485,
+          3.819464699789784,
+          28.545651147486485
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.03973517879362731,
+          0.05547540226290337,
+          -0.03973517879362731
+        ],
+        "window_median_error_improved": 12,
+        "window_median_error_worsened": 19
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          22.09312241462179,
+          3.7639892975268805,
+          22.09312241462179
+        ],
+        "sparse": [
+          1.0,
+          22.053387235828158,
+          3.819464699789784,
+          22.053387235828158
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.039735178793630865,
+          0.05547540226290337,
+          -0.039735178793630865
+        ],
+        "window_median_error_improved": 12,
+        "window_median_error_worsened": 19
+      }
+    },
+    {
+      "seed": 241003,
+      "architecture": "bigru",
+      "recipe": "three_arm",
+      "s1": {
+        "sync": [
+          1.0,
+          28.267422133920437,
+          3.7363380680741782,
+          28.267422133920437
+        ],
+        "sparse": [
+          1.0,
+          28.179586122156895,
+          3.696671782876597,
+          28.179586122156895
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.08783601176354239,
+          -0.039666285197581086,
+          -0.08783601176354239
+        ],
+        "window_median_error_improved": 12,
+        "window_median_error_worsened": 19
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          22.001621540133204,
+          3.7363380680741782,
+          22.001621540133204
+        ],
+        "sparse": [
+          1.0,
+          21.91378552836966,
+          3.696671782876597,
+          21.91378552836966
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.08783601176354239,
+          -0.039666285197581086,
+          -0.08783601176354239
+        ],
+        "window_median_error_improved": 12,
+        "window_median_error_worsened": 19
+      }
+    }
+  ]
+}
