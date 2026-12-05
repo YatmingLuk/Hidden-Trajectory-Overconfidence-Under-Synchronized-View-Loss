@@ -1,0 +1,192 @@
+{
+  "scope": "short input-only anonymous manually associated track; residual is repeatability, not error against person truth",
+  "summary": {
+    "input_scan_count": 12,
+    "median_sensor_only_linear_residual_m": 0.05124370947515784,
+    "observed_speed_mps": 0.8770928174182379,
+    "p95_sensor_only_linear_residual_m": 0.06743252498883107,
+    "time_span_s": 1.099891
+  },
+  "windows": [
+    {
+      "camera_minus_lidar_ms": -1.380075,
+      "candidate_cloud_returns": 358,
+      "cluster_size": 346,
+      "frame": 0,
+      "horizontal_spread_m": 0.08355946638882732,
+      "median_optical_depth_m": 3.136566297813275,
+      "relative_log_s": 6.34768282,
+      "roi": [
+        88,
+        73,
+        106,
+        127
+      ]
+    },
+    {
+      "camera_minus_lidar_ms": -1.929064,
+      "candidate_cloud_returns": 347,
+      "cluster_size": 337,
+      "frame": 1,
+      "horizontal_spread_m": 0.08164295260711758,
+      "median_optical_depth_m": 2.9929158357034313,
+      "relative_log_s": 6.448646772,
+      "roi": [
+        89,
+        73,
+        107,
+        127
+      ]
+    },
+    {
+      "camera_minus_lidar_ms": -1.275324,
+      "candidate_cloud_returns": 352,
+      "cluster_size": 342,
+      "frame": 2,
+      "horizontal_spread_m": 0.10183911588941409,
+      "median_optical_depth_m": 2.946066673346832,
+      "relative_log_s": 6.553823479,
+      "roi": [
+        93,
+        73,
+        111,
+        127
+      ]
+    },
+    {
+      "camera_minus_lidar_ms": -2.067087,
+      "candidate_cloud_returns": 350,
+      "cluster_size": 336,
+      "frame": 3,
+      "horizontal_spread_m": 0.07371698679243019,
+      "median_optical_depth_m": 2.832712866732761,
+      "relative_log_s": 6.651667594,
+      "roi": [
+        91,
+        73,
+        109,
+        127
+      ]
+    },
+    {
+      "camera_minus_lidar_ms": -1.362284,
+      "candidate_cloud_returns": 380,
+      "cluster_size": 372,
+      "frame": 4,
+      "horizontal_spread_m": 0.0724135040185656,
+      "median_optical_depth_m": 2.798155906330093,
+      "relative_log_s": 6.750894082,
+      "roi": [
+        94,
+        73,
+        112,
+        127
+      ]
+    },
+    {
+      "camera_minus_lidar_ms": -1.091686,
+      "candidate_cloud_returns": 450,
+      "cluster_size": 444,
+      "frame": 5,
+      "horizontal_spread_m": 0.07992781194460152,
+      "median_optical_depth_m": 2.7557229199882727,
+      "relative_log_s": 6.847605788,
+      "roi": [
+        98,
+        73,
+        118,
+        127
+      ]
+    },
+    {
+      "camera_minus_lidar_ms": -1.134277,
+      "candidate_cloud_returns": 444,
+      "cluster_size": 440,
+      "frame": 6,
+      "horizontal_spread_m": 0.07595410106835304,
+      "median_optical_depth_m": 2.691038326338589,
+      "relative_log_s": 6.948314207,
+      "roi": [
+        99,
+        73,
+        119,
+        127
+      ]
+    },
+    {
+      "camera_minus_lidar_ms": -0.963811,
+      "candidate_cloud_returns": 450,
+      "cluster_size": 442,
+      "frame": 7,
+      "horizontal_spread_m": 0.07934092423105936,
+      "median_optical_depth_m": 2.613439019946902,
+      "relative_log_s": 7.048425796,
+      "roi": [
+        101,
+        73,
+        121,
+        127
+      ]
+    },
+    {
+      "camera_minus_lidar_ms": -0.895634,
+      "candidate_cloud_returns": 452,
+      "cluster_size": 446,
+      "frame": 8,
+      "horizontal_spread_m": 0.08986983609580217,
+      "median_optical_depth_m": 2.5550709901592112,
+      "relative_log_s": 7.148738226,
+      "roi": [
+        106,
+        73,
+        126,
+        127
+      ]
+    },
+    {
+      "camera_minus_lidar_ms": -0.951869,
+      "candidate_cloud_returns": 454,
+      "cluster_size": 448,
+      "frame": 9,
+      "horizontal_spread_m": 0.08708447446515755,
+      "median_optical_depth_m": 2.429581189205979,
+      "relative_log_s": 7.25078172,
+      "roi": [
+        109,
+        73,
+        129,
+        127
+      ]
+    },
+    {
+      "camera_minus_lidar_ms": -1.336737,
+      "candidate_cloud_returns": 504,
+      "cluster_size": 492,
+      "frame": 10,
+      "horizontal_spread_m": 0.07647403176087138,
+      "median_optical_depth_m": 2.3296902213371844,
+      "relative_log_s": 7.350843451,
+      "roi": [
+        113,
+        73,
+        135,
+        127
+      ]
+    },
+    {
+      "camera_minus_lidar_ms": -0.839394,
+      "candidate_cloud_returns": 502,
+      "cluster_size": 492,
+      "frame": 11,
+      "horizontal_spread_m": 0.073553135335484,
+      "median_optical_depth_m": 2.244781699887959,
+      "relative_log_s": 7.449827943,
+      "roi": [
+        117,
+        73,
+        139,
+        127
+      ]
+    }
+  ]
+}
