@@ -1,5 +1,7 @@
 # PMSD findings ledger
 
+**Scope checkpoint after F133:** [Original IdeaSpark and approved ML plan alignment review](pedroam_calibration/ALIGNMENT_REVIEW_F133.md). The matched field hypothesis remains unchanged. F125–F133 are auxiliary point/association evidence; Pilots A and B remain separate work and evidence tracks.
+
 **Read this as an argument, not a run log.** A finding belongs here if it
 changes an interpretation, closes a plausible alternative explanation, or
 changes what experiment can answer the question next. Full English notes,
