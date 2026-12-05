@@ -1,0 +1,20 @@
+{
+  "date": "2023-08-01",
+  "assessment_only": {
+    "pixel7": [
+      "Android_GNSS_Dataset_Hervanta/S2_dynamic_campus/raw/log_GooglePixel7_20230801110405.txt",
+      "Android_GNSS_Dataset_Hervanta/S2_dynamic_campus/_reference/rover/NMND17420010S_2023-08-01_08-14-05.pos"
+    ],
+    "xiaomi11t": [
+      "Android_GNSS_Dataset_Hervanta/S2_dynamic_campus/raw/log_Xiaomi11T_20230801111451.txt",
+      "Android_GNSS_Dataset_Hervanta/S2_dynamic_campus/_reference/rover/NMND17420010S_2023-08-01_08-24-35.pos"
+    ]
+  },
+  "parameter_selection": "none",
+  "planned_comparisons": [
+    "s1",
+    "s1_p04",
+    "three_block"
+  ],
+  "support": "F11 individual phone endpoints; fixed rover target; both shift signs at common magnitude"
+}

@@ -1,0 +1,128 @@
+{
+  "pixel7": {
+    "continuous_only": {
+      "sync": {
+        "s1": {
+          "coverage_fraction": 1.0,
+          "width_m": 27.38892416571148,
+          "predictive_median_mae_m": 1.620678161959792,
+          "interval_score_m": 27.38892416571148
+        },
+        "s1_p04": {
+          "coverage_fraction": 1.0,
+          "width_m": 21.866381130598384,
+          "predictive_median_mae_m": 1.620678161959792,
+          "interval_score_m": 21.866381130598384
+        },
+        "three_block": {
+          "coverage_fraction": 1.0,
+          "width_m": 27.403462135936497,
+          "predictive_median_mae_m": 1.620678161959792,
+          "interval_score_m": 27.403462135936497
+        }
+      },
+      "shifted": {
+        "s1": {
+          "coverage_fraction": 1.0,
+          "width_m": 27.442113956696538,
+          "predictive_median_mae_m": 1.6217364331073734,
+          "interval_score_m": 27.442113956696538
+        },
+        "s1_p04": {
+          "coverage_fraction": 1.0,
+          "width_m": 21.919570921583446,
+          "predictive_median_mae_m": 1.6217364331073734,
+          "interval_score_m": 21.919570921583446
+        },
+        "three_block": {
+          "coverage_fraction": 1.0,
+          "width_m": 27.456651926921555,
+          "predictive_median_mae_m": 1.6217364331073734,
+          "interval_score_m": 27.456651926921555
+        }
+      },
+      "delta": {
+        "s1": {
+          "coverage_fraction": 0.0,
+          "width_m": -0.053189790985058494,
+          "predictive_median_mae_m": -0.001058271147581243,
+          "interval_score_m": -0.053189790985058494
+        },
+        "s1_p04": {
+          "coverage_fraction": 0.0,
+          "width_m": -0.05318979098505938,
+          "predictive_median_mae_m": -0.001058271147581243,
+          "interval_score_m": -0.05318979098505938
+        },
+        "three_block": {
+          "coverage_fraction": 0.0,
+          "width_m": -0.053189790985058494,
+          "predictive_median_mae_m": -0.001058271147581243,
+          "interval_score_m": -0.053189790985058494
+        }
+      }
+    },
+    "three_arm": {
+      "sync": {
+        "s1": {
+          "coverage_fraction": 1.0,
+          "width_m": 26.609546667269264,
+          "predictive_median_mae_m": 1.5218457146431523,
+          "interval_score_m": 26.609546667269264
+        },
+        "s1_p04": {
+          "coverage_fraction": 1.0,
+          "width_m": 21.904392016779127,
+          "predictive_median_mae_m": 1.5218457146431523,
+          "interval_score_m": 21.904392016779127
+        },
+        "three_block": {
+          "coverage_fraction": 1.0,
+          "width_m": 26.626854187181983,
+          "predictive_median_mae_m": 1.5218457146431523,
+          "interval_score_m": 26.626854187181983
+        }
+      },
+      "shifted": {
+        "s1": {
+          "coverage_fraction": 1.0,
+          "width_m": 26.633229867194345,
+          "predictive_median_mae_m": 1.562401775458434,
+          "interval_score_m": 26.633229867194345
+        },
+        "s1_p04": {
+          "coverage_fraction": 1.0,
+          "width_m": 21.92807521670421,
+          "predictive_median_mae_m": 1.562401775458434,
+          "interval_score_m": 21.92807521670421
+        },
+        "three_block": {
+          "coverage_fraction": 1.0,
+          "width_m": 26.650537387107065,
+          "predictive_median_mae_m": 1.562401775458434,
+          "interval_score_m": 26.650537387107065
+        }
+      },
+      "delta": {
+        "s1": {
+          "coverage_fraction": 0.0,
+          "width_m": -0.02368319992508135,
+          "predictive_median_mae_m": -0.04055606081528176,
+          "interval_score_m": -0.02368319992508135
+        },
+        "s1_p04": {
+          "coverage_fraction": 0.0,
+          "width_m": -0.023683199925081944,
+          "predictive_median_mae_m": -0.04055606081528176,
+          "interval_score_m": -0.023683199925081944
+        },
+        "three_block": {
+          "coverage_fraction": 0.0,
+          "width_m": -0.02368319992508135,
+          "predictive_median_mae_m": -0.04055606081528176,
+          "interval_score_m": -0.02368319992508135
+        }
+      }
+    }
+  }
+}

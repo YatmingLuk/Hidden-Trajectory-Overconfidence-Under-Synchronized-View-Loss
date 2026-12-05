@@ -1,0 +1,50 @@
+{
+  "members": {
+    "Android_GNSS_Dataset_Hervanta/S2_dynamic_campus/_reference/rover/NMND17420010S_2023-08-01_08-14-05.pos": {
+      "bytes": 97725,
+      "crc32": "353a2a26",
+      "path": "Android_GNSS_Dataset_Hervanta/S2_dynamic_campus/_reference/rover/NMND17420010S_2023-08-01_08-14-05.pos",
+      "sha256": "28eefc89fcf57d5b8913b0ff3240d71c691deeec7c347eef41121021ce6dd284"
+    },
+    "Android_GNSS_Dataset_Hervanta/S2_dynamic_campus/_reference/rover/NMND17420010S_2023-08-01_08-24-35.pos": {
+      "bytes": 81537,
+      "crc32": "0039a986",
+      "path": "Android_GNSS_Dataset_Hervanta/S2_dynamic_campus/_reference/rover/NMND17420010S_2023-08-01_08-24-35.pos",
+      "sha256": "0977ab1b13bbd60e2c20398d58b50e03f9d6909cf7759fc2871c788489184c51"
+    },
+    "Android_GNSS_Dataset_Hervanta/S2_dynamic_campus/raw/log_GooglePixel7_20230801110405.txt": {
+      "bytes": 108471468,
+      "crc32": "c531c46e",
+      "path": "Android_GNSS_Dataset_Hervanta/S2_dynamic_campus/raw/log_GooglePixel7_20230801110405.txt",
+      "sha256": "b7126e567d8e1699a21ce7e0874baf2351d3efa54bc98abc7720e8f959396f4e"
+    },
+    "Android_GNSS_Dataset_Hervanta/S2_dynamic_campus/raw/log_Xiaomi11T_20230801111451.txt": {
+      "bytes": 89685786,
+      "crc32": "7dd8a665",
+      "path": "Android_GNSS_Dataset_Hervanta/S2_dynamic_campus/raw/log_Xiaomi11T_20230801111451.txt",
+      "sha256": "e731eff40be747500fc2ba4faaac5655c9254560a4bd40cb1c5378d6faf0530c"
+    }
+  },
+  "panels": {
+    "pixel7": {
+      "counts": {
+        "attempts": 23,
+        "phone_chord_below_2m": 3,
+        "admitted": 7,
+        "signed_offsets": 50,
+        "nonfixed_rover_midpoint_bracket": 13
+      },
+      "gps_anchor_max_residual_ms": 169.993219
+    },
+    "xiaomi11t": {
+      "counts": {
+        "attempts": 23,
+        "phone_chord_below_2m": 3,
+        "no_equal_magnitude_mirrored_pair": 7,
+        "nonfixed_rover_midpoint_bracket": 12,
+        "no_rover_midpoint_bracket": 1
+      },
+      "gps_anchor_max_residual_ms": 170.421833
+    }
+  }
+}

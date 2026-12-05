@@ -1,4 +1,4 @@
-# Independent calibration and fixed-holdout comparisons (F37–F50)
+# Independent calibration and fixed-holdout comparisons (F37–F51)
 
 This release contains English experiment records, grouped numerical results and the available replay scripts. **These are ordinary pedestrian recordings, not sensor measurements on mandatory street transfers.** The [main findings ledger](../FINDINGS.md) traces the scientific decisions. All added blocks affect calibration only; the fitting source, models, masks, original S1 calibration and test roles were preserved.
 
@@ -12,6 +12,8 @@ This release contains English experiment records, grouped numerical results and 
 - [F48: replay all three calibrations on unchanged holdouts](F48.md)
 - [F49: test the two eligible frozen pads on a newly held-out walk](F49.md)
 - [F50: audit the missing cross-app anchor before scoring P02](F50.md)
+
+- [F51: test three frozen pads on a previously unused Tampere handheld pass](F51.md)
 
 ## Data attribution and use
 
