@@ -1,0 +1,17 @@
+{
+  "outer_sha256": "7119639b2a1ada85ead81c22dbeae4656d906f87f4296786f4483a9b2b0a1fd1",
+  "no_reference_coordinates_opened": true,
+  "native_inertial_rows": 323376,
+  "nmea_gga": {
+    "valid_sentence": 10110,
+    "has_fix": 6125
+  },
+  "unique_tow_fixes": 6125,
+  "checkpoint_nominal_count": 67,
+  "input_only_ceiling_not_final_eligible": {
+    "position_near_both_nominal_boundaries_1s": 29,
+    "plus_native_A_B_occupied_query_cell": 29,
+    "plus_equal_B_budget_admissible_shift": 29,
+    "plus_mirrored_signed_shift": 28
+  }
+}
