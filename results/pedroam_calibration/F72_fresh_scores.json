@@ -1,0 +1,306 @@
+{
+  "walks": 1,
+  "common_chord_m": 4.015068130041276,
+  "matching_view_distance_min_max_m": [
+    0.21612304345170963,
+    1.0918717175927004
+  ],
+  "endpoint_only_median_m": 2.007534065020638,
+  "inputs_observed_frames": {
+    "A": [
+      200,
+      205,
+      220,
+      225,
+      235,
+      240
+    ],
+    "B": [
+      200,
+      205,
+      210,
+      220,
+      225,
+      230,
+      235,
+      240
+    ]
+  },
+  "arms": {
+    "0": {
+      "budget_records_and_cells": {
+        "A": [
+          2,
+          2
+        ],
+        "B": [
+          4,
+          4
+        ]
+      },
+      "A_used": [
+        205,
+        235
+      ],
+      "B_used": [
+        205,
+        235
+      ],
+      "lower_m": 1.5573424994482186,
+      "median_m": 1.9573424994482185,
+      "upper_m": 2.3573424994482184
+    },
+    "-1": {
+      "budget_records_and_cells": {
+        "A": [
+          2,
+          2
+        ],
+        "B": [
+          4,
+          4
+        ]
+      },
+      "A_used": [
+        205,
+        235
+      ],
+      "B_used": [
+        200,
+        230
+      ],
+      "lower_m": 1.5790511791812292,
+      "median_m": 1.979051179181229,
+      "upper_m": 2.379051179181229
+    },
+    "1": {
+      "budget_records_and_cells": {
+        "A": [
+          2,
+          2
+        ],
+        "B": [
+          4,
+          4
+        ]
+      },
+      "A_used": [
+        205,
+        235
+      ],
+      "B_used": [
+        210,
+        240
+      ],
+      "lower_m": 1.509808174795464,
+      "median_m": 1.9098081747954638,
+      "upper_m": 2.3098081747954637
+    }
+  },
+  "checks": {
+    "reset": "k=0 builds the synchronized mask and prediction",
+    "endpoint_invariance": true
+  },
+  "reference_and_scores": {
+    "C6_only_nominal": {
+      "target_range_m": [
+        0.7014804218548274,
+        2.311173580976062
+      ],
+      "sync_minus_offset": {
+        "-1": {
+          "coverage_delta_range": [
+            0,
+            1
+          ],
+          "width_delta_m": 0.0,
+          "median_error_delta_range_m": [
+            -0.021708679733010605,
+            0.021708679733010605
+          ],
+          "interval_score_delta_range_m": [
+            -0.4341735946602121,
+            0.0
+          ]
+        },
+        "1": {
+          "coverage_delta_range": [
+            -1,
+            1
+          ],
+          "width_delta_m": 0.0,
+          "median_error_delta_range_m": [
+            -0.047534324652754645,
+            0.047534324652754645
+          ],
+          "interval_score_delta_range_m": [
+            -0.02730812361196655,
+            0.9506864930550947
+          ]
+        }
+      },
+      "arm_minus_endpoint": {
+        "0": {
+          "coverage_delta_range": [
+            0,
+            1
+          ],
+          "width_delta_m": 0.0,
+          "median_error_delta_range_m": [
+            -0.05019156557241944,
+            0.05019156557241944
+          ],
+          "interval_score_delta_range_m": [
+            -1.0038313114483888,
+            0.0
+          ]
+        },
+        "-1": {
+          "coverage_delta_range": [
+            0,
+            1
+          ],
+          "width_delta_m": 0.0,
+          "median_error_delta_range_m": [
+            -0.028482885839408834,
+            0.028482885839408834
+          ],
+          "interval_score_delta_range_m": [
+            -0.5696577167881767,
+            0.0
+          ]
+        },
+        "1": {
+          "coverage_delta_range": [
+            -1,
+            1
+          ],
+          "width_delta_m": 0.0,
+          "median_error_delta_range_m": [
+            -0.09772589022517408,
+            0.09772589022517408
+          ],
+          "interval_score_delta_range_m": [
+            -1.9545178045034817,
+            0.02730812361196655
+          ]
+        }
+      }
+    },
+    "C6_only_plus_0p25m": {
+      "target_range_m": [
+        0.4514804218548274,
+        2.561173580976062
+      ],
+      "sync_minus_offset": {
+        "-1": {
+          "coverage_delta_range": [
+            -1,
+            1
+          ],
+          "width_delta_m": 0.0,
+          "median_error_delta_range_m": [
+            -0.021708679733010605,
+            0.021708679733010605
+          ],
+          "interval_score_delta_range_m": [
+            -0.4341735946602121,
+            0.4341735946602121
+          ]
+        },
+        "1": {
+          "coverage_delta_range": [
+            -1,
+            1
+          ],
+          "width_delta_m": 0.0,
+          "median_error_delta_range_m": [
+            -0.047534324652754645,
+            0.047534324652754645
+          ],
+          "interval_score_delta_range_m": [
+            -0.9506864930550929,
+            0.9506864930550947
+          ]
+        }
+      },
+      "arm_minus_endpoint": {
+        "0": {
+          "coverage_delta_range": [
+            -1,
+            1
+          ],
+          "width_delta_m": 0.0,
+          "median_error_delta_range_m": [
+            -0.05019156557241944,
+            0.05019156557241944
+          ],
+          "interval_score_delta_range_m": [
+            -1.0038313114483888,
+            1.0038313114483888
+          ]
+        },
+        "-1": {
+          "coverage_delta_range": [
+            -1,
+            1
+          ],
+          "width_delta_m": 0.0,
+          "median_error_delta_range_m": [
+            -0.028482885839408834,
+            0.028482885839408834
+          ],
+          "interval_score_delta_range_m": [
+            -0.5696577167881767,
+            0.5696577167881767
+          ]
+        },
+        "1": {
+          "coverage_delta_range": [
+            -1,
+            1
+          ],
+          "width_delta_m": 0.0,
+          "median_error_delta_range_m": [
+            -0.09772589022517408,
+            0.09772589022517408
+          ],
+          "interval_score_delta_range_m": [
+            -1.9545178045034817,
+            1.9545178045034817
+          ]
+        }
+      }
+    }
+  },
+  "scope": "One fresh same-index WILDTRACK optical episode; C6 held out from the frozen F70 predictor. The ground-support label is conditional on published calibration.",
+  "sensitivities": "0.25 m and adjacent-frame envelope are declared stress cases, not validated error bounds.",
+  "reference_quality": {
+    "C6_only_nominal": {
+      "per_view_chord_m": {
+        "C6": [
+          0.7014804218548274,
+          2.311173580976062
+        ]
+      },
+      "joint_chord_m": [
+        0.7014804218548274,
+        2.311173580976062
+      ],
+      "joint_area_m2": 1.1928461920392586
+    },
+    "C6_only_plus_0p25m": {
+      "per_view_chord_m": {
+        "C6": [
+          0.4514804218548274,
+          2.561173580976062
+        ]
+      },
+      "joint_chord_m": [
+        0.4514804218548274,
+        2.561173580976062
+      ],
+      "joint_area_m2": 3.052291945895029
+    }
+  }
+}

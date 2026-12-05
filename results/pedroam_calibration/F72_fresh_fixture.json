@@ -1,0 +1,112 @@
+{
+  "scorer_fixture": {
+    "chord_m": 4.015068130041276,
+    "input_A_along_m": {
+      "200": -0.018171872475015043,
+      "205": 0.419894880168057,
+      "220": 1.9376205685535244,
+      "225": 2.321807200140188,
+      "235": 3.5297412306292,
+      "240": 4.120806911020996
+    },
+    "input_B_along_m": {
+      "200": 0.018171872475015005,
+      "205": 0.4429356832574514,
+      "210": 0.8125327667576696,
+      "220": 1.6710708157878431,
+      "225": 2.246791385823839,
+      "230": 2.965840518208237,
+      "235": 3.4367982037381646,
+      "240": 3.909329349061557
+    },
+    "lock": {
+      "episode": "One final coverage screen on frames 200..240 after the first two candidates failed geometric input/reference gates; no predictions opened.",
+      "target": 220,
+      "endpoints": [
+        200,
+        240
+      ],
+      "input_views": [
+        "C1",
+        "C3"
+      ],
+      "heldout_views": [
+        "C4",
+        "C6"
+      ],
+      "sync_hide": [
+        210,
+        215,
+        220,
+        225,
+        230
+      ],
+      "signed_index_shifts": [
+        -1,
+        1
+      ],
+      "half_width_m": 0.4,
+      "predictor": "unchanged F70 mean of nearest retained bracketing estimates from the two input views",
+      "reference_first": "Look at C4/C6 before predicting, prioritize a different moving person with clean foot support, cross-view overlap and common input endpoints. Publish failures and unresolved results. Do not select against scores.",
+      "stress": "expand each reference polygon by 0.25 m on each ground axis before intersecting, as in F71",
+      "heldout_view": "C4",
+      "source_frames": [
+        200,
+        205,
+        210,
+        215,
+        220,
+        225,
+        230,
+        235,
+        240
+      ]
+    },
+    "matching_view_distances_m": [
+      0.29945078627901217,
+      1.0918717175927004,
+      0.2824680696417089,
+      0.6229625331500107,
+      0.21612304345170963,
+      0.5707549382787329
+    ],
+    "target_ranges_m": {
+      "C6_only_nominal": [
+        0.7014804218548274,
+        2.311173580976062
+      ],
+      "C6_only_plus_0p25m": [
+        0.4514804218548274,
+        2.561173580976062
+      ]
+    }
+  },
+  "reference_quality": {
+    "C6_only_nominal": {
+      "per_view_chord_m": {
+        "C6": [
+          0.7014804218548274,
+          2.311173580976062
+        ]
+      },
+      "joint_chord_m": [
+        0.7014804218548274,
+        2.311173580976062
+      ],
+      "joint_area_m2": 1.1928461920392586
+    },
+    "C6_only_plus_0p25m": {
+      "per_view_chord_m": {
+        "C6": [
+          0.4514804218548274,
+          2.561173580976062
+        ]
+      },
+      "joint_chord_m": [
+        0.4514804218548274,
+        2.561173580976062
+      ],
+      "joint_area_m2": 3.052291945895029
+    }
+  }
+}
