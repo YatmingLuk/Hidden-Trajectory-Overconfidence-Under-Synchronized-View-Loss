@@ -1,0 +1,1935 @@
+{
+  "archive_sha256": "4c8915b835707ba70c412241ecba212f80e595316d53f2593e94c823dedfcab1",
+  "readme_sha256": "01c599af45c1c318de52b3577d86892521617e71ddb65ff18616dd5a88e6e473",
+  "verified_F48_padded_cells": 96,
+  "support_by_walk_draw": {
+    "TEST_04": {
+      "0": {
+        "attempted": 7,
+        "eligible": 7,
+        "missing": {},
+        "legal_mask_count_min_max": [
+          20323160,
+          64664600
+        ]
+      },
+      "1": {
+        "attempted": 7,
+        "eligible": 7,
+        "missing": {},
+        "legal_mask_count_min_max": [
+          20323160,
+          64664600
+        ]
+      },
+      "2": {
+        "attempted": 7,
+        "eligible": 7,
+        "missing": {},
+        "legal_mask_count_min_max": [
+          20323160,
+          64664600
+        ]
+      },
+      "3": {
+        "attempted": 7,
+        "eligible": 7,
+        "missing": {},
+        "legal_mask_count_min_max": [
+          20323160,
+          64664600
+        ]
+      },
+      "4": {
+        "attempted": 7,
+        "eligible": 7,
+        "missing": {},
+        "legal_mask_count_min_max": [
+          20323160,
+          64664600
+        ]
+      }
+    },
+    "TEST_05": {
+      "0": {
+        "attempted": 7,
+        "eligible": 7,
+        "missing": {},
+        "legal_mask_count_min_max": [
+          20323160,
+          33256080
+        ]
+      },
+      "1": {
+        "attempted": 7,
+        "eligible": 7,
+        "missing": {},
+        "legal_mask_count_min_max": [
+          20323160,
+          33256080
+        ]
+      },
+      "2": {
+        "attempted": 7,
+        "eligible": 7,
+        "missing": {},
+        "legal_mask_count_min_max": [
+          20323160,
+          33256080
+        ]
+      },
+      "3": {
+        "attempted": 7,
+        "eligible": 7,
+        "missing": {},
+        "legal_mask_count_min_max": [
+          20323160,
+          33256080
+        ]
+      },
+      "4": {
+        "attempted": 7,
+        "eligible": 7,
+        "missing": {},
+        "legal_mask_count_min_max": [
+          20323160,
+          33256080
+        ]
+      }
+    },
+    "TEST_06": {
+      "0": {
+        "attempted": 12,
+        "eligible": 12,
+        "missing": {},
+        "legal_mask_count_min_max": [
+          17617600,
+          25671360
+        ]
+      },
+      "1": {
+        "attempted": 12,
+        "eligible": 12,
+        "missing": {},
+        "legal_mask_count_min_max": [
+          17617600,
+          25671360
+        ]
+      },
+      "2": {
+        "attempted": 12,
+        "eligible": 12,
+        "missing": {},
+        "legal_mask_count_min_max": [
+          17617600,
+          25671360
+        ]
+      },
+      "3": {
+        "attempted": 12,
+        "eligible": 12,
+        "missing": {},
+        "legal_mask_count_min_max": [
+          17617600,
+          25671360
+        ]
+      },
+      "4": {
+        "attempted": 12,
+        "eligible": 12,
+        "missing": {},
+        "legal_mask_count_min_max": [
+          17617600,
+          25671360
+        ]
+      }
+    }
+  },
+  "rank_policy": "S5-public-r1|ULISS-S2|TEST_XX|grid.start_ns; draw 0\u20134",
+  "grouped": {
+    "TEST_04": {
+      "continuous_only": {
+        "0": {
+          "windows": 7,
+          "fits": 6,
+          "s1": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 27.226803651738695,
+              "predictive_median_mae_m": 2.48804496347452,
+              "interval_score_m": 27.226803651738695
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 27.417885062101305,
+              "predictive_median_mae_m": 2.3258048232308597,
+              "interval_score_m": 27.417885062101305
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.19108141036260662,
+              "predictive_median_mae_m": -0.1622401402436602,
+              "interval_score_m": 0.19108141036260662
+            }
+          },
+          "s1_p04": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.704260616625604,
+              "predictive_median_mae_m": 2.48804496347452,
+              "interval_score_m": 21.704260616625604
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.895342026988207,
+              "predictive_median_mae_m": 2.3258048232308597,
+              "interval_score_m": 21.895342026988207
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.19108141036260604,
+              "predictive_median_mae_m": -0.1622401402436602,
+              "interval_score_m": 0.19108141036260604
+            }
+          }
+        },
+        "1": {
+          "windows": 7,
+          "fits": 6,
+          "s1": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 27.226803651738695,
+              "predictive_median_mae_m": 2.48804496347452,
+              "interval_score_m": 27.226803651738695
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 27.34627252803243,
+              "predictive_median_mae_m": 2.387935519212203,
+              "interval_score_m": 27.34627252803243
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.11946887629372682,
+              "predictive_median_mae_m": -0.1001094442623165,
+              "interval_score_m": 0.11946887629372682
+            }
+          },
+          "s1_p04": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.704260616625604,
+              "predictive_median_mae_m": 2.48804496347452,
+              "interval_score_m": 21.704260616625604
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.82372949291933,
+              "predictive_median_mae_m": 2.387935519212203,
+              "interval_score_m": 21.82372949291933
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.11946887629372742,
+              "predictive_median_mae_m": -0.1001094442623165,
+              "interval_score_m": 0.11946887629372742
+            }
+          }
+        },
+        "2": {
+          "windows": 7,
+          "fits": 6,
+          "s1": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 27.226803651738695,
+              "predictive_median_mae_m": 2.48804496347452,
+              "interval_score_m": 27.226803651738695
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 27.379576255738694,
+              "predictive_median_mae_m": 2.3440088651776465,
+              "interval_score_m": 27.379576255738694
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.15277260399999962,
+              "predictive_median_mae_m": -0.14403609829687378,
+              "interval_score_m": 0.15277260399999962
+            }
+          },
+          "s1_p04": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.704260616625604,
+              "predictive_median_mae_m": 2.48804496347452,
+              "interval_score_m": 21.704260616625604
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.857033220625606,
+              "predictive_median_mae_m": 2.3440088651776465,
+              "interval_score_m": 21.857033220625606
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.1527726040000008,
+              "predictive_median_mae_m": -0.14403609829687378,
+              "interval_score_m": 0.1527726040000008
+            }
+          }
+        },
+        "3": {
+          "windows": 7,
+          "fits": 6,
+          "s1": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 27.226803651738695,
+              "predictive_median_mae_m": 2.48804496347452,
+              "interval_score_m": 27.226803651738695
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 27.42074279118432,
+              "predictive_median_mae_m": 2.3587808832722192,
+              "interval_score_m": 27.42074279118432
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.19393913944562216,
+              "predictive_median_mae_m": -0.12926408020230074,
+              "interval_score_m": 0.19393913944562216
+            }
+          },
+          "s1_p04": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.704260616625604,
+              "predictive_median_mae_m": 2.48804496347452,
+              "interval_score_m": 21.704260616625604
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.898199756071225,
+              "predictive_median_mae_m": 2.3587808832722192,
+              "interval_score_m": 21.898199756071225
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.19393913944562216,
+              "predictive_median_mae_m": -0.12926408020230074,
+              "interval_score_m": 0.19393913944562216
+            }
+          }
+        },
+        "4": {
+          "windows": 7,
+          "fits": 6,
+          "s1": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 27.226803651738695,
+              "predictive_median_mae_m": 2.48804496347452,
+              "interval_score_m": 27.226803651738695
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 27.439127599060495,
+              "predictive_median_mae_m": 2.4559434107611624,
+              "interval_score_m": 27.439127599060495
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.21232394732179985,
+              "predictive_median_mae_m": -0.03210155271335754,
+              "interval_score_m": 0.21232394732179985
+            }
+          },
+          "s1_p04": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.704260616625604,
+              "predictive_median_mae_m": 2.48804496347452,
+              "interval_score_m": 21.704260616625604
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.916584563947406,
+              "predictive_median_mae_m": 2.4559434107611624,
+              "interval_score_m": 21.916584563947406
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.21232394732180163,
+              "predictive_median_mae_m": -0.03210155271335754,
+              "interval_score_m": 0.21232394732180163
+            }
+          }
+        }
+      },
+      "three_arm": {
+        "0": {
+          "windows": 7,
+          "fits": 6,
+          "s1": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 26.417819884422244,
+              "predictive_median_mae_m": 2.3963955894974256,
+              "interval_score_m": 26.417819884422244
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 26.38913024025584,
+              "predictive_median_mae_m": 2.2725856357375993,
+              "interval_score_m": 26.38913024025584
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": -0.02868964416640137,
+              "predictive_median_mae_m": -0.12380995375982622,
+              "interval_score_m": -0.02868964416640137
+            }
+          },
+          "s1_p04": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.712665233932103,
+              "predictive_median_mae_m": 2.3963955894974256,
+              "interval_score_m": 21.712665233932103
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.683975589765712,
+              "predictive_median_mae_m": 2.2725856357375993,
+              "interval_score_m": 21.683975589765712
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": -0.02868964416640078,
+              "predictive_median_mae_m": -0.12380995375982622,
+              "interval_score_m": -0.02868964416640078
+            }
+          }
+        },
+        "1": {
+          "windows": 7,
+          "fits": 6,
+          "s1": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 26.417819884422244,
+              "predictive_median_mae_m": 2.3963955894974256,
+              "interval_score_m": 26.417819884422244
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 26.290378882632336,
+              "predictive_median_mae_m": 2.355403301260606,
+              "interval_score_m": 26.290378882632336
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": -0.12744100178991088,
+              "predictive_median_mae_m": -0.04099228823681944,
+              "interval_score_m": -0.12744100178991088
+            }
+          },
+          "s1_p04": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.712665233932103,
+              "predictive_median_mae_m": 2.3963955894974256,
+              "interval_score_m": 21.712665233932103
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.5852242321422,
+              "predictive_median_mae_m": 2.355403301260606,
+              "interval_score_m": 21.5852242321422
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": -0.12744100178991088,
+              "predictive_median_mae_m": -0.04099228823681944,
+              "interval_score_m": -0.12744100178991088
+            }
+          }
+        },
+        "2": {
+          "windows": 7,
+          "fits": 6,
+          "s1": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 26.417819884422244,
+              "predictive_median_mae_m": 2.3963955894974256,
+              "interval_score_m": 26.417819884422244
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 26.352695580610174,
+              "predictive_median_mae_m": 2.3340626554109014,
+              "interval_score_m": 26.352695580610174
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": -0.06512430381207206,
+              "predictive_median_mae_m": -0.06233293408652411,
+              "interval_score_m": -0.06512430381207206
+            }
+          },
+          "s1_p04": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.712665233932103,
+              "predictive_median_mae_m": 2.3963955894974256,
+              "interval_score_m": 21.712665233932103
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.64754093012004,
+              "predictive_median_mae_m": 2.3340626554109014,
+              "interval_score_m": 21.64754093012004
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": -0.06512430381207146,
+              "predictive_median_mae_m": -0.06233293408652411,
+              "interval_score_m": -0.06512430381207146
+            }
+          }
+        },
+        "3": {
+          "windows": 7,
+          "fits": 6,
+          "s1": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 26.417819884422244,
+              "predictive_median_mae_m": 2.3963955894974256,
+              "interval_score_m": 26.417819884422244
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 26.398815511276286,
+              "predictive_median_mae_m": 2.295055009297979,
+              "interval_score_m": 26.398815511276286
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": -0.01900437314595571,
+              "predictive_median_mae_m": -0.10134058019944618,
+              "interval_score_m": -0.01900437314595571
+            }
+          },
+          "s1_p04": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.712665233932103,
+              "predictive_median_mae_m": 2.3963955894974256,
+              "interval_score_m": 21.712665233932103
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.693660860786157,
+              "predictive_median_mae_m": 2.295055009297979,
+              "interval_score_m": 21.693660860786157
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": -0.01900437314595334,
+              "predictive_median_mae_m": -0.10134058019944618,
+              "interval_score_m": -0.01900437314595334
+            }
+          }
+        },
+        "4": {
+          "windows": 7,
+          "fits": 6,
+          "s1": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 26.417819884422244,
+              "predictive_median_mae_m": 2.3963955894974256,
+              "interval_score_m": 26.417819884422244
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 26.403641100301595,
+              "predictive_median_mae_m": 2.431778519300918,
+              "interval_score_m": 26.403641100301595
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": -0.014178784120649842,
+              "predictive_median_mae_m": 0.03538292980349237,
+              "interval_score_m": -0.014178784120649842
+            }
+          },
+          "s1_p04": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.712665233932103,
+              "predictive_median_mae_m": 2.3963955894974256,
+              "interval_score_m": 21.712665233932103
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.69848644981146,
+              "predictive_median_mae_m": 2.431778519300918,
+              "interval_score_m": 21.69848644981146
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": -0.014178784120649249,
+              "predictive_median_mae_m": 0.03538292980349237,
+              "interval_score_m": -0.014178784120649249
+            }
+          }
+        }
+      }
+    },
+    "TEST_05": {
+      "continuous_only": {
+        "0": {
+          "windows": 7,
+          "fits": 6,
+          "s1": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 27.391628964886745,
+              "predictive_median_mae_m": 2.1154785254284536,
+              "interval_score_m": 27.391628964886745
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 27.6809672257758,
+              "predictive_median_mae_m": 2.086915589738368,
+              "interval_score_m": 27.6809672257758
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.28933826088905273,
+              "predictive_median_mae_m": -0.028562935690085018,
+              "interval_score_m": 0.28933826088905273
+            }
+          },
+          "s1_p04": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.86908592977365,
+              "predictive_median_mae_m": 2.1154785254284536,
+              "interval_score_m": 21.86908592977365
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 22.1584241906627,
+              "predictive_median_mae_m": 2.086915589738368,
+              "interval_score_m": 22.1584241906627
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.28933826088905273,
+              "predictive_median_mae_m": -0.028562935690085018,
+              "interval_score_m": 0.28933826088905273
+            }
+          }
+        },
+        "1": {
+          "windows": 7,
+          "fits": 6,
+          "s1": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 27.391628964886745,
+              "predictive_median_mae_m": 2.1154785254284536,
+              "interval_score_m": 27.391628964886745
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 27.66790456701173,
+              "predictive_median_mae_m": 2.0404208957551995,
+              "interval_score_m": 27.66790456701173
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.27627560212498636,
+              "predictive_median_mae_m": -0.07505762967325391,
+              "interval_score_m": 0.27627560212498636
+            }
+          },
+          "s1_p04": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.86908592977365,
+              "predictive_median_mae_m": 2.1154785254284536,
+              "interval_score_m": 21.86908592977365
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 22.145361531898633,
+              "predictive_median_mae_m": 2.0404208957551995,
+              "interval_score_m": 22.145361531898633
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.27627560212498636,
+              "predictive_median_mae_m": -0.07505762967325391,
+              "interval_score_m": 0.27627560212498636
+            }
+          }
+        },
+        "2": {
+          "windows": 7,
+          "fits": 6,
+          "s1": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 27.391628964886745,
+              "predictive_median_mae_m": 2.1154785254284536,
+              "interval_score_m": 27.391628964886745
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 27.640705468969646,
+              "predictive_median_mae_m": 2.057065959711778,
+              "interval_score_m": 27.640705468969646
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.2490765040829063,
+              "predictive_median_mae_m": -0.0584125657166753,
+              "interval_score_m": 0.2490765040829063
+            }
+          },
+          "s1_p04": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.86908592977365,
+              "predictive_median_mae_m": 2.1154785254284536,
+              "interval_score_m": 21.86908592977365
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 22.118162433856554,
+              "predictive_median_mae_m": 2.057065959711778,
+              "interval_score_m": 22.118162433856554
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.2490765040829069,
+              "predictive_median_mae_m": -0.0584125657166753,
+              "interval_score_m": 0.2490765040829069
+            }
+          }
+        },
+        "3": {
+          "windows": 7,
+          "fits": 6,
+          "s1": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 27.391628964886745,
+              "predictive_median_mae_m": 2.1154785254284536,
+              "interval_score_m": 27.391628964886745
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 27.63657134473604,
+              "predictive_median_mae_m": 2.0666441738718118,
+              "interval_score_m": 27.63657134473604
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.24494237984929748,
+              "predictive_median_mae_m": -0.048834351556641585,
+              "interval_score_m": 0.24494237984929748
+            }
+          },
+          "s1_p04": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.86908592977365,
+              "predictive_median_mae_m": 2.1154785254284536,
+              "interval_score_m": 21.86908592977365
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 22.11402830962295,
+              "predictive_median_mae_m": 2.0666441738718118,
+              "interval_score_m": 22.11402830962295
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.24494237984929748,
+              "predictive_median_mae_m": -0.048834351556641585,
+              "interval_score_m": 0.24494237984929748
+            }
+          }
+        },
+        "4": {
+          "windows": 7,
+          "fits": 6,
+          "s1": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 27.391628964886745,
+              "predictive_median_mae_m": 2.1154785254284536,
+              "interval_score_m": 27.391628964886745
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 27.685695125804028,
+              "predictive_median_mae_m": 2.0561440147572125,
+              "interval_score_m": 27.685695125804028
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.2940661609172815,
+              "predictive_median_mae_m": -0.05933451067124081,
+              "interval_score_m": 0.2940661609172815
+            }
+          },
+          "s1_p04": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.86908592977365,
+              "predictive_median_mae_m": 2.1154785254284536,
+              "interval_score_m": 21.86908592977365
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 22.163152090690932,
+              "predictive_median_mae_m": 2.0561440147572125,
+              "interval_score_m": 22.163152090690932
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.2940661609172815,
+              "predictive_median_mae_m": -0.05933451067124081,
+              "interval_score_m": 0.2940661609172815
+            }
+          }
+        }
+      },
+      "three_arm": {
+        "0": {
+          "windows": 7,
+          "fits": 6,
+          "s1": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 26.553701756826438,
+              "predictive_median_mae_m": 2.115475734299046,
+              "interval_score_m": 26.553701756826438
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 26.57573159947562,
+              "predictive_median_mae_m": 2.1608832257247195,
+              "interval_score_m": 26.57573159947562
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.02202984264918702,
+              "predictive_median_mae_m": 0.045407491425673206,
+              "interval_score_m": 0.02202984264918702
+            }
+          },
+          "s1_p04": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.848547106336298,
+              "predictive_median_mae_m": 2.115475734299046,
+              "interval_score_m": 21.848547106336298
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.870576948985487,
+              "predictive_median_mae_m": 2.1608832257247195,
+              "interval_score_m": 21.870576948985487
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.02202984264918643,
+              "predictive_median_mae_m": 0.045407491425673206,
+              "interval_score_m": 0.02202984264918643
+            }
+          }
+        },
+        "1": {
+          "windows": 7,
+          "fits": 6,
+          "s1": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 26.553701756826438,
+              "predictive_median_mae_m": 2.115475734299046,
+              "interval_score_m": 26.553701756826438
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 26.59167782167874,
+              "predictive_median_mae_m": 2.069124965664795,
+              "interval_score_m": 26.59167782167874
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.037976064852304724,
+              "predictive_median_mae_m": -0.04635076863425117,
+              "interval_score_m": 0.037976064852304724
+            }
+          },
+          "s1_p04": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.848547106336298,
+              "predictive_median_mae_m": 2.115475734299046,
+              "interval_score_m": 21.848547106336298
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.886523171188603,
+              "predictive_median_mae_m": 2.069124965664795,
+              "interval_score_m": 21.886523171188603
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.0379760648523059,
+              "predictive_median_mae_m": -0.04635076863425117,
+              "interval_score_m": 0.0379760648523059
+            }
+          }
+        },
+        "2": {
+          "windows": 7,
+          "fits": 6,
+          "s1": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 26.553701756826438,
+              "predictive_median_mae_m": 2.115475734299046,
+              "interval_score_m": 26.553701756826438
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 26.542314283765464,
+              "predictive_median_mae_m": 2.0892856080729847,
+              "interval_score_m": 26.542314283765464
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": -0.011387473060971468,
+              "predictive_median_mae_m": -0.026190126226061834,
+              "interval_score_m": -0.011387473060971468
+            }
+          },
+          "s1_p04": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.848547106336298,
+              "predictive_median_mae_m": 2.115475734299046,
+              "interval_score_m": 21.848547106336298
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.83715963327533,
+              "predictive_median_mae_m": 2.0892856080729847,
+              "interval_score_m": 21.83715963327533
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": -0.011387473060972061,
+              "predictive_median_mae_m": -0.026190126226061834,
+              "interval_score_m": -0.011387473060972061
+            }
+          }
+        },
+        "3": {
+          "windows": 7,
+          "fits": 6,
+          "s1": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 26.553701756826438,
+              "predictive_median_mae_m": 2.115475734299046,
+              "interval_score_m": 26.553701756826438
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 26.5254780435874,
+              "predictive_median_mae_m": 2.1261643971828272,
+              "interval_score_m": 26.5254780435874
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": -0.02822371323903461,
+              "predictive_median_mae_m": 0.010688662883781305,
+              "interval_score_m": -0.02822371323903461
+            }
+          },
+          "s1_p04": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.848547106336298,
+              "predictive_median_mae_m": 2.115475734299046,
+              "interval_score_m": 21.848547106336298
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.820323393097265,
+              "predictive_median_mae_m": 2.1261643971828272,
+              "interval_score_m": 21.820323393097265
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": -0.02822371323903461,
+              "predictive_median_mae_m": 0.010688662883781305,
+              "interval_score_m": -0.02822371323903461
+            }
+          }
+        },
+        "4": {
+          "windows": 7,
+          "fits": 6,
+          "s1": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 26.553701756826438,
+              "predictive_median_mae_m": 2.115475734299046,
+              "interval_score_m": 26.553701756826438
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 26.5778634688712,
+              "predictive_median_mae_m": 2.1269513583721658,
+              "interval_score_m": 26.5778634688712
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.024161712044761547,
+              "predictive_median_mae_m": 0.011475624073119453,
+              "interval_score_m": 0.024161712044761547
+            }
+          },
+          "s1_p04": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.848547106336298,
+              "predictive_median_mae_m": 2.115475734299046,
+              "interval_score_m": 21.848547106336298
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.87270881838106,
+              "predictive_median_mae_m": 2.1269513583721658,
+              "interval_score_m": 21.87270881838106
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.024161712044760957,
+              "predictive_median_mae_m": 0.011475624073119453,
+              "interval_score_m": 0.024161712044760957
+            }
+          }
+        }
+      }
+    },
+    "TEST_06": {
+      "continuous_only": {
+        "0": {
+          "windows": 12,
+          "fits": 6,
+          "s1": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 27.388605708146816,
+              "predictive_median_mae_m": 1.7588493825318443,
+              "interval_score_m": 27.388605708146816
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 27.66075641092134,
+              "predictive_median_mae_m": 1.7882288389754912,
+              "interval_score_m": 27.66075641092134
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.2721507027745247,
+              "predictive_median_mae_m": 0.029379456443647367,
+              "interval_score_m": 0.2721507027745247
+            }
+          },
+          "s1_p04": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.866062673033724,
+              "predictive_median_mae_m": 1.7588493825318443,
+              "interval_score_m": 21.866062673033724
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 22.13821337580825,
+              "predictive_median_mae_m": 1.7882288389754912,
+              "interval_score_m": 22.13821337580825
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.2721507027745247,
+              "predictive_median_mae_m": 0.029379456443647367,
+              "interval_score_m": 0.2721507027745247
+            }
+          }
+        },
+        "1": {
+          "windows": 12,
+          "fits": 6,
+          "s1": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 27.388605708146816,
+              "predictive_median_mae_m": 1.7588493825318443,
+              "interval_score_m": 27.388605708146816
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 27.64126376444902,
+              "predictive_median_mae_m": 1.781692181570923,
+              "interval_score_m": 27.64126376444902
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.2526580563022029,
+              "predictive_median_mae_m": 0.022842799039079004,
+              "interval_score_m": 0.2526580563022029
+            }
+          },
+          "s1_p04": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.866062673033724,
+              "predictive_median_mae_m": 1.7588493825318443,
+              "interval_score_m": 21.866062673033724
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 22.11872072933593,
+              "predictive_median_mae_m": 1.781692181570923,
+              "interval_score_m": 22.11872072933593
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.2526580563022029,
+              "predictive_median_mae_m": 0.022842799039079004,
+              "interval_score_m": 0.2526580563022029
+            }
+          }
+        },
+        "2": {
+          "windows": 12,
+          "fits": 6,
+          "s1": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 27.388605708146816,
+              "predictive_median_mae_m": 1.7588493825318443,
+              "interval_score_m": 27.388605708146816
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 27.683159294118212,
+              "predictive_median_mae_m": 1.7506356372775196,
+              "interval_score_m": 27.683159294118212
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.2945535859713952,
+              "predictive_median_mae_m": -0.008213745254324648,
+              "interval_score_m": 0.2945535859713952
+            }
+          },
+          "s1_p04": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.866062673033724,
+              "predictive_median_mae_m": 1.7588493825318443,
+              "interval_score_m": 21.866062673033724
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 22.16061625900512,
+              "predictive_median_mae_m": 1.7506356372775196,
+              "interval_score_m": 22.16061625900512
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.2945535859713946,
+              "predictive_median_mae_m": -0.008213745254324648,
+              "interval_score_m": 0.2945535859713946
+            }
+          }
+        },
+        "3": {
+          "windows": 12,
+          "fits": 6,
+          "s1": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 27.388605708146816,
+              "predictive_median_mae_m": 1.7588493825318443,
+              "interval_score_m": 27.388605708146816
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 27.631149595079876,
+              "predictive_median_mae_m": 1.773926627886225,
+              "interval_score_m": 27.631149595079876
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.2425438869330622,
+              "predictive_median_mae_m": 0.015077245354380783,
+              "interval_score_m": 0.2425438869330622
+            }
+          },
+          "s1_p04": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.866062673033724,
+              "predictive_median_mae_m": 1.7588493825318443,
+              "interval_score_m": 21.866062673033724
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 22.108606559966788,
+              "predictive_median_mae_m": 1.773926627886225,
+              "interval_score_m": 22.108606559966788
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.24254388693306161,
+              "predictive_median_mae_m": 0.015077245354380783,
+              "interval_score_m": 0.24254388693306161
+            }
+          }
+        },
+        "4": {
+          "windows": 12,
+          "fits": 6,
+          "s1": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 27.388605708146816,
+              "predictive_median_mae_m": 1.7588493825318443,
+              "interval_score_m": 27.388605708146816
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 27.636640020640087,
+              "predictive_median_mae_m": 1.785357195697405,
+              "interval_score_m": 27.636640020640087
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.2480343124932721,
+              "predictive_median_mae_m": 0.026507813165560723,
+              "interval_score_m": 0.2480343124932721
+            }
+          },
+          "s1_p04": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.866062673033724,
+              "predictive_median_mae_m": 1.7588493825318443,
+              "interval_score_m": 21.866062673033724
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 22.114096985526995,
+              "predictive_median_mae_m": 1.785357195697405,
+              "interval_score_m": 22.114096985526995
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.24803431249327032,
+              "predictive_median_mae_m": 0.026507813165560723,
+              "interval_score_m": 0.24803431249327032
+            }
+          }
+        }
+      },
+      "three_arm": {
+        "0": {
+          "windows": 12,
+          "fits": 6,
+          "s1": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 26.698007412766145,
+              "predictive_median_mae_m": 1.6838017497776991,
+              "interval_score_m": 26.698007412766145
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 26.69522288016782,
+              "predictive_median_mae_m": 1.7581615028433382,
+              "interval_score_m": 26.69522288016782
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": -0.0027845325983234894,
+              "predictive_median_mae_m": 0.07435975306563895,
+              "interval_score_m": -0.0027845325983234894
+            }
+          },
+          "s1_p04": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.992852762276012,
+              "predictive_median_mae_m": 1.6838017497776991,
+              "interval_score_m": 21.992852762276012
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.99006822967769,
+              "predictive_median_mae_m": 1.7581615028433382,
+              "interval_score_m": 21.99006822967769
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": -0.0027845325983223055,
+              "predictive_median_mae_m": 0.07435975306563895,
+              "interval_score_m": -0.0027845325983223055
+            }
+          }
+        },
+        "1": {
+          "windows": 12,
+          "fits": 6,
+          "s1": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 26.698007412766145,
+              "predictive_median_mae_m": 1.6838017497776991,
+              "interval_score_m": 26.698007412766145
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 26.70037350275257,
+              "predictive_median_mae_m": 1.764829663202403,
+              "interval_score_m": 26.70037350275257
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.0023660899864304716,
+              "predictive_median_mae_m": 0.08102791342470372,
+              "interval_score_m": 0.0023660899864304716
+            }
+          },
+          "s1_p04": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.992852762276012,
+              "predictive_median_mae_m": 1.6838017497776991,
+              "interval_score_m": 21.992852762276012
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.99521885226244,
+              "predictive_median_mae_m": 1.764829663202403,
+              "interval_score_m": 21.99521885226244
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.0023660899864304716,
+              "predictive_median_mae_m": 0.08102791342470372,
+              "interval_score_m": 0.0023660899864304716
+            }
+          }
+        },
+        "2": {
+          "windows": 12,
+          "fits": 6,
+          "s1": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 26.698007412766145,
+              "predictive_median_mae_m": 1.6838017497776991,
+              "interval_score_m": 26.698007412766145
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 26.783122831225125,
+              "predictive_median_mae_m": 1.7448951466407474,
+              "interval_score_m": 26.783122831225125
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.08511541845897774,
+              "predictive_median_mae_m": 0.06109339686304808,
+              "interval_score_m": 0.08511541845897774
+            }
+          },
+          "s1_p04": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.992852762276012,
+              "predictive_median_mae_m": 1.6838017497776991,
+              "interval_score_m": 21.992852762276012
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 22.077968180734995,
+              "predictive_median_mae_m": 1.7448951466407474,
+              "interval_score_m": 22.077968180734995
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.08511541845897952,
+              "predictive_median_mae_m": 0.06109339686304808,
+              "interval_score_m": 0.08511541845897952
+            }
+          }
+        },
+        "3": {
+          "windows": 12,
+          "fits": 6,
+          "s1": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 26.698007412766145,
+              "predictive_median_mae_m": 1.6838017497776991,
+              "interval_score_m": 26.698007412766145
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 26.701833789644695,
+              "predictive_median_mae_m": 1.7098585973726246,
+              "interval_score_m": 26.701833789644695
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.0038263768785533614,
+              "predictive_median_mae_m": 0.026056847594925436,
+              "interval_score_m": 0.0038263768785533614
+            }
+          },
+          "s1_p04": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.992852762276012,
+              "predictive_median_mae_m": 1.6838017497776991,
+              "interval_score_m": 21.992852762276012
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.996679139154566,
+              "predictive_median_mae_m": 1.7098585973726246,
+              "interval_score_m": 21.996679139154566
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.0038263768785533614,
+              "predictive_median_mae_m": 0.026056847594925436,
+              "interval_score_m": 0.0038263768785533614
+            }
+          }
+        },
+        "4": {
+          "windows": 12,
+          "fits": 6,
+          "s1": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 26.698007412766145,
+              "predictive_median_mae_m": 1.6838017497776991,
+              "interval_score_m": 26.698007412766145
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 26.714392649935082,
+              "predictive_median_mae_m": 1.7727047277267491,
+              "interval_score_m": 26.714392649935082
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.016385237168934808,
+              "predictive_median_mae_m": 0.08890297794905,
+              "interval_score_m": 0.016385237168934808
+            }
+          },
+          "s1_p04": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.992852762276012,
+              "predictive_median_mae_m": 1.6838017497776991,
+              "interval_score_m": 21.992852762276012
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 22.009237999444945,
+              "predictive_median_mae_m": 1.7727047277267491,
+              "interval_score_m": 22.009237999444945
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.016385237168934808,
+              "predictive_median_mae_m": 0.08890297794905,
+              "interval_score_m": 0.016385237168934808
+            }
+          }
+        }
+      }
+    },
+    "all": {
+      "continuous_only": {
+        "0": {
+          "windows": 26,
+          "fits": 6,
+          "s1": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 27.345857569774612,
+              "predictive_median_mae_m": 2.0511868081808826,
+              "interval_score_m": 27.345857569774612
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 27.600809344084453,
+              "predictive_median_mae_m": 2.0133764984034808,
+              "interval_score_m": 27.600809344084453
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.25495177430984367,
+              "predictive_median_mae_m": -0.037810309777401886,
+              "interval_score_m": 0.25495177430984367
+            }
+          },
+          "s1_p04": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.82331453466153,
+              "predictive_median_mae_m": 2.0511868081808826,
+              "interval_score_m": 21.82331453466153
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 22.078266308971376,
+              "predictive_median_mae_m": 2.0133764984034808,
+              "interval_score_m": 22.078266308971376
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.2549517743098413,
+              "predictive_median_mae_m": -0.037810309777401886,
+              "interval_score_m": 0.2549517743098413
+            }
+          }
+        },
+        "1": {
+          "windows": 26,
+          "fits": 6,
+          "s1": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 27.345857569774612,
+              "predictive_median_mae_m": 2.0511868081808826,
+              "interval_score_m": 27.345857569774612
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 27.569015570719127,
+              "predictive_median_mae_m": 2.0145692724470345,
+              "interval_score_m": 27.569015570719127
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.22315800094451652,
+              "predictive_median_mae_m": -0.03661753573384796,
+              "interval_score_m": 0.22315800094451652
+            }
+          },
+          "s1_p04": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.82331453466153,
+              "predictive_median_mae_m": 2.0511868081808826,
+              "interval_score_m": 21.82331453466153
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 22.046472535606046,
+              "predictive_median_mae_m": 2.0145692724470345,
+              "interval_score_m": 22.046472535606046
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.22315800094451532,
+              "predictive_median_mae_m": -0.03661753573384796,
+              "interval_score_m": 0.22315800094451532
+            }
+          }
+        },
+        "2": {
+          "windows": 26,
+          "fits": 6,
+          "s1": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 27.345857569774612,
+              "predictive_median_mae_m": 2.0511868081808826,
+              "interval_score_m": 27.345857569774612
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 27.58999552316834,
+              "predictive_median_mae_m": 1.9928904392906235,
+              "interval_score_m": 27.58999552316834
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.244137953393734,
+              "predictive_median_mae_m": -0.05829636889025913,
+              "interval_score_m": 0.244137953393734
+            }
+          },
+          "s1_p04": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.82331453466153,
+              "predictive_median_mae_m": 2.0511868081808826,
+              "interval_score_m": 21.82331453466153
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 22.067452488055263,
+              "predictive_median_mae_m": 1.9928904392906235,
+              "interval_score_m": 22.067452488055263
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.24413795339373343,
+              "predictive_median_mae_m": -0.05829636889025913,
+              "interval_score_m": 0.24413795339373343
+            }
+          }
+        },
+        "3": {
+          "windows": 26,
+          "fits": 6,
+          "s1": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 27.345857569774612,
+              "predictive_median_mae_m": 2.0511868081808826,
+              "interval_score_m": 27.345857569774612
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 27.575961311246193,
+              "predictive_median_mae_m": 2.0101959590247276,
+              "interval_score_m": 27.575961311246193
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.23010374147158372,
+              "predictive_median_mae_m": -0.04099084915615492,
+              "interval_score_m": 0.23010374147158372
+            }
+          },
+          "s1_p04": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.82331453466153,
+              "predictive_median_mae_m": 2.0511868081808826,
+              "interval_score_m": 21.82331453466153
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 22.053418276133115,
+              "predictive_median_mae_m": 2.0101959590247276,
+              "interval_score_m": 22.053418276133115
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.23010374147158372,
+              "predictive_median_mae_m": -0.04099084915615492,
+              "interval_score_m": 0.23010374147158372
+            }
+          }
+        },
+        "4": {
+          "windows": 26,
+          "fits": 6,
+          "s1": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 27.345857569774612,
+              "predictive_median_mae_m": 2.0511868081808826,
+              "interval_score_m": 27.345857569774612
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 27.596670743143562,
+              "predictive_median_mae_m": 2.0388037818075953,
+              "interval_score_m": 27.596670743143562
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.2508131733689556,
+              "predictive_median_mae_m": -0.012383026373286995,
+              "interval_score_m": 0.2508131733689556
+            }
+          },
+          "s1_p04": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.82331453466153,
+              "predictive_median_mae_m": 2.0511868081808826,
+              "interval_score_m": 21.82331453466153
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 22.074127708030485,
+              "predictive_median_mae_m": 2.0388037818075953,
+              "interval_score_m": 22.074127708030485
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.2508131733689544,
+              "predictive_median_mae_m": -0.012383026373286995,
+              "interval_score_m": 0.2508131733689544
+            }
+          }
+        }
+      },
+      "three_arm": {
+        "0": {
+          "windows": 26,
+          "fits": 6,
+          "s1": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 26.583720786228245,
+              "predictive_median_mae_m": 1.9918738563041416,
+              "interval_score_m": 26.583720786228245
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 26.58064259385131,
+              "predictive_median_mae_m": 2.0050853870906264,
+              "interval_score_m": 26.58064259385131
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": -0.0030781923769378494,
+              "predictive_median_mae_m": 0.013211530786484516,
+              "interval_score_m": -0.0030781923769378494
+            }
+          },
+          "s1_p04": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.87856613573813,
+              "predictive_median_mae_m": 1.9918738563041416,
+              "interval_score_m": 21.87856613573813
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.875487943361193,
+              "predictive_median_mae_m": 2.0050853870906264,
+              "interval_score_m": 21.875487943361193
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": -0.0030781923769378494,
+              "predictive_median_mae_m": 0.013211530786484516,
+              "interval_score_m": -0.0030781923769378494
+            }
+          }
+        },
+        "1": {
+          "windows": 26,
+          "fits": 6,
+          "s1": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 26.583720786228245,
+              "predictive_median_mae_m": 1.9918738563041416,
+              "interval_score_m": 26.583720786228245
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 26.56072611396955,
+              "predictive_median_mae_m": 2.0057559164194867,
+              "interval_score_m": 26.56072611396955
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": -0.02299467225869556,
+              "predictive_median_mae_m": 0.013882060115344319,
+              "interval_score_m": -0.02299467225869556
+            }
+          },
+          "s1_p04": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.87856613573813,
+              "predictive_median_mae_m": 1.9918738563041416,
+              "interval_score_m": 21.87856613573813
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.855571463479436,
+              "predictive_median_mae_m": 2.0057559164194867,
+              "interval_score_m": 21.855571463479436
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": -0.022994672258694965,
+              "predictive_median_mae_m": 0.013882060115344319,
+              "interval_score_m": -0.022994672258694965
+            }
+          }
+        },
+        "2": {
+          "windows": 26,
+          "fits": 6,
+          "s1": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 26.583720786228245,
+              "predictive_median_mae_m": 1.9918738563041416,
+              "interval_score_m": 26.583720786228245
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 26.60240550097426,
+              "predictive_median_mae_m": 1.9962376770798524,
+              "interval_score_m": 26.60240550097426
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.018684714746015036,
+              "predictive_median_mae_m": 0.004363820775710625,
+              "interval_score_m": 0.018684714746015036
+            }
+          },
+          "s1_p04": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.87856613573813,
+              "predictive_median_mae_m": 1.9918738563041416,
+              "interval_score_m": 21.87856613573813
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.897250850484145,
+              "predictive_median_mae_m": 1.9962376770798524,
+              "interval_score_m": 21.897250850484145
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.018684714746016812,
+              "predictive_median_mae_m": 0.004363820775710625,
+              "interval_score_m": 0.018684714746016812
+            }
+          }
+        },
+        "3": {
+          "windows": 26,
+          "fits": 6,
+          "s1": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 26.583720786228245,
+              "predictive_median_mae_m": 1.9918738563041416,
+              "interval_score_m": 26.583720786228245
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 26.572771552299315,
+              "predictive_median_mae_m": 1.9794938082245057,
+              "interval_score_m": 26.572771552299315
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": -0.010949233928935579,
+              "predictive_median_mae_m": -0.012380048079636405,
+              "interval_score_m": -0.010949233928935579
+            }
+          },
+          "s1_p04": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.87856613573813,
+              "predictive_median_mae_m": 1.9918738563041416,
+              "interval_score_m": 21.87856613573813
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.867616901809196,
+              "predictive_median_mae_m": 1.9794938082245057,
+              "interval_score_m": 21.867616901809196
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": -0.010949233928934396,
+              "predictive_median_mae_m": -0.012380048079636405,
+              "interval_score_m": -0.010949233928934396
+            }
+          }
+        },
+        "4": {
+          "windows": 26,
+          "fits": 6,
+          "s1": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 26.583720786228245,
+              "predictive_median_mae_m": 1.9918738563041416,
+              "interval_score_m": 26.583720786228245
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 26.59397091474732,
+              "predictive_median_mae_m": 2.045521764478176,
+              "interval_score_m": 26.59397091474732
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.010250128519074883,
+              "predictive_median_mae_m": 0.05364790817403394,
+              "interval_score_m": 0.010250128519074883
+            }
+          },
+          "s1_p04": {
+            "sync": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.87856613573813,
+              "predictive_median_mae_m": 1.9918738563041416,
+              "interval_score_m": 21.87856613573813
+            },
+            "sparse": {
+              "coverage_fraction": 1.0,
+              "width_m": 21.888816264257205,
+              "predictive_median_mae_m": 2.045521764478176,
+              "interval_score_m": 21.888816264257205
+            },
+            "sparse_minus_sync": {
+              "coverage_fraction": 0.0,
+              "width_m": 0.010250128519076066,
+              "predictive_median_mae_m": 0.05364790817403394,
+              "interval_score_m": 0.010250128519076066
+            }
+          }
+        }
+      }
+    }
+  }
+}

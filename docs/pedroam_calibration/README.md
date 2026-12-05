@@ -1,4 +1,4 @@
-# Independent calibration and fixed-holdout comparisons (F37–F59)
+# Independent calibration and fixed-holdout comparisons (F37–F60)
 
 This release contains English experiment records, grouped numerical results and the available replay scripts. **These are ordinary pedestrian recordings, not sensor measurements on mandatory street transfers.** The [main findings ledger](../FINDINGS.md) traces the scientific decisions. All added blocks affect calibration only; the fitting source, models, masks, original S1 calibration and test roles were preserved.
 
@@ -22,6 +22,7 @@ This release contains English experiment records, grouped numerical results and 
 - [F57: check the same reference reveal on the fixed P03 holdout](F57.md)
 - [F58: assess the fixed equal-budget native sparse draw on P03](F58.md)
 - [F59: check five fixed equal-budget sparse draws on the same P03 windows](F59.md)
+- [F60: repeat the S5 sparse comparator on the fixed ULISS S2 holdout](F60.md)
 
 ## Data attribution and use
 
