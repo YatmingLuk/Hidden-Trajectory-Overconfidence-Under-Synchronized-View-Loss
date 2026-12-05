@@ -1,0 +1,1405 @@
+{
+  "input_sha256": {
+    "F94_p03_native_position.json": "a480d5c111fa71f23ee50c63ccbc4a76f7c5083de5a225c22300704a7b6cf6d9",
+    "F95_tampere_native_position.json": "ca8cfffdf374a09de88acb5156eb7303ddd64f282d552f016b37b324f8239722",
+    "F102_uliss_native_position.json": "ebedc12040378bf832bd76ec7c724d21848d50429063c64387056760e299deca",
+    "F99_mirrored_magnitude.json": "3ec82962508bc533e41c6be140fe8dbf63f9c029a3d1a4bffa9138b4454bfd7e",
+    "F55_paired_pattern.json": "bdb76965651137ca332c38a03a3d6c6277ae1e5bc3509973fd7f7f37e8c21036",
+    "F67_endpoint_interval.json": "d38fc76ad4672b6079a05339aa20388ffed20c6fed59ba9361eaf017683e568c",
+    "F68_endpoint_knn.json": "d50dfd751128f843b796e6785bb1970b8935621b3a9dc08c47825be6ac7a9601"
+  },
+  "point_baselines": [
+    {
+      "walk": "P03",
+      "windows": 31,
+      "endpoint_mae_m": 3.670588722573754,
+      "retained_native_mae_m": 3.641509064471036,
+      "recipe_arm_mae_m": {
+        "continuous_only/sync": 3.8329510952496153,
+        "continuous_only/earlier": 3.8237513576491207,
+        "continuous_only/later": 3.8290842700101964,
+        "three_arm/sync": 3.8438390442334285,
+        "three_arm/earlier": 3.8164002647283453,
+        "three_arm/later": 3.864876609570716
+      },
+      "means_better_than_both": 0,
+      "fit_arms_better_than_both": 0
+    },
+    {
+      "walk": "pixel7",
+      "windows": 7,
+      "endpoint_mae_m": 1.4980589831410493,
+      "retained_native_mae_m": 0.5186205919463064,
+      "recipe_arm_mae_m": {
+        "continuous_only/sync": 1.620678161959792,
+        "continuous_only/earlier": 1.6399286305324825,
+        "continuous_only/later": 1.6035442356822642,
+        "three_arm/sync": 1.5218457146431523,
+        "three_arm/earlier": 1.4996891636371739,
+        "three_arm/later": 1.6251143872796943
+      },
+      "means_better_than_both": 0,
+      "fit_arms_better_than_both": 0
+    },
+    {
+      "walk": "samsung_a52",
+      "windows": 8,
+      "endpoint_mae_m": 2.0022637216871315,
+      "retained_native_mae_m": 1.6469893115787881,
+      "recipe_arm_mae_m": {
+        "continuous_only/sync": 2.457673745988305,
+        "continuous_only/earlier": 2.4615163723761793,
+        "continuous_only/later": 2.4376467331136222,
+        "three_arm/sync": 2.4037384696438866,
+        "three_arm/earlier": 2.3539461212366777,
+        "three_arm/later": 2.452404517611029
+      },
+      "means_better_than_both": 0,
+      "fit_arms_better_than_both": 0
+    },
+    {
+      "walk": "oneplus_nord2",
+      "windows": 7,
+      "endpoint_mae_m": 2.4316002435276958,
+      "retained_native_mae_m": 3.4764890814065224,
+      "recipe_arm_mae_m": {
+        "continuous_only/sync": 2.981654047683639,
+        "continuous_only/earlier": 2.9919707078212605,
+        "continuous_only/later": 2.9802533103023405,
+        "three_arm/sync": 3.1398830689878348,
+        "three_arm/earlier": 3.121515822259289,
+        "three_arm/later": 3.1625461644574564
+      },
+      "means_better_than_both": 0,
+      "fit_arms_better_than_both": 0
+    },
+    {
+      "walk": "TEST_04",
+      "windows": 7,
+      "endpoint_mae_m": 2.5596572006052574,
+      "retained_native_mae_m": 1.8045927587139843,
+      "recipe_arm_mae_m": {
+        "continuous_only/sync": 2.48804496347452,
+        "continuous_only/earlier": 2.496467262600121,
+        "continuous_only/later": 2.4671935228059407,
+        "three_arm/sync": 2.396395589497425,
+        "three_arm/earlier": 2.3922285266643635,
+        "three_arm/later": 2.4443875325832716
+      },
+      "means_better_than_both": 0,
+      "fit_arms_better_than_both": 0
+    },
+    {
+      "walk": "TEST_05",
+      "windows": 7,
+      "endpoint_mae_m": 1.3704069894097188,
+      "retained_native_mae_m": 1.130284790549006,
+      "recipe_arm_mae_m": {
+        "continuous_only/sync": 2.1154785254284536,
+        "continuous_only/earlier": 2.1032123310101443,
+        "continuous_only/later": 2.1058810484427344,
+        "three_arm/sync": 2.115475734299046,
+        "three_arm/earlier": 2.0429122728718685,
+        "three_arm/later": 2.1852675346119805
+      },
+      "means_better_than_both": 0,
+      "fit_arms_better_than_both": 0
+    },
+    {
+      "walk": "TEST_06",
+      "windows": 12,
+      "endpoint_mae_m": 1.4905017057756966,
+      "retained_native_mae_m": 1.6967379902059587,
+      "recipe_arm_mae_m": {
+        "continuous_only/sync": 1.758849382531844,
+        "continuous_only/earlier": 1.7544746709990087,
+        "continuous_only/later": 1.7458681921355828,
+        "three_arm/sync": 1.6838017497776991,
+        "three_arm/earlier": 1.675469198188356,
+        "three_arm/later": 1.698521364487132
+      },
+      "means_better_than_both": 0,
+      "fit_arms_better_than_both": 2
+    }
+  ],
+  "training_recipe_interaction_all_offsets": {
+    "bigru": {
+      "paired_groups": 21,
+      "toward_earlier_under_three_arm": 21,
+      "three_arm_earlier_absolute_winner": 14,
+      "mean_interaction_m": -0.18359162117459027,
+      "median_interaction_m": -0.11666682714389465,
+      "min_max_interaction_m": [
+        -0.6010739943278907,
+        -0.012507469171569863
+      ]
+    },
+    "transformer": {
+      "paired_groups": 21,
+      "toward_earlier_under_three_arm": 10,
+      "three_arm_earlier_absolute_winner": 7,
+      "mean_interaction_m": 0.0027896893143499746,
+      "median_interaction_m": 0.0004217096914844731,
+      "min_max_interaction_m": [
+        -0.018312976119064572,
+        0.03248100458747838
+      ]
+    }
+  },
+  "training_recipe_interaction_fixed_magnitude": {
+    "bigru": {
+      "paired_groups": 48,
+      "toward_earlier_under_three_arm": 48,
+      "three_arm_earlier_absolute_winner": 33,
+      "mean_interaction_m": -0.23450999943720574,
+      "median_interaction_m": -0.1330276257580234,
+      "min_max_interaction_m": [
+        -0.9096216359216434,
+        -0.00017094186374100317
+      ]
+    },
+    "transformer": {
+      "paired_groups": 48,
+      "toward_earlier_under_three_arm": 20,
+      "three_arm_earlier_absolute_winner": 16,
+      "mean_interaction_m": 0.0025045846326812726,
+      "median_interaction_m": 0.0013890222186465628,
+      "min_max_interaction_m": [
+        -0.04033554097016623,
+        0.05587328185165674
+      ]
+    }
+  },
+  "paired_interactions": [
+    {
+      "walk": "P03",
+      "seed": 241001,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": 0.0023249275581807005,
+      "three_arm_earlier_minus_later_m": 0.005111996044394385,
+      "recipe_difference_m": 0.002787068486213684
+    },
+    {
+      "walk": "P03",
+      "seed": 241001,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": -0.08886802709230901,
+      "three_arm_earlier_minus_later_m": -0.2617053022628193,
+      "recipe_difference_m": -0.17283727517051028
+    },
+    {
+      "walk": "P03",
+      "seed": 241002,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": -0.00028857364449486056,
+      "three_arm_earlier_minus_later_m": 0.005504984208332786,
+      "recipe_difference_m": 0.005793557852827647
+    },
+    {
+      "walk": "P03",
+      "seed": 241002,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": 0.014757616866019507,
+      "three_arm_earlier_minus_later_m": -0.03458590589223398,
+      "recipe_difference_m": -0.04934352275825349
+    },
+    {
+      "walk": "P03",
+      "seed": 241003,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": -0.007137112755728037,
+      "three_arm_earlier_minus_later_m": -0.013434098652934434,
+      "recipe_difference_m": -0.0062969858972063975
+    },
+    {
+      "walk": "P03",
+      "seed": 241003,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": 0.04721369490187666,
+      "three_arm_earlier_minus_later_m": 0.008250257501038583,
+      "recipe_difference_m": -0.038963437400838075
+    },
+    {
+      "walk": "pixel7",
+      "seed": 241001,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": 0.015783886824335402,
+      "three_arm_earlier_minus_later_m": 0.006976244705064083,
+      "recipe_difference_m": -0.00880764211927132
+    },
+    {
+      "walk": "samsung_a52",
+      "seed": 241001,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": 0.03903572944303324,
+      "three_arm_earlier_minus_later_m": 0.03945743913451771,
+      "recipe_difference_m": 0.0004217096914844731
+    },
+    {
+      "walk": "oneplus_nord2",
+      "seed": 241001,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": 0.0138040266576267,
+      "three_arm_earlier_minus_later_m": 0.018826720970017252,
+      "recipe_difference_m": 0.005022694312390552
+    },
+    {
+      "walk": "pixel7",
+      "seed": 241001,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": -0.1713532699005944,
+      "three_arm_earlier_minus_later_m": -0.7724272642284851,
+      "recipe_difference_m": -0.6010739943278907
+    },
+    {
+      "walk": "samsung_a52",
+      "seed": 241001,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": -0.14951659056047628,
+      "three_arm_earlier_minus_later_m": -0.6889155749231577,
+      "recipe_difference_m": -0.5393989843626814
+    },
+    {
+      "walk": "oneplus_nord2",
+      "seed": 241001,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": 0.027559188290067205,
+      "three_arm_earlier_minus_later_m": -0.24499219852093868,
+      "recipe_difference_m": -0.2725513868110059
+    },
+    {
+      "walk": "pixel7",
+      "seed": 241002,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": -0.007716725979532324,
+      "three_arm_earlier_minus_later_m": -0.021414643951824797,
+      "recipe_difference_m": -0.013697917972292473
+    },
+    {
+      "walk": "samsung_a52",
+      "seed": 241002,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": -0.0016234939297037343,
+      "three_arm_earlier_minus_later_m": 0.00019223615527153015,
+      "recipe_difference_m": 0.0018157300849752644
+    },
+    {
+      "walk": "oneplus_nord2",
+      "seed": 241002,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": 0.00824717503218464,
+      "three_arm_earlier_minus_later_m": 0.01616831478618508,
+      "recipe_difference_m": 0.007921139754000439
+    },
+    {
+      "walk": "pixel7",
+      "seed": 241002,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": -0.05879206103937973,
+      "three_arm_earlier_minus_later_m": -0.2966720499098301,
+      "recipe_difference_m": -0.23787998887045037
+    },
+    {
+      "walk": "samsung_a52",
+      "seed": 241002,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": 0.003853730857372284,
+      "three_arm_earlier_minus_later_m": -0.1283497164646783,
+      "recipe_difference_m": -0.13220344732205058
+    },
+    {
+      "walk": "oneplus_nord2",
+      "seed": 241002,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": -0.03252943640663464,
+      "three_arm_earlier_minus_later_m": -0.0450369055782045,
+      "recipe_difference_m": -0.012507469171569863
+    },
+    {
+      "walk": "pixel7",
+      "seed": 241003,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": 0.05971143296887882,
+      "three_arm_earlier_minus_later_m": 0.08939693921378677,
+      "recipe_difference_m": 0.029685506244907955
+    },
+    {
+      "walk": "samsung_a52",
+      "seed": 241003,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": 0.01229960719744394,
+      "three_arm_earlier_minus_later_m": 0.03286435703436519,
+      "recipe_difference_m": 0.020564749836921248
+    },
+    {
+      "walk": "oneplus_nord2",
+      "seed": 241003,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": -0.00511301273391318,
+      "three_arm_earlier_minus_later_m": -0.023425988852977753,
+      "recipe_difference_m": -0.018312976119064572
+    },
+    {
+      "walk": "pixel7",
+      "seed": 241003,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": 0.3806731062276023,
+      "three_arm_earlier_minus_later_m": 0.24158943231616692,
+      "recipe_difference_m": -0.1390836739114354
+    },
+    {
+      "walk": "samsung_a52",
+      "seed": 241003,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": 0.23916885256767273,
+      "three_arm_earlier_minus_later_m": 0.15400088081757213,
+      "recipe_difference_m": -0.0851679717501006
+    },
+    {
+      "walk": "oneplus_nord2",
+      "seed": 241003,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": 0.05833644427418916,
+      "three_arm_earlier_minus_later_m": 0.03227800400691505,
+      "recipe_difference_m": -0.026058440267274108
+    },
+    {
+      "walk": "TEST_04",
+      "seed": 241001,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": 0.024239543647992967,
+      "three_arm_earlier_minus_later_m": 0.023044717808564652,
+      "recipe_difference_m": -0.001194825839428315
+    },
+    {
+      "walk": "TEST_05",
+      "seed": 241001,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": 0.000671731574194645,
+      "three_arm_earlier_minus_later_m": -0.0009379713308241833,
+      "recipe_difference_m": -0.0016097029050188283
+    },
+    {
+      "walk": "TEST_06",
+      "seed": 241001,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": 0.005824043932888712,
+      "three_arm_earlier_minus_later_m": -0.00345345627930449,
+      "recipe_difference_m": -0.009277500212193202
+    },
+    {
+      "walk": "TEST_04",
+      "seed": 241001,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": -0.024994211005313183,
+      "three_arm_earlier_minus_later_m": -0.47741404244648944,
+      "recipe_difference_m": -0.45241983144117626
+    },
+    {
+      "walk": "TEST_05",
+      "seed": 241001,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": -0.2043178283742495,
+      "three_arm_earlier_minus_later_m": -0.8039381248610364,
+      "recipe_difference_m": -0.5996202964867869
+    },
+    {
+      "walk": "TEST_06",
+      "seed": 241001,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": -0.13392967213359164,
+      "three_arm_earlier_minus_later_m": -0.14736842350608748,
+      "recipe_difference_m": -0.013438751372495839
+    },
+    {
+      "walk": "TEST_04",
+      "seed": 241002,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": 0.0006954435791288738,
+      "three_arm_earlier_minus_later_m": -0.0038952295269281123,
+      "recipe_difference_m": -0.004590673106056986
+    },
+    {
+      "walk": "TEST_05",
+      "seed": 241002,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": 0.00125725815693567,
+      "three_arm_earlier_minus_later_m": 0.0007443532702469113,
+      "recipe_difference_m": -0.0005129048866887587
+    },
+    {
+      "walk": "TEST_06",
+      "seed": 241002,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": 0.008323969526423003,
+      "three_arm_earlier_minus_later_m": -0.0073007014062664854,
+      "recipe_difference_m": -0.015624670932689488
+    },
+    {
+      "walk": "TEST_04",
+      "seed": 241002,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": 0.02496819162652608,
+      "three_arm_earlier_minus_later_m": -0.004383368328923165,
+      "recipe_difference_m": -0.029351559955449247
+    },
+    {
+      "walk": "TEST_05",
+      "seed": 241002,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": -0.0019959757725400706,
+      "three_arm_earlier_minus_later_m": -0.15141356505808368,
+      "recipe_difference_m": -0.1494175892855436
+    },
+    {
+      "walk": "TEST_06",
+      "seed": 241002,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": 0.03524217754602432,
+      "three_arm_earlier_minus_later_m": -0.08142464959787032,
+      "recipe_difference_m": -0.11666682714389465
+    },
+    {
+      "walk": "TEST_04",
+      "seed": 241003,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": 0.07787180088815182,
+      "three_arm_earlier_minus_later_m": 0.1014870573813571,
+      "recipe_difference_m": 0.023615256493205283
+    },
+    {
+      "walk": "TEST_05",
+      "seed": 241003,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": 0.002698273176238164,
+      "three_arm_earlier_minus_later_m": 0.011099131423093045,
+      "recipe_difference_m": 0.008400858246854881
+    },
+    {
+      "walk": "TEST_06",
+      "seed": 241003,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": 0.04383965021865888,
+      "three_arm_earlier_minus_later_m": 0.07632065480613726,
+      "recipe_difference_m": 0.03248100458747838
+    },
+    {
+      "walk": "TEST_04",
+      "seed": 241003,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": 0.07286167002859578,
+      "three_arm_earlier_minus_later_m": 0.04820682959897171,
+      "recipe_difference_m": -0.02465484042962407
+    },
+    {
+      "walk": "TEST_05",
+      "seed": 241003,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": 0.18567423664388194,
+      "three_arm_earlier_minus_later_m": 0.09031460611593167,
+      "recipe_difference_m": -0.09535963052795027
+    },
+    {
+      "walk": "TEST_06",
+      "seed": 241003,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": 0.09233870409015132,
+      "three_arm_earlier_minus_later_m": 0.02491357819073703,
+      "recipe_difference_m": -0.0674251258994143
+    }
+  ],
+  "paired_fixed_magnitude_interactions": [
+    {
+      "walk": "p03/1",
+      "seed": 241001,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": 0.003162892425761399,
+      "three_arm_earlier_minus_later_m": 0.004414670607622906,
+      "recipe_difference_m": 0.001251778181861507
+    },
+    {
+      "walk": "p03/4",
+      "seed": 241001,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": 0.00043368978159730176,
+      "three_arm_earlier_minus_later_m": 0.0056635226522168125,
+      "recipe_difference_m": 0.005229832870619511
+    },
+    {
+      "walk": "p03/2",
+      "seed": 241001,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": 0.017960215608279206,
+      "three_arm_earlier_minus_later_m": 0.021246628628837083,
+      "recipe_difference_m": 0.0032864130205578768
+    },
+    {
+      "walk": "p03/3",
+      "seed": 241001,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": -0.0007588118314743042,
+      "three_arm_earlier_minus_later_m": -0.00012702246506979264,
+      "recipe_difference_m": 0.0006317893664045116
+    },
+    {
+      "walk": "pixel7/1",
+      "seed": 241001,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": 0.005582656179155654,
+      "three_arm_earlier_minus_later_m": 0.0019356140068598204,
+      "recipe_difference_m": -0.0036470421722958335
+    },
+    {
+      "walk": "pixel7/2",
+      "seed": 241001,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": 0.011043846607208252,
+      "three_arm_earlier_minus_later_m": 0.001667762796083938,
+      "recipe_difference_m": -0.009376083811124314
+    },
+    {
+      "walk": "pixel7/3",
+      "seed": 241001,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": 0.018764853477478027,
+      "three_arm_earlier_minus_later_m": 0.006518031160036575,
+      "recipe_difference_m": -0.012246822317441453
+    },
+    {
+      "walk": "pixel7/4",
+      "seed": 241001,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": 0.042574276526768706,
+      "three_arm_earlier_minus_later_m": 0.028194333116213333,
+      "recipe_difference_m": -0.014379943410555374
+    },
+    {
+      "walk": "samsung_a52/2",
+      "seed": 241001,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": 0.038314777115980636,
+      "three_arm_earlier_minus_later_m": 0.03859785199165344,
+      "recipe_difference_m": 0.0002830748756728063
+    },
+    {
+      "walk": "samsung_a52/3",
+      "seed": 241001,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": 0.045851719379425226,
+      "three_arm_earlier_minus_later_m": 0.042878925800323486,
+      "recipe_difference_m": -0.00297279357910174
+    },
+    {
+      "walk": "samsung_a52/4",
+      "seed": 241001,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": 0.06939828395843506,
+      "three_arm_earlier_minus_later_m": 0.06593835353851318,
+      "recipe_difference_m": -0.003459930419921875
+    },
+    {
+      "walk": "samsung_a52/1",
+      "seed": 241001,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": -0.0037872791290283203,
+      "three_arm_earlier_minus_later_m": -0.004872143268585205,
+      "recipe_difference_m": -0.0010848641395568848
+    },
+    {
+      "walk": "oneplus_nord2/1",
+      "seed": 241001,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": 0.004866536174501945,
+      "three_arm_earlier_minus_later_m": 0.0066683675561631794,
+      "recipe_difference_m": 0.0018018313816612341
+    },
+    {
+      "walk": "oneplus_nord2/2",
+      "seed": 241001,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": 0.003927963972091719,
+      "three_arm_earlier_minus_later_m": 0.000260049104690685,
+      "recipe_difference_m": -0.0036679148674010342
+    },
+    {
+      "walk": "oneplus_nord2/3",
+      "seed": 241001,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": 0.014243374977792822,
+      "three_arm_earlier_minus_later_m": 0.01869860291481018,
+      "recipe_difference_m": 0.004455227937017359
+    },
+    {
+      "walk": "oneplus_nord2/4",
+      "seed": 241001,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": 0.025674114624659516,
+      "three_arm_earlier_minus_later_m": 0.03685868283112814,
+      "recipe_difference_m": 0.011184568206468626
+    },
+    {
+      "walk": "p03/1",
+      "seed": 241001,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": -0.02923278510570526,
+      "three_arm_earlier_minus_later_m": -0.11485482664669266,
+      "recipe_difference_m": -0.0856220415409874
+    },
+    {
+      "walk": "p03/4",
+      "seed": 241001,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": -0.36359549845967987,
+      "three_arm_earlier_minus_later_m": -1.014806540949004,
+      "recipe_difference_m": -0.651211042489324
+    },
+    {
+      "walk": "p03/2",
+      "seed": 241001,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": -0.017257296376758546,
+      "three_arm_earlier_minus_later_m": -0.06373040543662167,
+      "recipe_difference_m": -0.04647310905986313
+    },
+    {
+      "walk": "p03/3",
+      "seed": 241001,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": -0.10830130179723074,
+      "three_arm_earlier_minus_later_m": -0.45063309371471405,
+      "recipe_difference_m": -0.3423317919174833
+    },
+    {
+      "walk": "pixel7/1",
+      "seed": 241001,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": -0.07078653148242409,
+      "three_arm_earlier_minus_later_m": -0.35131037695471945,
+      "recipe_difference_m": -0.28052384547229536
+    },
+    {
+      "walk": "pixel7/2",
+      "seed": 241001,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": -0.1344764779011407,
+      "three_arm_earlier_minus_later_m": -0.6866057916529502,
+      "recipe_difference_m": -0.5521293137518095
+    },
+    {
+      "walk": "pixel7/3",
+      "seed": 241001,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": -0.21367387225230527,
+      "three_arm_earlier_minus_later_m": -1.0496968851414834,
+      "recipe_difference_m": -0.8360230128891781
+    },
+    {
+      "walk": "pixel7/4",
+      "seed": 241001,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": -0.3125242665410044,
+      "three_arm_earlier_minus_later_m": -1.2221459024626478,
+      "recipe_difference_m": -0.9096216359216434
+    },
+    {
+      "walk": "samsung_a52/2",
+      "seed": 241001,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": -0.11316861460606287,
+      "three_arm_earlier_minus_later_m": -0.5636045634746552,
+      "recipe_difference_m": -0.4504359488685923
+    },
+    {
+      "walk": "samsung_a52/3",
+      "seed": 241001,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": -0.17133175134658796,
+      "three_arm_earlier_minus_later_m": -0.9510101735591885,
+      "recipe_difference_m": -0.7796784222126005
+    },
+    {
+      "walk": "samsung_a52/4",
+      "seed": 241001,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": -0.21520418673753738,
+      "three_arm_earlier_minus_later_m": -1.0362168923020363,
+      "recipe_difference_m": -0.8210127055644989
+    },
+    {
+      "walk": "samsung_a52/1",
+      "seed": 241001,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": -0.10307168960571289,
+      "three_arm_earlier_minus_later_m": -0.4138543804486594,
+      "recipe_difference_m": -0.3107826908429465
+    },
+    {
+      "walk": "oneplus_nord2/1",
+      "seed": 241001,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": 0.010771598134722282,
+      "three_arm_earlier_minus_later_m": -0.13416981909956238,
+      "recipe_difference_m": -0.14494141723428466
+    },
+    {
+      "walk": "oneplus_nord2/2",
+      "seed": 241001,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": -0.04060151576995841,
+      "three_arm_earlier_minus_later_m": -0.6533076647083988,
+      "recipe_difference_m": -0.6127061489384404
+    },
+    {
+      "walk": "oneplus_nord2/3",
+      "seed": 241001,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": 0.04123121925762696,
+      "three_arm_earlier_minus_later_m": -0.29585403652141684,
+      "recipe_difference_m": -0.3370852557790438
+    },
+    {
+      "walk": "oneplus_nord2/4",
+      "seed": 241001,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": -0.028116266685032087,
+      "three_arm_earlier_minus_later_m": -0.367726366477513,
+      "recipe_difference_m": -0.3396100997924809
+    },
+    {
+      "walk": "p03/1",
+      "seed": 241002,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": -0.0015485216589534723,
+      "three_arm_earlier_minus_later_m": 0.0014649673419837583,
+      "recipe_difference_m": 0.0030134890009372306
+    },
+    {
+      "walk": "p03/4",
+      "seed": 241002,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": 0.010354027152061462,
+      "three_arm_earlier_minus_later_m": 0.023806989192962646,
+      "recipe_difference_m": 0.013452962040901184
+    },
+    {
+      "walk": "p03/2",
+      "seed": 241002,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": -0.0030227369732327425,
+      "three_arm_earlier_minus_later_m": 0.0010963678359985352,
+      "recipe_difference_m": 0.004119104809231278
+    },
+    {
+      "walk": "p03/3",
+      "seed": 241002,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": 0.0017032821973161916,
+      "three_arm_earlier_minus_later_m": 0.004269977410634063,
+      "recipe_difference_m": 0.002566695213317871
+    },
+    {
+      "walk": "pixel7/1",
+      "seed": 241002,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": -0.0028629111392157736,
+      "three_arm_earlier_minus_later_m": -0.00698166234152664,
+      "recipe_difference_m": -0.004118751202310866
+    },
+    {
+      "walk": "pixel7/2",
+      "seed": 241002,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": -0.009330021838347191,
+      "three_arm_earlier_minus_later_m": -0.021649296085039627,
+      "recipe_difference_m": -0.012319274246692435
+    },
+    {
+      "walk": "pixel7/3",
+      "seed": 241002,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": -0.01312757035096479,
+      "three_arm_earlier_minus_later_m": -0.03276381641626358,
+      "recipe_difference_m": -0.01963624606529879
+    },
+    {
+      "walk": "pixel7/4",
+      "seed": 241002,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": -0.009076535701751709,
+      "three_arm_earlier_minus_later_m": -0.03689206391572952,
+      "recipe_difference_m": -0.027815528213977814
+    },
+    {
+      "walk": "samsung_a52/2",
+      "seed": 241002,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": 0.00023786226908351082,
+      "three_arm_earlier_minus_later_m": 0.0033593475818634033,
+      "recipe_difference_m": 0.0031214853127798925
+    },
+    {
+      "walk": "samsung_a52/3",
+      "seed": 241002,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": -0.013742887973785312,
+      "three_arm_earlier_minus_later_m": -0.019937527179718195,
+      "recipe_difference_m": -0.006194639205932884
+    },
+    {
+      "walk": "samsung_a52/4",
+      "seed": 241002,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": -0.0199994295835495,
+      "three_arm_earlier_minus_later_m": -0.03050142526626587,
+      "recipe_difference_m": -0.01050199568271637
+    },
+    {
+      "walk": "samsung_a52/1",
+      "seed": 241002,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": -0.0008851488431296239,
+      "three_arm_earlier_minus_later_m": -0.0004240274429321289,
+      "recipe_difference_m": 0.00046112140019749503
+    },
+    {
+      "walk": "oneplus_nord2/1",
+      "seed": 241002,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": 0.003322086163929594,
+      "three_arm_earlier_minus_later_m": 0.005343688385827328,
+      "recipe_difference_m": 0.0020216022218977336
+    },
+    {
+      "walk": "oneplus_nord2/2",
+      "seed": 241002,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": -0.0005016922950744629,
+      "three_arm_earlier_minus_later_m": -0.005972039699554399,
+      "recipe_difference_m": -0.005470347404479936
+    },
+    {
+      "walk": "oneplus_nord2/3",
+      "seed": 241002,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": 0.0074507253510609495,
+      "three_arm_earlier_minus_later_m": 0.013545334339141846,
+      "recipe_difference_m": 0.006094608988080896
+    },
+    {
+      "walk": "oneplus_nord2/4",
+      "seed": 241002,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": 0.017604718605677583,
+      "three_arm_earlier_minus_later_m": 0.03777410089969635,
+      "recipe_difference_m": 0.020169382294018767
+    },
+    {
+      "walk": "p03/1",
+      "seed": 241002,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": -0.0011782234205921505,
+      "three_arm_earlier_minus_later_m": -0.012622023768284585,
+      "recipe_difference_m": -0.011443800347692434
+    },
+    {
+      "walk": "p03/4",
+      "seed": 241002,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": 0.0855333592210501,
+      "three_arm_earlier_minus_later_m": -0.1484413743019104,
+      "recipe_difference_m": -0.2339747335229605
+    },
+    {
+      "walk": "p03/2",
+      "seed": 241002,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": 0.0006689015362000283,
+      "three_arm_earlier_minus_later_m": -0.01171267032623291,
+      "recipe_difference_m": -0.012381571862432939
+    },
+    {
+      "walk": "p03/3",
+      "seed": 241002,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": -0.019980375965436004,
+      "three_arm_earlier_minus_later_m": -0.12394541501998901,
+      "recipe_difference_m": -0.10396503905455301
+    },
+    {
+      "walk": "pixel7/1",
+      "seed": 241002,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": -0.01179234044892441,
+      "three_arm_earlier_minus_later_m": -0.08024941171918609,
+      "recipe_difference_m": -0.06845707127026168
+    },
+    {
+      "walk": "pixel7/2",
+      "seed": 241002,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": -0.03255524237950658,
+      "three_arm_earlier_minus_later_m": -0.1956567019224167,
+      "recipe_difference_m": -0.1631014595429101
+    },
+    {
+      "walk": "pixel7/3",
+      "seed": 241002,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": -0.07570693145195628,
+      "three_arm_earlier_minus_later_m": -0.380065066119035,
+      "recipe_difference_m": -0.30435813466707873
+    },
+    {
+      "walk": "pixel7/4",
+      "seed": 241002,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": -0.13688815881808591,
+      "three_arm_earlier_minus_later_m": -0.6660535434881847,
+      "recipe_difference_m": -0.5291653846700988
+    },
+    {
+      "walk": "samsung_a52/2",
+      "seed": 241002,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": 0.0233801007270813,
+      "three_arm_earlier_minus_later_m": -0.05179255207379674,
+      "recipe_difference_m": -0.07517265280087804
+    },
+    {
+      "walk": "samsung_a52/3",
+      "seed": 241002,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": -0.015202891826629372,
+      "three_arm_earlier_minus_later_m": -0.21616829633712786,
+      "recipe_difference_m": -0.2009654045104985
+    },
+    {
+      "walk": "samsung_a52/4",
+      "seed": 241002,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": -0.05430975556373596,
+      "three_arm_earlier_minus_later_m": -0.3894922137260437,
+      "recipe_difference_m": -0.33518245816230774
+    },
+    {
+      "walk": "samsung_a52/1",
+      "seed": 241002,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": -0.012989481290181404,
+      "three_arm_earlier_minus_later_m": -0.06513428688049316,
+      "recipe_difference_m": -0.05214480559031176
+    },
+    {
+      "walk": "oneplus_nord2/1",
+      "seed": 241002,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": -0.010254070162773132,
+      "three_arm_earlier_minus_later_m": -0.02167666277715119,
+      "recipe_difference_m": -0.011422592614378058
+    },
+    {
+      "walk": "oneplus_nord2/2",
+      "seed": 241002,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": -0.033298611640930176,
+      "three_arm_earlier_minus_later_m": -0.12678489685058603,
+      "recipe_difference_m": -0.09348628520965585
+    },
+    {
+      "walk": "oneplus_nord2/3",
+      "seed": 241002,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": -0.03514997235366302,
+      "three_arm_earlier_minus_later_m": -0.04964396996157516,
+      "recipe_difference_m": -0.014493997607912146
+    },
+    {
+      "walk": "oneplus_nord2/4",
+      "seed": 241002,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": -0.0985632191101713,
+      "three_arm_earlier_minus_later_m": -0.18980447699626302,
+      "recipe_difference_m": -0.09124125788609172
+    },
+    {
+      "walk": "p03/1",
+      "seed": 241003,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": -0.012073263883222829,
+      "three_arm_earlier_minus_later_m": -0.01054699762779121,
+      "recipe_difference_m": 0.0015262662554316186
+    },
+    {
+      "walk": "p03/4",
+      "seed": 241003,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": 0.011095549379075642,
+      "three_arm_earlier_minus_later_m": 2.7222292763973144e-05,
+      "recipe_difference_m": -0.011068327086311669
+    },
+    {
+      "walk": "p03/2",
+      "seed": 241003,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": 0.02445884876781035,
+      "three_arm_earlier_minus_later_m": 0.02743772500091124,
+      "recipe_difference_m": 0.002978876233100891
+    },
+    {
+      "walk": "p03/3",
+      "seed": 241003,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": -0.003559097647666931,
+      "three_arm_earlier_minus_later_m": -0.00497489174207022,
+      "recipe_difference_m": -0.0014157940944032887
+    },
+    {
+      "walk": "pixel7/1",
+      "seed": 241003,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": 0.014238810964993132,
+      "three_arm_earlier_minus_later_m": 0.030213270868573838,
+      "recipe_difference_m": 0.015974459903580707
+    },
+    {
+      "walk": "pixel7/2",
+      "seed": 241003,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": 0.04947071274121595,
+      "three_arm_earlier_minus_later_m": 0.07761145134766889,
+      "recipe_difference_m": 0.028140738606452942
+    },
+    {
+      "walk": "pixel7/3",
+      "seed": 241003,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": 0.08017027129729581,
+      "three_arm_earlier_minus_later_m": 0.11487204829851794,
+      "recipe_difference_m": 0.03470177700122212
+    },
+    {
+      "walk": "pixel7/4",
+      "seed": 241003,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": 0.1481981579509899,
+      "three_arm_earlier_minus_later_m": 0.20407143980264664,
+      "recipe_difference_m": 0.05587328185165674
+    },
+    {
+      "walk": "samsung_a52/2",
+      "seed": 241003,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": -0.002371807893116973,
+      "three_arm_earlier_minus_later_m": 0.01927100618680333,
+      "recipe_difference_m": 0.021642814079920303
+    },
+    {
+      "walk": "samsung_a52/3",
+      "seed": 241003,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": 0.06910576820373526,
+      "three_arm_earlier_minus_later_m": 0.10308353900909406,
+      "recipe_difference_m": 0.0339777708053588
+    },
+    {
+      "walk": "samsung_a52/4",
+      "seed": 241003,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": 0.10580164194107056,
+      "three_arm_earlier_minus_later_m": 0.14616021513938904,
+      "recipe_difference_m": 0.04035857319831848
+    },
+    {
+      "walk": "samsung_a52/1",
+      "seed": 241003,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": -0.014283498128255134,
+      "three_arm_earlier_minus_later_m": -0.011802176634470474,
+      "recipe_difference_m": 0.0024813214937846606
+    },
+    {
+      "walk": "oneplus_nord2/1",
+      "seed": 241003,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": 0.001745462417602539,
+      "three_arm_earlier_minus_later_m": -0.003585285374096081,
+      "recipe_difference_m": -0.00533074779169862
+    },
+    {
+      "walk": "oneplus_nord2/2",
+      "seed": 241003,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": 0.026220047473907382,
+      "three_arm_earlier_minus_later_m": 0.03959632813930547,
+      "recipe_difference_m": 0.013376280665398088
+    },
+    {
+      "walk": "oneplus_nord2/3",
+      "seed": 241003,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": -0.005166113376617432,
+      "three_arm_earlier_minus_later_m": -0.02408059154238007,
+      "recipe_difference_m": -0.018914478165762638
+    },
+    {
+      "walk": "oneplus_nord2/4",
+      "seed": 241003,
+      "architecture": "transformer",
+      "continuous_earlier_minus_later_m": -0.02016226450602243,
+      "three_arm_earlier_minus_later_m": -0.06049780547618866,
+      "recipe_difference_m": -0.04033554097016623
+    },
+    {
+      "walk": "p03/1",
+      "seed": 241003,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": 0.035050483310924196,
+      "three_arm_earlier_minus_later_m": 0.02400435244335819,
+      "recipe_difference_m": -0.011046130867566006
+    },
+    {
+      "walk": "p03/4",
+      "seed": 241003,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": 0.12284634368760283,
+      "three_arm_earlier_minus_later_m": -0.03787946701049805,
+      "recipe_difference_m": -0.16072581069810088
+    },
+    {
+      "walk": "p03/2",
+      "seed": 241003,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": 0.08523448308308934,
+      "three_arm_earlier_minus_later_m": 0.0629317528671689,
+      "recipe_difference_m": -0.02230273021592044
+    },
+    {
+      "walk": "p03/3",
+      "seed": 241003,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": 0.12183400491873453,
+      "three_arm_earlier_minus_later_m": 0.05853873987992664,
+      "recipe_difference_m": -0.06329526503880789
+    },
+    {
+      "walk": "pixel7/1",
+      "seed": 241003,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": 0.16558432579040505,
+      "three_arm_earlier_minus_later_m": 0.12178113205092278,
+      "recipe_difference_m": -0.04380319373948227
+    },
+    {
+      "walk": "pixel7/2",
+      "seed": 241003,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": 0.31684253116448735,
+      "three_arm_earlier_minus_later_m": 0.2233224312464399,
+      "recipe_difference_m": -0.09352009991804744
+    },
+    {
+      "walk": "pixel7/3",
+      "seed": 241003,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": 0.48816804587841034,
+      "three_arm_earlier_minus_later_m": 0.31245505809783936,
+      "recipe_difference_m": -0.17571298778057098
+    },
+    {
+      "walk": "pixel7/4",
+      "seed": 241003,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": 0.702809105316798,
+      "three_arm_earlier_minus_later_m": 0.3978514472643533,
+      "recipe_difference_m": -0.3049576580524447
+    },
+    {
+      "walk": "samsung_a52/2",
+      "seed": 241003,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": 0.18743251760800694,
+      "three_arm_earlier_minus_later_m": 0.13722680012385036,
+      "recipe_difference_m": -0.05020571748415659
+    },
+    {
+      "walk": "samsung_a52/3",
+      "seed": 241003,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": 0.3534423828125002,
+      "three_arm_earlier_minus_later_m": 0.23389846086502075,
+      "recipe_difference_m": -0.11954392194747943
+    },
+    {
+      "walk": "samsung_a52/4",
+      "seed": 241003,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": 0.47581711411476135,
+      "three_arm_earlier_minus_later_m": 0.2763590067625046,
+      "recipe_difference_m": -0.19945810735225677
+    },
+    {
+      "walk": "samsung_a52/1",
+      "seed": 241003,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": 0.1028128663698833,
+      "three_arm_earlier_minus_later_m": 0.067412515481313,
+      "recipe_difference_m": -0.0354003508885703
+    },
+    {
+      "walk": "oneplus_nord2/1",
+      "seed": 241003,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": 0.008452119571821903,
+      "three_arm_earlier_minus_later_m": 0.0082811777080809,
+      "recipe_difference_m": -0.00017094186374100317
+    },
+    {
+      "walk": "oneplus_nord2/2",
+      "seed": 241003,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": 0.1318455219268797,
+      "three_arm_earlier_minus_later_m": 0.10283561646938333,
+      "recipe_difference_m": -0.029009905457496377
+    },
+    {
+      "walk": "oneplus_nord2/3",
+      "seed": 241003,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": 0.05182630739663585,
+      "three_arm_earlier_minus_later_m": 0.02675812159265778,
+      "recipe_difference_m": -0.02506818580397807
+    },
+    {
+      "walk": "oneplus_nord2/4",
+      "seed": 241003,
+      "architecture": "bigru",
+      "continuous_earlier_minus_later_m": 0.2653797748260729,
+      "three_arm_earlier_minus_later_m": 0.14426594054431074,
+      "recipe_difference_m": -0.12111383428176214
+    }
+  ],
+  "separate_signed_coverage_evidence": {
+    "s1": {
+      "coverage_equal": 216,
+      "median_error_higher": 114,
+      "pairs": 216,
+      "shifted_below_nominal": 28,
+      "sync_below_nominal": 28,
+      "width_growth_lags_error": 110
+    },
+    "s1_p04": {
+      "coverage_equal": 214,
+      "coverage_lower": 2,
+      "joint_direction_only": 1,
+      "median_error_higher": 114,
+      "pairs": 216,
+      "shifted_below_nominal": 36,
+      "sync_below_nominal": 36,
+      "width_growth_lags_error": 108
+    },
+    "three_block": {
+      "coverage_equal": 192,
+      "median_error_higher": 99,
+      "pairs": 192,
+      "shifted_below_nominal": 28,
+      "sync_below_nominal": 28,
+      "width_growth_lags_error": 98
+    }
+  },
+  "separate_probability_controls": {
+    "P03": {
+      "windows": 31,
+      "s1_p04": {
+        "endpoint": {
+          "coverage": 1.0,
+          "width_m": 26.055559830300382,
+          "median_mae_m": 3.5613860637439854,
+          "interval_score_m": 26.055559830300382
+        },
+        "neural": {
+          "sync": {
+            "continuous_only": {
+              "coverage": 1.0,
+              "width_m": 21.811900481880095,
+              "median_mae_m": 3.8329510952496153,
+              "interval_score_m": 21.811900481880095
+            },
+            "three_arm": {
+              "coverage": 1.0,
+              "width_m": 21.815214139267116,
+              "median_mae_m": 3.8438390442334285,
+              "interval_score_m": 21.815214139267116
+            }
+          },
+          "shifted": {
+            "continuous_only": {
+              "coverage": 1.0,
+              "width_m": 21.863331300788623,
+              "median_mae_m": 3.826417813829659,
+              "interval_score_m": 21.863331300788623
+            },
+            "three_arm": {
+              "coverage": 1.0,
+              "width_m": 21.841857353179904,
+              "median_mae_m": 3.8406384371495306,
+              "interval_score_m": 21.841857353179904
+            }
+          }
+        }
+      },
+      "source_only_knn": {
+        "coverage": 0.6451612903225806,
+        "width_m": 13.688324184250336,
+        "median_mae_m": 9.087018006149286,
+        "interval_score_m": 31.314782695498558
+      }
+    },
+    "ULISS_S2": {
+      "windows": 26,
+      "s1_p04": {
+        "endpoint": {
+          "coverage": 1.0,
+          "width_m": 26.05555983030039,
+          "median_mae_m": 1.5830061099507173,
+          "interval_score_m": 26.05555983030039
+        },
+        "neural": {
+          "sync": {
+            "continuous_only": {
+              "coverage": 1.0,
+              "width_m": 21.82331453466153,
+              "median_mae_m": 2.0511868081808826,
+              "interval_score_m": 21.82331453466153
+            },
+            "three_arm": {
+              "coverage": 1.0,
+              "width_m": 21.87856613573813,
+              "median_mae_m": 1.9918738563041418,
+              "interval_score_m": 21.87856613573813
+            }
+          },
+          "shifted": {
+            "continuous_only": {
+              "coverage": 1.0,
+              "width_m": 21.88971350823029,
+              "median_mae_m": 2.0425652598389936,
+              "interval_score_m": 21.88971350823029
+            },
+            "three_arm": {
+              "coverage": 1.0,
+              "width_m": 21.912786648376105,
+              "median_mae_m": 1.9988741888312738,
+              "interval_score_m": 21.912786648376105
+            }
+          }
+        }
+      },
+      "source_only_knn": {
+        "coverage": 0.8461538461538461,
+        "width_m": 9.911039348516514,
+        "median_mae_m": 5.728000671480772,
+        "interval_score_m": 11.317578886142655
+      }
+    }
+  }
+}
