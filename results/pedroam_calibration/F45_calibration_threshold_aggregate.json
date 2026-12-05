@@ -1,0 +1,40 @@
+{
+  "analysis": "conditional; not newly calibrated or scored",
+  "public_f33_json_sha256": "65f5cc82a95065fc1aac2b593ad6b860a296981fd01fecf9c35e5e74dd1cc4b2",
+  "verified_fits": 12,
+  "existing_s1_mass_strictly_below_old_pad": {
+    "exact": "8/9",
+    "percent": 88.88888888888889
+  },
+  "existing_s1_mass_at_or_below_old_pad": {
+    "exact": "11/12",
+    "percent": 91.66666666666667
+  },
+  "existing_p04_mass_strictly_below_old_pad": {
+    "exact": "11/12",
+    "percent": 91.66666666666667
+  },
+  "p04_exact_tie_mass_known": false,
+  "cap_on_p04_tie_mass": {
+    "exact": "1/12",
+    "percent": 8.333333333333334
+  },
+  "third_block_strict_mass_threshold_for_lower_pad": {
+    "exact": "161/180",
+    "percent": 89.44444444444444
+  },
+  "third_block_inclusive_mass_boundary_for_no_increase_min_max": [
+    {
+      "exact": "47/60",
+      "percent": 78.33333333333333
+    },
+    {
+      "exact": "13/15",
+      "percent": 86.66666666666667
+    }
+  ],
+  "conditional_inclusive_boundary": "13/15 - P04 tie mass",
+  "synthetic_inverse_cdf_checks_passed": 203,
+  "real_third_block_scored": false,
+  "held_out_sets_rescored": false
+}

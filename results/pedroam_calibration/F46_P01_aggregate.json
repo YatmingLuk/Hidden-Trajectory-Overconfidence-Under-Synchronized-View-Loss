@@ -1,0 +1,149 @@
+{
+  "scope": "read-only, no model outcomes; ordinary walks; private aggregate",
+  "frozen_order": [
+    "0421-AM-2026 P01",
+    "0421-PM-2026 P03 only if first fails"
+  ],
+  "archive_bytes": 948985818,
+  "public_code_revision": "e85668041b931d6de3490edcd2bc5f4bec13f5f0",
+  "p01": {
+    "participant_code": "P01",
+    "members": {
+      "phones/P01/gnsslogger/gnss_log_2026_04_21_11_45_42.txt": {
+        "bytes": 76542778,
+        "sha256": "f95aa67f8307cc56bfc437bd7e39957913236e48a00f7068b624601ee7900654"
+      },
+      "phones/P01/sensorlogger/AccelerometerUncalibrated.csv": {
+        "bytes": 35696282,
+        "sha256": "697dc149db76d32f702f06154656ce07a975d8c406e18ac6e62f259bf9999bea"
+      },
+      "reference/P01/trajectory-gt.csv": {
+        "bytes": 534868,
+        "sha256": "920ff8f572023b8605dcfc796b08098ca2e0636730b2379822338703431b4259"
+      }
+    },
+    "native_fix": 3743,
+    "native_uncalaccel": 374831,
+    "clock": {
+      "raw_clock_epochs": 3743,
+      "phone_fix_anchor_abs_ms": [
+        2.647135,
+        5.323502499999998,
+        41.090255
+      ],
+      "motion_relative_to_utc_anchor_residual_abs_ms": [
+        6.4e-05,
+        0.000153,
+        0.00025
+      ],
+      "phone_raw_hardware_vs_app_utc_abs_ms": [
+        43.999993,
+        49.000002,
+        49.000087
+      ]
+    },
+    "reference": {
+      "rows_all": 3740,
+      "methods": {
+        "invalid": 61,
+        "nearest": 3666,
+        "interpolated": 13
+      },
+      "gt_valid_count": 3666,
+      "utc_vs_gpst_abs_ms": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nearest_reference_time_difference_s": [
+        0.04105375,
+        0.04664955,
+        0.0646695
+      ],
+      "reference_interp_span_s": null
+    },
+    "technical_screen": {
+      "common_utc_seconds": 3699.988723,
+      "exact_support": {
+        "attempted": 152,
+        "paired": 126,
+        "earlier_only": 43,
+        "later_only": 41,
+        "both_signs": 42,
+        "mirrored_magnitude": 23,
+        "no_exact_positive_exchange": 23,
+        "phone_endpoint_unavailable_or_short": 1,
+        "no_published_valid_midpoint_bracket": 2
+      },
+      "nearest_unadjusted_separation_m": [
+        7.531852904652398,
+        29.685366544710128,
+        46.116644138859286
+      ],
+      "nearest_pair_count": 3666
+    }
+  },
+  "fused_clock_8_decimals": {
+    "participant_code": "P01",
+    "utc_nearest_pair_count": 8220,
+    "utc_nearest_abs_ms_median_and_p95": [
+      0.5601,
+      91.63021499999998
+    ],
+    "utc_nearest_position_separation_m_median_and_p95": [
+      0.0,
+      0.15340716584869937
+    ],
+    "provider": "flp",
+    "decimal_places": 8,
+    "shared_rounded_coordinate_count": 7331,
+    "unique_same_rounded_gps_coordinate_count": 7329,
+    "unfiltered_cross_app_time_differences": {
+      "n": 7329,
+      "signed_ms_p05_p50_p95": [
+        -0.79016,
+        0.3505,
+        0.9365999999999998
+      ],
+      "absolute_ms_p95_max": [
+        0.9541199999999999,
+        1.7823
+      ]
+    },
+    "same_fix_differences_within_1s": {
+      "n": 7329,
+      "signed_ms_p05_p50_p95": [
+        -0.79016,
+        0.3505,
+        0.9365999999999998
+      ],
+      "absolute_ms_p95_max": [
+        0.9541199999999999,
+        1.7823
+      ]
+    },
+    "sensorlogger_location_minus_motion_median_derived_utc_anchor_ms": 0.0
+  },
+  "gps_clock_8_decimals": {
+    "participant_code": "P01",
+    "utc_nearest_pair_count": 8220,
+    "utc_nearest_abs_ms_median_and_p95": [
+      160.66320000000002,
+      457.62661999999995
+    ],
+    "utc_nearest_position_separation_m_median_and_p95": [
+      3.9005430070578395,
+      19.404324145194405
+    ],
+    "provider": "gps",
+    "decimal_places": 8,
+    "shared_rounded_coordinate_count": 0,
+    "unique_same_rounded_gps_coordinate_count": 0,
+    "unfiltered_cross_app_time_differences": null,
+    "same_fix_differences_within_1s": null,
+    "sensorlogger_location_minus_motion_median_derived_utc_anchor_ms": 0.0
+  },
+  "p03_opened": false,
+  "p02_role_changed": false,
+  "model_scored": false
+}

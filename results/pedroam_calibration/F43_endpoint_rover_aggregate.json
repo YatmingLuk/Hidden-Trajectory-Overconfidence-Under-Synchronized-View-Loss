@@ -1,0 +1,145 @@
+{
+  "scope": "Internal: observed phone-vs-rover endpoint-center difference; no replacement or score change",
+  "n_fixed_windows": 33,
+  "n_oneplus_loss_windows": 4,
+  "n_pixel_loss_windows": 0,
+  "fixed_grid_qualified_independent_endpoint_brackets": 11,
+  "summary_min_median_max": {
+    "fixed_grid": {
+      "both_phone_reference_supported_n": 11,
+      "loss_windows_with_reference_n": 0,
+      "groups": {
+        "oneplus_coverage_loss": {
+          "pixel": {
+            "n": 0
+          },
+          "oneplus": {
+            "n": 0
+          },
+          "paired_oneplus_minus_pixel_along_m_min_median_max": null
+        },
+        "other_windows": {
+          "pixel": {
+            "n": 11,
+            "along_m": [
+              -3.3309141580925323,
+              -1.1178436165381622,
+              -0.03236156145490376
+            ],
+            "magnitude_m": [
+              0.12780220255020328,
+              1.6130672977082015,
+              5.138759479772806
+            ],
+            "start_along_m": [
+              -2.9723195279339025,
+              -1.36634109562775,
+              -0.08476831094438764
+            ],
+            "end_along_m": [
+              -3.8577114064065765,
+              -1.0526072079135582,
+              1.333496900488008
+            ]
+          },
+          "oneplus": {
+            "n": 11,
+            "along_m": [
+              -9.454295485994082,
+              -2.788574228914413,
+              1.6968938710937358
+            ],
+            "magnitude_m": [
+              1.0064694253880884,
+              5.054730287276417,
+              10.732289582981544
+            ],
+            "start_along_m": [
+              -11.622892978827176,
+              -3.675558600858708,
+              2.5899953952586205
+            ],
+            "end_along_m": [
+              -7.285697993160881,
+              -2.646372684019877,
+              0.8037923469288519
+            ]
+          },
+          "paired_oneplus_minus_pixel_along_m_min_median_max": [
+            -6.12338132790155,
+            -1.8859403672765542,
+            2.0400242281219136
+          ]
+        }
+      }
+    },
+    "matched_fix_times": {
+      "both_phone_reference_supported_n": 11,
+      "loss_windows_with_reference_n": 0,
+      "groups": {
+        "oneplus_coverage_loss": {
+          "pixel": {
+            "n": 0
+          },
+          "oneplus": {
+            "n": 0
+          },
+          "paired_oneplus_minus_pixel_along_m_min_median_max": null
+        },
+        "other_windows": {
+          "pixel": {
+            "n": 11,
+            "along_m": [
+              -3.3309141580925323,
+              -1.1163900252541608,
+              -0.03175778087055443
+            ],
+            "magnitude_m": [
+              0.12802850568477292,
+              1.6128804614819872,
+              5.138118502218679
+            ],
+            "start_along_m": [
+              -2.9723195279339025,
+              -1.3648526771239076,
+              -0.08475942727476145
+            ],
+            "end_along_m": [
+              -3.8577114064065765,
+              -1.0511211328917465,
+              1.333496900488008
+            ]
+          },
+          "oneplus": {
+            "n": 11,
+            "along_m": [
+              -9.454295485994082,
+              -2.788574228914413,
+              1.6968938710937358
+            ],
+            "magnitude_m": [
+              1.0064694253880884,
+              5.054730287276417,
+              10.732289582981544
+            ],
+            "start_along_m": [
+              -11.622892978827176,
+              -3.675558600858708,
+              2.5899953952586205
+            ],
+            "end_along_m": [
+              -7.285697993160881,
+              -2.646372684019877,
+              0.8037923469288519
+            ]
+          },
+          "paired_oneplus_minus_pixel_along_m_min_median_max": [
+            -6.12338132790155,
+            -1.8874298575782609,
+            2.0400242281219136
+          ]
+        }
+      }
+    }
+  }
+}

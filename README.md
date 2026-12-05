@@ -3,6 +3,8 @@ Research prototype for the Paired Mask-Shift Diagnostic (PMSD). **This repositor
 
 **[Findings ledger](docs/FINDINGS.md):** what each key result changed, how it motivates the next experiment, and what remains open.
 
+**[Independent calibration and fixed holdout replay (F37–F48)](docs/pedroam_calibration/README.md):** trace how acquisition choice changes calibration and the coverage–width trade-off on measured ordinary walks.
+
 ## Experimental scope
 - Test whether a synchronized, continuous gap changes interval coverage, width, and point error versus a whole auxiliary-mask shift with identical per-view raw-record and occupied-cell budgets.
 - Keep both visible endpoint records and the hidden scoring time fixed; require both views to be masked at the scoring cell. Enumerate all supported signed shifts and weight trips equally within sign. A constrained uniform sparse joint draw is a secondary reference.
