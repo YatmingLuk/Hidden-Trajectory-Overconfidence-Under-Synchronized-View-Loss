@@ -1,0 +1,109 @@
+{
+  "archive_bytes": 4095161822,
+  "downloaded_members_and_tail_bytes": 160039364,
+  "selection": "Largest compressed previously uninspected H5 per handset; six handset strata; not population sampling",
+  "traces": [
+    {
+      "model": "Mate20",
+      "member_sha256": "c775e2941cceb3513e57e331ca6b27d583cb0c5e00793146a14da6e9ee244035",
+      "acc_source_counts": {
+        "Inter": 52195,
+        "Sensor": 3
+      },
+      "finite_native_inertial_rows": 3,
+      "support": {
+        "attempted": 20,
+        "at_least_one_signed_offset": 0,
+        "matched_both_signs": 0,
+        "naturally_missing_target_view": 18,
+        "missing_qualified_reference": 2
+      }
+    },
+    {
+      "model": "Mate30_2",
+      "member_sha256": "e45214f6124bdcb7f16b3409231324a87ce416c3bda11abed23e7c287a8f0c50",
+      "acc_source_counts": {
+        "Inter": 52098
+      },
+      "finite_native_inertial_rows": 0,
+      "support": {
+        "attempted": 20,
+        "at_least_one_signed_offset": 0,
+        "matched_both_signs": 0,
+        "naturally_missing_target_view": 19,
+        "missing_qualified_reference": 1
+      }
+    },
+    {
+      "model": "Mate40E",
+      "member_sha256": "e5793c46db3926ea9900f835b13b1fac88e5fc316b3407ab908dea54739bab82",
+      "acc_source_counts": {
+        "Inter": 51996,
+        "Sensor": 2
+      },
+      "finite_native_inertial_rows": 2,
+      "support": {
+        "attempted": 20,
+        "at_least_one_signed_offset": 0,
+        "matched_both_signs": 0,
+        "no_matched_positive_exchange": 1,
+        "naturally_missing_target_view": 19
+      }
+    },
+    {
+      "model": "Mi8",
+      "member_sha256": "aae6d14afdf348101f29efbde476104c24f76d8fef42a5a89482eee7bf59d1df",
+      "acc_source_counts": {
+        "Inter": 47697,
+        "Sensor": 1
+      },
+      "finite_native_inertial_rows": 1,
+      "support": {
+        "attempted": 18,
+        "at_least_one_signed_offset": 0,
+        "matched_both_signs": 0,
+        "naturally_missing_target_view": 18
+      }
+    },
+    {
+      "model": "Nova9Pro",
+      "member_sha256": "2b2b222106d9167ba52706161dec6de5c70cbe53b7514b227c1e5e784f403f14",
+      "acc_source_counts": {
+        "Inter": 60428,
+        "Sensor": 11
+      },
+      "finite_native_inertial_rows": 11,
+      "support": {
+        "attempted": 23,
+        "at_least_one_signed_offset": 0,
+        "matched_both_signs": 0,
+        "naturally_missing_target_view": 23
+      }
+    },
+    {
+      "model": "Oneplus9r",
+      "member_sha256": "fa6bb3eab7aafab79ecf86577aad412a96b1f0b6c2d8538ea0c5d57579621cc2",
+      "acc_source_counts": {
+        "Inter": 55098
+      },
+      "finite_native_inertial_rows": 0,
+      "support": {
+        "attempted": 21,
+        "at_least_one_signed_offset": 0,
+        "matched_both_signs": 0,
+        "missing_qualified_reference": 21
+      }
+    }
+  ],
+  "distinct_nonempty_participant_tags": 5,
+  "missing_tag_count": 0,
+  "window_totals": {
+    "attempted": 122,
+    "at_least_one_signed_offset": 0,
+    "matched_both_signs": 0,
+    "naturally_missing_target_view": 97,
+    "missing_qualified_reference": 24,
+    "no_matched_positive_exchange": 1
+  },
+  "scope": "No P02 access, reference alignment not newly certified, no calibration, no model scores."
+}
