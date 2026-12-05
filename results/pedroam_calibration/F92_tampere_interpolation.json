@@ -1,0 +1,98 @@
+{
+  "pixel7": {
+    "windows": 6,
+    "point_mae_m": {
+      "endpoints": 1.6622247024906074,
+      "earlier_only": 0.11375438405699094,
+      "later_only": 0.22428530164181826,
+      "both": 0.0338230641360294
+    },
+    "neural_comparison": {
+      "earlier_only": {
+        "same_arm_neural_mae_min_max_m": [
+          1.0534274587665144,
+          2.1091870840570994
+        ],
+        "neural_fits_with_lower_mean_error": 0
+      },
+      "later_only": {
+        "same_arm_neural_mae_min_max_m": [
+          1.0516119584077739,
+          1.9358103201967147
+        ],
+        "neural_fits_with_lower_mean_error": 0
+      },
+      "both": {
+        "same_arm_neural_mae_min_max_m": [
+          1.055843733368483,
+          1.986842118321028
+        ],
+        "neural_fits_with_lower_mean_error": 0
+      }
+    }
+  },
+  "samsung_a52": {
+    "windows": 8,
+    "point_mae_m": {
+      "endpoints": 2.0022637216871315,
+      "earlier_only": 0.1692016810419537,
+      "later_only": 0.2583378600299283,
+      "both": 0.02602944412551082
+    },
+    "neural_comparison": {
+      "earlier_only": {
+        "same_arm_neural_mae_min_max_m": [
+          1.9418887388532777,
+          2.6723801312777042
+        ],
+        "neural_fits_with_lower_mean_error": 0
+      },
+      "later_only": {
+        "same_arm_neural_mae_min_max_m": [
+          1.9309601694917102,
+          2.6997403470608234
+        ],
+        "neural_fits_with_lower_mean_error": 0
+      },
+      "both": {
+        "same_arm_neural_mae_min_max_m": [
+          1.8333493158792873,
+          2.549664617124462
+        ],
+        "neural_fits_with_lower_mean_error": 0
+      }
+    }
+  },
+  "oneplus_nord2": {
+    "windows": 7,
+    "point_mae_m": {
+      "endpoints": 2.4316002435276958,
+      "earlier_only": 0.09733329942644223,
+      "later_only": 0.31059071142749645,
+      "both": 0.015653966690252017
+    },
+    "neural_comparison": {
+      "earlier_only": {
+        "same_arm_neural_mae_min_max_m": [
+          2.454937111728679,
+          4.0584386891911475
+        ],
+        "neural_fits_with_lower_mean_error": 0
+      },
+      "later_only": {
+        "same_arm_neural_mae_min_max_m": [
+          2.3805285486086545,
+          4.067943552385205
+        ],
+        "neural_fits_with_lower_mean_error": 0
+      },
+      "both": {
+        "same_arm_neural_mae_min_max_m": [
+          2.2831311190061676,
+          3.8798552971160176
+        ],
+        "neural_fits_with_lower_mean_error": 0
+      }
+    }
+  }
+}
