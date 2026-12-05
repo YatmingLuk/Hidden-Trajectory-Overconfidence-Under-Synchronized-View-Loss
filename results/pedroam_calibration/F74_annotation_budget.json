@@ -1,0 +1,916 @@
+{
+  "source_sha256": {
+    "F70_optical_scores": "798b14cbabbb31c4ebec767200aa04e63b391a1efd80236e775d510885d469b3",
+    "F71_reference_fusion": "571883e8501638257795a3de04d17c6c4977b9976511cf649473062d4d8b0f50",
+    "F72_fresh_scores": "5455e8d7a613a6aa0dc69ce2863323ecbc2b44eec8ebb2ef1dbdb98cb01b5ee9",
+    "F73_fresh_scores": "2460134cf20833f77a91fa03cdaf07585047ffd298eee560cad53af67349b31a"
+  },
+  "result": {
+    "nominal": {
+      "target_ranges_m": {
+        "F70_F71": [
+          2.5708872709576895,
+          3.68253254494354
+        ],
+        "F72": [
+          0.7014804218548274,
+          2.311173580976062
+        ],
+        "F73": [
+          2.0055834623529067,
+          2.348427163354593
+        ]
+      },
+      "longest_target": "F72",
+      "metrics": {
+        "coverage": {
+          "contrasts": {
+            "sync_minus_earlier": {
+              "episode_contrast_bounds": {
+                "F70_F71": [
+                  -1,
+                  1
+                ],
+                "F72": [
+                  0,
+                  1
+                ],
+                "F73": [
+                  0,
+                  0
+                ]
+              },
+              "mean_contrast_bound": [
+                -0.3333333333333333,
+                0.6666666666666666
+              ],
+              "remaining_width_after_exact_label": {
+                "F70_F71": 0.3333333333333333,
+                "F72": 0.6666666666666666,
+                "F73": 1.0
+              },
+              "strict_sign_possible_after_label": {
+                "F70_F71": [
+                  1
+                ],
+                "F72": [],
+                "F73": []
+              }
+            },
+            "sync_minus_later": {
+              "episode_contrast_bounds": {
+                "F70_F71": [
+                  -1,
+                  1
+                ],
+                "F72": [
+                  -1,
+                  1
+                ],
+                "F73": [
+                  0,
+                  0
+                ]
+              },
+              "mean_contrast_bound": [
+                -0.6666666666666666,
+                0.6666666666666666
+              ],
+              "remaining_width_after_exact_label": {
+                "F70_F71": 0.6666666666666666,
+                "F72": 0.6666666666666666,
+                "F73": 1.3333333333333333
+              },
+              "strict_sign_possible_after_label": {
+                "F70_F71": [],
+                "F72": [],
+                "F73": []
+              }
+            },
+            "earlier_minus_endpoint": {
+              "episode_contrast_bounds": {
+                "F70_F71": [
+                  -1,
+                  1
+                ],
+                "F72": [
+                  0,
+                  1
+                ],
+                "F73": [
+                  0,
+                  0
+                ]
+              },
+              "mean_contrast_bound": [
+                -0.3333333333333333,
+                0.6666666666666666
+              ],
+              "remaining_width_after_exact_label": {
+                "F70_F71": 0.3333333333333333,
+                "F72": 0.6666666666666666,
+                "F73": 1.0
+              },
+              "strict_sign_possible_after_label": {
+                "F70_F71": [
+                  1
+                ],
+                "F72": [],
+                "F73": []
+              }
+            },
+            "later_minus_endpoint": {
+              "episode_contrast_bounds": {
+                "F70_F71": [
+                  -1,
+                  1
+                ],
+                "F72": [
+                  -1,
+                  1
+                ],
+                "F73": [
+                  0,
+                  0
+                ]
+              },
+              "mean_contrast_bound": [
+                -0.6666666666666666,
+                0.6666666666666666
+              ],
+              "remaining_width_after_exact_label": {
+                "F70_F71": 0.6666666666666666,
+                "F72": 0.6666666666666666,
+                "F73": 1.3333333333333333
+              },
+              "strict_sign_possible_after_label": {
+                "F70_F71": [],
+                "F72": [],
+                "F73": []
+              }
+            }
+          },
+          "no_reveal_mean_width": 1.1666666666666665,
+          "each_candidate_mean_width": {
+            "F70_F71": 0.5,
+            "F72": 0.6666666666666666,
+            "F73": 1.1666666666666665
+          },
+          "all_optimal": [
+            "F70_F71"
+          ],
+          "uniform_one_label_expected_width": 0.7777777777777777,
+          "longest_target_one_label_width": 0.6666666666666666,
+          "optimal_mean_width": 0.5
+        },
+        "absolute_point_error": {
+          "contrasts": {
+            "sync_minus_earlier": {
+              "episode_contrast_bounds": {
+                "F70_F71": [
+                  -0.09768452613856349,
+                  0.09768452613856349
+                ],
+                "F72": [
+                  -0.021708679733010605,
+                  0.021708679733010605
+                ],
+                "F73": [
+                  -0.13594014477672944,
+                  0.13594014477672944
+                ]
+              },
+              "mean_contrast_bound": [
+                -0.08511111688276785,
+                0.08511111688276785
+              ],
+              "remaining_width_after_exact_label": {
+                "F70_F71": 0.1050992163398267,
+                "F72": 0.1557497806101953,
+                "F73": 0.07959547058104939
+              },
+              "strict_sign_possible_after_label": {
+                "F70_F71": [],
+                "F72": [],
+                "F73": [
+                  -1,
+                  1
+                ]
+              }
+            },
+            "sync_minus_later": {
+              "episode_contrast_bounds": {
+                "F70_F71": [
+                  -0.07050759629762826,
+                  0.07050759629762826
+                ],
+                "F72": [
+                  -0.047534324652754645,
+                  0.047534324652754645
+                ],
+                "F73": [
+                  -0.16476792058926026,
+                  0.16476792058926026
+                ]
+              },
+              "mean_contrast_bound": [
+                -0.09426994717988106,
+                0.09426994717988106
+              ],
+              "remaining_width_after_exact_label": {
+                "F70_F71": 0.14153483016134327,
+                "F72": 0.15685034459125902,
+                "F73": 0.07869461396692194
+              },
+              "strict_sign_possible_after_label": {
+                "F70_F71": [],
+                "F72": [],
+                "F73": [
+                  -1,
+                  1
+                ]
+              }
+            },
+            "earlier_minus_endpoint": {
+              "episode_contrast_bounds": {
+                "F70_F71": [
+                  -0.08626296664504851,
+                  0.08626296664504851
+                ],
+                "F72": [
+                  -0.028482885839408834,
+                  0.028482885839408834
+                ],
+                "F73": [
+                  -0.0431778452199616,
+                  0.0431778452199616
+                ]
+              },
+              "mean_contrast_bound": [
+                -0.05264123256813965,
+                0.05264123256813965
+              ],
+              "remaining_width_after_exact_label": {
+                "F70_F71": 0.04777382070624695,
+                "F72": 0.08629387457667341,
+                "F73": 0.07649723498963823
+              },
+              "strict_sign_possible_after_label": {
+                "F70_F71": [
+                  -1,
+                  1
+                ],
+                "F72": [],
+                "F73": []
+              }
+            },
+            "later_minus_endpoint": {
+              "episode_contrast_bounds": {
+                "F70_F71": [
+                  -0.059086036804113284,
+                  0.059086036804113284
+                ],
+                "F72": [
+                  -0.09772589022517408,
+                  0.09772589022517408
+                ],
+                "F73": [
+                  -0.014350069407430777,
+                  0.014350069407430777
+                ]
+              },
+              "mean_contrast_bound": [
+                -0.05705399881223938,
+                0.05705399881223938
+              ],
+              "remaining_width_after_exact_label": {
+                "F70_F71": 0.07471730642173657,
+                "F72": 0.04895740414102937,
+                "F73": 0.10454128468619157
+              },
+              "strict_sign_possible_after_label": {
+                "F70_F71": [],
+                "F72": [
+                  -1,
+                  1
+                ],
+                "F73": []
+              }
+            }
+          },
+          "no_reveal_mean_width": 0.14453814772151397,
+          "each_candidate_mean_width": {
+            "F70_F71": 0.09228129340728837,
+            "F72": 0.11196285097978927,
+            "F73": 0.08483215105595028
+          },
+          "all_optimal": [
+            "F73"
+          ],
+          "uniform_one_label_expected_width": 0.09635876514767598,
+          "longest_target_one_label_width": 0.11196285097978927,
+          "optimal_mean_width": 0.08483215105595028
+        },
+        "interval_score": {
+          "contrasts": {
+            "sync_minus_earlier": {
+              "episode_contrast_bounds": {
+                "F70_F71": [
+                  -1.9536905227712698,
+                  0.25874831314802726
+                ],
+                "F72": [
+                  -0.4341735946602121,
+                  0.0
+                ],
+                "F73": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "mean_contrast_bound": [
+                -0.795954705810494,
+                0.08624943771600908
+              ],
+              "remaining_width_after_exact_label": {
+                "F70_F71": 0.14472453155340403,
+                "F72": 0.737479611973099,
+                "F73": 0.882204143526503
+              },
+              "strict_sign_possible_after_label": {
+                "F70_F71": [
+                  -1
+                ],
+                "F72": [
+                  -1
+                ],
+                "F73": []
+              }
+            },
+            "sync_minus_later": {
+              "episode_contrast_bounds": {
+                "F70_F71": [
+                  -1.410151925952566,
+                  0.25874831314802726
+                ],
+                "F72": [
+                  -0.02730812361196655,
+                  0.9506864930550947
+                ],
+                "F73": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "mean_contrast_bound": [
+                -0.4791533498548442,
+                0.4031449354010406
+              ],
+              "remaining_width_after_exact_label": {
+                "F70_F71": 0.3259982055556871,
+                "F72": 0.5563000797001978,
+                "F73": 0.8822982852558848
+              },
+              "strict_sign_possible_after_label": {
+                "F70_F71": [
+                  -1,
+                  1
+                ],
+                "F72": [],
+                "F73": []
+              }
+            },
+            "earlier_minus_endpoint": {
+              "episode_contrast_bounds": {
+                "F70_F71": [
+                  -0.03031712327772773,
+                  1.7252593329009702
+                ],
+                "F72": [
+                  -0.5696577167881767,
+                  0.0
+                ],
+                "F73": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "mean_contrast_bound": [
+                -0.19999161335530147,
+                0.5750864443003234
+              ],
+              "remaining_width_after_exact_label": {
+                "F70_F71": 0.1898859055960589,
+                "F72": 0.585192152059566,
+                "F73": 0.7750780576556249
+              },
+              "strict_sign_possible_after_label": {
+                "F70_F71": [
+                  -1,
+                  1
+                ],
+                "F72": [],
+                "F73": []
+              }
+            },
+            "later_minus_endpoint": {
+              "episode_contrast_bounds": {
+                "F70_F71": [
+                  -0.03031712327772773,
+                  1.1817207360822666
+                ],
+                "F72": [
+                  -1.9545178045034817,
+                  0.02730812361196655
+                ],
+                "F73": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "mean_contrast_bound": [
+                -0.6616116425937365,
+                0.4030096198980777
+              ],
+              "remaining_width_after_exact_label": {
+                "F70_F71": 0.6606086427051494,
+                "F72": 0.40401261978666475,
+                "F73": 1.064621262491814
+              },
+              "strict_sign_possible_after_label": {
+                "F70_F71": [
+                  -1
+                ],
+                "F72": [
+                  -1
+                ],
+                "F73": []
+              }
+            }
+          },
+          "no_reveal_mean_width": 0.9010504372324568,
+          "each_candidate_mean_width": {
+            "F70_F71": 0.33030432135257487,
+            "F72": 0.5707461158798819,
+            "F73": 0.9010504372324567
+          },
+          "all_optimal": [
+            "F70_F71"
+          ],
+          "uniform_one_label_expected_width": 0.6007002914883045,
+          "longest_target_one_label_width": 0.5707461158798819,
+          "optimal_mean_width": 0.33030432135257487
+        }
+      }
+    },
+    "spatial_stress": {
+      "target_ranges_m": {
+        "F70_F71": [
+          2.0296885063540144,
+          3.93253254494354
+        ],
+        "F72": [
+          0.4514804218548274,
+          2.561173580976062
+        ],
+        "F73": [
+          1.750587072750755,
+          2.607973632522829
+        ]
+      },
+      "longest_target": "F72",
+      "metrics": {
+        "coverage": {
+          "contrasts": {
+            "sync_minus_earlier": {
+              "episode_contrast_bounds": {
+                "F70_F71": [
+                  -1,
+                  1
+                ],
+                "F72": [
+                  -1,
+                  1
+                ],
+                "F73": [
+                  -1,
+                  1
+                ]
+              },
+              "mean_contrast_bound": [
+                -1.0,
+                1.0
+              ],
+              "remaining_width_after_exact_label": {
+                "F70_F71": 1.3333333333333333,
+                "F72": 1.3333333333333333,
+                "F73": 1.3333333333333333
+              },
+              "strict_sign_possible_after_label": {
+                "F70_F71": [],
+                "F72": [],
+                "F73": []
+              }
+            },
+            "sync_minus_later": {
+              "episode_contrast_bounds": {
+                "F70_F71": [
+                  -1,
+                  1
+                ],
+                "F72": [
+                  -1,
+                  1
+                ],
+                "F73": [
+                  -1,
+                  1
+                ]
+              },
+              "mean_contrast_bound": [
+                -1.0,
+                1.0
+              ],
+              "remaining_width_after_exact_label": {
+                "F70_F71": 1.3333333333333333,
+                "F72": 1.3333333333333333,
+                "F73": 1.3333333333333333
+              },
+              "strict_sign_possible_after_label": {
+                "F70_F71": [],
+                "F72": [],
+                "F73": []
+              }
+            },
+            "earlier_minus_endpoint": {
+              "episode_contrast_bounds": {
+                "F70_F71": [
+                  -1,
+                  1
+                ],
+                "F72": [
+                  -1,
+                  1
+                ],
+                "F73": [
+                  0,
+                  1
+                ]
+              },
+              "mean_contrast_bound": [
+                -0.6666666666666666,
+                1.0
+              ],
+              "remaining_width_after_exact_label": {
+                "F70_F71": 1.0,
+                "F72": 1.0,
+                "F73": 1.3333333333333333
+              },
+              "strict_sign_possible_after_label": {
+                "F70_F71": [],
+                "F72": [],
+                "F73": []
+              }
+            },
+            "later_minus_endpoint": {
+              "episode_contrast_bounds": {
+                "F70_F71": [
+                  -1,
+                  1
+                ],
+                "F72": [
+                  -1,
+                  1
+                ],
+                "F73": [
+                  0,
+                  1
+                ]
+              },
+              "mean_contrast_bound": [
+                -0.6666666666666666,
+                1.0
+              ],
+              "remaining_width_after_exact_label": {
+                "F70_F71": 1.0,
+                "F72": 1.0,
+                "F73": 1.3333333333333333
+              },
+              "strict_sign_possible_after_label": {
+                "F70_F71": [],
+                "F72": [],
+                "F73": []
+              }
+            }
+          },
+          "no_reveal_mean_width": 1.8333333333333333,
+          "each_candidate_mean_width": {
+            "F70_F71": 1.1666666666666665,
+            "F72": 1.1666666666666665,
+            "F73": 1.3333333333333333
+          },
+          "all_optimal": [
+            "F70_F71",
+            "F72"
+          ],
+          "uniform_one_label_expected_width": 1.222222222222222,
+          "longest_target_one_label_width": 1.1666666666666665,
+          "optimal_mean_width": 1.1666666666666665
+        },
+        "absolute_point_error": {
+          "contrasts": {
+            "sync_minus_earlier": {
+              "episode_contrast_bounds": {
+                "F70_F71": [
+                  -0.09768452613856349,
+                  0.09768452613856349
+                ],
+                "F72": [
+                  -0.021708679733010605,
+                  0.021708679733010605
+                ],
+                "F73": [
+                  -0.13594014477672944,
+                  0.13594014477672944
+                ]
+              },
+              "mean_contrast_bound": [
+                -0.08511111688276785,
+                0.08511111688276785
+              ],
+              "remaining_width_after_exact_label": {
+                "F70_F71": 0.1050992163398267,
+                "F72": 0.1557497806101953,
+                "F73": 0.07959547058104939
+              },
+              "strict_sign_possible_after_label": {
+                "F70_F71": [],
+                "F72": [],
+                "F73": [
+                  -1,
+                  1
+                ]
+              }
+            },
+            "sync_minus_later": {
+              "episode_contrast_bounds": {
+                "F70_F71": [
+                  -0.07050759629762826,
+                  0.07050759629762826
+                ],
+                "F72": [
+                  -0.047534324652754645,
+                  0.047534324652754645
+                ],
+                "F73": [
+                  -0.16476792058926026,
+                  0.16476792058926026
+                ]
+              },
+              "mean_contrast_bound": [
+                -0.09426994717988106,
+                0.09426994717988106
+              ],
+              "remaining_width_after_exact_label": {
+                "F70_F71": 0.14153483016134327,
+                "F72": 0.15685034459125902,
+                "F73": 0.07869461396692194
+              },
+              "strict_sign_possible_after_label": {
+                "F70_F71": [],
+                "F72": [],
+                "F73": [
+                  -1,
+                  1
+                ]
+              }
+            },
+            "earlier_minus_endpoint": {
+              "episode_contrast_bounds": {
+                "F70_F71": [
+                  -0.08626296664504851,
+                  0.08626296664504851
+                ],
+                "F72": [
+                  -0.028482885839408834,
+                  0.028482885839408834
+                ],
+                "F73": [
+                  -0.0431778452199616,
+                  0.0431778452199616
+                ]
+              },
+              "mean_contrast_bound": [
+                -0.05264123256813965,
+                0.05264123256813965
+              ],
+              "remaining_width_after_exact_label": {
+                "F70_F71": 0.04777382070624695,
+                "F72": 0.08629387457667341,
+                "F73": 0.07649723498963823
+              },
+              "strict_sign_possible_after_label": {
+                "F70_F71": [
+                  -1,
+                  1
+                ],
+                "F72": [],
+                "F73": []
+              }
+            },
+            "later_minus_endpoint": {
+              "episode_contrast_bounds": {
+                "F70_F71": [
+                  -0.059086036804113284,
+                  0.059086036804113284
+                ],
+                "F72": [
+                  -0.09772589022517408,
+                  0.09772589022517408
+                ],
+                "F73": [
+                  -0.014350069407430777,
+                  0.014350069407430777
+                ]
+              },
+              "mean_contrast_bound": [
+                -0.05705399881223938,
+                0.05705399881223938
+              ],
+              "remaining_width_after_exact_label": {
+                "F70_F71": 0.07471730642173657,
+                "F72": 0.04895740414102937,
+                "F73": 0.10454128468619157
+              },
+              "strict_sign_possible_after_label": {
+                "F70_F71": [],
+                "F72": [
+                  -1,
+                  1
+                ],
+                "F73": []
+              }
+            }
+          },
+          "no_reveal_mean_width": 0.14453814772151397,
+          "each_candidate_mean_width": {
+            "F70_F71": 0.09228129340728837,
+            "F72": 0.11196285097978927,
+            "F73": 0.08483215105595028
+          },
+          "all_optimal": [
+            "F73"
+          ],
+          "uniform_one_label_expected_width": 0.09635876514767598,
+          "longest_target_one_label_width": 0.11196285097978927,
+          "optimal_mean_width": 0.08483215105595028
+        },
+        "interval_score": {
+          "contrasts": {
+            "sync_minus_earlier": {
+              "episode_contrast_bounds": {
+                "F70_F71": [
+                  -1.9536905227712698,
+                  1.9536905227712698
+                ],
+                "F72": [
+                  -0.4341735946602121,
+                  0.4341735946602121
+                ],
+                "F73": [
+                  -2.0101087237813786,
+                  1.856425367194694
+                ]
+              },
+              "mean_contrast_bound": [
+                -1.4659909470709536,
+                1.4147631615420586
+              ],
+              "remaining_width_after_exact_label": {
+                "F70_F71": 1.5782937600988323,
+                "F72": 2.591305045506204,
+                "F73": 1.591909411620988
+              },
+              "strict_sign_possible_after_label": {
+                "F70_F71": [],
+                "F72": [],
+                "F73": []
+              }
+            },
+            "sync_minus_later": {
+              "episode_contrast_bounds": {
+                "F70_F71": [
+                  -1.4101519259525652,
+                  1.4101519259525652
+                ],
+                "F72": [
+                  -0.9506864930550929,
+                  0.9506864930550947
+                ],
+                "F73": [
+                  -2.586664240031995,
+                  1.856425367194694
+                ]
+              },
+              "mean_contrast_bound": [
+                -1.6491675530132177,
+                1.4057545954007846
+              ],
+              "remaining_width_after_exact_label": {
+                "F70_F71": 2.1148208644456257,
+                "F72": 2.4211311530439397,
+                "F73": 1.5738922793384393
+              },
+              "strict_sign_possible_after_label": {
+                "F70_F71": [],
+                "F72": [],
+                "F73": [
+                  -1
+                ]
+              }
+            },
+            "earlier_minus_endpoint": {
+              "episode_contrast_bounds": {
+                "F70_F71": [
+                  -1.7252593329009702,
+                  1.7252593329009702
+                ],
+                "F72": [
+                  -0.5696577167881767,
+                  0.5696577167881767
+                ],
+                "F73": [
+                  -0.8635569043992319,
+                  0.0
+                ]
+              },
+              "mean_contrast_bound": [
+                -1.052824651362793,
+                0.7649723498963823
+              ],
+              "remaining_width_after_exact_label": {
+                "F70_F71": 0.6676241126585284,
+                "F72": 1.4380251900670575,
+                "F73": 1.5299446997927646
+              },
+              "strict_sign_possible_after_label": {
+                "F70_F71": [
+                  -1,
+                  1
+                ],
+                "F72": [],
+                "F73": []
+              }
+            },
+            "later_minus_endpoint": {
+              "episode_contrast_bounds": {
+                "F70_F71": [
+                  -1.1817207360822657,
+                  1.1817207360822657
+                ],
+                "F72": [
+                  -1.9545178045034817,
+                  1.9545178045034817
+                ],
+                "F73": [
+                  -0.28700138814861553,
+                  0.0
+                ]
+              },
+              "mean_contrast_bound": [
+                -1.1410799762447876,
+                1.0454128468619157
+              ],
+              "remaining_width_after_exact_label": {
+                "F70_F71": 1.3986789990518596,
+                "F72": 0.8834809534377156,
+                "F73": 2.0908256937238314
+              },
+              "strict_sign_possible_after_label": {
+                "F70_F71": [],
+                "F72": [
+                  -1,
+                  1
+                ],
+                "F73": []
+              }
+            }
+          },
+          "no_reveal_mean_width": 2.484991520348223,
+          "each_candidate_mean_width": {
+            "F70_F71": 1.4398544340637114,
+            "F72": 1.833485585513729,
+            "F73": 1.6966430211190058
+          },
+          "all_optimal": [
+            "F70_F71"
+          ],
+          "uniform_one_label_expected_width": 1.656661013565482,
+          "longest_target_one_label_width": 1.833485585513729,
+          "optimal_mean_width": 1.4398544340637114
+        }
+      }
+    }
+  },
+  "audit": "27 constructed positions per scheme and contrast, all three reveal choices; no revealed labels or population claims."
+}
