@@ -19,18 +19,24 @@ STRESS_MS = (-200, -67, 0, 67, 200)
 
 
 def anchor_from_headers(db):
-    return min(ns(x.header) for m in get(db, '/tf') for x in m.transforms
-               if x.header.frame_id == 'world' and x.child_frame_id == 'person_1')
+    frames = {}
+    for m in get(db, '/tf'):
+        for x in m.transforms:
+            if x.header.frame_id == 'world' and x.child_frame_id.startswith('person_'):
+                frames.setdefault(x.child_frame_id, []).append(ns(x.header))
+    assert len(frames) == 1, 'this frozen protocol requires one marker track'
+    frame, ts = next(iter(frames.items()))
+    return min(ts), frame
 
 
-def scan_window(db, anchor, offset):
+def scan_window(db, anchor, offset, camera=2):
     f.T0 = anchor
     f.BG = anchor + 8_000_000_000
     f.CENTER = anchor + offset + 250_000_000 + f.STEP * np.arange(7, dtype=np.int64)
     f.END = int(f.CENTER[-1]) + f.STEP//2
     assert f.END <= f.BG
     native, valid, cells = [], [], []
-    for i,s in enumerate(f.observations(db)):
+    for i,s in enumerate(f.observations(db,camera=camera)):
         if i == 1:
             s = [(t,[g for g in gs if g[0]>=3 and g[1][0]>0]) for t,gs in s]
         groups = [[gs for t,gs in s if c-f.STEP//2 <= t < c+f.STEP//2] for c in f.CENTER]
@@ -76,16 +82,18 @@ def scan_window(db, anchor, offset):
                         axis=axis.tolist(),arms=arms,sync_B=interp(xy[1],W)[0])
 
 
-def lock(db,mode):
-    anchor=anchor_from_headers(db)
+def lock(db,mode,camera=2):
+    anchor, frame=anchor_from_headers(db)
     supports=[]
     # s1: earliest passing short window. s2: center-trim the original F85
     # support by one cell on both sides, retaining the original query instant.
-    offsets=range(0,4_400_000_000,400_000_000) if mode=='s1' else [400_000_000]
+    offsets=range(0,4_400_000_000,400_000_000) if mode!='s2_trim' else [400_000_000]
     for off in offsets:
-        evidence,candidate=scan_window(db,anchor,off)
+        evidence,candidate=scan_window(db,anchor,off,camera=camera)
         supports.append(evidence)
         if candidate:
+            if frame != 'person_1':
+                candidate['reference_frame'] = frame
             return {'supports':supports,'chosen':candidate,'mode':mode}
     return {'supports':supports,'chosen':None,'mode':mode}
 
@@ -95,14 +103,15 @@ def evaluate(db, obj):
     x=obj.get('chosen')
     if not x:
         return f87
-    tracks={'chair':[],'person_1':[]}
+    frame=x.get('reference_frame','person_1')
+    tracks={'chair':[],frame:[]}
     for m in get(db,'/tf'):
         for v in m.transforms:
             if v.header.frame_id=='world' and v.child_frame_id in tracks:
                 tracks[v.child_frame_id].append((ns(v.header),H(v.transform)))
     base=np.stack([y for _,y in tracks['chair']])
     pivot=base[np.argmin(np.linalg.norm(base[:,:3,3]-np.median(base[:,:3,3],axis=0),axis=1))]
-    track=sorted(tracks['person_1'],key=lambda a:a[0])
+    track=sorted(tracks[frame],key=lambda a:a[0])
     ts=np.array([t-x['anchor'] for t,_ in track],dtype=np.int64)
     xy=np.stack([(pivot[:3,:3].T@(tf[:3,3]-pivot[:3,3]))[:2] for _,tf in track])
     y=(xy-x['start'])@x['axis']
@@ -141,7 +150,7 @@ def evaluate(db, obj):
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('stage',choices=['lock','score'])
-    p.add_argument('mode',choices=['s1','s2_trim'])
+    p.add_argument('mode',choices=['s1','s2_trim','s3'])
     p.add_argument('bag',type=Path)
     p.add_argument('private_lock',type=Path)
     p.add_argument('--out',type=Path)

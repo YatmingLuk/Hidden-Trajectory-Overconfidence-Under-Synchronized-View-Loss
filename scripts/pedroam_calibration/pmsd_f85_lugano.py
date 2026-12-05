@@ -16,7 +16,7 @@ CENTER = T0 + 250_000_000 + STEP * np.arange(9, dtype=np.int64)
 END = CENTER[-1] + STEP//2
 BG = T0 + 8_000_000_000
 
-def observations(db):
+def observations(db, camera=2):
     static = {x.child_frame_id:(x.header.frame_id,H(x.transform))
               for m in get(db,'/tf_static') for x in m.transforms}
     def local(name):
@@ -24,10 +24,10 @@ def observations(db):
             return np.eye(4)
         parent, tf = static[name]
         return local(parent) @ tf
-    info = get(db,'/camera_2/depth/camera_info')[0]
+    info = get(db,f'/camera_{camera}/depth/camera_info')[0]
     P = np.array(info.p).reshape(3,4)
     assert np.allclose(P[:,3], 0)
-    i, name = db.execute("SELECT id,type FROM topics WHERE name='/camera_2/depth/image_rect_raw'").fetchone()
+    i, name = db.execute("SELECT id,type FROM topics WHERE name=?",(f"/camera_{camera}/depth/image_rect_raw",)).fetchone()
     def depth_frames():
         for raw, in db.execute('SELECT data FROM messages WHERE topic_id=? ORDER BY timestamp',[i]):
             sec,nano = struct.unpack_from('<iI',raw,4)
