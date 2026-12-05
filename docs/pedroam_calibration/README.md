@@ -1,4 +1,4 @@
-# Independent calibration and fixed-holdout comparisons (F37–F48)
+# Independent calibration and fixed-holdout comparisons (F37–F49)
 
 This release contains English experiment records, grouped numerical results and the available replay scripts. **These are ordinary pedestrian recordings, not sensor measurements on mandatory street transfers.** The [main findings ledger](../FINDINGS.md) traces the scientific decisions. All added blocks affect calibration only; the fitting source, models, masks, original S1 calibration and test roles were preserved.
 
@@ -10,6 +10,7 @@ This release contains English experiment records, grouped numerical results and 
 - [F46: screen P01 before model scoring](F46.md)
 - [F47: freeze the three-block pads](F47.md)
 - [F48: replay all three calibrations on unchanged holdouts](F48.md)
+- [F49: test the two eligible frozen pads on a newly held-out walk](F49.md)
 
 ## Data attribution and use
 

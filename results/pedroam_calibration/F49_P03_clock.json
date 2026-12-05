@@ -1,0 +1,41 @@
+{
+  "participant_code": "P03",
+  "utc_nearest_pair_count": 8256,
+  "utc_nearest_abs_ms_median_and_p95": [
+    0.58445,
+    107.38884999999999
+  ],
+  "utc_nearest_position_separation_m_median_and_p95": [
+    0.0,
+    0.1419391558155349
+  ],
+  "provider": "flp",
+  "decimal_places": 8,
+  "shared_rounded_coordinate_count": 7150,
+  "unique_same_rounded_gps_coordinate_count": 7140,
+  "unfiltered_cross_app_time_differences": {
+    "n": 7140,
+    "signed_ms_p05_p50_p95": [
+      -0.81751,
+      0.3344,
+      0.9340199999999997
+    ],
+    "absolute_ms_p95_max": [
+      0.9555,
+      1.58
+    ]
+  },
+  "same_fix_differences_within_1s": {
+    "n": 7140,
+    "signed_ms_p05_p50_p95": [
+      -0.81751,
+      0.3344,
+      0.9340199999999997
+    ],
+    "absolute_ms_p95_max": [
+      0.9555,
+      1.58
+    ]
+  },
+  "sensorlogger_location_minus_motion_median_derived_utc_anchor_ms": 0.0
+}

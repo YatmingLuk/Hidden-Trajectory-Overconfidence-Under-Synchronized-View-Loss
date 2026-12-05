@@ -1,0 +1,77 @@
+{
+  "participant_code": "P03",
+  "members": {
+    "phones/P03/gnsslogger/gnss_log_2026_04_21_16_13_48.txt": {
+      "bytes": 102323555,
+      "sha256": "796c631114f1baee17b3946d8829d5c113fe1635dc4d445688d7caa7a359286c"
+    },
+    "phones/P03/sensorlogger/AccelerometerUncalibrated.csv": {
+      "bytes": 34999601,
+      "sha256": "a314b2940b8edba35cb49c7666a6031c788c676c51a1620e000bfa9cba0cfb74"
+    },
+    "reference/P03/trajectory-gt.csv": {
+      "bytes": 529817,
+      "sha256": "97ef931462f0ae41e29f7169a460eaa08867aa5a28a75adcb32436e47b37b44b"
+    }
+  },
+  "native_fix": 3662,
+  "native_uncalaccel": 366486,
+  "clock": {
+    "raw_clock_epochs": 3663,
+    "phone_fix_anchor_abs_ms": [
+      2.4316345000000004,
+      49.39501145,
+      53.537433
+    ],
+    "motion_relative_to_utc_anchor_residual_abs_ms": [
+      6.3e-05,
+      0.000153,
+      0.00025
+    ],
+    "phone_raw_hardware_vs_app_utc_abs_ms": [
+      7.999916,
+      13.999977,
+      15.000018
+    ]
+  },
+  "reference": {
+    "rows_all": 3662,
+    "methods": {
+      "invalid": 72,
+      "nearest": 3576,
+      "interpolated": 14
+    },
+    "gt_valid_count": 3576,
+    "utc_vs_gpst_abs_ms": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nearest_reference_time_difference_s": [
+      0.012429349999999999,
+      0.019077975,
+      0.0966012
+    ],
+    "reference_interp_span_s": null
+  },
+  "technical_screen": {
+    "common_utc_seconds": 3651.7156124,
+    "exact_support": {
+      "attempted": 150,
+      "paired": 130,
+      "earlier_only": 27,
+      "later_only": 48,
+      "both_signs": 55,
+      "mirrored_magnitude": 31,
+      "no_exact_positive_exchange": 13,
+      "no_published_valid_midpoint_bracket": 5,
+      "phone_endpoint_unavailable_or_short": 2
+    },
+    "nearest_unadjusted_separation_m": [
+      7.779750719890524,
+      22.971753175218662,
+      34.934891874892195
+    ],
+    "nearest_pair_count": 3576
+  }
+}
