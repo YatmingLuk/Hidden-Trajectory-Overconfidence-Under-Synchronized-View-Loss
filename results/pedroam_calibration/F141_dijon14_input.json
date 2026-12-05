@@ -1,0 +1,240 @@
+{
+  "RGBD_filename_time_span_s": 319.453,
+  "RGBD_shared_filename_timestamps": 8579,
+  "archive_reference_released": false,
+  "context_cut_mps": 1.5144849474479147,
+  "coordinate_change_sensitivity": {
+    "adjacent_repeated_coordinate_fixes": 2291,
+    "gps_conflicting_timestamps": 0,
+    "gps_gap_max_ms": 2200,
+    "gps_gap_p50_ms": 300.0,
+    "imu_rows": 31869,
+    "input_eligible_contexts": [
+      5,
+      6
+    ],
+    "input_eligible_windows": [
+      {
+        "chord_speed_mps": 1.914343487749619,
+        "context": 1,
+        "nearest_RGBD_frame_to_query_ms": 17.0,
+        "shift_cells": 3,
+        "start_after_shared_data_s": 30.245
+      },
+      {
+        "chord_speed_mps": 1.433117122507631,
+        "context": 0,
+        "nearest_RGBD_frame_to_query_ms": 4.0,
+        "shift_cells": 4,
+        "start_after_shared_data_s": 54.245
+      },
+      {
+        "chord_speed_mps": 1.3802713862089844,
+        "context": 0,
+        "nearest_RGBD_frame_to_query_ms": 10.0,
+        "shift_cells": 2,
+        "start_after_shared_data_s": 78.245
+      },
+      {
+        "chord_speed_mps": 1.4023153886974897,
+        "context": 0,
+        "nearest_RGBD_frame_to_query_ms": 7.0,
+        "shift_cells": 1,
+        "start_after_shared_data_s": 102.245
+      },
+      {
+        "chord_speed_mps": 1.2468368177816982,
+        "context": 0,
+        "nearest_RGBD_frame_to_query_ms": 16.0,
+        "shift_cells": 1,
+        "start_after_shared_data_s": 126.245
+      },
+      {
+        "chord_speed_mps": 1.1844879568621123,
+        "context": 0,
+        "nearest_RGBD_frame_to_query_ms": 9.0,
+        "shift_cells": 4,
+        "start_after_shared_data_s": 150.245
+      },
+      {
+        "chord_speed_mps": 1.8541324829900285,
+        "context": 1,
+        "nearest_RGBD_frame_to_query_ms": 11.0,
+        "shift_cells": 4,
+        "start_after_shared_data_s": 174.245
+      },
+      {
+        "chord_speed_mps": 1.8600045412959547,
+        "context": 1,
+        "nearest_RGBD_frame_to_query_ms": 18.0,
+        "shift_cells": 4,
+        "start_after_shared_data_s": 198.245
+      },
+      {
+        "chord_speed_mps": 1.8706746714931566,
+        "context": 1,
+        "nearest_RGBD_frame_to_query_ms": 12.0,
+        "shift_cells": 1,
+        "start_after_shared_data_s": 222.245
+      },
+      {
+        "chord_speed_mps": 1.679163473602591,
+        "context": 1,
+        "nearest_RGBD_frame_to_query_ms": 10.0,
+        "shift_cells": 1,
+        "start_after_shared_data_s": 246.245
+      },
+      {
+        "chord_speed_mps": 1.7613680275195158,
+        "context": 1,
+        "nearest_RGBD_frame_to_query_ms": 8.0,
+        "shift_cells": 1,
+        "start_after_shared_data_s": 270.245
+      }
+    ],
+    "pre_sensitivity_gps_times": 3187,
+    "shared_input_span_s": 318.145,
+    "unique_gps_fixes": 896,
+    "unique_imu_times": 31869,
+    "window_counts": {
+      "both_native_endpoints": 11,
+      "candidate": 11,
+      "gps_timestamp_rows": 3187
+    }
+  },
+  "decoded_only_timestamps": 0,
+  "doi": "10.7910/DVN/UYFPKM",
+  "input": {
+    "adjacent_repeated_coordinate_fixes": 2291,
+    "gps_conflicting_timestamps": 0,
+    "gps_gap_max_ms": 100,
+    "gps_gap_p50_ms": 100.0,
+    "imu_rows": 31869,
+    "input_eligible_contexts": [
+      5,
+      7
+    ],
+    "input_eligible_windows": [
+      {
+        "chord_speed_mps": 1.8706746715081126,
+        "context": 1,
+        "nearest_RGBD_frame_to_query_ms": 17.0,
+        "shift_cells": 3,
+        "start_after_shared_data_s": 30.245
+      },
+      {
+        "chord_speed_mps": 1.464966881286806,
+        "context": 0,
+        "nearest_RGBD_frame_to_query_ms": 4.0,
+        "shift_cells": 4,
+        "start_after_shared_data_s": 54.245
+      },
+      {
+        "chord_speed_mps": 1.3802713862089844,
+        "context": 0,
+        "nearest_RGBD_frame_to_query_ms": 10.0,
+        "shift_cells": 2,
+        "start_after_shared_data_s": 78.245
+      },
+      {
+        "chord_speed_mps": 1.4023153886974897,
+        "context": 0,
+        "nearest_RGBD_frame_to_query_ms": 7.0,
+        "shift_cells": 1,
+        "start_after_shared_data_s": 102.245
+      },
+      {
+        "chord_speed_mps": 1.2468368177816982,
+        "context": 0,
+        "nearest_RGBD_frame_to_query_ms": 16.0,
+        "shift_cells": 1,
+        "start_after_shared_data_s": 126.245
+      },
+      {
+        "chord_speed_mps": 1.1844879568621123,
+        "context": 0,
+        "nearest_RGBD_frame_to_query_ms": 9.0,
+        "shift_cells": 4,
+        "start_after_shared_data_s": 150.245
+      },
+      {
+        "chord_speed_mps": 1.8541324829900285,
+        "context": 1,
+        "nearest_RGBD_frame_to_query_ms": 11.0,
+        "shift_cells": 4,
+        "start_after_shared_data_s": 174.245
+      },
+      {
+        "chord_speed_mps": 1.8600045412959547,
+        "context": 1,
+        "nearest_RGBD_frame_to_query_ms": 18.0,
+        "shift_cells": 4,
+        "start_after_shared_data_s": 198.245
+      },
+      {
+        "chord_speed_mps": 1.8706746714931566,
+        "context": 1,
+        "nearest_RGBD_frame_to_query_ms": 12.0,
+        "shift_cells": 1,
+        "start_after_shared_data_s": 222.245
+      },
+      {
+        "chord_speed_mps": 1.6357776703585307,
+        "context": 1,
+        "nearest_RGBD_frame_to_query_ms": 10.0,
+        "shift_cells": 1,
+        "start_after_shared_data_s": 246.245
+      },
+      {
+        "chord_speed_mps": 1.8041133733508385,
+        "context": 1,
+        "nearest_RGBD_frame_to_query_ms": 8.0,
+        "shift_cells": 1,
+        "start_after_shared_data_s": 270.245
+      },
+      {
+        "chord_speed_mps": 1.6267731389407472,
+        "context": 1,
+        "nearest_RGBD_frame_to_query_ms": 11.0,
+        "shift_cells": 1,
+        "start_after_shared_data_s": 294.245
+      }
+    ],
+    "pre_sensitivity_gps_times": 3187,
+    "shared_input_span_s": 318.545,
+    "unique_gps_fixes": 3187,
+    "unique_imu_times": 31869,
+    "window_counts": {
+      "both_native_endpoints": 12,
+      "candidate": 12,
+      "gps_timestamp_rows": 3187
+    }
+  },
+  "member_sha256": {
+    "GPSData.txt": "58e317366697ed15b0526e1052937f21327cf6f89da756546f6ea7a29d358962",
+    "IMUData_raw_sensor_44_bytes.txt": "1672abdadfa425ab5d7a4c7d8519b25df065d3b6adf7dcf5a8902bf97eb8a0a5",
+    "IMUDatafilter.txt": "7e132c5f3797cb7bf33a1f7a95a0a1384fe560d18b4faa0d7361c227ccdadaa6",
+    "readme-imu.txt": "87cb74d908d1258ec70c4299aa3cec260ba97694e1ac0b06b19a5b98a36b7aca"
+  },
+  "nominal_duration_ceiling": {
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0,
+    "7": 0,
+    "8": 0,
+    "9": 0,
+    "10": 0,
+    "11": 0,
+    "12": 6,
+    "13": 8,
+    "14": 10,
+    "15": 7,
+    "16": 11
+  },
+  "probability_scores_computed": false,
+  "raw_decoded_timestamp_intersection": 31868,
+  "raw_only_timestamps": 1,
+  "reference_coordinates_read": false,
+  "scene": 14
+}

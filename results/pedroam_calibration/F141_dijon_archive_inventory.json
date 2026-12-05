@@ -1,0 +1,143 @@
+{
+  "10": {
+    "entries": 2423,
+    "metadata_range_sha256": {
+      "dijon-first.bin": "8ce2876cb1b866467e89cc9999b97518efab399f176cfb710d9d7b14d924e49f",
+      "dijon-tail.bin": "82e13287edc4e1cbacf0bb6998bd9b138d49940244ca589ef455e6ec95c67398"
+    },
+    "nonimage_text_members": [
+      [
+        "10/Labels/classes.txt",
+        303
+      ],
+      [
+        "10/Others/GPSData.txt",
+        9791
+      ],
+      [
+        "10/Others/IMUDatafilter.txt",
+        382023
+      ],
+      [
+        "10/Others/IMUData_raw_sensor_44_bytes.txt",
+        454159
+      ],
+      [
+        "10/Others/readme-imu.txt",
+        244
+      ]
+    ],
+    "sparse_logical_size_bytes": 1319673592,
+    "suffix_counts": {
+      "(none)": 5,
+      ".mkv": 1,
+      ".png": 1608,
+      ".txt": 5,
+      ".xml": 804
+    }
+  },
+  "14": {
+    "additional_verified_ranges": [
+      "previous_last_bytes 6638491 d3bb11ec51820deae89c5c358c5330dfe2dc7d79615acae8ea3588f9de79c787",
+      "0 25165824 c790f4b08af1dfc10e1926a38afea59113931880fa5f650b5ca0b298a762cb87",
+      "25165824 25165824 c636b4e2d52c49835ee4101ac76db22cf33ce9a5d646d1027cd1af6f29a5fdaf",
+      "50331648 25165824 ec97486bca9bff71e058fcc7e5782b0ca3694dfef087a67edeeb3ed454668551",
+      "75497472 25165824 f697fc01ddac2c903fdec2d45796b0a1b35386139c5356ab8b01945427cf3ac9",
+      "100663296 25165824 e0e02e783a61d3a8c88d86195595b4c0fb7c802011506e7c7b6d9087ec581a12",
+      "125829120 25165824 937c50232a7af966f11cac6b42595076d675db9c83247b904e4b935aafeb0377",
+      "150994944 25165824 21d19b676aa3295858ba8eb471e5418460ac7a4b7c098576c9c9e88f74e38576",
+      "176160768 25165824 8d504d7c1652b4d956d634823225e270053727f8b4b709619e6e52016fed59c9",
+      "201326592 25165824 5c3ce9aafcb2edde234288b2aa400f19e22441b44af6cb513e6a9abb738a8ede",
+      "226492416 25165824 550442693bad482748207b59072750d02bcf7d170fe52d49f3c76d3d05c5c683",
+      "251658240 16167667 6fa313fb03fb4016255aac7756d13c7e1bb63c17a742fce2abe94134b21779d1",
+      "complete 267825907"
+    ],
+    "entries": 25748,
+    "metadata_range_sha256": {
+      "D14-head.bin": "f33624127eb17043a99e57ffcb381bb616e6efd91b3501b932cba68e829a0974",
+      "D14-tail.bin": "92ea63708b3bc70bd33b1bf31dc48fb7ea3cf8e3190c293a597e34515be9951b"
+    },
+    "nonimage_text_members": [
+      [
+        "14/Labels/classes.txt",
+        303
+      ],
+      [
+        "14/Others/GPSData.txt",
+        103246
+      ],
+      [
+        "14/Others/IMUDatafilter.txt",
+        4159953
+      ],
+      [
+        "14/Others/IMUData_raw_sensor_44_bytes.txt",
+        4989643
+      ],
+      [
+        "14/Others/readme-imu.txt",
+        244
+      ]
+    ],
+    "sparse_logical_size_bytes": 14740271859,
+    "suffix_counts": {
+      "(none)": 5,
+      ".mkv": 1,
+      ".png": 17158,
+      ".txt": 5,
+      ".xml": 8579
+    }
+  },
+  "16": {
+    "additional_verified_ranges": [
+      "454788992 25165824 b70f1437c03b82cd58b4a0ad4eb3fc595aa039494cd253b7b8f7084ac1b3e650",
+      "479954816 25165824 2e4c0ecbf6d514427995b7b9a6686913daa9f1f51e3b8036a41e4ca6e788f762",
+      "505120640 25165824 b9e6cd9429816d8282e4beb3fcf44abb2856f392c975622f624d87812cb77f3a",
+      "530286464 25165824 433ecd0c42a9d5bdd31a4e1b70dd42dc251639fcfaa23f843efd127688f0f38a",
+      "555452288 25165824 5f52a826da385bed1a850aa9e8d067413017c26585ae66d8f57a33793516927a",
+      "580618112 25165824 b159e05f3c72b044d76b8ba72eaae8740275f7e340b269c75a67e590025ae3ba",
+      "605783936 25165824 b2badd84792c912c211d0f4b181f53fb22cb8948d17617e299af210e8103e8c5",
+      "630949760 25165824 35d1cd4c4cd27db90fa6ce554dfe6796b999a12f13dfa7428587de5d943abcd8",
+      "656115584 25165824 8a4eac190311affd31c05fcce77add9a9a069fcf4b4bdf9f5a16cf8c56667b25",
+      "681281408 25165824 0e5006efb8f15cb3e64aea7d99c098d03e9e99129bf3b7327c7a5bf92c6b51a9",
+      "706447232 25165824 7578ec3b9344b86ae7084d61f8f4417c9b7d09f9cf494d6920b9da7fdd6a88fc",
+      "731613056 6526093 4c881022b9fd3450e587727adf02a3743d26181312b8233a76df44968b35266b",
+      "complete 283350157"
+    ],
+    "entries": 28043,
+    "metadata_range_sha256": {
+      "D16-head.bin": "391a17506f2511cdd7437f74ec5424c3cfd4831db4620414946a45c32e636e25",
+      "D16-tail.bin": "f9cb7867633962a971562a8b3667d19a70d8157d0ea55f4a6d2b17cbea5e041a"
+    },
+    "nonimage_text_members": [
+      [
+        "16/Labels/classes.txt",
+        303
+      ],
+      [
+        "16/Others/GPSData.txt",
+        113309
+      ],
+      [
+        "16/Others/IMUData.txt",
+        4577437
+      ],
+      [
+        "16/Others/IMUData_raw_sensor_44_bytes.txt",
+        5443470
+      ],
+      [
+        "16/Others/readme-imu.txt",
+        244
+      ]
+    ],
+    "sparse_logical_size_bytes": 15210585101,
+    "suffix_counts": {
+      "(none)": 5,
+      ".mkv": 1,
+      ".png": 18688,
+      ".txt": 5,
+      ".xml": 9344
+    }
+  }
+}

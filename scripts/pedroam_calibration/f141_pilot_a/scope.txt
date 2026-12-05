@@ -1,0 +1,14 @@
+F141 outcome-blind input-first check. Harvard Dataverse uB-VisioGeoloc release
+1.1. Table 3 gives nominal durations. Take ceiling on available absolute start
+grid from frozen F134 settling and 24 s disjoint windows; sessions are never
+concatenated. Only real scenes 14 and 16 can nominally support five windows
+per context under the frozen 30 s initial exclusion. Inspect member inventory
+for both. Analyze scene 16 raw GPS/acceleration first because it has the
+largest published duration, without midpoint or reference geometry. Scene
+10 is a short archive metadata control, not a selection competitor. No
+reference scoring on this instrumented, not natural-handheld, source;
+potential RGB-D-only reconstruction would be a separate reference task and
+cannot ingest the GPS/IMU input measurements (including hidden values). Scope
+does not reopen a prior accepted test or Pilot B, or change frozen weights,
+contexts, settling, gap, or window rules. Input screen only is an upper
+bound until same-take independent reference and provenance are established.
