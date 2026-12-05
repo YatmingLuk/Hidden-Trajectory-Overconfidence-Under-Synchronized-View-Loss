@@ -1,0 +1,2060 @@
+{
+  "archive_md5": "e2d7c6101e9565d857abf228d52c93f4",
+  "archive_sha256": "120049c79f0e75bb8de5cb01ce50e299b7b0c29e5b75bad7d88655bd167f2d77",
+  "extensions": {
+    ".cal": 5,
+    ".csv": 3,
+    ".est": 2,
+    ".kml": 8,
+    ".m": 9,
+    ".pdf": 25,
+    ".tra": 18,
+    ".txt": 85
+  },
+  "field_counts_by_tag": {
+    "ACCE": {
+      "7": 1319290
+    },
+    "AHRS": {
+      "10": 1319290
+    },
+    "BLE4": {
+      "8": 140473
+    },
+    "GNSR": {
+      "38": 87119
+    },
+    "GNSS": {
+      "11": 18146
+    },
+    "GYRO": {
+      "7": 1995291
+    },
+    "LIGH": {
+      "5": 153512
+    },
+    "MAGN": {
+      "7": 1357261
+    },
+    "MAGU": {
+      "10": 1357260
+    },
+    "POSI": {
+      "7": 894
+    },
+    "PRES": {
+      "5": 415746
+    },
+    "PROX": {
+      "5": 10
+    },
+    "SOUN": {
+      "5": 54438
+    },
+    "STEP": {
+      "4": 29570
+    },
+    "WIFI": {
+      "7": 431844
+    }
+  },
+  "files": 155,
+  "files_by_tag": {
+    "ACCE": 76,
+    "AHRS": 76,
+    "BLE4": 75,
+    "GNSR": 38,
+    "GNSS": 23,
+    "GYRO": 76,
+    "LIGH": 76,
+    "MAGN": 76,
+    "MAGU": 76,
+    "POSI": 74,
+    "PRES": 76,
+    "PROX": 4,
+    "SOUN": 76,
+    "STEP": 76,
+    "WIFI": 76
+  },
+  "log_count": 76,
+  "logs": {
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial21_session01_SA52.txt": {
+      "bytes": 5903779,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "09c0a2d7b0d03a92b5f20a3dc3c243db6719df4b6dfbbfbf8665251544bf1421",
+      "tags": {
+        "ACCE": 14393,
+        "AHRS": 14393,
+        "BLE4": 2792,
+        "GYRO": 28789,
+        "LIGH": 1596,
+        "MAGN": 14393,
+        "MAGU": 14393,
+        "POSI": 10,
+        "PRES": 1600,
+        "SOUN": 580,
+        "STEP": 246,
+        "WIFI": 1547
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial21_session01_SG24.txt": {
+      "bytes": 6415142,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "02afc8292a2985356ed7f936b7bb9d902dc9f6a60a8a9df1e9d8907916fbceb8",
+      "tags": {
+        "ACCE": 13713,
+        "AHRS": 13713,
+        "BLE4": 2818,
+        "GNSR": 2947,
+        "GNSS": 165,
+        "GYRO": 13713,
+        "LIGH": 1614,
+        "MAGN": 14521,
+        "MAGU": 14521,
+        "POSI": 10,
+        "PRES": 7261,
+        "SOUN": 581,
+        "STEP": 113,
+        "WIFI": 2914
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial21_session02_SA52.txt": {
+      "bytes": 5741714,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "28b45b73ace3cfc73e59af143e5a17904cb9c886d44eacc2bd4d4f9b9f14eb2e",
+      "tags": {
+        "ACCE": 13918,
+        "AHRS": 13918,
+        "BLE4": 2677,
+        "GYRO": 27839,
+        "LIGH": 1543,
+        "MAGN": 13918,
+        "MAGU": 13918,
+        "POSI": 10,
+        "PRES": 1546,
+        "SOUN": 562,
+        "STEP": 270,
+        "WIFI": 1655
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial21_session02_SG24.txt": {
+      "bytes": 6230911,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "6aea9b0d9417a3ef8569edb86e00302a1bf85c2193fb3791dc37b28786474bae",
+      "tags": {
+        "ACCE": 13237,
+        "AHRS": 13237,
+        "BLE4": 2923,
+        "GNSR": 2897,
+        "GNSS": 477,
+        "GYRO": 13237,
+        "LIGH": 1564,
+        "MAGN": 14017,
+        "MAGU": 14017,
+        "POSI": 10,
+        "PRES": 7009,
+        "SOUN": 560,
+        "STEP": 156,
+        "WIFI": 2765
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial22_session01_SA52.txt": {
+      "bytes": 4044973,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "6a59c64c932b90eb2049e47172f0398f328f4ac3af9fc736bb2588ca8b5e50e6",
+      "tags": {
+        "ACCE": 10238,
+        "AHRS": 10238,
+        "BLE4": 291,
+        "GYRO": 20477,
+        "LIGH": 1137,
+        "MAGN": 10239,
+        "MAGU": 10239,
+        "POSI": 6,
+        "PRES": 1138,
+        "SOUN": 414,
+        "STEP": 187,
+        "WIFI": 1240
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial22_session01_SG24.txt": {
+      "bytes": 3740173,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "164c0f8db99d088b6d060275a70790acf0a8e1bf0f28cf1f7f13be495025bfbd",
+      "tags": {
+        "ACCE": 9820,
+        "AHRS": 9820,
+        "BLE4": 338,
+        "GNSR": 72,
+        "GYRO": 9820,
+        "LIGH": 1125,
+        "MAGN": 10399,
+        "MAGU": 10399,
+        "POSI": 6,
+        "PRES": 5199,
+        "SOUN": 415,
+        "STEP": 124,
+        "WIFI": 2203
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial22_session02_SA52.txt": {
+      "bytes": 4122067,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "69f01c2a8f9af201ed3a0ad1bba35bcd118725312cb5934dc413a10f9cbe781c",
+      "tags": {
+        "ACCE": 10415,
+        "AHRS": 10415,
+        "BLE4": 317,
+        "GYRO": 20831,
+        "LIGH": 1158,
+        "MAGN": 10415,
+        "MAGU": 10415,
+        "POSI": 6,
+        "PRES": 1158,
+        "SOUN": 420,
+        "STEP": 210,
+        "WIFI": 1230
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial22_session02_SG24.txt": {
+      "bytes": 3726933,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "b1eed1466586d5972ddea64bce179f5e6abdc437a594f6af8956dea65239e5e0",
+      "tags": {
+        "ACCE": 9907,
+        "AHRS": 9906,
+        "BLE4": 313,
+        "GNSR": 21,
+        "GYRO": 9907,
+        "LIGH": 1197,
+        "MAGN": 10491,
+        "MAGU": 10491,
+        "POSI": 6,
+        "PRES": 5246,
+        "SOUN": 419,
+        "STEP": 147,
+        "WIFI": 2292
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial23_session01_SA52.txt": {
+      "bytes": 2907956,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "9991fb27bf8bed97adfab25f72978c5b3e44843c5c0925d165e79d1de016122b",
+      "tags": {
+        "ACCE": 6983,
+        "AHRS": 6983,
+        "BLE4": 1694,
+        "GYRO": 13967,
+        "LIGH": 776,
+        "MAGN": 6983,
+        "MAGU": 6983,
+        "POSI": 7,
+        "PRES": 776,
+        "SOUN": 282,
+        "STEP": 153,
+        "WIFI": 1061
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial23_session01_SG24.txt": {
+      "bytes": 2676482,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "75d6e276658c4c8e2ac3a5181f4212a61bd530e7ea3152298d644e05a4011914",
+      "tags": {
+        "ACCE": 6646,
+        "AHRS": 6646,
+        "BLE4": 1978,
+        "GNSR": 10,
+        "GYRO": 6645,
+        "LIGH": 641,
+        "MAGN": 7039,
+        "MAGU": 7039,
+        "POSI": 7,
+        "PRES": 3519,
+        "SOUN": 281,
+        "STEP": 89,
+        "WIFI": 1875
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial23_session02_SA52.txt": {
+      "bytes": 2736494,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "777fc66f288b61de8096d956d23fcf8c5413dd0c52dc763dde2623b043b8f576",
+      "tags": {
+        "ACCE": 6920,
+        "AHRS": 6920,
+        "GYRO": 13842,
+        "LIGH": 769,
+        "MAGN": 6921,
+        "MAGU": 6921,
+        "POSI": 7,
+        "PRES": 769,
+        "SOUN": 279,
+        "STEP": 177,
+        "WIFI": 1113
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial23_session02_SG24.txt": {
+      "bytes": 2634677,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "f92a7c22654d7f956b6b8ad936ce5745a772daedbce24ff7438540f1109f00b5",
+      "tags": {
+        "ACCE": 6619,
+        "AHRS": 6619,
+        "BLE4": 1764,
+        "GNSR": 10,
+        "GYRO": 6619,
+        "LIGH": 640,
+        "MAGN": 7010,
+        "MAGU": 7010,
+        "POSI": 7,
+        "PRES": 3504,
+        "SOUN": 280,
+        "STEP": 98,
+        "WIFI": 1813
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial24_session01_SA52.txt": {
+      "bytes": 2735174,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "995e6cc8d3a2358db8951e7bd7eb4c66d66436818a9b0748d174c13882238a66",
+      "tags": {
+        "ACCE": 6785,
+        "AHRS": 6785,
+        "BLE4": 400,
+        "GYRO": 13568,
+        "LIGH": 754,
+        "MAGN": 6785,
+        "MAGU": 6785,
+        "POSI": 7,
+        "PRES": 754,
+        "SOUN": 273,
+        "STEP": 156,
+        "WIFI": 1444
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial24_session01_SG24.txt": {
+      "bytes": 2514185,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "980acc4c581471edc665699367fbc7794926b041f34a9f671728b633d6e42c11",
+      "tags": {
+        "ACCE": 6502,
+        "AHRS": 6502,
+        "BLE4": 469,
+        "GNSR": 36,
+        "GYRO": 6502,
+        "LIGH": 802,
+        "MAGN": 6886,
+        "MAGU": 6886,
+        "POSI": 7,
+        "PRES": 3443,
+        "SOUN": 275,
+        "STEP": 93,
+        "WIFI": 2171
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial24_session02_SA52.txt": {
+      "bytes": 2748522,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "aa8e2c1ff6c2fd621e7cf2a74f2021836064cc95d38d4157a69ce4ec3b29527d",
+      "tags": {
+        "ACCE": 6826,
+        "AHRS": 6826,
+        "BLE4": 411,
+        "GYRO": 13647,
+        "LIGH": 758,
+        "MAGN": 6826,
+        "MAGU": 6826,
+        "POSI": 7,
+        "PRES": 758,
+        "SOUN": 275,
+        "STEP": 191,
+        "WIFI": 1454
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial24_session02_SG24.txt": {
+      "bytes": 2518225,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "cb9c97d9972b73f4d251980ec39fc9820bd3e8c474c21411eb691587685209c1",
+      "tags": {
+        "ACCE": 6499,
+        "AHRS": 6498,
+        "BLE4": 324,
+        "GNSR": 17,
+        "GYRO": 6499,
+        "LIGH": 819,
+        "MAGN": 6883,
+        "MAGU": 6883,
+        "POSI": 7,
+        "PRES": 3442,
+        "SOUN": 275,
+        "STEP": 107,
+        "WIFI": 2230
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial25_session01_SA52.txt": {
+      "bytes": 3767040,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "c297dd663058732ed199ce040ce8700a26cf8bc78e4bd3b50b9dd38e07cb293d",
+      "tags": {
+        "ACCE": 8943,
+        "AHRS": 8943,
+        "BLE4": 2305,
+        "GYRO": 17888,
+        "LIGH": 994,
+        "MAGN": 8943,
+        "MAGU": 8943,
+        "POSI": 7,
+        "PRES": 994,
+        "SOUN": 360,
+        "STEP": 235,
+        "WIFI": 1672
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial25_session01_SG24.txt": {
+      "bytes": 3501890,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "41e48e5ee8af002c4bd83379cf01bbb13495fec2143bc5942573c4e93250b234",
+      "tags": {
+        "ACCE": 8532,
+        "AHRS": 8533,
+        "BLE4": 2275,
+        "GNSR": 3,
+        "GYRO": 8531,
+        "LIGH": 977,
+        "MAGN": 9035,
+        "MAGU": 9035,
+        "POSI": 7,
+        "PRES": 4518,
+        "SOUN": 361,
+        "STEP": 116,
+        "WIFI": 2884
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial25_session02_SA52.txt": {
+      "bytes": 3849595,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "3b2e44a7f777ab91b8687ac8e8b402062961bfec0f34f5f82008585a4a15fec9",
+      "tags": {
+        "ACCE": 9101,
+        "AHRS": 9101,
+        "BLE4": 2547,
+        "GYRO": 18203,
+        "LIGH": 1011,
+        "MAGN": 9101,
+        "MAGU": 9101,
+        "POSI": 7,
+        "PRES": 1011,
+        "SOUN": 366,
+        "STEP": 244,
+        "WIFI": 1719
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial25_session02_SG24.txt": {
+      "bytes": 3618116,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "3e7f371079c75c8c8ecf210f142b788e58661ff2541abe8b21639e02b14bcb29",
+      "tags": {
+        "ACCE": 8685,
+        "AHRS": 8684,
+        "BLE4": 2710,
+        "GNSR": 11,
+        "GYRO": 8684,
+        "LIGH": 994,
+        "MAGN": 9197,
+        "MAGU": 9197,
+        "POSI": 7,
+        "PRES": 4599,
+        "SOUN": 368,
+        "STEP": 148,
+        "WIFI": 3174
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial31_session01_SA52.txt": {
+      "bytes": 11029025,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "1e3e7e35682ad782c065b986135ba06bd2f1f5b0d842b6ffcd008124cf7d60b0",
+      "tags": {
+        "ACCE": 26854,
+        "AHRS": 26854,
+        "BLE4": 2220,
+        "GYRO": 53705,
+        "LIGH": 2982,
+        "MAGN": 26855,
+        "MAGU": 26855,
+        "POSI": 22,
+        "PRES": 2983,
+        "SOUN": 1081,
+        "STEP": 732,
+        "WIFI": 6649
+      },
+      "training31_timing_only": {
+        "min_reference_gap_s": 2.092,
+        "reference_timestamps": 22
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial31_session01_SG24.txt": {
+      "bytes": 10908224,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "8b9df6410994c1a2116511dd04ab1d883be31462c88a4f46419b9c5c4262e7cd",
+      "tags": {
+        "ACCE": 25613,
+        "AHRS": 25614,
+        "BLE4": 1354,
+        "GNSR": 2183,
+        "GNSS": 564,
+        "GYRO": 25613,
+        "LIGH": 3286,
+        "MAGN": 27125,
+        "MAGU": 27125,
+        "POSI": 22,
+        "PRES": 13562,
+        "SOUN": 1085,
+        "STEP": 568,
+        "WIFI": 10822
+      },
+      "training31_timing_only": {
+        "min_reference_gap_s": 2.108,
+        "native_candidate_windows": 8,
+        "reference_timestamps": 22,
+        "sparse_midpoint_time_matches": 0
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial31_session02_SA52.txt": {
+      "bytes": 11079163,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "eb39a774089e5869c7dc9e10ba5f91752e537c09f64780113631caa25e030bad",
+      "tags": {
+        "ACCE": 27807,
+        "AHRS": 27807,
+        "BLE4": 2611,
+        "GYRO": 55614,
+        "LIGH": 3087,
+        "MAGN": 27808,
+        "MAGU": 27808,
+        "POSI": 22,
+        "PRES": 3091,
+        "SOUN": 1120,
+        "STEP": 714,
+        "WIFI": 6776
+      },
+      "training31_timing_only": {
+        "min_reference_gap_s": 2.492,
+        "reference_timestamps": 22
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial31_session02_SG24.txt": {
+      "bytes": 11311424,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "e9574f258cd209e26aed98e30bfac976702781e98ff4c8f6eb68ec1cf4a9a888",
+      "tags": {
+        "ACCE": 26423,
+        "AHRS": 26424,
+        "BLE4": 1988,
+        "GNSR": 2645,
+        "GNSS": 558,
+        "GYRO": 26423,
+        "LIGH": 3357,
+        "MAGN": 27980,
+        "MAGU": 27980,
+        "POSI": 22,
+        "PRES": 13990,
+        "SOUN": 1119,
+        "STEP": 586,
+        "WIFI": 11191
+      },
+      "training31_timing_only": {
+        "min_reference_gap_s": 2.536,
+        "native_candidate_windows": 8,
+        "reference_timestamps": 22,
+        "sparse_midpoint_time_matches": 0
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial32_session01_SA52.txt": {
+      "bytes": 9414274,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "e942562ffc0ab2f202471214ba492f11ec97c84645bd6ec60331a01f437ec59a",
+      "tags": {
+        "ACCE": 23107,
+        "AHRS": 23107,
+        "BLE4": 3460,
+        "GYRO": 46214,
+        "LIGH": 2567,
+        "MAGN": 23108,
+        "MAGU": 23108,
+        "POSI": 16,
+        "PRES": 2567,
+        "SOUN": 931,
+        "STEP": 539,
+        "WIFI": 5956
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial32_session01_SG24.txt": {
+      "bytes": 9096504,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "90de0cf9ec36d1881d24fd30b9a6a170aca9079b9acbf528204692bb2f3f54f9",
+      "tags": {
+        "ACCE": 22060,
+        "AHRS": 22059,
+        "BLE4": 2598,
+        "GNSR": 650,
+        "GNSS": 870,
+        "GYRO": 22060,
+        "LIGH": 2674,
+        "MAGN": 23361,
+        "MAGU": 23361,
+        "POSI": 16,
+        "PRES": 11681,
+        "SOUN": 934,
+        "STEP": 445,
+        "WIFI": 10237
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial32_session02_SA52.txt": {
+      "bytes": 9122756,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "13135d3f081b1b12449f66d57ce0b6025194fa097bc1d83dc770644fa9a5d8f9",
+      "tags": {
+        "ACCE": 22232,
+        "AHRS": 22232,
+        "BLE4": 2909,
+        "GYRO": 44463,
+        "LIGH": 2465,
+        "MAGN": 22232,
+        "MAGU": 22232,
+        "POSI": 16,
+        "PRES": 2471,
+        "SOUN": 896,
+        "STEP": 558,
+        "WIFI": 5842
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial32_session02_SG24.txt": {
+      "bytes": 8695424,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "67b222071a35019607686bae1fbcffdd6f6c2126b1712854f92bd1dd02641a1f",
+      "tags": {
+        "ACCE": 21152,
+        "AHRS": 21152,
+        "BLE4": 2171,
+        "GNSR": 730,
+        "GNSS": 459,
+        "GYRO": 21152,
+        "LIGH": 2627,
+        "MAGN": 22400,
+        "MAGU": 22400,
+        "POSI": 16,
+        "PRES": 11200,
+        "SOUN": 895,
+        "STEP": 376,
+        "WIFI": 9872
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial33_session01_SA52.txt": {
+      "bytes": 4569269,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "b13bb3af6287a9b64264e63db491f5dd4309bbaadc88c2ca50bfdd8bc882840d",
+      "tags": {
+        "ACCE": 11517,
+        "AHRS": 11517,
+        "BLE4": 519,
+        "GYRO": 23037,
+        "LIGH": 1280,
+        "MAGN": 11517,
+        "MAGU": 11517,
+        "POSI": 10,
+        "PRES": 1280,
+        "SOUN": 465,
+        "STEP": 250,
+        "WIFI": 1578
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial33_session01_SG24.txt": {
+      "bytes": 4205118,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "6978e1a43a319a60b8fa934f70d6f58032eb4b5ac1901258364ab0db56a0345d",
+      "tags": {
+        "ACCE": 11014,
+        "AHRS": 11014,
+        "BLE4": 573,
+        "GNSR": 11,
+        "GYRO": 11014,
+        "LIGH": 1244,
+        "MAGN": 11664,
+        "MAGU": 11664,
+        "POSI": 10,
+        "PRES": 5832,
+        "SOUN": 466,
+        "STEP": 228,
+        "WIFI": 2945
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial33_session02_SA52.txt": {
+      "bytes": 4705457,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "af83e51b54e1baf0add24d814ece3b8209a57f943cb3d1d0643fb582b8f9d502",
+      "tags": {
+        "ACCE": 11786,
+        "AHRS": 11786,
+        "BLE4": 596,
+        "GYRO": 23572,
+        "LIGH": 1310,
+        "MAGN": 11786,
+        "MAGU": 11785,
+        "POSI": 10,
+        "PRES": 1310,
+        "SOUN": 475,
+        "STEP": 267,
+        "WIFI": 1785
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial33_session02_SG24.txt": {
+      "bytes": 4287721,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "f57fd72741e0930486f7838f452e34eae7d6b6a5e919cfacdc723c725ebf4d1c",
+      "tags": {
+        "ACCE": 11209,
+        "AHRS": 11208,
+        "BLE4": 588,
+        "GNSR": 6,
+        "GYRO": 11209,
+        "LIGH": 1306,
+        "MAGN": 11870,
+        "MAGU": 11870,
+        "POSI": 10,
+        "PRES": 5935,
+        "SOUN": 475,
+        "STEP": 237,
+        "WIFI": 3148
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial34_session01_SA52.txt": {
+      "bytes": 5728499,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "bf9ee2e6d057aef7f0d9b22259e4dcd6429ab7d9229c8c8d1a7061c20cb91e48",
+      "tags": {
+        "ACCE": 13702,
+        "AHRS": 13702,
+        "BLE4": 3352,
+        "GYRO": 27408,
+        "LIGH": 1522,
+        "MAGN": 13702,
+        "MAGU": 13702,
+        "POSI": 14,
+        "PRES": 1522,
+        "SOUN": 551,
+        "STEP": 316,
+        "WIFI": 1964
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial34_session01_SG24.txt": {
+      "bytes": 5701354,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "a7fee9a5810ff4a4779fa489e90537e41a37a728d2a6061e0caa09992860a488",
+      "tags": {
+        "ACCE": 13070,
+        "AHRS": 13069,
+        "BLE4": 3856,
+        "GNSR": 908,
+        "GNSS": 405,
+        "GYRO": 13069,
+        "LIGH": 1543,
+        "MAGN": 13841,
+        "MAGU": 13841,
+        "POSI": 14,
+        "PRES": 6921,
+        "SOUN": 553,
+        "STEP": 232,
+        "WIFI": 3318
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial34_session02_SA52.txt": {
+      "bytes": 4865146,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "0bad72886e91f39bc155b00d5686066097e3a01d566c4d1a201ecaca61e32a74",
+      "tags": {
+        "ACCE": 11744,
+        "AHRS": 11744,
+        "BLE4": 2420,
+        "GYRO": 23489,
+        "LIGH": 1304,
+        "MAGN": 11745,
+        "MAGU": 11745,
+        "POSI": 14,
+        "PRES": 1305,
+        "SOUN": 472,
+        "STEP": 304,
+        "WIFI": 1800
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial34_session02_SG24.txt": {
+      "bytes": 4829143,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "9426191cc763f0c0ee91ca01780653ecb49c1e4269ce29d7df313da719c2b912",
+      "tags": {
+        "ACCE": 11141,
+        "AHRS": 11141,
+        "BLE4": 2895,
+        "GNSR": 837,
+        "GNSS": 426,
+        "GYRO": 11141,
+        "LIGH": 1361,
+        "MAGN": 11799,
+        "MAGU": 11799,
+        "POSI": 14,
+        "PRES": 5899,
+        "SOUN": 472,
+        "STEP": 191,
+        "WIFI": 2992
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial41_session01_SA52.txt": {
+      "bytes": 8543891,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "236f5e463f6e3ba4de603f14ae18a942cddb88cca032e696743969b6e29a6adb",
+      "tags": {
+        "ACCE": 21013,
+        "AHRS": 21013,
+        "BLE4": 467,
+        "GNSS": 2,
+        "GYRO": 42029,
+        "LIGH": 2335,
+        "MAGN": 21014,
+        "MAGU": 21014,
+        "POSI": 30,
+        "PRES": 2335,
+        "SOUN": 846,
+        "STEP": 425,
+        "WIFI": 6157
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial41_session01_SG24.txt": {
+      "bytes": 9115600,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "94af2d7607f1350c61c39b8eacdfa051dd3926cc904f07fe69ac0f6c98296f30",
+      "tags": {
+        "ACCE": 20038,
+        "AHRS": 20038,
+        "BLE4": 569,
+        "GNSR": 3064,
+        "GNSS": 1158,
+        "GYRO": 20038,
+        "LIGH": 2295,
+        "MAGN": 21220,
+        "MAGU": 21220,
+        "POSI": 30,
+        "PRES": 10610,
+        "SOUN": 848,
+        "STEP": 393,
+        "WIFI": 10628
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial41_session02_SA52.txt": {
+      "bytes": 8630478,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "e775cb969314b0050185ad7ee6c3fa25edc7c3f7d16002b133e3d950484219b5",
+      "tags": {
+        "ACCE": 21185,
+        "AHRS": 21185,
+        "BLE4": 761,
+        "GNSS": 2,
+        "GYRO": 42371,
+        "LIGH": 2353,
+        "MAGN": 21186,
+        "MAGU": 21186,
+        "POSI": 30,
+        "PRES": 2354,
+        "SOUN": 854,
+        "STEP": 496,
+        "WIFI": 6063
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial41_session02_SG24.txt": {
+      "bytes": 9276764,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "374ec71c254e18d1ebf3a7fe76c29c4e6a411af3f777cd8f50f98b918f0f8ac2",
+      "tags": {
+        "ACCE": 20144,
+        "AHRS": 20144,
+        "BLE4": 955,
+        "GNSR": 3299,
+        "GNSS": 1281,
+        "GYRO": 20145,
+        "LIGH": 2371,
+        "MAGN": 21334,
+        "MAGU": 21334,
+        "POSI": 30,
+        "PRES": 10667,
+        "SOUN": 852,
+        "STEP": 408,
+        "WIFI": 10874
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial42_session01_SA52.txt": {
+      "bytes": 9836793,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "cc8356bd6818f48ee09d5e800866a3265fb73561364175f93dca106b9c759f33",
+      "tags": {
+        "ACCE": 23999,
+        "AHRS": 23999,
+        "BLE4": 1506,
+        "GYRO": 48003,
+        "LIGH": 2667,
+        "MAGN": 24001,
+        "MAGU": 24001,
+        "POSI": 14,
+        "PRES": 2667,
+        "SOUN": 966,
+        "STEP": 636,
+        "WIFI": 6341
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial42_session01_SG24.txt": {
+      "bytes": 9541743,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "4eaadb353e7bfe7e5d252a9923f1ab29731346fc48fc74db9343d75d044154df",
+      "tags": {
+        "ACCE": 22886,
+        "AHRS": 22886,
+        "BLE4": 1909,
+        "GNSR": 1287,
+        "GYRO": 22887,
+        "LIGH": 2858,
+        "MAGN": 24238,
+        "MAGU": 24238,
+        "POSI": 14,
+        "PRES": 12118,
+        "SOUN": 969,
+        "STEP": 567,
+        "WIFI": 11069
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial42_session02_SA52.txt": {
+      "bytes": 9820226,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "ad270f9b80e6358660a8745d02cda58355537e6ad5281d243e81b1bf7b04ce65",
+      "tags": {
+        "ACCE": 23650,
+        "AHRS": 23650,
+        "BLE4": 2984,
+        "GYRO": 47306,
+        "LIGH": 2625,
+        "MAGN": 23651,
+        "MAGU": 23651,
+        "POSI": 14,
+        "PRES": 2626,
+        "PROX": 2,
+        "SOUN": 951,
+        "STEP": 670,
+        "WIFI": 5913
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial42_session02_SG24.txt": {
+      "bytes": 9607537,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "3b55de83cf778cd1f03a11e0d2d77e188322460022c041fc370843070da0e2f4",
+      "tags": {
+        "ACCE": 22455,
+        "AHRS": 22454,
+        "BLE4": 3581,
+        "GNSR": 1543,
+        "GYRO": 22454,
+        "LIGH": 2757,
+        "MAGN": 23779,
+        "MAGU": 23779,
+        "POSI": 14,
+        "PRES": 11890,
+        "SOUN": 951,
+        "STEP": 487,
+        "WIFI": 11001
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial43_session01_SA52.txt": {
+      "bytes": 9102594,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "bc1672d80676580855c73fbae31b1cc0d7072d10e0713c47aa314ac0e915e52b",
+      "tags": {
+        "ACCE": 22460,
+        "AHRS": 22460,
+        "BLE4": 1968,
+        "GNSS": 614,
+        "GYRO": 44922,
+        "LIGH": 2489,
+        "MAGN": 22459,
+        "MAGU": 22459,
+        "POSI": 10,
+        "PRES": 2494,
+        "SOUN": 904,
+        "STEP": 641,
+        "WIFI": 2697
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial43_session01_SG24.txt": {
+      "bytes": 13939585,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "ae16d1748e9287f4452b5c69b998027b1ad4e689c47e8a6bf587a9e7718066e7",
+      "tags": {
+        "ACCE": 21434,
+        "AHRS": 21434,
+        "BLE4": 1951,
+        "GNSR": 16475,
+        "GNSS": 1062,
+        "GYRO": 21435,
+        "LIGH": 2681,
+        "MAGN": 22700,
+        "MAGU": 22700,
+        "POSI": 10,
+        "PRES": 11350,
+        "SOUN": 907,
+        "STEP": 551,
+        "WIFI": 5129
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial43_session02_SA52.txt": {
+      "bytes": 9190186,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "f73000734391baab5b67533d82e63e1d80e0a9f9594e425245d421f4bfc93bba",
+      "tags": {
+        "ACCE": 22626,
+        "AHRS": 22626,
+        "BLE4": 2038,
+        "GNSS": 828,
+        "GYRO": 45249,
+        "LIGH": 2507,
+        "MAGN": 22626,
+        "MAGU": 22626,
+        "POSI": 10,
+        "PRES": 2514,
+        "PROX": 2,
+        "SOUN": 910,
+        "STEP": 636,
+        "WIFI": 2618
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial43_session02_SG24.txt": {
+      "bytes": 14560624,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "61c2b4d8d41173313e6ae53b25544896980c1f972c46a00bb71e8f531425c202",
+      "tags": {
+        "ACCE": 21472,
+        "AHRS": 21473,
+        "BLE4": 1928,
+        "GNSR": 18303,
+        "GNSS": 1365,
+        "GYRO": 21472,
+        "LIGH": 2513,
+        "MAGN": 22740,
+        "MAGU": 22740,
+        "POSI": 10,
+        "PRES": 11370,
+        "SOUN": 909,
+        "STEP": 546,
+        "WIFI": 5174
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial44FIXED_session01_SA52.txt": {
+      "bytes": 4155330,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "2fe601428a8ed6aba5700dc6d49e9145f7fec6063edeb81e406abb54b81988d5",
+      "tags": {
+        "ACCE": 10208,
+        "AHRS": 10208,
+        "BLE4": 242,
+        "GNSS": 12,
+        "GYRO": 20413,
+        "LIGH": 1136,
+        "MAGN": 10208,
+        "MAGU": 10208,
+        "POSI": 9,
+        "PRES": 1136,
+        "SOUN": 412,
+        "STEP": 234,
+        "WIFI": 3097
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial44FIXED_session01_SG24.txt": {
+      "bytes": 4351172,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "bf200b238ac5af2adc3cf27e464803cd938d6b1ac9e634a995aea24b1dfaab3e",
+      "tags": {
+        "ACCE": 9745,
+        "AHRS": 9745,
+        "BLE4": 305,
+        "GNSR": 1250,
+        "GNSS": 618,
+        "GYRO": 9745,
+        "LIGH": 1018,
+        "MAGN": 10320,
+        "MAGU": 10320,
+        "POSI": 9,
+        "PRES": 5160,
+        "SOUN": 412,
+        "STEP": 152,
+        "WIFI": 4632
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial44FIXED_session02_SA52.txt": {
+      "bytes": 4067437,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "71635abed9f2030303d81cfbcfd1782f1c813fc2ef9b1db02b7aec7f596660a2",
+      "tags": {
+        "ACCE": 10024,
+        "AHRS": 10024,
+        "BLE4": 128,
+        "GNSS": 10,
+        "GYRO": 20048,
+        "LIGH": 1113,
+        "MAGN": 10024,
+        "MAGU": 10024,
+        "POSI": 9,
+        "PRES": 1113,
+        "SOUN": 404,
+        "STEP": 239,
+        "WIFI": 2964
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial44FIXED_session02_SG24.txt": {
+      "bytes": 4322146,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "53b3b08f822d457de7c9be396bc828a207e791f64369e87fcfe39f92fff3150c",
+      "tags": {
+        "ACCE": 9530,
+        "AHRS": 9531,
+        "BLE4": 507,
+        "GNSR": 1415,
+        "GNSS": 606,
+        "GYRO": 9529,
+        "LIGH": 1001,
+        "MAGN": 10092,
+        "MAGU": 10092,
+        "POSI": 9,
+        "PRES": 5046,
+        "SOUN": 403,
+        "STEP": 156,
+        "WIFI": 4433
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial51_session01_SA52.txt": {
+      "bytes": 6365583,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "7c9f1cf9aeec16ee8ab7ba6f57e84b1622e1618dcbbd8e79b096e8201bbd7b9b",
+      "tags": {
+        "ACCE": 15561,
+        "AHRS": 15561,
+        "BLE4": 1277,
+        "GYRO": 31118,
+        "LIGH": 1729,
+        "MAGN": 15560,
+        "MAGU": 15560,
+        "POSI": 8,
+        "PRES": 1729,
+        "SOUN": 626,
+        "STEP": 196,
+        "WIFI": 4127
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial51_session01_SG24.txt": {
+      "bytes": 6084285,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "1a98f3fd178d8ce0830c3716e7cb3b442a4c56be840f1c5f8f6835f2bf756f73",
+      "tags": {
+        "ACCE": 14753,
+        "AHRS": 14753,
+        "BLE4": 1438,
+        "GNSR": 497,
+        "GYRO": 14753,
+        "LIGH": 1832,
+        "MAGN": 15623,
+        "MAGU": 15623,
+        "POSI": 8,
+        "PRES": 7812,
+        "SOUN": 624,
+        "STEP": 324,
+        "WIFI": 7146
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial51_session02_SA52.txt": {
+      "bytes": 6791381,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "f822d96a3695fe58d81bbb2cc436fc7525685d92de3be4235c354ae175da68dd",
+      "tags": {
+        "ACCE": 16501,
+        "AHRS": 16501,
+        "BLE4": 1610,
+        "GYRO": 33006,
+        "LIGH": 1833,
+        "MAGN": 16502,
+        "MAGU": 16502,
+        "POSI": 8,
+        "PRES": 1833,
+        "SOUN": 665,
+        "STEP": 376,
+        "WIFI": 4198
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial51_session02_SG24.txt": {
+      "bytes": 6518618,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "6b2d83ab8ea613f2e8a38e3a88a636fabe04c5c585d96710abc1ab9a18a1fd36",
+      "tags": {
+        "ACCE": 15698,
+        "AHRS": 15697,
+        "BLE4": 1968,
+        "GNSR": 607,
+        "GYRO": 15698,
+        "LIGH": 1924,
+        "MAGN": 16624,
+        "MAGU": 16624,
+        "POSI": 8,
+        "PRES": 8312,
+        "SOUN": 664,
+        "STEP": 313,
+        "WIFI": 7632
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial52_session01_SA52.txt": {
+      "bytes": 8310748,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "5633f79431795bd49074904641a8ec92576eec9e5b6a333035e2ab74ba3ee0b0",
+      "tags": {
+        "ACCE": 19547,
+        "AHRS": 19547,
+        "BLE4": 3294,
+        "GYRO": 39090,
+        "LIGH": 2165,
+        "MAGN": 19547,
+        "MAGU": 19547,
+        "POSI": 14,
+        "PRES": 2172,
+        "SOUN": 788,
+        "STEP": 534,
+        "WIFI": 7175
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial52_session01_SG24.txt": {
+      "bytes": 7967245,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "f79fd2a9f4fd1fa8185b2b313bb8941db231dbf7d313fe30a69b1e56b27171be",
+      "tags": {
+        "ACCE": 18683,
+        "AHRS": 18682,
+        "BLE4": 2904,
+        "GNSR": 453,
+        "GYRO": 18683,
+        "LIGH": 2388,
+        "MAGN": 19784,
+        "MAGU": 19784,
+        "POSI": 14,
+        "PRES": 9892,
+        "SOUN": 791,
+        "STEP": 405,
+        "WIFI": 12310
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial52_session02_SA52.txt": {
+      "bytes": 8605418,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "f37f8bdb0ce6f259fe4edafed9eeaf3e3e82b53d81c34059fc2fa5849000767f",
+      "tags": {
+        "ACCE": 20210,
+        "AHRS": 20210,
+        "BLE4": 3594,
+        "GYRO": 40421,
+        "LIGH": 2243,
+        "MAGN": 20210,
+        "MAGU": 20210,
+        "POSI": 14,
+        "PRES": 2245,
+        "SOUN": 814,
+        "STEP": 516,
+        "WIFI": 7420
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial52_session02_SG24.txt": {
+      "bytes": 8199293,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "6a2d705edc0f2cd859b3712bf2b347ae4341fc578948f501d903682a598f38a4",
+      "tags": {
+        "ACCE": 19215,
+        "AHRS": 19216,
+        "BLE4": 3563,
+        "GNSR": 368,
+        "GYRO": 19215,
+        "LIGH": 2449,
+        "MAGN": 20350,
+        "MAGU": 20350,
+        "POSI": 14,
+        "PRES": 10175,
+        "SOUN": 814,
+        "STEP": 366,
+        "WIFI": 12580
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial53_session01_SA52.txt": {
+      "bytes": 4262483,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "d00b2923139e08f0035a74cd3bfd1d3b1eb4ad225f3a45d819ce0485f8700612",
+      "tags": {
+        "ACCE": 10372,
+        "AHRS": 10372,
+        "BLE4": 767,
+        "GYRO": 20747,
+        "LIGH": 1147,
+        "MAGN": 10372,
+        "MAGU": 10372,
+        "POSI": 8,
+        "PRES": 1152,
+        "SOUN": 417,
+        "STEP": 185,
+        "WIFI": 3004
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial53_session01_SG24.txt": {
+      "bytes": 3999715,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "dd8b5d778c7baf343eef725a1aced189b10535fdfbe12d62635834543338bf2e",
+      "tags": {
+        "ACCE": 9905,
+        "AHRS": 9905,
+        "BLE4": 1206,
+        "GNSR": 45,
+        "GYRO": 9905,
+        "LIGH": 1196,
+        "MAGN": 10491,
+        "MAGU": 10491,
+        "POSI": 8,
+        "PRES": 5246,
+        "SOUN": 419,
+        "STEP": 136,
+        "WIFI": 5175
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial53_session02_SA52.txt": {
+      "bytes": 4262745,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "c333910455560627eaf99b9be985939beb64ddca041123142b332df4548ac739",
+      "tags": {
+        "ACCE": 10346,
+        "AHRS": 10346,
+        "BLE4": 735,
+        "GYRO": 20696,
+        "LIGH": 1150,
+        "MAGN": 10347,
+        "MAGU": 10347,
+        "POSI": 8,
+        "PRES": 1150,
+        "SOUN": 417,
+        "STEP": 219,
+        "WIFI": 3127
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial53_session02_SG24.txt": {
+      "bytes": 3962345,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "6a05013a963fb5655df3219937a437e5d7ccbd71b100b5ba50afa626e4ae260b",
+      "tags": {
+        "ACCE": 9859,
+        "AHRS": 9859,
+        "BLE4": 1099,
+        "GNSR": 50,
+        "GYRO": 9859,
+        "LIGH": 1188,
+        "MAGN": 10441,
+        "MAGU": 10441,
+        "POSI": 8,
+        "PRES": 5220,
+        "SOUN": 417,
+        "STEP": 181,
+        "WIFI": 4991
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial54_session01_SA52.txt": {
+      "bytes": 6267415,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "0a07280f8546b2bb0ced82bb52afb246bc24ef3887d61a3bcbe3d6afafa64c76",
+      "tags": {
+        "ACCE": 14839,
+        "AHRS": 14839,
+        "BLE4": 2402,
+        "GYRO": 29676,
+        "LIGH": 1645,
+        "MAGN": 14839,
+        "MAGU": 14839,
+        "POSI": 14,
+        "PRES": 1648,
+        "SOUN": 596,
+        "STEP": 361,
+        "WIFI": 4674
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial54_session01_SG24.txt": {
+      "bytes": 6256141,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "15f421eee228bd79f9af26065a46675f5c6b296dcce61c23855ec81e9a099469",
+      "tags": {
+        "ACCE": 14099,
+        "AHRS": 14099,
+        "BLE4": 2987,
+        "GNSR": 736,
+        "GYRO": 14099,
+        "LIGH": 1844,
+        "MAGN": 14931,
+        "MAGU": 14931,
+        "POSI": 14,
+        "PRES": 7466,
+        "SOUN": 597,
+        "STEP": 276,
+        "WIFI": 8570
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial54_session02_SA52.txt": {
+      "bytes": 5708864,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "7e382ff1e081e960b247bf71b7f57ab5a422bfaa7e3524364cef25ce91bdefe6",
+      "tags": {
+        "ACCE": 13440,
+        "AHRS": 13440,
+        "BLE4": 2465,
+        "GYRO": 26881,
+        "LIGH": 1493,
+        "MAGN": 13440,
+        "MAGU": 13440,
+        "POSI": 14,
+        "PRES": 1494,
+        "SOUN": 540,
+        "STEP": 340,
+        "WIFI": 4307
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial54_session02_SG24.txt": {
+      "bytes": 5716817,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "802f27ea170af42fddd44092585b49375668931f360e64b7cb81a7a2268d7f44",
+      "tags": {
+        "ACCE": 12722,
+        "AHRS": 12723,
+        "BLE4": 3124,
+        "GNSR": 797,
+        "GYRO": 12722,
+        "LIGH": 1655,
+        "MAGN": 13473,
+        "MAGU": 13473,
+        "POSI": 14,
+        "PRES": 6736,
+        "SOUN": 539,
+        "STEP": 227,
+        "WIFI": 7991
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial61_session01_SA52.txt": {
+      "bytes": 2914265,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "93e2fee0ca5a9ead924ef2292925885c0866b8fca7ba164f7560d21969a8d26a",
+      "tags": {
+        "ACCE": 7245,
+        "AHRS": 7245,
+        "BLE4": 167,
+        "GYRO": 14486,
+        "LIGH": 806,
+        "MAGN": 7245,
+        "MAGU": 7245,
+        "POSI": 6,
+        "PRES": 806,
+        "SOUN": 292,
+        "STEP": 84,
+        "WIFI": 1843
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial61_session01_SG24.txt": {
+      "bytes": 2908457,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "29fe4fdf73e9f521fe44681b50c35c4928db833ceab8cca2358bc4595f898126",
+      "tags": {
+        "ACCE": 6903,
+        "AHRS": 6903,
+        "BLE4": 214,
+        "GNSR": 750,
+        "GYRO": 6903,
+        "LIGH": 825,
+        "MAGN": 7311,
+        "MAGU": 7311,
+        "POSI": 6,
+        "PRES": 3655,
+        "SOUN": 292,
+        "STEP": 60,
+        "WIFI": 2792
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial61_session02_SA52.txt": {
+      "bytes": 2844814,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "2ea6b1b057614fda3c9f6f344d2568c02a2e38abc6fa807f0f15a9345dc8f5bb",
+      "tags": {
+        "ACCE": 7078,
+        "AHRS": 7078,
+        "BLE4": 202,
+        "GYRO": 14157,
+        "LIGH": 786,
+        "MAGN": 7078,
+        "MAGU": 7078,
+        "POSI": 6,
+        "PRES": 786,
+        "SOUN": 285,
+        "STEP": 126,
+        "WIFI": 1725
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/01 - Training/IPIN2025_T3_TrainingTrial61_session02_SG24.txt": {
+      "bytes": 2823279,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "8d1a4bc54aefa71e210443d51f673c936bfce277bc7c30c0976e18e2e7ef471c",
+      "tags": {
+        "ACCE": 6688,
+        "AHRS": 6688,
+        "BLE4": 231,
+        "GNSR": 751,
+        "GYRO": 6688,
+        "LIGH": 772,
+        "MAGN": 7083,
+        "MAGU": 7083,
+        "POSI": 6,
+        "PRES": 3541,
+        "SOUN": 283,
+        "STEP": 69,
+        "WIFI": 2730
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/02 - Testing/IPIN2025_T3_TestingTrial01.txt": {
+      "bytes": 23086642,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "7c7be8dbf5d8ead1004e4061d5b58db3c210fe240335b4e3ddcf89c3b6d48fe2",
+      "tags": {
+        "ACCE": 55413,
+        "AHRS": 55413,
+        "BLE4": 7349,
+        "GYRO": 110825,
+        "LIGH": 6148,
+        "MAGN": 55413,
+        "MAGU": 55413,
+        "POSI": 23,
+        "PRES": 6158,
+        "PROX": 2,
+        "SOUN": 2225,
+        "STEP": 1356,
+        "WIFI": 13578
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/02 - Testing/IPIN2025_T3_TestingTrial02sorted.txt": {
+      "bytes": 22350333,
+      "external_imu_schema_labels": [],
+      "sha256": "d7d2cd7e8a09b961052f4abf0e689c731f1568571b1aff3d975e4dae249723ae",
+      "tags": {
+        "ACCE": 52465,
+        "AHRS": 52466,
+        "BLE4": 1025,
+        "GNSR": 4078,
+        "GNSS": 507,
+        "GYRO": 52466,
+        "LIGH": 6757,
+        "MAGN": 55562,
+        "MAGU": 55562,
+        "POSI": 23,
+        "PRES": 27780,
+        "PROX": 4,
+        "SOUN": 2221,
+        "STEP": 1080,
+        "WIFI": 24407
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/03 - Scoring/IPIN2025_T3_ScoringTrial03.txt": {
+      "bytes": 36139186,
+      "external_imu_schema_labels": [
+        "IMUE",
+        "IMUI",
+        "IMUX"
+      ],
+      "sha256": "8dedddc57c07cf8858813cdb77f9407649c60e037a9608c4e05dc19b66a39d4a",
+      "tags": {
+        "ACCE": 86988,
+        "AHRS": 86988,
+        "BLE4": 8241,
+        "GNSS": 963,
+        "GYRO": 173982,
+        "LIGH": 9646,
+        "MAGN": 86988,
+        "MAGU": 86988,
+        "PRES": 9665,
+        "SOUN": 3494,
+        "STEP": 2770,
+        "WIFI": 19323
+      }
+    },
+    "2025_IPIN_Competition_Track03/01 Logfiles/03 - Scoring/IPIN2025_T3_ScoringTrial04sorted.txt": {
+      "bytes": 39723024,
+      "external_imu_schema_labels": [],
+      "sha256": "d4fbabefad9e693bffe95b88099554206decf7621d73764bf4772fc3049b3e28",
+      "tags": {
+        "ACCE": 82778,
+        "AHRS": 82779,
+        "BLE4": 3356,
+        "GNSR": 17357,
+        "GNSS": 5194,
+        "GYRO": 82778,
+        "LIGH": 10388,
+        "MAGN": 87660,
+        "MAGU": 87660,
+        "PRES": 43830,
+        "SOUN": 3504,
+        "STEP": 2030,
+        "WIFI": 36898
+      }
+    }
+  },
+  "mat_member_names": [],
+  "midpoint_coordinates_interpreted": false,
+  "name_matches_reference_or_external_imu": [
+    "2025_IPIN_Competition_Track03/02 Supplementary Materials/01 - Calibration Floormaps/Paatalo_BuildingReference.csv"
+  ],
+  "parsers": {
+    "2025_IPIN_Competition_Track03/02 Supplementary Materials/03 - Files for Matlab Tools/Parser/ReadLogFile2025_tables.m": {
+      "case_labels": [
+        "ACCE",
+        "AHRS",
+        "BLE4",
+        "GNSR",
+        "GNSS",
+        "GYRO",
+        "IMUE",
+        "IMUX",
+        "LIGH",
+        "MAGN",
+        "PRES",
+        "PROX",
+        "RFID",
+        "SOUN",
+        "STEP",
+        "WIFI"
+      ],
+      "lines_mentioning_distinct_imu": [
+        "ImueCell = cell(maxLines,10);    imueCount = 0;",
+        "case 'IMUE'",
+        "imueCount = imueCount + 1;",
+        "ImueCell(imueCount,:) = {str2double(fields{2}), str2double(fields{3}), string(fields{4}), ...",
+        "%................................IMUE............................",
+        "if imueCount > 0",
+        "ImueTable = cell2table(ImueCell(1:imueCount,:), 'VariableNames', ...",
+        "ImueTable = table();",
+        "GnssCell GnsrCell RfidCell WifiCell Ble4Cell ImueCell ImuxCell;",
+        "ahrsCount gnssCount gnsrCount rfidCount wifiCount ble4Count imueCount imuxCount;",
+        "'AhrsTable','GnssTable','RfidTable','WifiTable','Ble4Table','ImueTable','ImuxTable');",
+        "% --- IMUE (Accelerometer + Gyroscope) ---",
+        "if exist('ImueTable','var') && ~isempty(ImueTable)",
+        "deviceNames = unique(ImueTable.DeviceName);",
+        "idx = strcmp(ImueTable.DeviceName, deviceNames{k});",
+        "t = ImueTable.SensorTimestamp(idx);  % o AppTimestamp si prefieres",
+        "figure('Name',sprintf('IMUE Accelerometer - %s',deviceNames{k}));",
+        "plot(t, ImueTable.Acc_X(idx), '-r', ...",
+        "t, ImueTable.Acc_Y(idx), '-g', ...",
+        "t, ImueTable.Acc_Z(idx), '-b');",
+        "title(sprintf('IMUE Accelerometer (%s, mean %.2f Hz, %d samples)', ...",
+        "figure('Name',sprintf('IMUE Gyroscope - %s',deviceNames{k}));",
+        "plot(t, ImueTable.Gyr_X(idx), '-r', ...",
+        "t, ImueTable.Gyr_Y(idx), '-g', ...",
+        "t, ImueTable.Gyr_Z(idx), '-b');",
+        "title(sprintf('IMUE Gyroscope (%s, mean %.2f Hz, %d samples)', ..."
+      ],
+      "sha256": "b7d07af1029980f325d68cbed91b7fa322b7fcd2e60261fb58205a3200789618"
+    }
+  },
+  "record": "https://zenodo.org/records/17087349",
+  "rows_by_tag": {
+    "ACCE": 1319290,
+    "AHRS": 1319290,
+    "BLE4": 140473,
+    "GNSR": 87119,
+    "GNSS": 18146,
+    "GYRO": 1995291,
+    "LIGH": 153512,
+    "MAGN": 1357261,
+    "MAGU": 1357260,
+    "POSI": 894,
+    "PRES": 415746,
+    "PROX": 10,
+    "SOUN": 54438,
+    "STEP": 29570,
+    "WIFI": 431844
+  },
+  "waypoint_file_cardinality": {
+    "2025_IPIN_Competition_Track03/02 Supplementary Materials/03 - Files for Matlab Tools/Trajectories/IPIN2025_T3_TrainingTrial21_session01_SA52.tra": {
+      "bytes": 506,
+      "nonempty_lines": 11
+    },
+    "2025_IPIN_Competition_Track03/02 Supplementary Materials/03 - Files for Matlab Tools/Trajectories/IPIN2025_T3_TrainingTrial22_session01_SA52.tra": {
+      "bytes": 325,
+      "nonempty_lines": 7
+    },
+    "2025_IPIN_Competition_Track03/02 Supplementary Materials/03 - Files for Matlab Tools/Trajectories/IPIN2025_T3_TrainingTrial23_session01_SA52.tra": {
+      "bytes": 370,
+      "nonempty_lines": 8
+    },
+    "2025_IPIN_Competition_Track03/02 Supplementary Materials/03 - Files for Matlab Tools/Trajectories/IPIN2025_T3_TrainingTrial24_session01_SA52.tra": {
+      "bytes": 370,
+      "nonempty_lines": 8
+    },
+    "2025_IPIN_Competition_Track03/02 Supplementary Materials/03 - Files for Matlab Tools/Trajectories/IPIN2025_T3_TrainingTrial25_session01_SA52.tra": {
+      "bytes": 370,
+      "nonempty_lines": 8
+    },
+    "2025_IPIN_Competition_Track03/02 Supplementary Materials/03 - Files for Matlab Tools/Trajectories/IPIN2025_T3_TrainingTrial31_session01_SA52.tra": {
+      "bytes": 1058,
+      "nonempty_lines": 23
+    },
+    "2025_IPIN_Competition_Track03/02 Supplementary Materials/03 - Files for Matlab Tools/Trajectories/IPIN2025_T3_TrainingTrial32_session01_SA52.tra": {
+      "bytes": 782,
+      "nonempty_lines": 17
+    },
+    "2025_IPIN_Competition_Track03/02 Supplementary Materials/03 - Files for Matlab Tools/Trajectories/IPIN2025_T3_TrainingTrial33_session01_SA52.tra": {
+      "bytes": 506,
+      "nonempty_lines": 11
+    },
+    "2025_IPIN_Competition_Track03/02 Supplementary Materials/03 - Files for Matlab Tools/Trajectories/IPIN2025_T3_TrainingTrial34_session01_SA52.tra": {
+      "bytes": 690,
+      "nonempty_lines": 15
+    },
+    "2025_IPIN_Competition_Track03/02 Supplementary Materials/03 - Files for Matlab Tools/Trajectories/IPIN2025_T3_TrainingTrial41_session01_SA52.tra": {
+      "bytes": 1426,
+      "nonempty_lines": 31
+    },
+    "2025_IPIN_Competition_Track03/02 Supplementary Materials/03 - Files for Matlab Tools/Trajectories/IPIN2025_T3_TrainingTrial42_session01_SA52.tra": {
+      "bytes": 690,
+      "nonempty_lines": 15
+    },
+    "2025_IPIN_Competition_Track03/02 Supplementary Materials/03 - Files for Matlab Tools/Trajectories/IPIN2025_T3_TrainingTrial43_session01_SA52.tra": {
+      "bytes": 506,
+      "nonempty_lines": 11
+    },
+    "2025_IPIN_Competition_Track03/02 Supplementary Materials/03 - Files for Matlab Tools/Trajectories/IPIN2025_T3_TrainingTrial44_session01_SA52_FIXED.tra": {
+      "bytes": 460,
+      "nonempty_lines": 10
+    },
+    "2025_IPIN_Competition_Track03/02 Supplementary Materials/03 - Files for Matlab Tools/Trajectories/IPIN2025_T3_TrainingTrial51_session01_SA52.tra": {
+      "bytes": 415,
+      "nonempty_lines": 9
+    },
+    "2025_IPIN_Competition_Track03/02 Supplementary Materials/03 - Files for Matlab Tools/Trajectories/IPIN2025_T3_TrainingTrial52_session01_SA52.tra": {
+      "bytes": 690,
+      "nonempty_lines": 15
+    },
+    "2025_IPIN_Competition_Track03/02 Supplementary Materials/03 - Files for Matlab Tools/Trajectories/IPIN2025_T3_TrainingTrial53_session01_SA52.tra": {
+      "bytes": 415,
+      "nonempty_lines": 9
+    },
+    "2025_IPIN_Competition_Track03/02 Supplementary Materials/03 - Files for Matlab Tools/Trajectories/IPIN2025_T3_TrainingTrial54_session01_SA52.tra": {
+      "bytes": 690,
+      "nonempty_lines": 15
+    },
+    "2025_IPIN_Competition_Track03/02 Supplementary Materials/03 - Files for Matlab Tools/Trajectories/IPIN2025_T3_TrainingTrial61_session01_SA52.tra": {
+      "bytes": 325,
+      "nonempty_lines": 7
+    },
+    "2025_IPIN_Competition_Track03/03 Evaluation/GT/GT_IPIN2025_T3_ScoringTrial03.csv": {
+      "bytes": 2448,
+      "nonempty_lines": 51
+    },
+    "2025_IPIN_Competition_Track03/03 Evaluation/GT/GT_IPIN2025_T3_ScoringTrial04.csv": {
+      "bytes": 2448,
+      "nonempty_lines": 51
+    }
+  }
+}
