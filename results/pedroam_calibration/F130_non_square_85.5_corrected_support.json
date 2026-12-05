@@ -1,0 +1,175 @@
+{
+  "anchors": {
+    "0": {
+      "anchors": [
+        null,
+        null,
+        null,
+        {
+          "cloud_to_label_ms": 13.581124,
+          "image_minus_cloud_header_after_epoch_ms": 49.33658,
+          "n": 301,
+          "point_offsets_ms": [
+            8.417976,
+            62.917704,
+            117.506624
+          ],
+          "spread_m": 0.18960600020874127,
+          "t_s": 11.903750831,
+          "wanted_s": 12
+        }
+      ],
+      "stage_counts": [
+        {
+          "box_geometry": 0,
+          "candidate_cloud": 12,
+          "depth_run": 0,
+          "identity": 5,
+          "point_support": 0,
+          "time_pair": 12,
+          "window_time": 0
+        },
+        {
+          "box_geometry": 0,
+          "candidate_cloud": 12,
+          "depth_run": 0,
+          "identity": 12,
+          "point_support": 0,
+          "time_pair": 12,
+          "window_time": 0
+        },
+        {
+          "box_geometry": 0,
+          "candidate_cloud": 12,
+          "depth_run": 0,
+          "identity": 12,
+          "point_support": 0,
+          "time_pair": 12,
+          "window_time": 0
+        },
+        {
+          "box_geometry": 10,
+          "candidate_cloud": 12,
+          "depth_run": 10,
+          "identity": 12,
+          "point_support": 10,
+          "time_pair": 12,
+          "window_time": 3
+        }
+      ]
+    },
+    "1": {
+      "anchors": [
+        {
+          "cloud_to_label_ms": 9.348128,
+          "image_minus_cloud_header_after_epoch_ms": 67.781552,
+          "n": 299,
+          "point_offsets_ms": [
+            22.700904,
+            77.12968,
+            106.292792
+          ],
+          "spread_m": 0.684788525592717,
+          "t_s": -11.992794165,
+          "wanted_s": -12
+        },
+        null,
+        {
+          "cloud_to_label_ms": 18.600721,
+          "image_minus_cloud_header_after_epoch_ms": 51.198419,
+          "n": 402,
+          "point_offsets_ms": [
+            0.650384,
+            69.79914,
+            126.636248
+          ],
+          "spread_m": 0.18652933736234126,
+          "t_s": 4.152354428,
+          "wanted_s": 4
+        },
+        {
+          "cloud_to_label_ms": 4.233359,
+          "image_minus_cloud_header_after_epoch_ms": 47.367049,
+          "n": 281,
+          "point_offsets_ms": [
+            11.564888,
+            51.600408,
+            116.98668
+          ],
+          "spread_m": 0.2489534760612994,
+          "t_s": 11.383694066,
+          "wanted_s": 12
+        }
+      ],
+      "stage_counts": [
+        {
+          "box_geometry": 12,
+          "candidate_cloud": 12,
+          "depth_run": 12,
+          "identity": 12,
+          "point_support": 12,
+          "time_pair": 12,
+          "window_time": 6
+        },
+        {
+          "box_geometry": 0,
+          "candidate_cloud": 12,
+          "depth_run": 0,
+          "identity": 12,
+          "point_support": 0,
+          "time_pair": 12,
+          "window_time": 0
+        },
+        {
+          "box_geometry": 2,
+          "candidate_cloud": 12,
+          "depth_run": 2,
+          "identity": 12,
+          "point_support": 2,
+          "time_pair": 12,
+          "window_time": 1
+        },
+        {
+          "box_geometry": 1,
+          "candidate_cloud": 12,
+          "depth_run": 1,
+          "identity": 12,
+          "point_support": 1,
+          "time_pair": 12,
+          "window_time": 1
+        }
+      ]
+    }
+  },
+  "bag_name": "non_square",
+  "byte_range": [
+    [
+      [
+        1626719670,
+        1667939067
+      ],
+      [
+        1798560257,
+        1841311497
+      ],
+      [
+        1948787198,
+        1989243676
+      ],
+      [
+        2097885842,
+        2132579765
+      ]
+    ],
+    null
+  ],
+  "counts": {
+    "0": 1,
+    "1": 3
+  },
+  "position_lock_sha256": "84f31329908efe4413d703402e041cda4ae5542e570b4547eaa013dfca03c602",
+  "selected_class": null,
+  "target_elapsed_s": 85.5,
+  "target_subject_pose_accessed": false,
+  "vicon_median_receive_minus_header_ns": 7180432
+}

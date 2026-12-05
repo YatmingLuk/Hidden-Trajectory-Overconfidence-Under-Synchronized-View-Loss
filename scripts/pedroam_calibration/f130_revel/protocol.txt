@@ -1,0 +1,22 @@
+F130 prospective evaluation (frozen before new extraction and before Vicon target)
+1. Unchanged F129 candidate costs and ties. Add outer_only to admissible actions.
+   Prefer outer_only on exact ties (then before, then after). Same two-point
+   interpolation for every action. Use the same four candidate inputs for
+   all policies. No model or thresholds fit on any REveL score.
+2. Compare opt-out candidate, forced F129 candidate, nearest-time, most-returns,
+   and always-keep. Include arm-wise results and opt-out/closest disagreement.
+3. Untouched run target: REveL non_square; exhaustive two remaining admissible
+   sparse-screen centres (85.5, 95.0) from F127. Prior source-only probes at 85
+   and 94.5 failed without target scoring. Keep one estimate per recording:
+   use first complete ranked window and stop. Do not alter native span,
+   four F129 cue regions, participant identity, or sensor gates. An unavailable
+   reference stays null; no reselection on outcome.
+4. Untouched-window extension: the two previously frozen unused F129
+   dynamic backup centres 294.5 and 67.5 (class 0); both disjoint from one
+   another and the 181.5 pilot. Extract both; score every supported window.
+   These remain a single previously used recording, not two new walks.
+5. Score 30 ms nonzero-reference bracket at the same five time shifts.
+   The primary descriptive result is shift 0. Report availability,
+   disagreement count/denominator, score differences and control comparisons.
+   If no complete untouched recording, preserve both support failures and
+   label any dynamic results as within-recording evidence.

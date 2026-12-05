@@ -1,0 +1,187 @@
+{
+  "anchors": {
+    "0": {
+      "anchors": [
+        {
+          "cloud_to_label_ms": 29.291903,
+          "image_minus_cloud_header_after_epoch_ms": 73.683537,
+          "n": 184,
+          "point_offsets_ms": [
+            1.233664,
+            102.97544,
+            126.042296
+          ],
+          "spread_m": 0.19087478024696733,
+          "t_s": -11.876417786,
+          "wanted_s": -12
+        },
+        {
+          "cloud_to_label_ms": 32.104566,
+          "image_minus_cloud_header_after_epoch_ms": 75.877562,
+          "n": 88,
+          "point_offsets_ms": [
+            1.071752,
+            107.982128,
+            126.175528
+          ],
+          "spread_m": 0.20990695779447763,
+          "t_s": -3.985949123,
+          "wanted_s": -4
+        },
+        {
+          "cloud_to_label_ms": 34.113478,
+          "image_minus_cloud_header_after_epoch_ms": 81.33073,
+          "n": 37,
+          "point_offsets_ms": [
+            0.860464,
+            115.444208,
+            126.359376
+          ],
+          "spread_m": 0.22066504413780239,
+          "t_s": 4.034160789,
+          "wanted_s": 4
+        },
+        {
+          "cloud_to_label_ms": -15.376043,
+          "image_minus_cloud_header_after_epoch_ms": 43.445323,
+          "n": 105,
+          "point_offsets_ms": [
+            1.027664,
+            28.06928,
+            126.152696
+          ],
+          "spread_m": 0.22422433125578103,
+          "t_s": 11.959432268,
+          "wanted_s": 12
+        }
+      ],
+      "stage_counts": [
+        {
+          "box_geometry": 6,
+          "candidate_cloud": 12,
+          "depth_run": 6,
+          "identity": 12,
+          "point_support": 6,
+          "time_pair": 12,
+          "window_time": 5
+        },
+        {
+          "box_geometry": 12,
+          "candidate_cloud": 12,
+          "depth_run": 12,
+          "identity": 12,
+          "point_support": 12,
+          "time_pair": 12,
+          "window_time": 10
+        },
+        {
+          "box_geometry": 8,
+          "candidate_cloud": 12,
+          "depth_run": 6,
+          "identity": 10,
+          "point_support": 6,
+          "time_pair": 12,
+          "window_time": 5
+        },
+        {
+          "box_geometry": 12,
+          "candidate_cloud": 12,
+          "depth_run": 8,
+          "identity": 12,
+          "point_support": 8,
+          "time_pair": 12,
+          "window_time": 3
+        }
+      ]
+    },
+    "1": {
+      "anchors": [
+        null,
+        null,
+        {
+          "cloud_to_label_ms": -56.747714,
+          "image_minus_cloud_header_after_epoch_ms": 81.33073,
+          "n": 79,
+          "point_offsets_ms": [
+            0.911528,
+            24.583016,
+            126.27912
+          ],
+          "spread_m": 0.18058872464885128,
+          "t_s": 3.943299597,
+          "wanted_s": 4
+        },
+        null
+      ],
+      "stage_counts": [
+        {
+          "box_geometry": 0,
+          "candidate_cloud": 12,
+          "depth_run": 0,
+          "identity": 12,
+          "point_support": 0,
+          "time_pair": 12,
+          "window_time": 0
+        },
+        {
+          "box_geometry": 0,
+          "candidate_cloud": 12,
+          "depth_run": 0,
+          "identity": 12,
+          "point_support": 0,
+          "time_pair": 12,
+          "window_time": 0
+        },
+        {
+          "box_geometry": 12,
+          "candidate_cloud": 12,
+          "depth_run": 10,
+          "identity": 12,
+          "point_support": 10,
+          "time_pair": 12,
+          "window_time": 8
+        },
+        {
+          "box_geometry": 0,
+          "candidate_cloud": 12,
+          "depth_run": 0,
+          "identity": 12,
+          "point_support": 0,
+          "time_pair": 12,
+          "window_time": 0
+        }
+      ]
+    }
+  },
+  "bag_name": "dynamic",
+  "byte_range": [
+    [
+      [
+        1011409806,
+        1057225858
+      ],
+      [
+        1154415425,
+        1179984204
+      ],
+      [
+        1278965637,
+        1309188270
+      ],
+      [
+        1411977947,
+        1448709581
+      ]
+    ],
+    null
+  ],
+  "counts": {
+    "0": 4,
+    "1": 1
+  },
+  "position_lock_sha256": "0412593f8dfd7200a518a64bb58eede5d36c5e980175d9019786e51f23a9070b",
+  "selected_class": "0",
+  "target_elapsed_s": 67.5,
+  "target_subject_pose_accessed": false,
+  "vicon_median_receive_minus_header_ns": 7311852
+}
