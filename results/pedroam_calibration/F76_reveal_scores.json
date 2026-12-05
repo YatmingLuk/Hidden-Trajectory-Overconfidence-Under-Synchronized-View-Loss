@@ -1,0 +1,94 @@
+{
+  "original_m": 2.2434083411104897,
+  "reveal_nominal_m": 2.1969723356888324,
+  "reveal_center_range_m": [
+    2.026304737908234,
+    2.358309777285427
+  ],
+  "original_A_bracket": [
+    260,
+    290
+  ],
+  "reveal_A_bracket": [
+    270,
+    280
+  ],
+  "unchanged_B_bracket": [
+    260,
+    290
+  ],
+  "width_m": 0.8,
+  "result": {
+    "F75_nominal": {
+      "target_range_m": [
+        2.0055834623529067,
+        2.3390430045766615
+      ],
+      "reveal_minus_base_error_range_m": [
+        -0.21710360320225552,
+        0.21710360320225552
+      ],
+      "at_nominal_reveal_positions_error_range_m": [
+        -0.04643600542165727,
+        0.04643600542165727
+      ],
+      "baseline_covers_entire_target": true,
+      "reveal_covers_entire_target_for_all_reveal_positions": true,
+      "error_tie_of_nominal_prediction_m": 2.220190338399661
+    },
+    "C4_C2_only": {
+      "target_range_m": [
+        2.000587072750755,
+        2.3930439659135345
+      ],
+      "reveal_minus_base_error_range_m": [
+        -0.21710360320225552,
+        0.21710360320225552
+      ],
+      "at_nominal_reveal_positions_error_range_m": [
+        -0.04643600542165727,
+        0.04643600542165727
+      ],
+      "baseline_covers_entire_target": true,
+      "reveal_covers_entire_target_for_all_reveal_positions": true,
+      "error_tie_of_nominal_prediction_m": 2.220190338399661
+    },
+    "F75_spatial_stress": {
+      "target_range_m": [
+        1.750587072750755,
+        2.607973632522829
+      ],
+      "reveal_minus_base_error_range_m": [
+        -0.21710360320225552,
+        0.21710360320225552
+      ],
+      "at_nominal_reveal_positions_error_range_m": [
+        -0.04643600542165727,
+        0.04643600542165727
+      ],
+      "baseline_covers_entire_target": false,
+      "reveal_covers_entire_target_for_all_reveal_positions": false,
+      "error_tie_of_nominal_prediction_m": 2.220190338399661
+    }
+  },
+  "label_only_timing_context": {
+    "archive_nominal_sync_scale_s": 0.05,
+    "F72_earlier_shift_right_label_clearance_m": 0.04616891847215632,
+    "F72_required_forward_speed_at_50ms_mps": 0.9233783694431263,
+    "F72_full_chord_mean_speed_mps": 1.003767032510319,
+    "F73_F75_all_arm_common_coverage_interval_m": [
+      1.8434083411104898,
+      2.4642903511137986
+    ],
+    "F73_F75_clearances_m": {
+      "baseline": [
+        0.16217512124241695,
+        0.11586318775920557
+      ],
+      "plus_C2": [
+        0.16217512124241695,
+        0.1252473465371371
+      ]
+    }
+  }
+}

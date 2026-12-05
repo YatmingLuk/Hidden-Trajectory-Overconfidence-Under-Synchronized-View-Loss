@@ -1,0 +1,34 @@
+{
+  "episode": "F73/F75",
+  "reveal_camera": "C6",
+  "reveal_view": "A",
+  "reveal_frames": [
+    270,
+    280
+  ],
+  "hidden_frame": 275,
+  "predictor": "frozen F70/F73 mean of nearest retained linear brackets",
+  "primary": "F75 nominal target interval for original and reveal",
+  "secondary": "C4 intersect C2 at 275, excludes C6 camera of reveal; F75 0.25m stress",
+  "scores": "absolute point error primary, coverage and interval score diagnostic",
+  "foot_support": "axis-aligned rectangle enclosing visible left/right shoe support and nearby ground contact; center-pixel projection for nominal insertion and corner projection for range",
+  "reveal_position_m": [
+    1.6773581101361663,
+    2.678888670830249
+  ],
+  "reveal_position_range_m": [
+    [
+      1.3170743069345312,
+      2.02160157776196
+    ],
+    [
+      2.3565020829094916,
+      2.9799949695908334
+    ]
+  ],
+  "F75_spatial_stress_target_m": [
+    1.750587072750755,
+    2.607973632522829
+  ],
+  "verified_frame_manifest_sha256": "3b3ada5b0b16dfe91feef603fa8fefca159a6e83d4377dffd5ff0223a73470f2"
+}
