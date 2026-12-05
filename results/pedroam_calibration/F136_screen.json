@@ -1,0 +1,165 @@
+{
+  "candidates": {
+    "Apr21-PM.zip": {
+      "archive_sha256": "6ed2e413e4a76ee669e6d96754c0f2562a37ca7a2d0ea584d8defd81df044915",
+      "contexts": [
+        94,
+        3
+      ],
+      "member_hashes": {
+        "phones/P02/gnsslogger/gnss_log_2026_04_21_16_13_52.txt": "a563eb841c20ca8b7f780400bcda887a70d260fc8c29f3c06dc085356046a471",
+        "phones/P02/sensorlogger/AccelerometerUncalibrated.csv": "07fda1aea674710c5120315712a13c48498985d0e6dd4bfc4060d232c491f85c",
+        "phones/P02/sensorlogger/Location.csv": "39ebeab1078259dc89bd6dffbfd7089e6c78566d7190b2522fc9109588afd07c",
+        "reference/P02/trajectory-gt.csv": "9eacdebd7411104f369cadb1a0a02e7c509838655d5ab6694b9d01dbbfd49a75"
+      },
+      "metadata": {
+        "n_imu": 366078,
+        "n_phone": 3653,
+        "n_ref": 3652,
+        "n_valid": 3608,
+        "ref_utc_vs_gps_max_ms": 0.0
+      },
+      "phone_clock": {
+        "absolute_ms_p95_max": [
+          1.89238,
+          2.0
+        ],
+        "n": 7242,
+        "signed_ms_p05_p50_p95": [
+          0.1007,
+          0.85565,
+          1.89238
+        ]
+      },
+      "status": "too_few_in_one_context",
+      "support": {
+        "candidate": 150,
+        "eligible": 97,
+        "no_fixed_rtk_bracket": 2,
+        "no_mirrored_pair": 50,
+        "short_chord": 1
+      }
+    },
+    "Apr22-AM2.zip": {
+      "archive_sha256": "e68e3b50c78186cffdde60cd706393600661a901d26d50fa4a614acc16b58d3e",
+      "contexts": [
+        24,
+        0
+      ],
+      "member_hashes": {
+        "phones/P04/gnsslogger/gnss_log_2026_04_22_11_44_06.txt": "59a67347c11618a0d928b525b0a5a31c34fa4d3531fc10b7f9ea7070898b6e30",
+        "phones/P04/sensorlogger/AccelerometerUncalibrated.csv": "6fc41dc1a69f0b72f939fa9949dfd7209199c923e84435120cbedcc3baf10a67",
+        "phones/P04/sensorlogger/Location.csv": "83968e61f4a81df235ac85e5d363e19aaf6e0ed93ac5395bd6546786e45a9304",
+        "reference/P04/trajectory-gt.csv": "3a569c0445a4f2e0facefb426e77be166da2419c26f963ebd0800b7a8b7f91d3"
+      },
+      "metadata": {
+        "n_imu": 149582,
+        "n_phone": 1475,
+        "n_ref": 1473,
+        "n_valid": 1444,
+        "ref_utc_vs_gps_max_ms": 0.0
+      },
+      "phone_clock": {
+        "absolute_ms_p95_max": [
+          0.9537399999999999,
+          1.0
+        ],
+        "n": 3004,
+        "signed_ms_p05_p50_p95": [
+          -0.8251350000000001,
+          0.3368,
+          0.9379549999999999
+        ]
+      },
+      "status": "too_few_in_one_context",
+      "support": {
+        "candidate": 58,
+        "eligible": 24,
+        "no_mirrored_pair": 34
+      }
+    },
+    "Apr23-AM.zip": {
+      "archive_sha256": "66abcb7f4917a9d8ec71c227ddee01e33c90329b5a2658342f449e74220d6ff4",
+      "contexts": [
+        25,
+        0
+      ],
+      "member_hashes": {
+        "phones/P02/gnsslogger/gnss_log_2026_04_23_12_13_26.txt": "d0c2eb184c62c6ef4100072fb55e918e0d45bd3a032f6a04b6cc08277ee75645",
+        "phones/P02/sensorlogger/AccelerometerUncalibrated.csv": "e008b9fc4fe5dddec62833dea09afac12de35b543ce6a2b807285d26b13833e4",
+        "phones/P02/sensorlogger/Location.csv": "e3ef81f900de17c42476e20143602afda56924fe7ff64a81f3f6ba775a972c65",
+        "reference/P02/trajectory-gt.csv": "91549693d4c2c7dcde5ed54f5d11bee8ea26b93d6343c1d136072c59cc99442d"
+      },
+      "metadata": {
+        "n_imu": 169830,
+        "n_phone": 1678,
+        "n_ref": 1677,
+        "n_valid": 1620,
+        "ref_utc_vs_gps_max_ms": 0.0
+      },
+      "phone_clock": {
+        "absolute_ms_p95_max": [
+          1.8977199999999996,
+          2.0
+        ],
+        "n": 3502,
+        "signed_ms_p05_p50_p95": [
+          0.17364500000000002,
+          1.26445,
+          1.8977199999999996
+        ]
+      },
+      "status": "too_few_in_one_context",
+      "support": {
+        "candidate": 66,
+        "eligible": 25,
+        "no_mirrored_pair": 41
+      }
+    },
+    "Apr23-PM.zip": {
+      "archive_sha256": "cc295689f6c26f2a33871835bfe0f6d14a578ad27feb9a76890569b3ad10dd48",
+      "contexts": [
+        6,
+        1
+      ],
+      "member_hashes": {
+        "phones/P02/gnsslogger/gnss_log_2026_04_23_13_38_33.txt": "f418e4c60242bd219c8bf3450d8d52d84119729ae97f040bd1001ff2f40ee0cc",
+        "phones/P02/sensorlogger/AccelerometerUncalibrated.csv": "965d30d4ed02c03bf9d789dac586333631aeb50bc917574319f4eb1565890494",
+        "phones/P02/sensorlogger/Location.csv": "41b11d0737fe01e24c74dcd2510cd9f61f6f75e0bce8018476677a741387befe",
+        "reference/P02/trajectory-gt.csv": "874b6af5222cd013b4b7818f6c800f1612d9effd33d0a6e34ac6f1d671de964c"
+      },
+      "metadata": {
+        "n_imu": 153328,
+        "n_phone": 1555,
+        "n_ref": 1555,
+        "n_valid": 1536,
+        "ref_utc_vs_gps_max_ms": 0.0
+      },
+      "phone_clock": {
+        "absolute_ms_p95_max": [
+          1.9512,
+          2.0
+        ],
+        "n": 3251,
+        "signed_ms_p05_p50_p95": [
+          0.0929,
+          1.1775,
+          1.9512
+        ]
+      },
+      "status": "too_few_in_one_context",
+      "support": {
+        "candidate": 62,
+        "eligible": 7,
+        "no_mirrored_pair": 54,
+        "short_chord": 1
+      }
+    }
+  },
+  "context_cut_mps": 1.5144849474479147,
+  "frozen_fit_hash": "582740751434a15d01df2c30444cf0e1da0a9bc4fb2ca16e2c9f287c3062810a",
+  "protocol_hash": "1a00369e639b8d96e23f34d2ed5c706ee478015ffe8c63521c788bc7ada67ee2",
+  "selected": null,
+  "selected_lock_sha256": null,
+  "test_reference_positions_opened": false
+}

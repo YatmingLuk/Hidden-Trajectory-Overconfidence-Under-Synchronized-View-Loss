@@ -1,0 +1,65 @@
+{
+  "candidates": {
+    "11": {
+      "context": [
+        0,
+        0
+      ],
+      "counts": {
+        "candidate": 19,
+        "short_chord": 19
+      },
+      "metadata": {
+        "clock": "Vienna_civil_local_time",
+        "n_fixed": 508,
+        "n_imu": 54787,
+        "n_phone": 542,
+        "n_ref": 508,
+        "overlap": {
+          "Vienna_civil_local_time": [
+            508,
+            508
+          ],
+          "literal_CET_UTC_plus_1": [
+            0,
+            0
+          ]
+        }
+      },
+      "passed": false
+    },
+    "12": {
+      "context": [
+        5,
+        0
+      ],
+      "counts": {
+        "candidate": 22,
+        "eligible": 5,
+        "no_fixed_rtk_bracket": 11,
+        "short_chord": 6
+      },
+      "metadata": {
+        "clock": "Vienna_civil_local_time",
+        "n_fixed": 339,
+        "n_imu": 57511,
+        "n_phone": 571,
+        "n_ref": 560,
+        "overlap": {
+          "Vienna_civil_local_time": [
+            560,
+            560
+          ],
+          "literal_CET_UTC_plus_1": [
+            0,
+            0
+          ]
+        }
+      },
+      "passed": false
+    }
+  },
+  "reference_positions_opened": false,
+  "selected_lock_sha256": null,
+  "selection": null
+}

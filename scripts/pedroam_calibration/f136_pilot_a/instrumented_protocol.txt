@@ -1,0 +1,9 @@
+Supplementary descriptive instrumented screen, not a replacement for natural handheld.
+After the four natural candidates failed support, screen forest dataset_11 and
+dataset_12 (TU Wien November release; two longest remaining forest RTK files
+by byte count from the public inventory after excluding scored 09/13).
+Use unchanged F134 predictions, mask/clock pipeline and five per context.
+Choose larger minimum group; break ties by total, then 11 before 12. Score
+only if both groups pass. Do not open reference coordinates during screening.
+These are new physical walks but one institution, same field campaign as F134;
+no new natural-handheld or participant claim.

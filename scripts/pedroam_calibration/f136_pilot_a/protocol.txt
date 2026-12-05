@@ -1,0 +1,24 @@
+F136: input-only wider-context acquisition screen; then unchanged F134 Pilot A readout.
+- Do not refit model, probability baselines, features, endpoint-speed cut, event or B mask rules.
+- Score a complete natural handheld acquisition, not a set of cherry-picked windows.
+- Prespecified public probes: P02 April 21 PM, April 23 AM, and April 23 PM in
+  PedROAM; no previous score/training for these exact P02 streams found at F135.
+  AM1, AM2, April 21 AM and reserved April 22 PM are excluded.
+- All candidates require the same clock and mirror/both-reference support as F135;
+  descriptive context screen: at least five eligible nonoverlapping windows in
+  each frozen speed group (not a statistical sample-size claim).
+- Select by largest smaller-group count, then larger total usable windows, then
+  chronological session order. Use only features and reference time/valid flags.
+  Do not open coordinates for rejected acquisitions. Do not force a score
+  if none pass or manufacture new support by moving thresholds.
+- After freeze and unlocking one reference, report prediction proper scores
+  against prevalence/endpoint-speed; separately report same-window rich-minus-
+  coarse Brier/log differences and signed probability revisions by context,
+  both shift signs. Include full denominators and no window independence claim.
+
+Input-only extension after the first three screens returned no pass:
+- Add the only remaining usable natural stream in this released collection
+  without previously identified score/fit, P04 April 22 AM2 (not P02 AM2).
+  Exclude P04 AM1 because the required GNSSLogger TXT is not released.
+  The same cutoff, complete recording, minimum five per context and clock
+  conditions apply. No previous candidate has had reference coordinates opened.
