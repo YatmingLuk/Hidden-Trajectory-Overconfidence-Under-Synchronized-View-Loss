@@ -1,0 +1,12 @@
+{
+  "s1": {
+    "all_lock_fields_identical": true,
+    "same_first_window": true,
+    "same_arms": true
+  },
+  "s2": {
+    "all_lock_fields_identical": true,
+    "same_first_window": true,
+    "same_arms": true
+  }
+}

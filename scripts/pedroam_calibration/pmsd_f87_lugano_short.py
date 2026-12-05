@@ -29,14 +29,14 @@ def anchor_from_headers(db):
     return min(ts), frame
 
 
-def scan_window(db, anchor, offset, camera=2):
+def scan_window(db, anchor, offset, camera=2, scan_cap_m=5):
     f.T0 = anchor
     f.BG = anchor + 8_000_000_000
     f.CENTER = anchor + offset + 250_000_000 + f.STEP * np.arange(7, dtype=np.int64)
     f.END = int(f.CENTER[-1]) + f.STEP//2
     assert f.END <= f.BG
     native, valid, cells = [], [], []
-    for i,s in enumerate(f.observations(db,camera=camera)):
+    for i,s in enumerate(f.observations(db,camera=camera,scan_cap_m=scan_cap_m)):
         if i == 1:
             s = [(t,[g for g in gs if g[0]>=3 and g[1][0]>0]) for t,gs in s]
         groups = [[gs for t,gs in s if c-f.STEP//2 <= t < c+f.STEP//2] for c in f.CENTER]
@@ -82,14 +82,14 @@ def scan_window(db, anchor, offset, camera=2):
                         axis=axis.tolist(),arms=arms,sync_B=interp(xy[1],W)[0])
 
 
-def lock(db,mode,camera=2):
+def lock(db,mode,camera=2,scan_cap_m=5):
     anchor, frame=anchor_from_headers(db)
     supports=[]
     # s1: earliest passing short window. s2: center-trim the original F85
     # support by one cell on both sides, retaining the original query instant.
     offsets=range(0,4_400_000_000,400_000_000) if mode!='s2_trim' else [400_000_000]
     for off in offsets:
-        evidence,candidate=scan_window(db,anchor,off,camera=camera)
+        evidence,candidate=scan_window(db,anchor,off,camera=camera,scan_cap_m=scan_cap_m)
         supports.append(evidence)
         if candidate:
             if frame != 'person_1':

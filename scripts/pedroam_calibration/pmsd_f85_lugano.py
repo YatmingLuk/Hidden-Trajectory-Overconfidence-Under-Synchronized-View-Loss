@@ -16,7 +16,7 @@ CENTER = T0 + 250_000_000 + STEP * np.arange(9, dtype=np.int64)
 END = CENTER[-1] + STEP//2
 BG = T0 + 8_000_000_000
 
-def observations(db, camera=2):
+def observations(db, camera=2, scan_cap_m=5):
     static = {x.child_frame_id:(x.header.frame_id,H(x.transform))
               for m in get(db,'/tf_static') for x in m.transforms}
     def local(name):
@@ -70,7 +70,7 @@ def observations(db, camera=2):
         t=ns(s.header)
         if not CENTER[0]-STEP//2<=t<END: continue
         r=np.asarray(s.ranges)
-        fg=np.flatnonzero(np.isfinite(r)&(r>=s.range_min)&(r<=5)&(r+.16<b))
+        fg=np.flatnonzero(np.isfinite(r)&(r>=s.range_min)&(r<=min(scan_cap_m,s.range_max))&(r+.16<b))
         groups=[]
         projected=r[fg,None]*directions[fg]
         cuts=np.flatnonzero((np.diff(fg)>2)|(np.linalg.norm(np.diff(projected,axis=0),axis=1)>.16))+1
