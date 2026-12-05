@@ -134,3 +134,4 @@ def score(lock, want, out):
 
 if __name__=="__main__":
     {"freeze":freeze,"score":score}[sys.argv[1]](*sys.argv[2:])
+
