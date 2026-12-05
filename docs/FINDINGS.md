@@ -157,6 +157,8 @@ strict field. Evidence does not automatically transfer between those levels.
 | **F140 · Dense reference exposed; input endpoint availability limits the replay** | [Tampere Track 4 and Pisa HKB21](pedroam_calibration/F140.md): all 29 Tampere query times have dense temporal support but only 1/2 lower/higher windows survive the input/paired-mask screen; Pisa has 12/0. Both are instrumented. | A dense reference alone does not unlock the analysis. Prioritize new naturally held phone walks with continuous native endpoint position and materially separated pace regimes; no outcome values opened. |
 | **F141 · Both native contexts finally have input support in a new walk** | [Dijon raw sensor and RGB-D clock audit](pedroam_calibration/F141.md): Scene 14 retains 5/7 lower/higher windows and 5/6 when repeating GPS coordinates are conservatively collapsed; Scene 16 is 6/5 and then 7/4. RGB-D times support an independent optical feasibility check; the release lacks a surveyed midpoint series. | Prioritize Scene 14 for a small optical-only reference recovery test, using independent geometry and no input GPS/IMU in the reference. Keep probability skill and restoration gain separate; the natural handheld search remains preferred. |
 
+> **Alignment checkpoint after F141:** [Original IdeaSpark and approved ML plan review](pedroam_calibration/ALIGNMENT_REVIEW_F141.md). The frozen science is unchanged; distinguish scored forecasts from input/reference feasibility, and keep the optical work bounded.
+
 ## The field-evidence chain
 
 The model chain addresses what the diagnostic measures. This separate
