@@ -29,7 +29,7 @@ DRAW_INDEX=0
 PADS={"s1":"s1_pad_m","s1_p04":"s1_p04_pad_m"}
 METRICS=("coverage","width_m","median_mae_m","interval_score_m")
 
-def prepare(path,archived):
+def prepare(path,archived,*,draw_index=DRAW_INDEX):
     assert digest(path)==P03_SHA
     clock=read(R/"F49_P03_clock.json")
     assert clock["participant_code"]=="P03" and clock["unique_same_rounded_gps_coordinate_count"]==7140
@@ -64,7 +64,7 @@ def prepare(path,archived):
             continue
         old,y=original[n]
         assert list(old)==[0,*k] and pn[-1]==y
-        result,why=build(grid,pn,*SEED_LABEL,draw_index=DRAW_INDEX)
+        result,why=build(grid,pn,*SEED_LABEL,draw_index=draw_index)
         if result is None:
             missing[why]+=1
         else:
@@ -76,7 +76,7 @@ def prepare(path,archived):
     return original,results,dict(attempted=n,eligible=len(results),missing=dict(missing),
         legal_masks_min_max=[min(z[-1] for z in results),max(z[-1] for z in results)] if results else None,
         fixed_rank_policy={"namespace":"S5-public-r1","walk":SEED_LABEL[0],
-                           "device":SEED_LABEL[1],"draw_index":DRAW_INDEX,"per_window_key":"grid.start_ns"})
+                           "device":SEED_LABEL[1],"draw_index":draw_index,"per_window_key":"grid.start_ns"})
 
 def compare(before,after,valid,p):
     z=[]

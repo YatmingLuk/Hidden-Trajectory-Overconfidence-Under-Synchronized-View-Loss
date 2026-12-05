@@ -1,0 +1,3738 @@
+{
+  "support": {
+    "0": {
+      "attempted": 31,
+      "eligible": 31,
+      "missing": {},
+      "legal_masks_min_max": [
+        4719440,
+        19819800
+      ],
+      "fixed_rank_policy": {
+        "namespace": "S5-public-r1",
+        "walk": "PedROAM-0421-PM-2026",
+        "device": "P03",
+        "draw_index": 0,
+        "per_window_key": "grid.start_ns"
+      }
+    },
+    "1": {
+      "attempted": 31,
+      "eligible": 31,
+      "missing": {},
+      "legal_masks_min_max": [
+        4719440,
+        19819800
+      ],
+      "fixed_rank_policy": {
+        "namespace": "S5-public-r1",
+        "walk": "PedROAM-0421-PM-2026",
+        "device": "P03",
+        "draw_index": 1,
+        "per_window_key": "grid.start_ns"
+      }
+    },
+    "2": {
+      "attempted": 31,
+      "eligible": 31,
+      "missing": {},
+      "legal_masks_min_max": [
+        4719440,
+        19819800
+      ],
+      "fixed_rank_policy": {
+        "namespace": "S5-public-r1",
+        "walk": "PedROAM-0421-PM-2026",
+        "device": "P03",
+        "draw_index": 2,
+        "per_window_key": "grid.start_ns"
+      }
+    },
+    "3": {
+      "attempted": 31,
+      "eligible": 31,
+      "missing": {},
+      "legal_masks_min_max": [
+        4719440,
+        19819800
+      ],
+      "fixed_rank_policy": {
+        "namespace": "S5-public-r1",
+        "walk": "PedROAM-0421-PM-2026",
+        "device": "P03",
+        "draw_index": 3,
+        "per_window_key": "grid.start_ns"
+      }
+    },
+    "4": {
+      "attempted": 31,
+      "eligible": 31,
+      "missing": {},
+      "legal_masks_min_max": [
+        4719440,
+        19819800
+      ],
+      "fixed_rank_policy": {
+        "namespace": "S5-public-r1",
+        "walk": "PedROAM-0421-PM-2026",
+        "device": "P03",
+        "draw_index": 4,
+        "per_window_key": "grid.start_ns"
+      }
+    }
+  },
+  "verified_f49_padded_cells": 96,
+  "draw0_matches_f58_fit_aggregates": true,
+  "summary_by_recipe_draw": {
+    "continuous_only": {
+      "0": {
+        "s1": {
+          "sync": {
+            "coverage": 1.0,
+            "width_m": 27.334443516993176,
+            "median_mae_m": 3.8329510952496153,
+            "interval_score_m": 27.334443516993176
+          },
+          "sparse": {
+            "coverage": 1.0,
+            "width_m": 27.520573587471223,
+            "median_mae_m": 3.8344571076858713,
+            "interval_score_m": 27.520573587471223
+          },
+          "sparse_minus_sync": {
+            "coverage": 0.0,
+            "width_m": 0.18613007047804567,
+            "median_mae_m": 0.0015060124362564025,
+            "interval_score_m": 0.18613007047804567
+          }
+        },
+        "s1_p04": {
+          "sync": {
+            "coverage": 1.0,
+            "width_m": 21.811900481880087,
+            "median_mae_m": 3.8329510952496153,
+            "interval_score_m": 21.811900481880087
+          },
+          "sparse": {
+            "coverage": 1.0,
+            "width_m": 21.998030552358134,
+            "median_mae_m": 3.8344571076858713,
+            "interval_score_m": 21.998030552358134
+          },
+          "sparse_minus_sync": {
+            "coverage": 0.0,
+            "width_m": 0.1861300704780439,
+            "median_mae_m": 0.0015060124362564025,
+            "interval_score_m": 0.1861300704780439
+          }
+        },
+        "fit_means_with_lower_median_error": 3,
+        "fit_means_with_higher_median_error": 3,
+        "windows": 31
+      },
+      "1": {
+        "s1": {
+          "sync": {
+            "coverage": 1.0,
+            "width_m": 27.334443516993176,
+            "median_mae_m": 3.8329510952496153,
+            "interval_score_m": 27.334443516993176
+          },
+          "sparse": {
+            "coverage": 1.0,
+            "width_m": 27.49787574249805,
+            "median_mae_m": 3.8237179006846613,
+            "interval_score_m": 27.49787574249805
+          },
+          "sparse_minus_sync": {
+            "coverage": 0.0,
+            "width_m": 0.16343222550487072,
+            "median_mae_m": -0.009233194564954342,
+            "interval_score_m": 0.16343222550487072
+          }
+        },
+        "s1_p04": {
+          "sync": {
+            "coverage": 1.0,
+            "width_m": 21.811900481880087,
+            "median_mae_m": 3.8329510952496153,
+            "interval_score_m": 21.811900481880087
+          },
+          "sparse": {
+            "coverage": 1.0,
+            "width_m": 21.97533270738496,
+            "median_mae_m": 3.8237179006846613,
+            "interval_score_m": 21.97533270738496
+          },
+          "sparse_minus_sync": {
+            "coverage": 0.0,
+            "width_m": 0.16343222550486894,
+            "median_mae_m": -0.009233194564954342,
+            "interval_score_m": 0.16343222550486894
+          }
+        },
+        "fit_means_with_lower_median_error": 4,
+        "fit_means_with_higher_median_error": 2,
+        "windows": 31
+      },
+      "2": {
+        "s1": {
+          "sync": {
+            "coverage": 1.0,
+            "width_m": 27.334443516993176,
+            "median_mae_m": 3.8329510952496153,
+            "interval_score_m": 27.334443516993176
+          },
+          "sparse": {
+            "coverage": 1.0,
+            "width_m": 27.49585565448362,
+            "median_mae_m": 3.778207912022285,
+            "interval_score_m": 27.49585565448362
+          },
+          "sparse_minus_sync": {
+            "coverage": 0.0,
+            "width_m": 0.16141213749044722,
+            "median_mae_m": -0.05474318322733055,
+            "interval_score_m": 0.16141213749044722
+          }
+        },
+        "s1_p04": {
+          "sync": {
+            "coverage": 1.0,
+            "width_m": 21.811900481880087,
+            "median_mae_m": 3.8329510952496153,
+            "interval_score_m": 21.811900481880087
+          },
+          "sparse": {
+            "coverage": 1.0,
+            "width_m": 21.973312619370542,
+            "median_mae_m": 3.778207912022285,
+            "interval_score_m": 21.973312619370542
+          },
+          "sparse_minus_sync": {
+            "coverage": 0.0,
+            "width_m": 0.16141213749044603,
+            "median_mae_m": -0.05474318322733055,
+            "interval_score_m": 0.16141213749044603
+          }
+        },
+        "fit_means_with_lower_median_error": 6,
+        "fit_means_with_higher_median_error": 0,
+        "windows": 31
+      },
+      "3": {
+        "s1": {
+          "sync": {
+            "coverage": 1.0,
+            "width_m": 27.334443516993176,
+            "median_mae_m": 3.8329510952496153,
+            "interval_score_m": 27.334443516993176
+          },
+          "sparse": {
+            "coverage": 1.0,
+            "width_m": 27.495191811998467,
+            "median_mae_m": 3.8103948018629956,
+            "interval_score_m": 27.495191811998467
+          },
+          "sparse_minus_sync": {
+            "coverage": 0.0,
+            "width_m": 0.16074829500529178,
+            "median_mae_m": -0.02255629338661998,
+            "interval_score_m": 0.16074829500529178
+          }
+        },
+        "s1_p04": {
+          "sync": {
+            "coverage": 1.0,
+            "width_m": 21.811900481880087,
+            "median_mae_m": 3.8329510952496153,
+            "interval_score_m": 21.811900481880087
+          },
+          "sparse": {
+            "coverage": 1.0,
+            "width_m": 21.972648776885382,
+            "median_mae_m": 3.8103948018629956,
+            "interval_score_m": 21.972648776885382
+          },
+          "sparse_minus_sync": {
+            "coverage": 0.0,
+            "width_m": 0.16074829500529,
+            "median_mae_m": -0.02255629338661998,
+            "interval_score_m": 0.16074829500529
+          }
+        },
+        "fit_means_with_lower_median_error": 5,
+        "fit_means_with_higher_median_error": 1,
+        "windows": 31
+      },
+      "4": {
+        "s1": {
+          "sync": {
+            "coverage": 1.0,
+            "width_m": 27.334443516993176,
+            "median_mae_m": 3.8329510952496153,
+            "interval_score_m": 27.334443516993176
+          },
+          "sparse": {
+            "coverage": 1.0,
+            "width_m": 27.458419930434136,
+            "median_mae_m": 3.8208235929475927,
+            "interval_score_m": 27.458419930434136
+          },
+          "sparse_minus_sync": {
+            "coverage": 0.0,
+            "width_m": 0.12397641344096104,
+            "median_mae_m": -0.012127502302022863,
+            "interval_score_m": 0.12397641344096104
+          }
+        },
+        "s1_p04": {
+          "sync": {
+            "coverage": 1.0,
+            "width_m": 21.811900481880087,
+            "median_mae_m": 3.8329510952496153,
+            "interval_score_m": 21.811900481880087
+          },
+          "sparse": {
+            "coverage": 1.0,
+            "width_m": 21.935876895321055,
+            "median_mae_m": 3.8208235929475927,
+            "interval_score_m": 21.935876895321055
+          },
+          "sparse_minus_sync": {
+            "coverage": 0.0,
+            "width_m": 0.12397641344096044,
+            "median_mae_m": -0.012127502302022863,
+            "interval_score_m": 0.12397641344096044
+          }
+        },
+        "fit_means_with_lower_median_error": 4,
+        "fit_means_with_higher_median_error": 2,
+        "windows": 31
+      }
+    },
+    "three_arm": {
+      "0": {
+        "s1": {
+          "sync": {
+            "coverage": 1.0,
+            "width_m": 26.52036878975723,
+            "median_mae_m": 3.8438390442334285,
+            "interval_score_m": 26.52036878975723
+          },
+          "sparse": {
+            "coverage": 1.0,
+            "width_m": 26.530915975975194,
+            "median_mae_m": 3.850921257835935,
+            "interval_score_m": 26.530915975975194
+          },
+          "sparse_minus_sync": {
+            "coverage": 0.0,
+            "width_m": 0.010547186217961505,
+            "median_mae_m": 0.007082213602506456,
+            "interval_score_m": 0.010547186217961505
+          }
+        },
+        "s1_p04": {
+          "sync": {
+            "coverage": 1.0,
+            "width_m": 21.815214139267116,
+            "median_mae_m": 3.8438390442334285,
+            "interval_score_m": 21.815214139267116
+          },
+          "sparse": {
+            "coverage": 1.0,
+            "width_m": 21.825761325485075,
+            "median_mae_m": 3.850921257835935,
+            "interval_score_m": 21.825761325485075
+          },
+          "sparse_minus_sync": {
+            "coverage": 0.0,
+            "width_m": 0.010547186217961505,
+            "median_mae_m": 0.007082213602506456,
+            "interval_score_m": 0.010547186217961505
+          }
+        },
+        "fit_means_with_lower_median_error": 2,
+        "fit_means_with_higher_median_error": 4,
+        "windows": 31
+      },
+      "1": {
+        "s1": {
+          "sync": {
+            "coverage": 1.0,
+            "width_m": 26.52036878975723,
+            "median_mae_m": 3.8438390442334285,
+            "interval_score_m": 26.52036878975723
+          },
+          "sparse": {
+            "coverage": 1.0,
+            "width_m": 26.527222850033453,
+            "median_mae_m": 3.84749770625976,
+            "interval_score_m": 26.527222850033453
+          },
+          "sparse_minus_sync": {
+            "coverage": 0.0,
+            "width_m": 0.006854060276220153,
+            "median_mae_m": 0.003658662026331768,
+            "interval_score_m": 0.006854060276220153
+          }
+        },
+        "s1_p04": {
+          "sync": {
+            "coverage": 1.0,
+            "width_m": 21.815214139267116,
+            "median_mae_m": 3.8438390442334285,
+            "interval_score_m": 21.815214139267116
+          },
+          "sparse": {
+            "coverage": 1.0,
+            "width_m": 21.822068199543335,
+            "median_mae_m": 3.84749770625976,
+            "interval_score_m": 21.822068199543335
+          },
+          "sparse_minus_sync": {
+            "coverage": 0.0,
+            "width_m": 0.006854060276220153,
+            "median_mae_m": 0.003658662026331768,
+            "interval_score_m": 0.006854060276220153
+          }
+        },
+        "fit_means_with_lower_median_error": 4,
+        "fit_means_with_higher_median_error": 2,
+        "windows": 31
+      },
+      "2": {
+        "s1": {
+          "sync": {
+            "coverage": 1.0,
+            "width_m": 26.52036878975723,
+            "median_mae_m": 3.8438390442334285,
+            "interval_score_m": 26.52036878975723
+          },
+          "sparse": {
+            "coverage": 1.0,
+            "width_m": 26.52235754627769,
+            "median_mae_m": 3.796247276502775,
+            "interval_score_m": 26.52235754627769
+          },
+          "sparse_minus_sync": {
+            "coverage": 0.0,
+            "width_m": 0.001988756520452976,
+            "median_mae_m": -0.047591767730653656,
+            "interval_score_m": 0.001988756520452976
+          }
+        },
+        "s1_p04": {
+          "sync": {
+            "coverage": 1.0,
+            "width_m": 21.815214139267116,
+            "median_mae_m": 3.8438390442334285,
+            "interval_score_m": 21.815214139267116
+          },
+          "sparse": {
+            "coverage": 1.0,
+            "width_m": 21.81720289578757,
+            "median_mae_m": 3.796247276502775,
+            "interval_score_m": 21.81720289578757
+          },
+          "sparse_minus_sync": {
+            "coverage": 0.0,
+            "width_m": 0.001988756520452384,
+            "median_mae_m": -0.047591767730653656,
+            "interval_score_m": 0.001988756520452384
+          }
+        },
+        "fit_means_with_lower_median_error": 5,
+        "fit_means_with_higher_median_error": 1,
+        "windows": 31
+      },
+      "3": {
+        "s1": {
+          "sync": {
+            "coverage": 1.0,
+            "width_m": 26.52036878975723,
+            "median_mae_m": 3.8438390442334285,
+            "interval_score_m": 26.52036878975723
+          },
+          "sparse": {
+            "coverage": 1.0,
+            "width_m": 26.51878794327132,
+            "median_mae_m": 3.814100534730331,
+            "interval_score_m": 26.51878794327132
+          },
+          "sparse_minus_sync": {
+            "coverage": 0.0,
+            "width_m": -0.0015808464859136488,
+            "median_mae_m": -0.02973850950309768,
+            "interval_score_m": -0.0015808464859136488
+          }
+        },
+        "s1_p04": {
+          "sync": {
+            "coverage": 1.0,
+            "width_m": 21.815214139267116,
+            "median_mae_m": 3.8438390442334285,
+            "interval_score_m": 21.815214139267116
+          },
+          "sparse": {
+            "coverage": 1.0,
+            "width_m": 21.8136332927812,
+            "median_mae_m": 3.814100534730331,
+            "interval_score_m": 21.8136332927812
+          },
+          "sparse_minus_sync": {
+            "coverage": 0.0,
+            "width_m": -0.0015808464859136488,
+            "median_mae_m": -0.02973850950309768,
+            "interval_score_m": -0.0015808464859136488
+          }
+        },
+        "fit_means_with_lower_median_error": 6,
+        "fit_means_with_higher_median_error": 0,
+        "windows": 31
+      },
+      "4": {
+        "s1": {
+          "sync": {
+            "coverage": 1.0,
+            "width_m": 26.52036878975723,
+            "median_mae_m": 3.8438390442334285,
+            "interval_score_m": 26.52036878975723
+          },
+          "sparse": {
+            "coverage": 1.0,
+            "width_m": 26.506443337771625,
+            "median_mae_m": 3.8395571903982724,
+            "interval_score_m": 26.506443337771625
+          },
+          "sparse_minus_sync": {
+            "coverage": 0.0,
+            "width_m": -0.013925451985611422,
+            "median_mae_m": -0.004281853835156557,
+            "interval_score_m": -0.013925451985611422
+          }
+        },
+        "s1_p04": {
+          "sync": {
+            "coverage": 1.0,
+            "width_m": 21.815214139267116,
+            "median_mae_m": 3.8438390442334285,
+            "interval_score_m": 21.815214139267116
+          },
+          "sparse": {
+            "coverage": 1.0,
+            "width_m": 21.801288687281502,
+            "median_mae_m": 3.8395571903982724,
+            "interval_score_m": 21.801288687281502
+          },
+          "sparse_minus_sync": {
+            "coverage": 0.0,
+            "width_m": -0.013925451985611422,
+            "median_mae_m": -0.004281853835156557,
+            "interval_score_m": -0.013925451985611422
+          }
+        },
+        "fit_means_with_lower_median_error": 5,
+        "fit_means_with_higher_median_error": 1,
+        "windows": 31
+      }
+    }
+  },
+  "fit_sensitivity": [
+    {
+      "recipe": "continuous_only",
+      "architecture": "bigru",
+      "seed": 241001,
+      "draws": 5,
+      "mean_m": -0.0999363366634615,
+      "min_m": -0.13132391485475736,
+      "max_m": -0.04259999480939669,
+      "improves": 5,
+      "worsens": 0
+    },
+    {
+      "recipe": "continuous_only",
+      "architecture": "bigru",
+      "seed": 241002,
+      "draws": 5,
+      "mean_m": 0.010262021903068774,
+      "min_m": -0.01930422984784652,
+      "max_m": 0.03490694780503567,
+      "improves": 2,
+      "worsens": 3
+    },
+    {
+      "recipe": "continuous_only",
+      "architecture": "bigru",
+      "seed": 241003,
+      "draws": 5,
+      "mean_m": 0.03123168845852531,
+      "min_m": -0.01714639682271102,
+      "max_m": 0.06785142537738764,
+      "improves": 2,
+      "worsens": 3
+    },
+    {
+      "recipe": "continuous_only",
+      "architecture": "transformer",
+      "seed": 241001,
+      "draws": 5,
+      "mean_m": -0.013793758807643908,
+      "min_m": -0.026743081308180372,
+      "max_m": -0.003424581260450754,
+      "improves": 5,
+      "worsens": 0
+    },
+    {
+      "recipe": "continuous_only",
+      "architecture": "transformer",
+      "seed": 241002,
+      "draws": 5,
+      "mean_m": -0.0016057687420997445,
+      "min_m": -0.03905650300364316,
+      "max_m": 0.037345742987048514,
+      "improves": 3,
+      "worsens": 2
+    },
+    {
+      "recipe": "continuous_only",
+      "architecture": "transformer",
+      "seed": 241003,
+      "draws": 5,
+      "mean_m": -0.042742839401994547,
+      "min_m": -0.10347566119401508,
+      "max_m": -0.016543278636149683,
+      "improves": 5,
+      "worsens": 0
+    },
+    {
+      "recipe": "three_arm",
+      "architecture": "bigru",
+      "seed": 241001,
+      "draws": 5,
+      "mean_m": -0.007908442376121361,
+      "min_m": -0.0429670507869413,
+      "max_m": 0.02990579557034323,
+      "improves": 3,
+      "worsens": 2
+    },
+    {
+      "recipe": "three_arm",
+      "architecture": "bigru",
+      "seed": 241002,
+      "draws": 5,
+      "mean_m": 0.043097796459351835,
+      "min_m": -0.010172156556960132,
+      "max_m": 0.10854437322385868,
+      "improves": 1,
+      "worsens": 4
+    },
+    {
+      "recipe": "three_arm",
+      "architecture": "bigru",
+      "seed": 241003,
+      "draws": 5,
+      "mean_m": -0.04727124862702396,
+      "min_m": -0.09829427209901498,
+      "max_m": -0.0008826977237701428,
+      "improves": 5,
+      "worsens": 0
+    },
+    {
+      "recipe": "three_arm",
+      "architecture": "transformer",
+      "seed": 241001,
+      "draws": 5,
+      "mean_m": -0.0231061535016182,
+      "min_m": -0.039011955982254154,
+      "max_m": -0.011867975035021239,
+      "improves": 5,
+      "worsens": 0
+    },
+    {
+      "recipe": "three_arm",
+      "architecture": "transformer",
+      "seed": 241002,
+      "draws": 5,
+      "mean_m": -0.01985426072116354,
+      "min_m": -0.06733939753060314,
+      "max_m": 0.022795997935277867,
+      "improves": 4,
+      "worsens": 1
+    },
+    {
+      "recipe": "three_arm",
+      "architecture": "transformer",
+      "seed": 241003,
+      "draws": 5,
+      "mean_m": -0.030003197761508373,
+      "min_m": -0.08739199628665384,
+      "max_m": 0.006746056955027946,
+      "improves": 4,
+      "worsens": 1
+    }
+  ],
+  "fits_by_draw": [
+    {
+      "draw": 0,
+      "windows": 31,
+      "seed": 241001,
+      "architecture": "transformer",
+      "recipe": "continuous_only",
+      "s1": {
+        "sync": [
+          1.0,
+          27.831994918128917,
+          3.8515709950177883,
+          27.831994918128917
+        ],
+        "sparse": [
+          1.0,
+          27.694821127043397,
+          3.8481464137573376,
+          27.694821127043397
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.13717379108551953,
+          -0.003424581260450754,
+          -0.13717379108551953
+        ],
+        "window_median_error_improved": 16,
+        "window_median_error_worsened": 15
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          22.552806698424686,
+          3.8515709950177883,
+          22.552806698424686
+        ],
+        "sparse": [
+          1.0,
+          22.415632907339166,
+          3.8481464137573376,
+          22.415632907339166
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.13717379108551953,
+          -0.003424581260450754,
+          -0.13717379108551953
+        ],
+        "window_median_error_improved": 16,
+        "window_median_error_worsened": 15
+      }
+    },
+    {
+      "draw": 1,
+      "windows": 31,
+      "seed": 241001,
+      "architecture": "transformer",
+      "recipe": "continuous_only",
+      "s1": {
+        "sync": [
+          1.0,
+          27.831994918128917,
+          3.8515709950177883,
+          27.831994918128917
+        ],
+        "sparse": [
+          1.0,
+          27.679400690184266,
+          3.8405357949295333,
+          27.679400690184266
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.15259422794465038,
+          -0.011035200088254982,
+          -0.15259422794465038
+        ],
+        "window_median_error_improved": 15,
+        "window_median_error_worsened": 16
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          22.552806698424686,
+          3.8515709950177883,
+          22.552806698424686
+        ],
+        "sparse": [
+          1.0,
+          22.400212470480035,
+          3.8405357949295333,
+          22.400212470480035
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.15259422794465038,
+          -0.011035200088254982,
+          -0.15259422794465038
+        ],
+        "window_median_error_improved": 15,
+        "window_median_error_worsened": 16
+      }
+    },
+    {
+      "draw": 2,
+      "windows": 31,
+      "seed": 241001,
+      "architecture": "transformer",
+      "recipe": "continuous_only",
+      "s1": {
+        "sync": [
+          1.0,
+          27.831994918128917,
+          3.8515709950177883,
+          27.831994918128917
+        ],
+        "sparse": [
+          1.0,
+          27.678831246635387,
+          3.824827913709608,
+          27.678831246635387
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.15316367149353027,
+          -0.026743081308180372,
+          -0.15316367149353027
+        ],
+        "window_median_error_improved": 16,
+        "window_median_error_worsened": 15
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          22.552806698424686,
+          3.8515709950177883,
+          22.552806698424686
+        ],
+        "sparse": [
+          1.0,
+          22.399643026931155,
+          3.824827913709608,
+          22.399643026931155
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.15316367149353027,
+          -0.026743081308180372,
+          -0.15316367149353027
+        ],
+        "window_median_error_improved": 16,
+        "window_median_error_worsened": 15
+      }
+    },
+    {
+      "draw": 3,
+      "windows": 31,
+      "seed": 241001,
+      "architecture": "transformer",
+      "recipe": "continuous_only",
+      "s1": {
+        "sync": [
+          1.0,
+          27.831994918128917,
+          3.8515709950177883,
+          27.831994918128917
+        ],
+        "sparse": [
+          1.0,
+          27.678917846416056,
+          3.8326045420481294,
+          27.678917846416056
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.1530770717128611,
+          -0.01896645296965893,
+          -0.1530770717128611
+        ],
+        "window_median_error_improved": 15,
+        "window_median_error_worsened": 16
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          22.552806698424686,
+          3.8515709950177883,
+          22.552806698424686
+        ],
+        "sparse": [
+          1.0,
+          22.399729626711824,
+          3.8326045420481294,
+          22.399729626711824
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.1530770717128611,
+          -0.01896645296965893,
+          -0.1530770717128611
+        ],
+        "window_median_error_improved": 15,
+        "window_median_error_worsened": 16
+      }
+    },
+    {
+      "draw": 4,
+      "windows": 31,
+      "seed": 241001,
+      "architecture": "transformer",
+      "recipe": "continuous_only",
+      "s1": {
+        "sync": [
+          1.0,
+          27.831994918128917,
+          3.8515709950177883,
+          27.831994918128917
+        ],
+        "sparse": [
+          1.0,
+          27.678580399526485,
+          3.842771516606114,
+          27.678580399526485
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.15341451860243183,
+          -0.0087994784116745,
+          -0.15341451860243183
+        ],
+        "window_median_error_improved": 15,
+        "window_median_error_worsened": 16
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          22.552806698424686,
+          3.8515709950177883,
+          22.552806698424686
+        ],
+        "sparse": [
+          1.0,
+          22.399392179822254,
+          3.842771516606114,
+          22.399392179822254
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.15341451860243183,
+          -0.0087994784116745,
+          -0.15341451860243183
+        ],
+        "window_median_error_improved": 15,
+        "window_median_error_worsened": 16
+      }
+    },
+    {
+      "draw": 0,
+      "windows": 31,
+      "seed": 241001,
+      "architecture": "transformer",
+      "recipe": "three_arm",
+      "s1": {
+        "sync": [
+          1.0,
+          27.628798915537878,
+          3.851521623625292,
+          27.628798915537878
+        ],
+        "sparse": [
+          1.0,
+          27.406169172300228,
+          3.8396536485902706,
+          27.406169172300228
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.2226297432376505,
+          -0.011867975035021239,
+          -0.2226297432376505
+        ],
+        "window_median_error_improved": 16,
+        "window_median_error_worsened": 15
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          22.579976449007475,
+          3.851521623625292,
+          22.579976449007475
+        ],
+        "sparse": [
+          1.0,
+          22.357346705769825,
+          3.8396536485902706,
+          22.357346705769825
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.2226297432376505,
+          -0.011867975035021239,
+          -0.2226297432376505
+        ],
+        "window_median_error_improved": 16,
+        "window_median_error_worsened": 15
+      }
+    },
+    {
+      "draw": 1,
+      "windows": 31,
+      "seed": 241001,
+      "architecture": "transformer",
+      "recipe": "three_arm",
+      "s1": {
+        "sync": [
+          1.0,
+          27.628798915537878,
+          3.851521623625292,
+          27.628798915537878
+        ],
+        "sparse": [
+          1.0,
+          27.390779702938154,
+          3.8325743455659937,
+          27.390779702938154
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.23801921259972403,
+          -0.01894727805929808,
+          -0.23801921259972403
+        ],
+        "window_median_error_improved": 16,
+        "window_median_error_worsened": 15
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          22.579976449007475,
+          3.851521623625292,
+          22.579976449007475
+        ],
+        "sparse": [
+          1.0,
+          22.34195723640775,
+          3.8325743455659937,
+          22.34195723640775
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.23801921259972403,
+          -0.01894727805929808,
+          -0.23801921259972403
+        ],
+        "window_median_error_improved": 16,
+        "window_median_error_worsened": 15
+      }
+    },
+    {
+      "draw": 2,
+      "windows": 31,
+      "seed": 241001,
+      "architecture": "transformer",
+      "recipe": "three_arm",
+      "s1": {
+        "sync": [
+          1.0,
+          27.628798915537878,
+          3.851521623625292,
+          27.628798915537878
+        ],
+        "sparse": [
+          1.0,
+          27.390263668996454,
+          3.8125096676430377,
+          27.390263668996454
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.23853524654142433,
+          -0.039011955982254154,
+          -0.23853524654142433
+        ],
+        "window_median_error_improved": 17,
+        "window_median_error_worsened": 14
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          22.579976449007475,
+          3.851521623625292,
+          22.579976449007475
+        ],
+        "sparse": [
+          1.0,
+          22.34144120246605,
+          3.8125096676430377,
+          22.34144120246605
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.23853524654142433,
+          -0.039011955982254154,
+          -0.23853524654142433
+        ],
+        "window_median_error_improved": 17,
+        "window_median_error_worsened": 14
+      }
+    },
+    {
+      "draw": 3,
+      "windows": 31,
+      "seed": 241001,
+      "architecture": "transformer",
+      "recipe": "three_arm",
+      "s1": {
+        "sync": [
+          1.0,
+          27.628798915537878,
+          3.851521623625292,
+          27.628798915537878
+        ],
+        "sparse": [
+          1.0,
+          27.388848320174382,
+          3.823061217617987,
+          27.388848320174382
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.23995059536349572,
+          -0.02846040600730504,
+          -0.23995059536349572
+        ],
+        "window_median_error_improved": 17,
+        "window_median_error_worsened": 14
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          22.579976449007475,
+          3.851521623625292,
+          22.579976449007475
+        ],
+        "sparse": [
+          1.0,
+          22.34002585364398,
+          3.823061217617987,
+          22.34002585364398
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.23995059536349572,
+          -0.02846040600730504,
+          -0.23995059536349572
+        ],
+        "window_median_error_improved": 17,
+        "window_median_error_worsened": 14
+      }
+    },
+    {
+      "draw": 4,
+      "windows": 31,
+      "seed": 241001,
+      "architecture": "transformer",
+      "recipe": "three_arm",
+      "s1": {
+        "sync": [
+          1.0,
+          27.628798915537878,
+          3.851521623625292,
+          27.628798915537878
+        ],
+        "sparse": [
+          1.0,
+          27.390105247541563,
+          3.8342784712010793,
+          27.390105247541563
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.23869366799631564,
+          -0.017243152424212482,
+          -0.23869366799631564
+        ],
+        "window_median_error_improved": 15,
+        "window_median_error_worsened": 16
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          22.579976449007475,
+          3.851521623625292,
+          22.579976449007475
+        ],
+        "sparse": [
+          1.0,
+          22.34128278101116,
+          3.8342784712010793,
+          22.34128278101116
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.23869366799631564,
+          -0.017243152424212482,
+          -0.23869366799631564
+        ],
+        "window_median_error_improved": 15,
+        "window_median_error_worsened": 16
+      }
+    },
+    {
+      "draw": 0,
+      "windows": 31,
+      "seed": 241001,
+      "architecture": "bigru",
+      "recipe": "continuous_only",
+      "s1": {
+        "sync": [
+          1.0,
+          28.39393556891504,
+          3.8663093211289357,
+          28.39393556891504
+        ],
+        "sparse": [
+          1.0,
+          29.25450976053147,
+          3.767585162588087,
+          29.25450976053147
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.8605741916164291,
+          -0.0987241585408487,
+          0.8605741916164291
+        ],
+        "window_median_error_improved": 19,
+        "window_median_error_worsened": 12
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          22.216510120817254,
+          3.8663093211289357,
+          22.216510120817254
+        ],
+        "sparse": [
+          1.0,
+          23.077084312433684,
+          3.767585162588087,
+          23.077084312433684
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.8605741916164291,
+          -0.0987241585408487,
+          0.8605741916164291
+        ],
+        "window_median_error_improved": 19,
+        "window_median_error_worsened": 12
+      }
+    },
+    {
+      "draw": 1,
+      "windows": 31,
+      "seed": 241001,
+      "architecture": "bigru",
+      "recipe": "continuous_only",
+      "s1": {
+        "sync": [
+          1.0,
+          28.39393556891504,
+          3.8663093211289357,
+          28.39393556891504
+        ],
+        "sparse": [
+          1.0,
+          29.18184034674953,
+          3.765917292439551,
+          29.18184034674953
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.7879047778344912,
+          -0.10039202868938446,
+          0.7879047778344912
+        ],
+        "window_median_error_improved": 18,
+        "window_median_error_worsened": 13
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          22.216510120817254,
+          3.8663093211289357,
+          22.216510120817254
+        ],
+        "sparse": [
+          1.0,
+          23.004414898651746,
+          3.765917292439551,
+          23.004414898651746
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.7879047778344912,
+          -0.10039202868938446,
+          0.7879047778344912
+        ],
+        "window_median_error_improved": 18,
+        "window_median_error_worsened": 13
+      }
+    },
+    {
+      "draw": 2,
+      "windows": 31,
+      "seed": 241001,
+      "architecture": "bigru",
+      "recipe": "continuous_only",
+      "s1": {
+        "sync": [
+          1.0,
+          28.39393556891504,
+          3.8663093211289357,
+          28.39393556891504
+        ],
+        "sparse": [
+          1.0,
+          29.183093582474196,
+          3.7396677347060154,
+          29.183093582474196
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.789158013559156,
+          -0.12664158642292023,
+          0.789158013559156
+        ],
+        "window_median_error_improved": 21,
+        "window_median_error_worsened": 10
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          22.216510120817254,
+          3.8663093211289357,
+          22.216510120817254
+        ],
+        "sparse": [
+          1.0,
+          23.00566813437641,
+          3.7396677347060154,
+          23.00566813437641
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.789158013559156,
+          -0.12664158642292023,
+          0.789158013559156
+        ],
+        "window_median_error_improved": 21,
+        "window_median_error_worsened": 10
+      }
+    },
+    {
+      "draw": 3,
+      "windows": 31,
+      "seed": 241001,
+      "architecture": "bigru",
+      "recipe": "continuous_only",
+      "s1": {
+        "sync": [
+          1.0,
+          28.39393556891504,
+          3.8663093211289357,
+          28.39393556891504
+        ],
+        "sparse": [
+          1.0,
+          29.197912881495274,
+          3.7349854062741783,
+          29.197912881495274
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.8039773125802334,
+          -0.13132391485475736,
+          0.8039773125802334
+        ],
+        "window_median_error_improved": 19,
+        "window_median_error_worsened": 12
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          22.216510120817254,
+          3.8663093211289357,
+          22.216510120817254
+        ],
+        "sparse": [
+          1.0,
+          23.020487433397488,
+          3.7349854062741783,
+          23.020487433397488
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.8039773125802334,
+          -0.13132391485475736,
+          0.8039773125802334
+        ],
+        "window_median_error_improved": 19,
+        "window_median_error_worsened": 12
+      }
+    },
+    {
+      "draw": 4,
+      "windows": 31,
+      "seed": 241001,
+      "architecture": "bigru",
+      "recipe": "continuous_only",
+      "s1": {
+        "sync": [
+          1.0,
+          28.39393556891504,
+          3.8663093211289357,
+          28.39393556891504
+        ],
+        "sparse": [
+          1.0,
+          29.052343041710095,
+          3.823709326319539,
+          29.052343041710095
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.6584074727950551,
+          -0.04259999480939669,
+          0.6584074727950551
+        ],
+        "window_median_error_improved": 18,
+        "window_median_error_worsened": 13
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          22.216510120817254,
+          3.8663093211289357,
+          22.216510120817254
+        ],
+        "sparse": [
+          1.0,
+          22.87491759361231,
+          3.823709326319539,
+          22.87491759361231
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.6584074727950551,
+          -0.04259999480939669,
+          0.6584074727950551
+        ],
+        "window_median_error_improved": 18,
+        "window_median_error_worsened": 13
+      }
+    },
+    {
+      "draw": 0,
+      "windows": 31,
+      "seed": 241001,
+      "architecture": "bigru",
+      "recipe": "three_arm",
+      "s1": {
+        "sync": [
+          1.0,
+          26.200901769866647,
+          4.038266474595376,
+          26.200901769866647
+        ],
+        "sparse": [
+          1.0,
+          26.607421750787548,
+          4.068172270165719,
+          26.607421750787548
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.40651998092090125,
+          0.02990579557034323,
+          0.40651998092090125
+        ],
+        "window_median_error_improved": 16,
+        "window_median_error_worsened": 15
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          22.97154589421759,
+          4.038266474595376,
+          22.97154589421759
+        ],
+        "sparse": [
+          1.0,
+          23.378065875138493,
+          4.068172270165719,
+          23.378065875138493
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.40651998092090125,
+          0.02990579557034323,
+          0.40651998092090125
+        ],
+        "window_median_error_improved": 16,
+        "window_median_error_worsened": 15
+      }
+    },
+    {
+      "draw": 1,
+      "windows": 31,
+      "seed": 241001,
+      "architecture": "bigru",
+      "recipe": "three_arm",
+      "s1": {
+        "sync": [
+          1.0,
+          26.200901769866647,
+          4.038266474595376,
+          26.200901769866647
+        ],
+        "sparse": [
+          1.0,
+          26.642871307313225,
+          4.060438234873739,
+          26.642871307313225
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.4419695374465782,
+          0.022171760278363095,
+          0.4419695374465782
+        ],
+        "window_median_error_improved": 16,
+        "window_median_error_worsened": 15
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          22.97154589421759,
+          4.038266474595376,
+          22.97154589421759
+        ],
+        "sparse": [
+          1.0,
+          23.41351543166417,
+          4.060438234873739,
+          23.41351543166417
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.4419695374465782,
+          0.022171760278363095,
+          0.4419695374465782
+        ],
+        "window_median_error_improved": 16,
+        "window_median_error_worsened": 15
+      }
+    },
+    {
+      "draw": 2,
+      "windows": 31,
+      "seed": 241001,
+      "architecture": "bigru",
+      "recipe": "three_arm",
+      "s1": {
+        "sync": [
+          1.0,
+          26.200901769866647,
+          4.038266474595376,
+          26.200901769866647
+        ],
+        "sparse": [
+          1.0,
+          26.588259305969142,
+          4.004481577739021,
+          26.588259305969142
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.38735753610249546,
+          -0.03378489685635433,
+          0.38735753610249546
+        ],
+        "window_median_error_improved": 15,
+        "window_median_error_worsened": 16
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          22.97154589421759,
+          4.038266474595376,
+          22.97154589421759
+        ],
+        "sparse": [
+          1.0,
+          23.358903430320087,
+          4.004481577739021,
+          23.358903430320087
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.38735753610249546,
+          -0.03378489685635433,
+          0.38735753610249546
+        ],
+        "window_median_error_improved": 15,
+        "window_median_error_worsened": 16
+      }
+    },
+    {
+      "draw": 3,
+      "windows": 31,
+      "seed": 241001,
+      "architecture": "bigru",
+      "recipe": "three_arm",
+      "s1": {
+        "sync": [
+          1.0,
+          26.200901769866647,
+          4.038266474595376,
+          26.200901769866647
+        ],
+        "sparse": [
+          1.0,
+          26.584585249467985,
+          3.9952994238084343,
+          26.584585249467985
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.38368347960133775,
+          -0.0429670507869413,
+          0.38368347960133775
+        ],
+        "window_median_error_improved": 16,
+        "window_median_error_worsened": 15
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          22.97154589421759,
+          4.038266474595376,
+          22.97154589421759
+        ],
+        "sparse": [
+          1.0,
+          23.35522937381893,
+          3.9952994238084343,
+          23.35522937381893
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.38368347960133775,
+          -0.0429670507869413,
+          0.38368347960133775
+        ],
+        "window_median_error_improved": 16,
+        "window_median_error_worsened": 15
+      }
+    },
+    {
+      "draw": 4,
+      "windows": 31,
+      "seed": 241001,
+      "architecture": "bigru",
+      "recipe": "three_arm",
+      "s1": {
+        "sync": [
+          1.0,
+          26.200901769866647,
+          4.038266474595376,
+          26.200901769866647
+        ],
+        "sparse": [
+          1.0,
+          26.565338073282255,
+          4.023398654509358,
+          26.565338073282255
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.3644363034156086,
+          -0.014867820086017502,
+          0.3644363034156086
+        ],
+        "window_median_error_improved": 15,
+        "window_median_error_worsened": 16
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          22.97154589421759,
+          4.038266474595376,
+          22.97154589421759
+        ],
+        "sparse": [
+          1.0,
+          23.335982197633196,
+          4.023398654509358,
+          23.335982197633196
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.36443630341560507,
+          -0.014867820086017502,
+          0.36443630341560507
+        ],
+        "window_median_error_improved": 15,
+        "window_median_error_worsened": 16
+      }
+    },
+    {
+      "draw": 0,
+      "windows": 31,
+      "seed": 241002,
+      "architecture": "transformer",
+      "recipe": "continuous_only",
+      "s1": {
+        "sync": [
+          1.0,
+          27.46010058161306,
+          3.795495819094102,
+          27.46010058161306
+        ],
+        "sparse": [
+          1.0,
+          27.3528120345125,
+          3.8328415620811507,
+          27.3528120345125
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.10728854710055913,
+          0.037345742987048514,
+          -0.10728854710055913
+        ],
+        "window_median_error_improved": 13,
+        "window_median_error_worsened": 18
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          21.712690697480117,
+          3.795495819094102,
+          21.712690697480117
+        ],
+        "sparse": [
+          1.0,
+          21.605402150379557,
+          3.8328415620811507,
+          21.605402150379557
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.10728854710055913,
+          0.037345742987048514,
+          -0.10728854710055913
+        ],
+        "window_median_error_improved": 13,
+        "window_median_error_worsened": 18
+      }
+    },
+    {
+      "draw": 1,
+      "windows": 31,
+      "seed": 241002,
+      "architecture": "transformer",
+      "recipe": "continuous_only",
+      "s1": {
+        "sync": [
+          1.0,
+          27.46010058161306,
+          3.795495819094102,
+          27.46010058161306
+        ],
+        "sparse": [
+          1.0,
+          27.346765501889273,
+          3.7907453389998387,
+          27.346765501889273
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.11333507972378598,
+          -0.004750480094263487,
+          -0.11333507972378598
+        ],
+        "window_median_error_improved": 14,
+        "window_median_error_worsened": 17
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          21.712690697480117,
+          3.795495819094102,
+          21.712690697480117
+        ],
+        "sparse": [
+          1.0,
+          21.59935561775633,
+          3.7907453389998387,
+          21.59935561775633
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.11333507972378598,
+          -0.004750480094263487,
+          -0.11333507972378598
+        ],
+        "window_median_error_improved": 14,
+        "window_median_error_worsened": 17
+      }
+    },
+    {
+      "draw": 2,
+      "windows": 31,
+      "seed": 241002,
+      "architecture": "transformer",
+      "recipe": "continuous_only",
+      "s1": {
+        "sync": [
+          1.0,
+          27.46010058161306,
+          3.795495819094102,
+          27.46010058161306
+        ],
+        "sparse": [
+          1.0,
+          27.34319175255469,
+          3.756439316090459,
+          27.34319175255469
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.1169088290583673,
+          -0.03905650300364316,
+          -0.1169088290583673
+        ],
+        "window_median_error_improved": 13,
+        "window_median_error_worsened": 18
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          21.712690697480117,
+          3.795495819094102,
+          21.712690697480117
+        ],
+        "sparse": [
+          1.0,
+          21.59578186842175,
+          3.756439316090459,
+          21.59578186842175
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.1169088290583673,
+          -0.03905650300364316,
+          -0.1169088290583673
+        ],
+        "window_median_error_improved": 13,
+        "window_median_error_worsened": 18
+      }
+    },
+    {
+      "draw": 3,
+      "windows": 31,
+      "seed": 241002,
+      "architecture": "transformer",
+      "recipe": "continuous_only",
+      "s1": {
+        "sync": [
+          1.0,
+          27.46010058161306,
+          3.795495819094102,
+          27.46010058161306
+        ],
+        "sparse": [
+          1.0,
+          27.3472143008303,
+          3.7875321405649167,
+          27.3472143008303
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.1128862807827602,
+          -0.007963678529185447,
+          -0.1128862807827602
+        ],
+        "window_median_error_improved": 13,
+        "window_median_error_worsened": 18
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          21.712690697480117,
+          3.795495819094102,
+          21.712690697480117
+        ],
+        "sparse": [
+          1.0,
+          21.599804416697356,
+          3.7875321405649167,
+          21.599804416697356
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.1128862807827602,
+          -0.007963678529185447,
+          -0.1128862807827602
+        ],
+        "window_median_error_improved": 13,
+        "window_median_error_worsened": 18
+      }
+    },
+    {
+      "draw": 4,
+      "windows": 31,
+      "seed": 241002,
+      "architecture": "transformer",
+      "recipe": "continuous_only",
+      "s1": {
+        "sync": [
+          1.0,
+          27.46010058161306,
+          3.795495819094102,
+          27.46010058161306
+        ],
+        "sparse": [
+          1.0,
+          27.34945551046034,
+          3.801891894023647,
+          27.34945551046034
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.11064507115271738,
+          0.006396074929544859,
+          -0.11064507115271738
+        ],
+        "window_median_error_improved": 13,
+        "window_median_error_worsened": 18
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          21.712690697480117,
+          3.795495819094102,
+          21.712690697480117
+        ],
+        "sparse": [
+          1.0,
+          21.6020456263274,
+          3.801891894023647,
+          21.6020456263274
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.11064507115271738,
+          0.006396074929544859,
+          -0.11064507115271738
+        ],
+        "window_median_error_improved": 13,
+        "window_median_error_worsened": 18
+      }
+    },
+    {
+      "draw": 0,
+      "windows": 31,
+      "seed": 241002,
+      "architecture": "transformer",
+      "recipe": "three_arm",
+      "s1": {
+        "sync": [
+          1.0,
+          26.894434275209687,
+          3.7833181296725407,
+          26.894434275209687
+        ],
+        "sparse": [
+          1.0,
+          26.828900194019823,
+          3.8061141276078185,
+          26.828900194019823
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.06553408118986326,
+          0.022795997935277867,
+          -0.06553408118986326
+        ],
+        "window_median_error_improved": 13,
+        "window_median_error_worsened": 18
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          21.533737419030846,
+          3.7833181296725407,
+          21.533737419030846
+        ],
+        "sparse": [
+          1.0,
+          21.468203337840983,
+          3.8061141276078185,
+          21.468203337840983
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.06553408118986326,
+          0.022795997935277867,
+          -0.06553408118986326
+        ],
+        "window_median_error_improved": 13,
+        "window_median_error_worsened": 18
+      }
+    },
+    {
+      "draw": 1,
+      "windows": 31,
+      "seed": 241002,
+      "architecture": "transformer",
+      "recipe": "three_arm",
+      "s1": {
+        "sync": [
+          1.0,
+          26.894434275209687,
+          3.7833181296725407,
+          26.894434275209687
+        ],
+        "sparse": [
+          1.0,
+          26.815530886136496,
+          3.7731967364789747,
+          26.815530886136496
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.07890338907319006,
+          -0.010121393193565975,
+          -0.07890338907319006
+        ],
+        "window_median_error_improved": 13,
+        "window_median_error_worsened": 18
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          21.533737419030846,
+          3.7833181296725407,
+          21.533737419030846
+        ],
+        "sparse": [
+          1.0,
+          21.454834029957656,
+          3.7731967364789747,
+          21.454834029957656
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.07890338907319006,
+          -0.010121393193565975,
+          -0.07890338907319006
+        ],
+        "window_median_error_improved": 13,
+        "window_median_error_worsened": 18
+      }
+    },
+    {
+      "draw": 2,
+      "windows": 31,
+      "seed": 241002,
+      "architecture": "transformer",
+      "recipe": "three_arm",
+      "s1": {
+        "sync": [
+          1.0,
+          26.894434275209687,
+          3.7833181296725407,
+          26.894434275209687
+        ],
+        "sparse": [
+          1.0,
+          26.817987579535835,
+          3.7159787321419375,
+          26.817987579535835
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.07644669567385165,
+          -0.06733939753060314,
+          -0.07644669567385165
+        ],
+        "window_median_error_improved": 14,
+        "window_median_error_worsened": 17
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          21.533737419030846,
+          3.7833181296725407,
+          21.533737419030846
+        ],
+        "sparse": [
+          1.0,
+          21.457290723356994,
+          3.7159787321419375,
+          21.457290723356994
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.07644669567385165,
+          -0.06733939753060314,
+          -0.07644669567385165
+        ],
+        "window_median_error_improved": 14,
+        "window_median_error_worsened": 17
+      }
+    },
+    {
+      "draw": 3,
+      "windows": 31,
+      "seed": 241002,
+      "architecture": "transformer",
+      "recipe": "three_arm",
+      "s1": {
+        "sync": [
+          1.0,
+          26.894434275209687,
+          3.7833181296725407,
+          26.894434275209687
+        ],
+        "sparse": [
+          1.0,
+          26.817636200060548,
+          3.755629980523278,
+          26.817636200060548
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.07679807514913861,
+          -0.027688149149262653,
+          -0.07679807514913861
+        ],
+        "window_median_error_improved": 13,
+        "window_median_error_worsened": 18
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          21.533737419030846,
+          3.7833181296725407,
+          21.533737419030846
+        ],
+        "sparse": [
+          1.0,
+          21.456939343881707,
+          3.755629980523278,
+          21.456939343881707
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.07679807514913861,
+          -0.027688149149262653,
+          -0.07679807514913861
+        ],
+        "window_median_error_improved": 13,
+        "window_median_error_worsened": 18
+      }
+    },
+    {
+      "draw": 4,
+      "windows": 31,
+      "seed": 241002,
+      "architecture": "transformer",
+      "recipe": "three_arm",
+      "s1": {
+        "sync": [
+          1.0,
+          26.894434275209687,
+          3.7833181296725407,
+          26.894434275209687
+        ],
+        "sparse": [
+          1.0,
+          26.81540525444647,
+          3.766399768004877,
+          26.81540525444647
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.07902902076321539,
+          -0.016918361667663806,
+          -0.07902902076321539
+        ],
+        "window_median_error_improved": 14,
+        "window_median_error_worsened": 17
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          21.533737419030846,
+          3.7833181296725407,
+          21.533737419030846
+        ],
+        "sparse": [
+          1.0,
+          21.45470839826763,
+          3.766399768004877,
+          21.45470839826763
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.07902902076321539,
+          -0.016918361667663806,
+          -0.07902902076321539
+        ],
+        "window_median_error_improved": 14,
+        "window_median_error_worsened": 17
+      }
+    },
+    {
+      "draw": 0,
+      "windows": 31,
+      "seed": 241002,
+      "architecture": "bigru",
+      "recipe": "continuous_only",
+      "s1": {
+        "sync": [
+          1.0,
+          28.378289365043344,
+          3.853763349508468,
+          28.378289365043344
+        ],
+        "sparse": [
+          1.0,
+          28.79477497074467,
+          3.888670297313504,
+          28.79477497074467
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.4164856057013253,
+          0.03490694780503567,
+          0.4164856057013253
+        ],
+        "window_median_error_improved": 13,
+        "window_median_error_worsened": 18
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          22.075477147873546,
+          3.853763349508468,
+          22.075477147873546
+        ],
+        "sparse": [
+          1.0,
+          22.491962753574864,
+          3.888670297313504,
+          22.491962753574864
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.4164856057013182,
+          0.03490694780503567,
+          0.4164856057013182
+        ],
+        "window_median_error_improved": 13,
+        "window_median_error_worsened": 18
+      }
+    },
+    {
+      "draw": 1,
+      "windows": 31,
+      "seed": 241002,
+      "architecture": "bigru",
+      "recipe": "continuous_only",
+      "s1": {
+        "sync": [
+          1.0,
+          28.378289365043344,
+          3.853763349508468,
+          28.378289365043344
+        ],
+        "sparse": [
+          1.0,
+          28.77676186258348,
+          3.8703976388039107,
+          28.77676186258348
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.398472497540137,
+          0.016634289295442528,
+          0.398472497540137
+        ],
+        "window_median_error_improved": 11,
+        "window_median_error_worsened": 20
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          22.075477147873546,
+          3.853763349508468,
+          22.075477147873546
+        ],
+        "sparse": [
+          1.0,
+          22.473949645413676,
+          3.8703976388039107,
+          22.473949645413676
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.3984724975401299,
+          0.016634289295442528,
+          0.3984724975401299
+        ],
+        "window_median_error_improved": 11,
+        "window_median_error_worsened": 20
+      }
+    },
+    {
+      "draw": 2,
+      "windows": 31,
+      "seed": 241002,
+      "architecture": "bigru",
+      "recipe": "continuous_only",
+      "s1": {
+        "sync": [
+          1.0,
+          28.378289365043344,
+          3.853763349508468,
+          28.378289365043344
+        ],
+        "sparse": [
+          1.0,
+          28.747696157468685,
+          3.8344591196606217,
+          28.747696157468685
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.369406792425341,
+          -0.01930422984784652,
+          0.369406792425341
+        ],
+        "window_median_error_improved": 12,
+        "window_median_error_worsened": 19
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          22.075477147873546,
+          3.853763349508468,
+          22.075477147873546
+        ],
+        "sparse": [
+          1.0,
+          22.44488394029888,
+          3.8344591196606217,
+          22.44488394029888
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.3694067924253339,
+          -0.01930422984784652,
+          0.3694067924253339
+        ],
+        "window_median_error_improved": 12,
+        "window_median_error_worsened": 19
+      }
+    },
+    {
+      "draw": 3,
+      "windows": 31,
+      "seed": 241002,
+      "architecture": "bigru",
+      "recipe": "continuous_only",
+      "s1": {
+        "sync": [
+          1.0,
+          28.378289365043344,
+          3.853763349508468,
+          28.378289365043344
+        ],
+        "sparse": [
+          1.0,
+          28.739657075218396,
+          3.8450036254721285,
+          28.739657075218396
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.36136771017505254,
+          -0.008759724036339733,
+          0.36136771017505254
+        ],
+        "window_median_error_improved": 12,
+        "window_median_error_worsened": 19
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          22.075477147873546,
+          3.853763349508468,
+          22.075477147873546
+        ],
+        "sparse": [
+          1.0,
+          22.436844858048595,
+          3.8450036254721285,
+          22.436844858048595
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.361367710175049,
+          -0.008759724036339733,
+          0.361367710175049
+        ],
+        "window_median_error_improved": 12,
+        "window_median_error_worsened": 19
+      }
+    },
+    {
+      "draw": 4,
+      "windows": 31,
+      "seed": 241002,
+      "architecture": "bigru",
+      "recipe": "continuous_only",
+      "s1": {
+        "sync": [
+          1.0,
+          28.378289365043344,
+          3.853763349508468,
+          28.378289365043344
+        ],
+        "sparse": [
+          1.0,
+          28.608859154529892,
+          3.88159617580752,
+          28.608859154529892
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.23056978948654816,
+          0.027832826299051927,
+          0.23056978948654816
+        ],
+        "window_median_error_improved": 13,
+        "window_median_error_worsened": 18
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          22.075477147873546,
+          3.853763349508468,
+          22.075477147873546
+        ],
+        "sparse": [
+          1.0,
+          22.30604693736009,
+          3.88159617580752,
+          22.30604693736009
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.2305697894865446,
+          0.027832826299051927,
+          0.2305697894865446
+        ],
+        "window_median_error_improved": 13,
+        "window_median_error_worsened": 18
+      }
+    },
+    {
+      "draw": 0,
+      "windows": 31,
+      "seed": 241002,
+      "architecture": "bigru",
+      "recipe": "three_arm",
+      "s1": {
+        "sync": [
+          1.0,
+          27.52694887888602,
+          3.8461741895544894,
+          27.52694887888602
+        ],
+        "sparse": [
+          1.0,
+          27.580014386528703,
+          3.8807538809414814,
+          27.580014386528703
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.05306550764268181,
+          0.03457969138699202,
+          0.05306550764268181
+        ],
+        "window_median_error_improved": 13,
+        "window_median_error_worsened": 18
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          21.866947537386135,
+          3.8461741895544894,
+          21.866947537386135
+        ],
+        "sparse": [
+          1.0,
+          21.920013045028817,
+          3.8807538809414814,
+          21.920013045028817
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.05306550764268181,
+          0.03457969138699202,
+          0.05306550764268181
+        ],
+        "window_median_error_improved": 13,
+        "window_median_error_worsened": 18
+      }
+    },
+    {
+      "draw": 1,
+      "windows": 31,
+      "seed": 241002,
+      "architecture": "bigru",
+      "recipe": "three_arm",
+      "s1": {
+        "sync": [
+          1.0,
+          27.52694887888602,
+          3.8461741895544894,
+          27.52694887888602
+        ],
+        "sparse": [
+          1.0,
+          27.583516688160138,
+          3.8884393514263995,
+          27.583516688160138
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.05656780927411731,
+          0.042265161871910095,
+          0.05656780927411731
+        ],
+        "window_median_error_improved": 14,
+        "window_median_error_worsened": 17
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          21.866947537386135,
+          3.8461741895544894,
+          21.866947537386135
+        ],
+        "sparse": [
+          1.0,
+          21.923515346660253,
+          3.8884393514263995,
+          21.923515346660253
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.05656780927411731,
+          0.042265161871910095,
+          0.05656780927411731
+        ],
+        "window_median_error_improved": 14,
+        "window_median_error_worsened": 17
+      }
+    },
+    {
+      "draw": 2,
+      "windows": 31,
+      "seed": 241002,
+      "architecture": "bigru",
+      "recipe": "three_arm",
+      "s1": {
+        "sync": [
+          1.0,
+          27.52694887888602,
+          3.8461741895544894,
+          27.52694887888602
+        ],
+        "sparse": [
+          1.0,
+          27.587230740098967,
+          3.886446101925448,
+          27.587230740098967
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.0602818612129461,
+          0.04027191237095851,
+          0.0602818612129461
+        ],
+        "window_median_error_improved": 11,
+        "window_median_error_worsened": 20
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          21.866947537386135,
+          3.8461741895544894,
+          21.866947537386135
+        ],
+        "sparse": [
+          1.0,
+          21.927229398599078,
+          3.886446101925448,
+          21.927229398599078
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.060281861212942545,
+          0.04027191237095851,
+          0.060281861212942545
+        ],
+        "window_median_error_improved": 11,
+        "window_median_error_worsened": 20
+      }
+    },
+    {
+      "draw": 3,
+      "windows": 31,
+      "seed": 241002,
+      "architecture": "bigru",
+      "recipe": "three_arm",
+      "s1": {
+        "sync": [
+          1.0,
+          27.52694887888602,
+          3.8461741895544894,
+          27.52694887888602
+        ],
+        "sparse": [
+          1.0,
+          27.555925594266164,
+          3.8360020329975293,
+          27.555925594266164
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.028976715380142792,
+          -0.010172156556960132,
+          0.028976715380142792
+        ],
+        "window_median_error_improved": 15,
+        "window_median_error_worsened": 16
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          21.866947537386135,
+          3.8461741895544894,
+          21.866947537386135
+        ],
+        "sparse": [
+          1.0,
+          21.895924252766278,
+          3.8360020329975293,
+          21.895924252766278
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.028976715380142792,
+          -0.010172156556960132,
+          0.028976715380142792
+        ],
+        "window_median_error_improved": 15,
+        "window_median_error_worsened": 16
+      }
+    },
+    {
+      "draw": 4,
+      "windows": 31,
+      "seed": 241002,
+      "architecture": "bigru",
+      "recipe": "three_arm",
+      "s1": {
+        "sync": [
+          1.0,
+          27.52694887888602,
+          3.8461741895544894,
+          27.52694887888602
+        ],
+        "sparse": [
+          1.0,
+          27.464998491392763,
+          3.954718562778348,
+          27.464998491392763
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.06195038749325832,
+          0.10854437322385868,
+          -0.06195038749325832
+        ],
+        "window_median_error_improved": 13,
+        "window_median_error_worsened": 18
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          21.866947537386135,
+          3.8461741895544894,
+          21.866947537386135
+        ],
+        "sparse": [
+          1.0,
+          21.804997149892877,
+          3.954718562778348,
+          21.804997149892877
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.06195038749325832,
+          0.10854437322385868,
+          -0.06195038749325832
+        ],
+        "window_median_error_improved": 13,
+        "window_median_error_worsened": 18
+      }
+    },
+    {
+      "draw": 0,
+      "windows": 31,
+      "seed": 241003,
+      "architecture": "transformer",
+      "recipe": "continuous_only",
+      "s1": {
+        "sync": [
+          1.0,
+          23.35695434197858,
+          3.866577789221518,
+          23.35695434197858
+        ],
+        "sparse": [
+          1.0,
+          23.480872484508804,
+          3.850034510585368,
+          23.480872484508804
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.1239181425302256,
+          -0.016543278636149683,
+          0.1239181425302256
+        ],
+        "window_median_error_improved": 16,
+        "window_median_error_worsened": 15
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          20.220795812063166,
+          3.866577789221518,
+          20.220795812063166
+        ],
+        "sparse": [
+          1.0,
+          20.34471395459339,
+          3.850034510585368,
+          20.34471395459339
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.1239181425302256,
+          -0.016543278636149683,
+          0.1239181425302256
+        ],
+        "window_median_error_improved": 16,
+        "window_median_error_worsened": 15
+      }
+    },
+    {
+      "draw": 1,
+      "windows": 31,
+      "seed": 241003,
+      "architecture": "transformer",
+      "recipe": "continuous_only",
+      "s1": {
+        "sync": [
+          1.0,
+          23.35695434197858,
+          3.866577789221518,
+          23.35695434197858
+        ],
+        "sparse": [
+          1.0,
+          23.459204398379953,
+          3.8428706160308646,
+          23.459204398379953
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.10225005640137397,
+          -0.023707173190653297,
+          0.10225005640137397
+        ],
+        "window_median_error_improved": 16,
+        "window_median_error_worsened": 15
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          20.220795812063166,
+          3.866577789221518,
+          20.220795812063166
+        ],
+        "sparse": [
+          1.0,
+          20.32304586846454,
+          3.8428706160308646,
+          20.32304586846454
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.10225005640137397,
+          -0.023707173190653297,
+          0.10225005640137397
+        ],
+        "window_median_error_improved": 16,
+        "window_median_error_worsened": 15
+      }
+    },
+    {
+      "draw": 2,
+      "windows": 31,
+      "seed": 241003,
+      "architecture": "transformer",
+      "recipe": "continuous_only",
+      "s1": {
+        "sync": [
+          1.0,
+          23.35695434197858,
+          3.866577789221518,
+          23.35695434197858
+        ],
+        "sparse": [
+          1.0,
+          23.474442168633566,
+          3.7631021280275028,
+          23.474442168633566
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.1174878266549868,
+          -0.10347566119401508,
+          0.1174878266549868
+        ],
+        "window_median_error_improved": 18,
+        "window_median_error_worsened": 13
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          20.220795812063166,
+          3.866577789221518,
+          20.220795812063166
+        ],
+        "sparse": [
+          1.0,
+          20.338283638718153,
+          3.7631021280275028,
+          20.338283638718153
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.1174878266549868,
+          -0.10347566119401508,
+          0.1174878266549868
+        ],
+        "window_median_error_improved": 18,
+        "window_median_error_worsened": 13
+      }
+    },
+    {
+      "draw": 3,
+      "windows": 31,
+      "seed": 241003,
+      "architecture": "transformer",
+      "recipe": "continuous_only",
+      "s1": {
+        "sync": [
+          1.0,
+          23.35695434197858,
+          3.866577789221518,
+          23.35695434197858
+        ],
+        "sparse": [
+          1.0,
+          23.462168553707844,
+          3.835037750229315,
+          23.462168553707844
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.10521421172926537,
+          -0.03154003899220292,
+          0.10521421172926537
+        ],
+        "window_median_error_improved": 19,
+        "window_median_error_worsened": 12
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          20.220795812063166,
+          3.866577789221518,
+          20.220795812063166
+        ],
+        "sparse": [
+          1.0,
+          20.326010023792428,
+          3.835037750229315,
+          20.326010023792428
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.10521421172926182,
+          -0.03154003899220292,
+          0.10521421172926182
+        ],
+        "window_median_error_improved": 19,
+        "window_median_error_worsened": 12
+      }
+    },
+    {
+      "draw": 4,
+      "windows": 31,
+      "seed": 241003,
+      "architecture": "transformer",
+      "recipe": "continuous_only",
+      "s1": {
+        "sync": [
+          1.0,
+          23.35695434197858,
+          3.866577789221518,
+          23.35695434197858
+        ],
+        "sparse": [
+          1.0,
+          23.460173963583067,
+          3.828129744224566,
+          23.460173963583067
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.10321962160448805,
+          -0.03844804499695176,
+          0.10321962160448805
+        ],
+        "window_median_error_improved": 16,
+        "window_median_error_worsened": 15
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          20.220795812063166,
+          3.866577789221518,
+          20.220795812063166
+        ],
+        "sparse": [
+          1.0,
+          20.324015433667654,
+          3.828129744224566,
+          20.324015433667654
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.10321962160448805,
+          -0.03844804499695176,
+          0.10321962160448805
+        ],
+        "window_median_error_improved": 16,
+        "window_median_error_worsened": 15
+      }
+    },
+    {
+      "draw": 0,
+      "windows": 31,
+      "seed": 241003,
+      "architecture": "transformer",
+      "recipe": "three_arm",
+      "s1": {
+        "sync": [
+          1.0,
+          22.603706765122734,
+          3.8074157798786956,
+          22.603706765122734
+        ],
+        "sparse": [
+          1.0,
+          22.583404230057976,
+          3.8141618368337236,
+          22.583404230057976
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.020302535064757876,
+          0.006746056955027946,
+          -0.020302535064757876
+        ],
+        "window_median_error_improved": 14,
+        "window_median_error_worsened": 17
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          19.937455995827438,
+          3.8074157798786956,
+          19.937455995827438
+        ],
+        "sparse": [
+          1.0,
+          19.91715346076268,
+          3.8141618368337236,
+          19.91715346076268
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.020302535064757876,
+          0.006746056955027946,
+          -0.020302535064757876
+        ],
+        "window_median_error_improved": 14,
+        "window_median_error_worsened": 17
+      }
+    },
+    {
+      "draw": 1,
+      "windows": 31,
+      "seed": 241003,
+      "architecture": "transformer",
+      "recipe": "three_arm",
+      "s1": {
+        "sync": [
+          1.0,
+          22.603706765122734,
+          3.8074157798786956,
+          22.603706765122734
+        ],
+        "sparse": [
+          1.0,
+          22.566148073486524,
+          3.7948821988630472,
+          22.566148073486524
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.037558691636210284,
+          -0.012533581015648387,
+          -0.037558691636210284
+        ],
+        "window_median_error_improved": 15,
+        "window_median_error_worsened": 16
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          19.937455995827438,
+          3.8074157798786956,
+          19.937455995827438
+        ],
+        "sparse": [
+          1.0,
+          19.899897304191228,
+          3.7948821988630472,
+          19.899897304191228
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.037558691636210284,
+          -0.012533581015648387,
+          -0.037558691636210284
+        ],
+        "window_median_error_improved": 15,
+        "window_median_error_worsened": 16
+      }
+    },
+    {
+      "draw": 2,
+      "windows": 31,
+      "seed": 241003,
+      "architecture": "transformer",
+      "recipe": "three_arm",
+      "s1": {
+        "sync": [
+          1.0,
+          22.603706765122734,
+          3.8074157798786956,
+          22.603706765122734
+        ],
+        "sparse": [
+          1.0,
+          22.57653584984596,
+          3.7200237835920418,
+          22.57653584984596
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.0271709152767734,
+          -0.08739199628665384,
+          -0.0271709152767734
+        ],
+        "window_median_error_improved": 16,
+        "window_median_error_worsened": 15
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          19.937455995827438,
+          3.8074157798786956,
+          19.937455995827438
+        ],
+        "sparse": [
+          1.0,
+          19.910285080550665,
+          3.7200237835920418,
+          19.910285080550665
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.0271709152767734,
+          -0.08739199628665384,
+          -0.0271709152767734
+        ],
+        "window_median_error_improved": 16,
+        "window_median_error_worsened": 15
+      }
+    },
+    {
+      "draw": 3,
+      "windows": 31,
+      "seed": 241003,
+      "architecture": "transformer",
+      "recipe": "three_arm",
+      "s1": {
+        "sync": [
+          1.0,
+          22.603706765122734,
+          3.8074157798786956,
+          22.603706765122734
+        ],
+        "sparse": [
+          1.0,
+          22.56807750996637,
+          3.7822565214120365,
+          22.56807750996637
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.0356292551563655,
+          -0.025159258466659118,
+          -0.0356292551563655
+        ],
+        "window_median_error_improved": 16,
+        "window_median_error_worsened": 15
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          19.937455995827438,
+          3.8074157798786956,
+          19.937455995827438
+        ],
+        "sparse": [
+          1.0,
+          19.901826740671073,
+          3.7822565214120365,
+          19.901826740671073
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.0356292551563655,
+          -0.025159258466659118,
+          -0.0356292551563655
+        ],
+        "window_median_error_improved": 16,
+        "window_median_error_worsened": 15
+      }
+    },
+    {
+      "draw": 4,
+      "windows": 31,
+      "seed": 241003,
+      "architecture": "transformer",
+      "recipe": "three_arm",
+      "s1": {
+        "sync": [
+          1.0,
+          22.603706765122734,
+          3.8074157798786956,
+          22.603706765122734
+        ],
+        "sparse": [
+          1.0,
+          22.56757427323804,
+          3.775738569885087,
+          22.56757427323804
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.03613249188469325,
+          -0.03167720999360846,
+          -0.03613249188469325
+        ],
+        "window_median_error_improved": 16,
+        "window_median_error_worsened": 15
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          19.937455995827438,
+          3.8074157798786956,
+          19.937455995827438
+        ],
+        "sparse": [
+          1.0,
+          19.901323503942745,
+          3.775738569885087,
+          19.901323503942745
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.03613249188469325,
+          -0.03167720999360846,
+          -0.03613249188469325
+        ],
+        "window_median_error_improved": 16,
+        "window_median_error_worsened": 15
+      }
+    },
+    {
+      "draw": 0,
+      "windows": 31,
+      "seed": 241003,
+      "architecture": "bigru",
+      "recipe": "continuous_only",
+      "s1": {
+        "sync": [
+          1.0,
+          28.585386326280112,
+          3.7639892975268805,
+          28.585386326280112
+        ],
+        "sparse": [
+          1.0,
+          28.545651147486485,
+          3.819464699789784,
+          28.545651147486485
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.03973517879362731,
+          0.05547540226290337,
+          -0.03973517879362731
+        ],
+        "window_median_error_improved": 12,
+        "window_median_error_worsened": 19
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          22.09312241462179,
+          3.7639892975268805,
+          22.09312241462179
+        ],
+        "sparse": [
+          1.0,
+          22.053387235828158,
+          3.819464699789784,
+          22.053387235828158
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.039735178793630865,
+          0.05547540226290337,
+          -0.039735178793630865
+        ],
+        "window_median_error_improved": 12,
+        "window_median_error_worsened": 19
+      }
+    },
+    {
+      "draw": 1,
+      "windows": 31,
+      "seed": 241003,
+      "architecture": "bigru",
+      "recipe": "continuous_only",
+      "s1": {
+        "sync": [
+          1.0,
+          28.585386326280112,
+          3.7639892975268805,
+          28.585386326280112
+        ],
+        "sparse": [
+          1.0,
+          28.54328165520177,
+          3.831840722904268,
+          28.54328165520177
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.04210467107834148,
+          0.06785142537738764,
+          -0.04210467107834148
+        ],
+        "window_median_error_improved": 14,
+        "window_median_error_worsened": 17
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          22.09312241462179,
+          3.7639892975268805,
+          22.09312241462179
+        ],
+        "sparse": [
+          1.0,
+          22.051017743543444,
+          3.831840722904268,
+          22.051017743543444
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.042104671078345035,
+          0.06785142537738764,
+          -0.042104671078345035
+        ],
+        "window_median_error_improved": 14,
+        "window_median_error_worsened": 17
+      }
+    },
+    {
+      "draw": 2,
+      "windows": 31,
+      "seed": 241003,
+      "architecture": "bigru",
+      "recipe": "continuous_only",
+      "s1": {
+        "sync": [
+          1.0,
+          28.585386326280112,
+          3.7639892975268805,
+          28.585386326280112
+        ],
+        "sparse": [
+          1.0,
+          28.54787901913521,
+          3.7507512599395025,
+          28.54787901913521
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.037507307144903024,
+          -0.01323803758737796,
+          -0.037507307144903024
+        ],
+        "window_median_error_improved": 11,
+        "window_median_error_worsened": 20
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          22.09312241462179,
+          3.7639892975268805,
+          22.09312241462179
+        ],
+        "sparse": [
+          1.0,
+          22.055615107476886,
+          3.7507512599395025,
+          22.055615107476886
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.037507307144903024,
+          -0.01323803758737796,
+          -0.037507307144903024
+        ],
+        "window_median_error_improved": 11,
+        "window_median_error_worsened": 20
+      }
+    },
+    {
+      "draw": 3,
+      "windows": 31,
+      "seed": 241003,
+      "architecture": "bigru",
+      "recipe": "continuous_only",
+      "s1": {
+        "sync": [
+          1.0,
+          28.585386326280112,
+          3.7639892975268805,
+          28.585386326280112
+        ],
+        "sparse": [
+          1.0,
+          28.545280214322933,
+          3.827205346589305,
+          28.545280214322933
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.04010611195717928,
+          0.0632160490624245,
+          -0.04010611195717928
+        ],
+        "window_median_error_improved": 13,
+        "window_median_error_worsened": 18
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          22.09312241462179,
+          3.7639892975268805,
+          22.09312241462179
+        ],
+        "sparse": [
+          1.0,
+          22.053016302664606,
+          3.827205346589305,
+          22.053016302664606
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.04010611195718283,
+          0.0632160490624245,
+          -0.04010611195718283
+        ],
+        "window_median_error_improved": 13,
+        "window_median_error_worsened": 18
+      }
+    },
+    {
+      "draw": 4,
+      "windows": 31,
+      "seed": 241003,
+      "architecture": "bigru",
+      "recipe": "continuous_only",
+      "s1": {
+        "sync": [
+          1.0,
+          28.585386326280112,
+          3.7639892975268805,
+          28.585386326280112
+        ],
+        "sparse": [
+          1.0,
+          28.601107512794936,
+          3.7468429007041695,
+          28.601107512794936
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.015721186514824126,
+          -0.01714639682271102,
+          0.015721186514824126
+        ],
+        "window_median_error_improved": 14,
+        "window_median_error_worsened": 17
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          22.09312241462179,
+          3.7639892975268805,
+          22.09312241462179
+        ],
+        "sparse": [
+          1.0,
+          22.108843601136613,
+          3.7468429007041695,
+          22.108843601136613
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          0.015721186514824126,
+          -0.01714639682271102,
+          0.015721186514824126
+        ],
+        "window_median_error_improved": 14,
+        "window_median_error_worsened": 17
+      }
+    },
+    {
+      "draw": 0,
+      "windows": 31,
+      "seed": 241003,
+      "architecture": "bigru",
+      "recipe": "three_arm",
+      "s1": {
+        "sync": [
+          1.0,
+          28.267422133920437,
+          3.7363380680741782,
+          28.267422133920437
+        ],
+        "sparse": [
+          1.0,
+          28.179586122156895,
+          3.696671782876597,
+          28.179586122156895
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.08783601176354239,
+          -0.039666285197581086,
+          -0.08783601176354239
+        ],
+        "window_median_error_improved": 12,
+        "window_median_error_worsened": 19
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          22.001621540133204,
+          3.7363380680741782,
+          22.001621540133204
+        ],
+        "sparse": [
+          1.0,
+          21.91378552836966,
+          3.696671782876597,
+          21.91378552836966
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.08783601176354239,
+          -0.039666285197581086,
+          -0.08783601176354239
+        ],
+        "window_median_error_improved": 12,
+        "window_median_error_worsened": 19
+      }
+    },
+    {
+      "draw": 1,
+      "windows": 31,
+      "seed": 241003,
+      "architecture": "bigru",
+      "recipe": "three_arm",
+      "s1": {
+        "sync": [
+          1.0,
+          28.267422133920437,
+          3.7363380680741782,
+          28.267422133920437
+        ],
+        "sparse": [
+          1.0,
+          28.164490442166187,
+          3.735455370350408,
+          28.164490442166187
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.10293169175425021,
+          -0.0008826977237701428,
+          -0.10293169175425021
+        ],
+        "window_median_error_improved": 15,
+        "window_median_error_worsened": 16
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          22.001621540133204,
+          3.7363380680741782,
+          22.001621540133204
+        ],
+        "sparse": [
+          1.0,
+          21.898689848378954,
+          3.735455370350408,
+          21.898689848378954
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.10293169175425021,
+          -0.0008826977237701428,
+          -0.10293169175425021
+        ],
+        "window_median_error_improved": 15,
+        "window_median_error_worsened": 16
+      }
+    },
+    {
+      "draw": 2,
+      "windows": 31,
+      "seed": 241003,
+      "architecture": "bigru",
+      "recipe": "three_arm",
+      "s1": {
+        "sync": [
+          1.0,
+          28.267422133920437,
+          3.7363380680741782,
+          28.267422133920437
+        ],
+        "sparse": [
+          1.0,
+          28.173868133219763,
+          3.6380437959751633,
+          28.173868133219763
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.09355400070067432,
+          -0.09829427209901498,
+          -0.09355400070067432
+        ],
+        "window_median_error_improved": 14,
+        "window_median_error_worsened": 17
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          22.001621540133204,
+          3.7363380680741782,
+          22.001621540133204
+        ],
+        "sparse": [
+          1.0,
+          21.90806753943253,
+          3.6380437959751633,
+          21.90806753943253
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.09355400070067432,
+          -0.09829427209901498,
+          -0.09355400070067432
+        ],
+        "window_median_error_improved": 14,
+        "window_median_error_worsened": 17
+      }
+    },
+    {
+      "draw": 3,
+      "windows": 31,
+      "seed": 241003,
+      "architecture": "bigru",
+      "recipe": "three_arm",
+      "s1": {
+        "sync": [
+          1.0,
+          28.267422133920437,
+          3.7363380680741782,
+          28.267422133920437
+        ],
+        "sparse": [
+          1.0,
+          28.197654785692475,
+          3.6923540320227204,
+          28.197654785692475
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.0697673482279626,
+          -0.04398403605145784,
+          -0.0697673482279626
+        ],
+        "window_median_error_improved": 14,
+        "window_median_error_worsened": 17
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          22.001621540133204,
+          3.7363380680741782,
+          22.001621540133204
+        ],
+        "sparse": [
+          1.0,
+          21.93185419190524,
+          3.6923540320227204,
+          21.93185419190524
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.0697673482279626,
+          -0.04398403605145784,
+          -0.0697673482279626
+        ],
+        "window_median_error_improved": 14,
+        "window_median_error_worsened": 17
+      }
+    },
+    {
+      "draw": 4,
+      "windows": 31,
+      "seed": 241003,
+      "architecture": "bigru",
+      "recipe": "three_arm",
+      "s1": {
+        "sync": [
+          1.0,
+          28.267422133920437,
+          3.7363380680741782,
+          28.267422133920437
+        ],
+        "sparse": [
+          1.0,
+          28.235238686728643,
+          3.6828091160108825,
+          28.235238686728643
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.032183447191794556,
+          -0.053528952063295776,
+          -0.032183447191794556
+        ],
+        "window_median_error_improved": 13,
+        "window_median_error_worsened": 18
+      },
+      "s1_p04": {
+        "sync": [
+          1.0,
+          22.001621540133204,
+          3.7363380680741782,
+          22.001621540133204
+        ],
+        "sparse": [
+          1.0,
+          21.969438092941413,
+          3.6828091160108825,
+          21.969438092941413
+        ],
+        "sparse_minus_sync": [
+          0.0,
+          -0.032183447191791004,
+          -0.053528952063295776,
+          -0.032183447191791004
+        ],
+        "window_median_error_improved": 13,
+        "window_median_error_worsened": 18
+      }
+    }
+  ]
+}
