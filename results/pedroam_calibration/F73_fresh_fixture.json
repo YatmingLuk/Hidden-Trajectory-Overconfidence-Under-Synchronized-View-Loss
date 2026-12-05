@@ -1,0 +1,127 @@
+{
+  "scorer_fixture": {
+    "chord_m": 4.128580702227597,
+    "input_A_along_m": {
+      "255": 0.13516302334908606,
+      "260": 0.4407630223300293,
+      "265": 1.535175481849696,
+      "270": 1.5966731617512426,
+      "275": 2.1692629432056676,
+      "280": 2.631219838309185,
+      "285": 3.4800948605615964,
+      "290": 4.101227780323016,
+      "295": 4.190394448686588
+    },
+    "input_B_along_m": {
+      "255": -0.135163023349086,
+      "260": 0.7865993177304855,
+      "265": 0.7960446816896019,
+      "270": 1.6197367814502153,
+      "275": 2.1349552214426315,
+      "280": 2.4222659107984095,
+      "285": 2.9834929986860406,
+      "290": 3.6450432440584284,
+      "295": 4.066766955768607
+    },
+    "lock": {
+      "episode": "F73 geometry-guided nearest forward rebracket of same walk after C3 endpoint obstruction at 250",
+      "target": 275,
+      "endpoints": [
+        255,
+        295
+      ],
+      "input_views": [
+        "C1",
+        "C3"
+      ],
+      "heldout_views": [
+        "C4",
+        "C6"
+      ],
+      "sync_hide": [
+        265,
+        270,
+        275,
+        280,
+        285
+      ],
+      "signed_index_shifts": [
+        -1,
+        1
+      ],
+      "half_width_m": 0.4,
+      "predictor": "unchanged F70 mean of nearest retained bracketing estimates from the two input views",
+      "reference_first": "F270 passes visual reference screen, but original strip blocked by C3 foreground at frame 250; move whole window one sample later, before scores. Both held-out views show foot support at 275, and input endpoints have at least one foot-support proxy. Reserve 350..390 viewed only as a coarse visibility check, not scored.",
+      "stress": "expand each reference polygon by 0.25 m on each ground axis before intersecting, as in F71",
+      "heldout_view": "C4",
+      "source_frames": [
+        255,
+        260,
+        265,
+        270,
+        275,
+        280,
+        285,
+        290,
+        295
+      ]
+    },
+    "matching_view_distances_m": [
+      0.7162787146668395,
+      0.36326555641985125,
+      0.2128862727256893,
+      0.7701384856313562,
+      0.14730485162491436,
+      0.14429090568033956,
+      0.7083728742950741,
+      0.9323406158648531,
+      0.2918528044589908
+    ],
+    "target_ranges_m": {
+      "reference_fusion_nominal": [
+        2.0055834623529067,
+        2.348427163354593
+      ],
+      "reference_fusion_plus_0p25m": [
+        1.750587072750755,
+        2.607973632522829
+      ]
+    }
+  },
+  "reference_quality": {
+    "reference_fusion_nominal": {
+      "per_view_chord_m": {
+        "C4": [
+          2.000587072750755,
+          2.5181197434975187
+        ],
+        "C6": [
+          1.9836691278379563,
+          2.357973632522829
+        ]
+      },
+      "joint_chord_m": [
+        2.0055834623529067,
+        2.348427163354593
+      ],
+      "joint_area_m2": 0.11245829243245775
+    },
+    "reference_fusion_plus_0p25m": {
+      "per_view_chord_m": {
+        "C4": [
+          1.750587072750755,
+          2.7681197434975187
+        ],
+        "C6": [
+          1.7336691278379563,
+          2.607973632522829
+        ]
+      },
+      "joint_chord_m": [
+        1.750587072750755,
+        2.607973632522829
+      ],
+      "joint_area_m2": 0.8545097426861235
+    }
+  }
+}

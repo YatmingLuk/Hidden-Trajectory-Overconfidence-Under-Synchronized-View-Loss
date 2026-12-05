@@ -1,0 +1,318 @@
+{
+  "walks": 1,
+  "common_chord_m": 4.128580702227597,
+  "matching_view_distance_min_max_m": [
+    0.14429090568033956,
+    0.9323406158648531
+  ],
+  "endpoint_only_median_m": 2.0642903511137987,
+  "inputs_observed_frames": {
+    "A": [
+      255,
+      260,
+      265,
+      270,
+      275,
+      280,
+      285,
+      290,
+      295
+    ],
+    "B": [
+      255,
+      260,
+      265,
+      270,
+      275,
+      280,
+      285,
+      290,
+      295
+    ]
+  },
+  "arms": {
+    "0": {
+      "budget_records_and_cells": {
+        "A": [
+          5,
+          5
+        ],
+        "B": [
+          5,
+          5
+        ]
+      },
+      "A_used": [
+        260,
+        290
+      ],
+      "B_used": [
+        260,
+        290
+      ],
+      "lower_m": 1.8434083411104898,
+      "median_m": 2.2434083411104897,
+      "upper_m": 2.6434083411104896
+    },
+    "-1": {
+      "budget_records_and_cells": {
+        "A": [
+          5,
+          5
+        ],
+        "B": [
+          5,
+          5
+        ]
+      },
+      "A_used": [
+        260,
+        290
+      ],
+      "B_used": [
+        255,
+        285
+      ],
+      "lower_m": 1.7074681963337603,
+      "median_m": 2.1074681963337603,
+      "upper_m": 2.50746819633376
+    },
+    "1": {
+      "budget_records_and_cells": {
+        "A": [
+          5,
+          5
+        ],
+        "B": [
+          5,
+          5
+        ]
+      },
+      "A_used": [
+        260,
+        290
+      ],
+      "B_used": [
+        265,
+        295
+      ],
+      "lower_m": 1.6786404205212295,
+      "median_m": 2.0786404205212294,
+      "upper_m": 2.4786404205212293
+    }
+  },
+  "checks": {
+    "reset": "k=0 builds the synchronized mask and prediction",
+    "endpoint_invariance": true
+  },
+  "reference_and_scores": {
+    "reference_fusion_nominal": {
+      "target_range_m": [
+        2.0055834623529067,
+        2.348427163354593
+      ],
+      "sync_minus_offset": {
+        "-1": {
+          "coverage_delta_range": [
+            0,
+            0
+          ],
+          "width_delta_m": 0.0,
+          "median_error_delta_range_m": [
+            -0.13594014477672944,
+            0.13594014477672944
+          ],
+          "interval_score_delta_range_m": [
+            0.0,
+            0.0
+          ]
+        },
+        "1": {
+          "coverage_delta_range": [
+            0,
+            0
+          ],
+          "width_delta_m": 0.0,
+          "median_error_delta_range_m": [
+            -0.16476792058926026,
+            0.16476792058926026
+          ],
+          "interval_score_delta_range_m": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "arm_minus_endpoint": {
+        "0": {
+          "coverage_delta_range": [
+            0,
+            0
+          ],
+          "width_delta_m": 0.0,
+          "median_error_delta_range_m": [
+            -0.17911798999669104,
+            0.17911798999669104
+          ],
+          "interval_score_delta_range_m": [
+            0.0,
+            0.0
+          ]
+        },
+        "-1": {
+          "coverage_delta_range": [
+            0,
+            0
+          ],
+          "width_delta_m": 0.0,
+          "median_error_delta_range_m": [
+            -0.0431778452199616,
+            0.0431778452199616
+          ],
+          "interval_score_delta_range_m": [
+            0.0,
+            0.0
+          ]
+        },
+        "1": {
+          "coverage_delta_range": [
+            0,
+            0
+          ],
+          "width_delta_m": 0.0,
+          "median_error_delta_range_m": [
+            -0.014350069407430777,
+            0.014350069407430777
+          ],
+          "interval_score_delta_range_m": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "reference_fusion_plus_0p25m": {
+      "target_range_m": [
+        1.750587072750755,
+        2.607973632522829
+      ],
+      "sync_minus_offset": {
+        "-1": {
+          "coverage_delta_range": [
+            -1,
+            1
+          ],
+          "width_delta_m": 0.0,
+          "median_error_delta_range_m": [
+            -0.13594014477672944,
+            0.13594014477672944
+          ],
+          "interval_score_delta_range_m": [
+            -2.0101087237813786,
+            1.856425367194694
+          ]
+        },
+        "1": {
+          "coverage_delta_range": [
+            -1,
+            1
+          ],
+          "width_delta_m": 0.0,
+          "median_error_delta_range_m": [
+            -0.16476792058926026,
+            0.16476792058926026
+          ],
+          "interval_score_delta_range_m": [
+            -2.586664240031995,
+            1.856425367194694
+          ]
+        }
+      },
+      "arm_minus_endpoint": {
+        "0": {
+          "coverage_delta_range": [
+            -1,
+            1
+          ],
+          "width_delta_m": 0.0,
+          "median_error_delta_range_m": [
+            -0.17911798999669104,
+            0.17911798999669104
+          ],
+          "interval_score_delta_range_m": [
+            -2.8736656281806106,
+            1.856425367194694
+          ]
+        },
+        "-1": {
+          "coverage_delta_range": [
+            0,
+            1
+          ],
+          "width_delta_m": 0.0,
+          "median_error_delta_range_m": [
+            -0.0431778452199616,
+            0.0431778452199616
+          ],
+          "interval_score_delta_range_m": [
+            -0.8635569043992319,
+            0.0
+          ]
+        },
+        "1": {
+          "coverage_delta_range": [
+            0,
+            1
+          ],
+          "width_delta_m": 0.0,
+          "median_error_delta_range_m": [
+            -0.014350069407430777,
+            0.014350069407430777
+          ],
+          "interval_score_delta_range_m": [
+            -0.28700138814861553,
+            0.0
+          ]
+        }
+      }
+    }
+  },
+  "scope": "One fresh same-index WILDTRACK optical episode; C6 held out from the frozen F70 predictor. The ground-support label is conditional on published calibration.",
+  "sensitivities": "0.25 m and adjacent-frame envelope are declared stress cases, not validated error bounds.",
+  "reference_quality": {
+    "reference_fusion_nominal": {
+      "per_view_chord_m": {
+        "C4": [
+          2.000587072750755,
+          2.5181197434975187
+        ],
+        "C6": [
+          1.9836691278379563,
+          2.357973632522829
+        ]
+      },
+      "joint_chord_m": [
+        2.0055834623529067,
+        2.348427163354593
+      ],
+      "joint_area_m2": 0.11245829243245775
+    },
+    "reference_fusion_plus_0p25m": {
+      "per_view_chord_m": {
+        "C4": [
+          1.750587072750755,
+          2.7681197434975187
+        ],
+        "C6": [
+          1.7336691278379563,
+          2.607973632522829
+        ]
+      },
+      "joint_chord_m": [
+        1.750587072750755,
+        2.607973632522829
+      ],
+      "joint_area_m2": 0.8545097426861235
+    }
+  }
+}
