@@ -1,0 +1,296 @@
+{
+  "screen": {
+    "F70_F71": {
+      "C2": "Foreground occludes the relevant ground support in the target image.",
+      "C5": "Previous joint support spans x=1901.2..2129.6 px, straddles the right image boundary. Target shoe support not visible in temporal crop.",
+      "C7": "A companion obscures part of the target foot support (F71)."
+    },
+    "F73": {
+      "C2": "Same walker matches before and after. Single visible planted shoe; rectangle conservatively includes the sole/contact band. USE as a nominal foot-support proxy.",
+      "C5": "Previous joint support entirely outside image width, x=2251.5..2361.5 px.",
+      "C7": "Wheeled luggage occludes the target foot support at target index."
+    }
+  },
+  "domains": {
+    "0": {
+      "baseline": {
+        "area_m2": 0.11245829243245775,
+        "target_range_m": [
+          2.0055834623529067,
+          2.348427163354593
+        ],
+        "contrasts": {
+          "sync_minus_earlier": {
+            "coverage_delta_range": [
+              0,
+              0
+            ],
+            "width_delta_m": 0.0,
+            "median_error_delta_range_m": [
+              -0.13594014477672944,
+              0.13594014477672944
+            ],
+            "interval_score_delta_range_m": [
+              0.0,
+              0.0
+            ]
+          },
+          "sync_minus_later": {
+            "coverage_delta_range": [
+              0,
+              0
+            ],
+            "width_delta_m": 0.0,
+            "median_error_delta_range_m": [
+              -0.16476792058926026,
+              0.16476792058926026
+            ],
+            "interval_score_delta_range_m": [
+              0.0,
+              0.0
+            ]
+          },
+          "earlier_minus_endpoint": {
+            "coverage_delta_range": [
+              0,
+              0
+            ],
+            "width_delta_m": 0.0,
+            "median_error_delta_range_m": [
+              -0.0431778452199616,
+              0.0431778452199616
+            ],
+            "interval_score_delta_range_m": [
+              0.0,
+              0.0
+            ]
+          },
+          "later_minus_endpoint": {
+            "coverage_delta_range": [
+              0,
+              0
+            ],
+            "width_delta_m": 0.0,
+            "median_error_delta_range_m": [
+              -0.014350069407430777,
+              0.014350069407430777
+            ],
+            "interval_score_delta_range_m": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "plus_C2": {
+        "area_m2": 0.10976440777250557,
+        "target_range_m": [
+          2.0055834623529067,
+          2.3390430045766615
+        ],
+        "contrasts": {
+          "sync_minus_earlier": {
+            "coverage_delta_range": [
+              0,
+              0
+            ],
+            "width_delta_m": 0.0,
+            "median_error_delta_range_m": [
+              -0.13594014477672944,
+              0.13594014477672944
+            ],
+            "interval_score_delta_range_m": [
+              0.0,
+              0.0
+            ]
+          },
+          "sync_minus_later": {
+            "coverage_delta_range": [
+              0,
+              0
+            ],
+            "width_delta_m": 0.0,
+            "median_error_delta_range_m": [
+              -0.16476792058926026,
+              0.16476792058926026
+            ],
+            "interval_score_delta_range_m": [
+              0.0,
+              0.0
+            ]
+          },
+          "earlier_minus_endpoint": {
+            "coverage_delta_range": [
+              0,
+              0
+            ],
+            "width_delta_m": 0.0,
+            "median_error_delta_range_m": [
+              -0.0431778452199616,
+              0.0431778452199616
+            ],
+            "interval_score_delta_range_m": [
+              0.0,
+              0.0
+            ]
+          },
+          "later_minus_endpoint": {
+            "coverage_delta_range": [
+              0,
+              0
+            ],
+            "width_delta_m": 0.0,
+            "median_error_delta_range_m": [
+              -0.014350069407430777,
+              0.014350069407430777
+            ],
+            "interval_score_delta_range_m": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "0.25": {
+      "baseline": {
+        "area_m2": 0.8545097426861235,
+        "target_range_m": [
+          1.750587072750755,
+          2.607973632522829
+        ],
+        "contrasts": {
+          "sync_minus_earlier": {
+            "coverage_delta_range": [
+              -1,
+              1
+            ],
+            "width_delta_m": 0.0,
+            "median_error_delta_range_m": [
+              -0.13594014477672944,
+              0.13594014477672944
+            ],
+            "interval_score_delta_range_m": [
+              -2.0101087237813786,
+              1.856425367194694
+            ]
+          },
+          "sync_minus_later": {
+            "coverage_delta_range": [
+              -1,
+              1
+            ],
+            "width_delta_m": 0.0,
+            "median_error_delta_range_m": [
+              -0.16476792058926026,
+              0.16476792058926026
+            ],
+            "interval_score_delta_range_m": [
+              -2.586664240031995,
+              1.856425367194694
+            ]
+          },
+          "earlier_minus_endpoint": {
+            "coverage_delta_range": [
+              0,
+              1
+            ],
+            "width_delta_m": 0.0,
+            "median_error_delta_range_m": [
+              -0.0431778452199616,
+              0.0431778452199616
+            ],
+            "interval_score_delta_range_m": [
+              -0.8635569043992319,
+              0.0
+            ]
+          },
+          "later_minus_endpoint": {
+            "coverage_delta_range": [
+              0,
+              1
+            ],
+            "width_delta_m": 0.0,
+            "median_error_delta_range_m": [
+              -0.014350069407430777,
+              0.014350069407430777
+            ],
+            "interval_score_delta_range_m": [
+              -0.28700138814861553,
+              0.0
+            ]
+          }
+        }
+      },
+      "plus_C2": {
+        "area_m2": 0.8492366815702526,
+        "target_range_m": [
+          1.750587072750755,
+          2.607973632522829
+        ],
+        "contrasts": {
+          "sync_minus_earlier": {
+            "coverage_delta_range": [
+              -1,
+              1
+            ],
+            "width_delta_m": 0.0,
+            "median_error_delta_range_m": [
+              -0.13594014477672944,
+              0.13594014477672944
+            ],
+            "interval_score_delta_range_m": [
+              -2.0101087237813786,
+              1.856425367194694
+            ]
+          },
+          "sync_minus_later": {
+            "coverage_delta_range": [
+              -1,
+              1
+            ],
+            "width_delta_m": 0.0,
+            "median_error_delta_range_m": [
+              -0.16476792058926026,
+              0.16476792058926026
+            ],
+            "interval_score_delta_range_m": [
+              -2.586664240031995,
+              1.856425367194694
+            ]
+          },
+          "earlier_minus_endpoint": {
+            "coverage_delta_range": [
+              0,
+              1
+            ],
+            "width_delta_m": 0.0,
+            "median_error_delta_range_m": [
+              -0.0431778452199616,
+              0.0431778452199616
+            ],
+            "interval_score_delta_range_m": [
+              -0.8635569043992319,
+              0.0
+            ]
+          },
+          "later_minus_endpoint": {
+            "coverage_delta_range": [
+              0,
+              1
+            ],
+            "width_delta_m": 0.0,
+            "median_error_delta_range_m": [
+              -0.014350069407430777,
+              0.014350069407430777
+            ],
+            "interval_score_delta_range_m": [
+              -0.28700138814861553,
+              0.0
+            ]
+          }
+        }
+      }
+    }
+  }
+}

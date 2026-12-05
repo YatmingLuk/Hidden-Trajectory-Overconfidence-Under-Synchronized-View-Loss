@@ -1,0 +1,71 @@
+{
+  "screen": {
+    "F70_F71": {
+      "C2": "Foreground occludes the relevant ground support in the target image.",
+      "C5": "Previous joint support spans x=1901.2..2129.6 px, straddles the right image boundary. Target shoe support not visible in temporal crop.",
+      "C7": "A companion obscures part of the target foot support (F71)."
+    },
+    "F73": {
+      "C2": "Same walker matches before and after. Single visible planted shoe; rectangle conservatively includes the sole/contact band. USE as a nominal foot-support proxy.",
+      "C5": "Previous joint support entirely outside image width, x=2251.5..2361.5 px.",
+      "C7": "Wheeled luggage occludes the target foot support at target index."
+    }
+  },
+  "reference_polygons_chord_m": {
+    "C4": [
+      [
+        2.000587072750755,
+        -0.0010083236216984332
+      ],
+      [
+        2.4003234854163495,
+        -0.3619549057049224
+      ],
+      [
+        2.5181197434975187,
+        -0.04738184785989315
+      ],
+      [
+        2.114472100112926,
+        0.30021605134957174
+      ]
+    ],
+    "C6": [
+      [
+        1.9836691278379563,
+        -0.22446394010750045
+      ],
+      [
+        2.3154333782725507,
+        -0.33011482637394657
+      ],
+      [
+        2.357973632522829,
+        0.22283519735784146
+      ],
+      [
+        2.0387033060028052,
+        0.32537739325504816
+      ]
+    ],
+    "C2": [
+      [
+        1.8486637637025134,
+        0.6118428920568065
+      ],
+      [
+        2.0851716727806346,
+        -0.4618270795115834
+      ],
+      [
+        2.3930439659135345,
+        -0.2889275618619856
+      ],
+      [
+        2.1736726657233127,
+        0.7904299202739897
+      ]
+    ]
+  },
+  "manifest_sha256": "27f8996ae3a1cebcc85660d75a4efddd953aa450409f098df687a43e826ee34c"
+}
