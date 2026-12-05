@@ -92,7 +92,7 @@ def score(a):
     scales=input_scales(ids,g,q,p)
     assert checksum(scales)==l["test_input_scales_sha"]
     g,pe,q,rt,rp,valid,reference=data
-    branches={d:[anchor_record(z,g,pe,q,rt,rp,valid,d) for z in ids] for d in f120.SHIFTS}
+    branches={d:[anchor_record(z,g,pe,q,rt,rp,valid,d) for z in ids] for d in (-NS//4,0,NS//4)}
     assert all(x is not None for x in branches[0])
     common=[i for i in range(len(ids)) if all(v[i] is not None for v in branches.values())]
     c=l["constants_halfwidth_m"]
@@ -115,7 +115,7 @@ def score(a):
     dump(dict(session=SESSION,participant=PERSON,new_archive_sha=FRESH_SHA,registration_sha=a.expected_lock_sha,
               basis="bridge center, constants from frozen Vienna 24 only, width mass matched without test labels",
               primary=primary,n_common=len(common),reference=reference,counts=cnt,
-              common_clock={str(d/NS):aggr(common,d) for d in f120.SHIFTS} if common else {}),a.output)
+              common_clock={str(d/NS):aggr(common,d) for d in (-NS//4,0,NS//4)} if common else {}),a.output)
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument("phase",choices=("freeze","score"))
     p.add_argument("vienna",type=Path);p.add_argument("archive",type=Path);p.add_argument("base",type=Path);p.add_argument("lock",type=Path)
