@@ -1,0 +1,319 @@
+{
+  "input_roles": {
+    "A": 0,
+    "B": 2,
+    "reference": [
+      1,
+      3
+    ]
+  },
+  "archive_sha256": {
+    "tsai.zip": "bf306eb253552be81f785d61d3d2e57e8331acc04d65076a47e623ea2eb83d56",
+    "ext0.avi": "7938ae07079264eff294f84de068fa5dac03d9cb420368e4a56317e61cc3c2f4",
+    "ext1.avi": "9a26f08e1722a3a23e2702ef07c9af743cd7e55c7b07d87456b1920ac771e5a8",
+    "ext2.avi": "a1fcf9b8b3cdbcafcb4468d20c95fc4150f493f5e1052eaac861dc65ef2cdf78",
+    "ext3.avi": "a9f9d0b2936f29dc7cb245db6cd08834c87b8e08970f1282273314264ab67401"
+  },
+  "reference_chord_spans_m": {
+    "1": [
+      0.9585629888127645,
+      1.9296894534025035
+    ],
+    "3": [
+      1.2312006177328885,
+      2.135941689855214
+    ]
+  },
+  "point_error_crossings_m": {
+    "-1": {
+      "against_sync": 1.5390531590387133,
+      "against_endpoint": 1.5369461076585162
+    },
+    "1": {
+      "against_sync": 1.5482035339957614,
+      "against_endpoint": 1.5460964826155643
+    }
+  },
+  "scores": {
+    "walks": 1,
+    "common_chord_m": 3.0669439273586683,
+    "matching_view_distance_min_max_m": [
+      0.07316916313092703,
+      0.6382890654814488
+    ],
+    "endpoint_only_median_m": 1.5334719636793341,
+    "inputs_observed_frames": {
+      "A": [
+        500,
+        510,
+        520,
+        530,
+        540,
+        550,
+        560,
+        570,
+        580
+      ],
+      "B": [
+        500,
+        510,
+        520,
+        530,
+        540,
+        550,
+        560,
+        570,
+        580
+      ]
+    },
+    "arms": {
+      "0": {
+        "budget_records_and_cells": {
+          "A": [
+            5,
+            5
+          ],
+          "B": [
+            5,
+            5
+          ]
+        },
+        "A_used": [
+          510,
+          570
+        ],
+        "B_used": [
+          510,
+          570
+        ],
+        "lower_m": 1.1376860664397284,
+        "median_m": 1.5376860664397283,
+        "upper_m": 1.9376860664397282
+      },
+      "-1": {
+        "budget_records_and_cells": {
+          "A": [
+            5,
+            5
+          ],
+          "B": [
+            5,
+            5
+          ]
+        },
+        "A_used": [
+          510,
+          570
+        ],
+        "B_used": [
+          500,
+          560
+        ],
+        "lower_m": 1.1404202516376984,
+        "median_m": 1.5404202516376986,
+        "upper_m": 1.9404202516376987
+      },
+      "1": {
+        "budget_records_and_cells": {
+          "A": [
+            5,
+            5
+          ],
+          "B": [
+            5,
+            5
+          ]
+        },
+        "A_used": [
+          510,
+          570
+        ],
+        "B_used": [
+          520,
+          580
+        ],
+        "lower_m": 1.1587210015517946,
+        "median_m": 1.5587210015517947,
+        "upper_m": 1.9587210015517948
+      }
+    },
+    "checks": {
+      "reset": "k=0 builds the synchronized mask and prediction",
+      "endpoint_invariance": true
+    },
+    "reference_and_scores": {
+      "heldout_camera_envelope": {
+        "target_range_m": [
+          0.9585629888127645,
+          2.135941689855214
+        ],
+        "sync_minus_offset": {
+          "-1": {
+            "coverage_delta_range": [
+              -1,
+              1
+            ],
+            "width_delta_m": -4.440892098500626e-16,
+            "median_error_delta_range_m": [
+              -0.002734185197970307,
+              0.002734185197970307
+            ],
+            "interval_score_delta_range_m": [
+              -0.05468370395940214,
+              0.054683703959410135
+            ]
+          },
+          "1": {
+            "coverage_delta_range": [
+              -1,
+              1
+            ],
+            "width_delta_m": -4.440892098500626e-16,
+            "median_error_delta_range_m": [
+              -0.021034935112066444,
+              0.021034935112066444
+            ],
+            "interval_score_delta_range_m": [
+              -0.4206987022413249,
+              0.4206987022413329
+            ]
+          }
+        },
+        "arm_minus_endpoint": {
+          "0": {
+            "coverage_delta_range": [
+              -1,
+              1
+            ],
+            "width_delta_m": 0.0,
+            "median_error_delta_range_m": [
+              -0.004214102760394134,
+              0.004214102760394134
+            ],
+            "interval_score_delta_range_m": [
+              -0.08428205520788268,
+              0.08428205520788268
+            ]
+          },
+          "-1": {
+            "coverage_delta_range": [
+              -1,
+              1
+            ],
+            "width_delta_m": 4.440892098500626e-16,
+            "median_error_delta_range_m": [
+              -0.006948287958364441,
+              0.006948287958364441
+            ],
+            "interval_score_delta_range_m": [
+              -0.1389657591672928,
+              0.13896575916728482
+            ]
+          },
+          "1": {
+            "coverage_delta_range": [
+              -1,
+              1
+            ],
+            "width_delta_m": 4.440892098500626e-16,
+            "median_error_delta_range_m": [
+              -0.025249037872460578,
+              0.025249037872460578
+            ],
+            "interval_score_delta_range_m": [
+              -0.5049807574492156,
+              0.5049807574492076
+            ]
+          }
+        }
+      },
+      "envelope_plus_0p30m": {
+        "target_range_m": [
+          0.6585629888127644,
+          2.435941689855214
+        ],
+        "sync_minus_offset": {
+          "-1": {
+            "coverage_delta_range": [
+              -1,
+              1
+            ],
+            "width_delta_m": -4.440892098500626e-16,
+            "median_error_delta_range_m": [
+              -0.002734185197970307,
+              0.002734185197970307
+            ],
+            "interval_score_delta_range_m": [
+              -0.05468370395940214,
+              0.05468370395941058
+            ]
+          },
+          "1": {
+            "coverage_delta_range": [
+              -1,
+              1
+            ],
+            "width_delta_m": -4.440892098500626e-16,
+            "median_error_delta_range_m": [
+              -0.021034935112066444,
+              0.021034935112066444
+            ],
+            "interval_score_delta_range_m": [
+              -0.4206987022413249,
+              0.4206987022413333
+            ]
+          }
+        },
+        "arm_minus_endpoint": {
+          "0": {
+            "coverage_delta_range": [
+              -1,
+              1
+            ],
+            "width_delta_m": 0.0,
+            "median_error_delta_range_m": [
+              -0.004214102760394134,
+              0.004214102760394134
+            ],
+            "interval_score_delta_range_m": [
+              -0.08428205520788268,
+              0.08428205520788268
+            ]
+          },
+          "-1": {
+            "coverage_delta_range": [
+              -1,
+              1
+            ],
+            "width_delta_m": 4.440892098500626e-16,
+            "median_error_delta_range_m": [
+              -0.006948287958364441,
+              0.006948287958364441
+            ],
+            "interval_score_delta_range_m": [
+              -0.13896575916729326,
+              0.13896575916728482
+            ]
+          },
+          "1": {
+            "coverage_delta_range": [
+              -1,
+              1
+            ],
+            "width_delta_m": 4.440892098500626e-16,
+            "median_error_delta_range_m": [
+              -0.025249037872460578,
+              0.025249037872460578
+            ],
+            "interval_score_delta_range_m": [
+              -0.504980757449216,
+              0.5049807574492076
+            ]
+          }
+        }
+      }
+    },
+    "scope": "One different Terrace walker; C1 and C3 target marks withheld.",
+    "sensitivities": "0.30 m along-chord expansion is a stress, not measured calibration error."
+  }
+}
