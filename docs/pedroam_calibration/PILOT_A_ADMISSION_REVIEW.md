@@ -1,0 +1,26 @@
+# Pilot A admission: separate score validity from context support
+
+2026-12-05. Methods review and proposed amendment, **not an approved protocol, new result, or permission to open labels**.
+
+## Question and prior evidence
+
+The [approved plan](ML_PILOT_PLAN.md) separates probability skill (against frozen prevalence and endpoint-speed baselines) from the paired change after restoring an inertial view. It calls for prespecified coarse-information contexts; it does not require five windows per context in every walk. [F136](F136.md) introduced five on each side of the fixed 1.514484947 m/s observed chord-speed split for the particular two-context descriptive follow-up. Its four otherwise screened handheld records had 94/3, 25/0, 6/1, and 24/0 lower/higher windows. The 149/4 total is an inventory, not a combined validation result. [F138](F138.md) reports 39/1 over six instruments/acquisitions in another campaign. Prior scored F134/F135 walks and locked splits retain their original roles. The [IdeaSpark field comparator](../pmsd_research_alignment.md), Shanghai annotations, and Pilot B are unchanged.
+
+## Independent reviews
+
+The same methods packet, containing protocol and aggregate counts but no private coordinates, went to GPT-5.4 and Claude Fable 5.2, separately, both at high reasoning effort; output caps 50,000 and 80,000. Both requests completed in one call each without truncation. Neither was a dataset search. Both independently judged 5+5 too strict for marginal paired scoring and noted that removing it does not generate higher-context support. Their principal differences: GPT favors sign-specific primary summaries and would put determinate labels first with an all-window bounds sensitivity; Fable favors a both-sign summary and making the all-window bounds primary when there is ambiguity, to avoid silently changing the outcome-dependent denominator. GPT is more willing to display across-trip context summaries; Fable prefers a within-trip comparison for a context contrast. Their suggested walk-count floors are not justified precision targets for the observed effect sizes.
+
+## Proposed decision
+
+| Question | Proposed admission and reporting |
+| --- | --- |
+| **Does the frozen predictor work in this observed walk, and does restoration change scores on the same windows?** | Score all qualified windows in any represented context. Keep same physical trip/target, frozen features/model/threshold/baselines, native views, independent time-aligned reference, outcome-blind selection, fixed masks and exact paired budgets. Report both outputs separately, by signed branch on its fixed support, with an explicitly matched intersection if comparing signs. A single walk is descriptive; two signs are not two independent observations. |
+| **Does the result vary by the prespecified speed context?** | Keep the threshold; report the number of walks and windows in each context. Present separately supported stratum summaries by first averaging within each walk, then across walks with equal walk weights. The original 5+5 rule remains an operational floor for its specific within-walk display, not an inference threshold. Use within-walk common support when comparing contexts; differences between strata made up of different walks are descriptive and may reflect route/device/trip mix. |
+| **Does the ML result transport?** | Register genuinely new full physical walks, the primary device and carry regimes, and group related walks by participant/date when available. No reclassification of screened archives as a fresh acquisition and no pooling of instruments as walks. Choose replication count from the precision required to resolve the effect, not from minimum attainable p-values. |
+| **Is the reference bounded rather than exact?** | Keep both arms on the same event. Score exactly when every feasible time-position gives the same binary event. Otherwise evaluate the paired difference at both feasible labels and report full-support bounds; carry shared clock offsets jointly over a walk where documented. Show determinate-only scores separately with their denominator. No new labels were constructed in this review. |
+
+## Next gate, if approved
+
+Record the amendment before scoring. Check sealed reference access and participant/date/device roles for **all four** previously screened F136 traces, lock the complete registry and forecasts, and only open reference labels for verified non-reserved walks. Treat the result as an outcome-blind, covariate-informed archival evaluation and report all eligible walks, not just 94/3. Keep both mask signs and the existing support for the initial replay so only the reporting gate changes. Report marginal scores first and the supported lower context separately; higher-context generalization is a later test. Fresh natural-handheld confirmation and the original street hypothesis remain separate; do not substitute mounted Vienna or unvalidated cross-device Mobile-GVIO for them.
+
+The materially different result this creates is whether two frozen baselines and restoration behavior repeat across existing ordinary walks without waiting for a mixed-pace trip. A very sparse or inconsistent higher context remains a separate evidence gap. No label access, refitting, external outreach or score generation occurred in this review.
