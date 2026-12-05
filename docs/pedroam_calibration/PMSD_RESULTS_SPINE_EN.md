@@ -1,6 +1,6 @@
 # Results spine: Hidden Trajectory Overconfidence Under Synchronized View Loss
 
-Working manuscript outline, updated 5 December 2026 with the revised Figure 1, derived from the locked F146/F147 aggregates. Observed results, the next test, and the field evidence gap have different roles. The [approved ML plan](ML_PILOT_PLAN.md) and original [IdeaSpark decision map](../pmsd_research_alignment.md) remain unchanged.
+Working manuscript outline, updated 5 December 2026 with the F105 matched-budget interval result first and the F146/F147 probability figure as secondary evidence. Observed results, the next test, and the field evidence gap have different roles. The [approved ML plan](ML_PILOT_PLAN.md) and original [IdeaSpark decision map](../pmsd_research_alignment.md) remain unchanged.
 
 ## 1. Start with the original question and the comparison that identifies it
 
@@ -8,7 +8,20 @@ On a mandatory outdoor transfer between lines at a same-name station, does synch
 
 **Design and supporting evidence.** Synthetic controls in the [findings ledger](../FINDINGS.md) show that point error and coverage can diverge and that a pooled interval can lose coverage by mask even when its centers come from the correct posterior. Real non-transfer walks support mask feasibility and show direction- and recording-dependent coverage patterns. They motivate reporting coverage, signed and absolute center error, interval width, and a proper score together. These are mechanism and feasibility results.
 
-## 2. Lead with the measured ML result: forecast skill and observation value separate
+## 2. Main ordinary-walk interval result: equal budget, different timing
+
+[Table 1 and exact support](PMSD_MAIN_INTERVAL_TABLE.md) re-tabulate [F105](F105.md) from digest-matched existing arm summaries. The original centering rule is primary; changing the tied centering is a sensitivity check. In the table, each cell shows synchronized / shifted on the same set of windows. Smaller proper interval scores are better.
+
+| Auxiliary gap shift | Interval | Coverage (%) | Width (m) | Midpoint MAE (m) | Interval score (m) | Paired joint signs |
+|---|---|---:|---:|---:|---:|---:|
+| Earlier | Raw | 80.95 / 81.95 | 6.718 / 6.803 | 2.538 / 2.512 | 13.605 / 13.585 | 12 / 336 |
+| Earlier | Frozen padded | 99.30 / 99.30 | 21.868 / 21.953 | 2.538 / 2.512 | 22.082 / 22.166 | 0 / 336 |
+| Later | Raw | 80.95 / 81.06 | 6.718 / 6.731 | 2.538 / 2.563 | 13.605 / 13.656 | 7 / 336 |
+| Later | Frozen padded | 99.30 / 99.30 | 21.868 / 21.881 | 2.538 / 2.563 | 22.082 / 22.092 | 0 / 336 |
+
+For the earlier and later gaps, the raw synchronous coverage contrasts are −1.00 and −0.11 percentage points and the midpoint MAE contrasts have opposite signs (+2.61 and −2.43 cm). The fixed S1+P04 pad increases each arm's width by 15.15 m, removes the observed coverage contrasts, and leaves the medians unchanged; the interval score rises by 8.44–8.58 m across the four displayed arm-by-direction means. Equalized coverage therefore comes with more diffuse, worse-scoring predictions on this support. Calibrated zero joint-sign counts are descriptive, not the preregistered field decision. The seven panels comprise Hong Kong, Tampere and ULISS ordinary walking; 336 pairs per sign represent fits/magnitudes on the same 1–7 windows per panel/magnitude, not independent trips or days. Both signs, both ties and the panel-level metrics remain in the [aggregate CSV](../../results/pedroam_calibration/PMSD_MAIN_INTERVAL_TABLE.csv).
+
+## 3. Secondary evidence: forecast skill, observation value and mechanism controls
 
 Pilot A takes a common coarser input and restores the observations for each rich arm separately. Each rich arm nests within its own coarse-to-rich comparison; the synchronized and shifted rich arms are not nested in each other. The event is that the independently referenced chord-projected position at the hidden temporal midpoint is at or behind the constant-speed midpoint. Keep two questions separate: (i) does a frozen forecast beat simple probabilities? (ii) does restoring observations improve that forecast on the same windows? Lower Brier score is better; rich minus coarse below zero favors restoration.
 
@@ -37,25 +50,23 @@ The [aggregate plot table](../../results/pedroam_calibration/PMSD_Fig1_scores.cs
 
 **Secondary result, Pilot B.** On one previously scored handset walk ([F122](F122.md), 83 matched windows), holding the center and average full width (3.442 m) constant, quality-based width allocation covered 17/83 versus 25/83 for constant width, with a higher (worse) mean interval score (105.78 vs. 101.11). Center MAE was unchanged at 6.358 m. This is an equal-budget test of the current width rule, kept separate from Pilot A and from the original field hypothesis. The unrestricted-width comparison answers a different question. Reproducible aggregates for both pilots: [F145](F145_EVIDENCE_SYNTHESIS.md).
 
-## 3. State the next discriminating ML result before seeing it
+## 4. Independent whole-walk mechanism test (prospective)
 
-**Pilot A is paused at the acquisition gap.** Reopen only on a genuinely new complete naturally handheld walk with a producer-bound or independently verified same-take timed reference and native phone position/acceleration, not on additional archive listings. Use the [owner-approved marginal admission amendment](../../scripts/pedroam_calibration/pilot_a_archival/protocol.txt): score an eligible pair even if only one context is represented; five per context is the floor for the planned descriptive within-walk context contrast, not the entry gate for marginal scores. Keep the readout, baselines, feature rules, context threshold and signed masking frozen. On matched windows, report Brier and log loss of coarse and rich forecasts against frozen prevalence and endpoint-speed probabilities; separately report paired rich-minus-coarse scores and signed probability revisions, with a documented timing sensitivity. A single physical walk remains one acquisition.
+**Pilot A is paused at the acquisition gap.** Reopen only on a genuinely new complete naturally handheld walk with a producer-bound or independently verified same-take timed reference and native phone position/acceleration, not on additional archive listings. Use the [owner-approved marginal admission amendment](../../scripts/pedroam_calibration/pilot_a_archival/protocol.txt): score an eligible pair even if only one context is represented; five per context is the floor for the planned descriptive within-walk context contrast, not the entry gate for marginal scores. Keep the readout, baselines, feature rules, context threshold and signed masking frozen. On the new walk, first test native versus count-matched foreign IMU using the [F149 frozen placebo protocol](F149_INDEPENDENT_PLACEBO_PROTOCOL.md). Separately report direct synchronized-minus-shifted scores, native/placebo versus coarse, and Brier and log scores relative to frozen prevalence and endpoint-speed probabilities. Report both directions and the corresponding denominators. [F149](F149.md) verified the software path on synthetic windows; zero newly admitted real walks have been scored. A single physical walk remains one acquisition.
 
 - Improvement from restoration with a remaining prevalence deficit locates a usable observation increment without recovering baseline-relative transfer skill.
 - A coarse win with little restoration change puts the forecast advantage before the intervention.
 - Gains on both axes, or on neither, are separate recorded outcomes. With one acquisition, each conclusion is specific to that walk.
 
-## 4. Return to the original field claim with a one-pair entry point
+## 5. Return to the original field claim with a one-pair entry point
 
 Existing Shanghai, Kuramae, and Guangzhou material documents route evidence at different levels; even verified street boundaries and walk duration are different measurements from a same-take location stream, inertial stream, and independent timed position near the query. **Field status: zero verified scored street-transfer pairs in the audited sources.** The field column is open, not a negative outcome. See [scientific admission review](../pmsd_scientific_admission_review.md).
 
 The next field result needs one dated qualifying street transfer, its actual exit/street/re-entry evidence and timed street endpoints, joinable native position and inertial streams, and an independent midpoint point or defensible bounded position reference from that same trip. Verify provenance and clock alignment without looking at model scores. Apply the frozen eligibility rules and score one supported equal-budget pair even if only one direction is supported. Keep the midpoint hidden from predictors in both arms. Report the two predictions, absolute center errors, widths, proper scores and whether each interval contains the target, or the ranges of these outcomes over an independently justified reference set. Those are outcomes for that pair; coverage rates and the original joint population test belong to replicated trips under the predeclared design. Neither a second city nor the Pilot A context floor is a condition for this descriptive first case.
 
-**Narrative order:** exact intervention → distinct observed ML outcomes → frozen test on a new acquisition → first field demonstration → replication and original joint hypothesis test. The results above cover the first two steps; the remaining steps are prospective.
+**Narrative order:** exact intervention → ordinary-walk raw/padded interval results → secondary mechanism controls → future independent natural walk and first field demonstration → replication and original joint hypothesis test.
 
 
-## 5. Direction check: what is useful while the evidence gates are open
+## 6. Next decisions and evidence boundaries
 
-The project has a tested ML **evaluation design**: vary the alignment of missing observations while matching budgets, keep simple comparators, and separate predictive skill from the causal input intervention on a frozen model. Its current empirical claim is about measured ordinary-walk/clock regimes, not a uniformly superior predictor. Put F146 and F147 alongside one another in the main ML results; show both signed mask directions and the matching clock denominator. Present the S8 independent-anchor evidence and Pilot B's constant-width comparator separately as mechanism and method-control evidence. Keep archive inventories and instrument-reconstruction attempts in admission notes rather than the main results.
-
-Figure 1 and its score table provide the corresponding claim-to-evidence view from the published aggregates alone. A mock peer review can now test whether this diagnostic and supporting evidence justify a manuscript contribution and identify the smallest decisive missing result. Do not use more archives with incomplete inputs, more seeds on old holdouts, or a more complex predictor to fill a missing independent replication. For a manuscript framed around a **new predictive method**, independent evidence against strong simple baselines is the required next result; the present record is a basis for a diagnostic/benchmark framing, with novelty relative to adjacent work still to be established. Preserve the separate field first-pair opportunity in section 4; it would ground applicability, whereas a second ordinary walk would address diagnostic transport. No protocol was amended and no new scoring was performed for this review.
+The diagnostic contribution being tested is the effect of missingness timing at a fixed observation budget and how calibration changes its interpretation. The interval comparison leads; Figure 1, the sham-restoration control, the S8 independent-anchor controls and Pilot B address different mechanisms or baselines. The useful next experiment is new admissible evidence, not more scores on the old holdouts. A future interval replication should include a frozen simple retained-position probabilistic comparator; this edit does not fit any method or change any rules. Field transfer and ordinary-walk mechanism evidence remain separate.
