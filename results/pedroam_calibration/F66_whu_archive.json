@@ -1,0 +1,238 @@
+{
+  "release": "https://github.com/curlyVero/WHU-Baidu-Dataset/releases/tag/v1.0.0",
+  "batches": {
+    "0804walk": {
+      "archive_bytes": 172303865,
+      "sha256": "81831c81fa78e712f986b25d19299f37137696a9395e8456e4f49f5b8f243166",
+      "collection_images": 1,
+      "sensor_logs": [
+        {
+          "sensor_log_index": 1,
+          "bytes": 205170644,
+          "row_types": {
+            "UncalMag": 148731,
+            "UncalAccel": 149891,
+            "Accel": 149891,
+            "UncalGyro": 149891,
+            "Gyro": 149891,
+            "Mag": 148730,
+            "Pressure": 118632,
+            "GameRotationVector": 149883,
+            "OrientationDeg": 149883,
+            "NMEA": 228519,
+            "Status": 279094,
+            "Raw": 140187,
+            "Agc": 23784,
+            "Nav": 18147,
+            "Fix": 2938
+          },
+          "fix_provider_counts": {
+            "gps": 2938
+          },
+          "native_nonmock_gps_fixes": 2938,
+          "native_finite_uncal_accel": 149891,
+          "embedded_logger_nmea_gga_fix_qualities": {
+            "0": 36,
+            "1": 2938
+          }
+        },
+        {
+          "sensor_log_index": 2,
+          "bytes": 446030920,
+          "row_types": {
+            "Mag": 297722,
+            "UncalMag": 297722,
+            "Accel": 601295,
+            "UncalAccel": 601295,
+            "Gyro": 609932,
+            "UncalGyro": 609932,
+            "GameRotationVector": 601294,
+            "OrientationDeg": 601294,
+            "NMEA": 130630,
+            "Status": 250491,
+            "Raw": 183794,
+            "Agc": 183794,
+            "Nav": 7341,
+            "Fix": 2922
+          },
+          "fix_provider_counts": {
+            "gps": 2922
+          },
+          "native_nonmock_gps_fixes": 2922,
+          "native_finite_uncal_accel": 601295,
+          "embedded_logger_nmea_gga_fix_qualities": {
+            "0": 55,
+            "1": 2922
+          }
+        },
+        {
+          "sensor_log_index": 3,
+          "bytes": 242728506,
+          "row_types": {
+            "Mag": 148656,
+            "UncalMag": 148656,
+            "Accel": 155632,
+            "UncalAccel": 155632,
+            "Gyro": 155632,
+            "GameRotationVector": 155632,
+            "OrientationDeg": 155632,
+            "UncalGyro": 155632,
+            "NMEA": 131650,
+            "Status": 344279,
+            "Raw": 284122,
+            "Agc": 14865,
+            "Nav": 29298,
+            "Fix": 2952
+          },
+          "fix_provider_counts": {
+            "gps": 2952
+          },
+          "native_nonmock_gps_fixes": 2952,
+          "native_finite_uncal_accel": 155632,
+          "embedded_logger_nmea_gga_fix_qualities": {
+            "0": 22,
+            "1": 67,
+            "2": 2882,
+            "3": 3
+          }
+        }
+      ],
+      "other_regular_members": 0,
+      "independently_identified_reference_members": 0
+    },
+    "0813walk": {
+      "archive_bytes": 94188892,
+      "sha256": "d839cc435ae722dfc0b9d6468f7215bf686e943464506dcc0229eb6ebe33f6b2",
+      "collection_images": 1,
+      "sensor_logs": [
+        {
+          "sensor_log_index": 1,
+          "bytes": 115083394,
+          "row_types": {
+            "Mag": 70993,
+            "UncalMag": 70993,
+            "Accel": 74343,
+            "UncalAccel": 74343,
+            "Gyro": 74342,
+            "GameRotationVector": 74342,
+            "OrientationDeg": 74342,
+            "UncalGyro": 74342,
+            "NMEA": 63363,
+            "Status": 164085,
+            "Raw": 131919,
+            "Agc": 7105,
+            "Fix": 1417,
+            "Nav": 14377
+          },
+          "fix_provider_counts": {
+            "gps": 1417
+          },
+          "native_nonmock_gps_fixes": 1417,
+          "native_finite_uncal_accel": 74343,
+          "embedded_logger_nmea_gga_fix_qualities": {
+            "0": 3,
+            "1": 181,
+            "3": 21,
+            "2": 1217
+          }
+        },
+        {
+          "sensor_log_index": 2,
+          "bytes": 214179807,
+          "row_types": {
+            "Accel": 284170,
+            "UncalAccel": 284169,
+            "Mag": 142238,
+            "UncalMag": 142238,
+            "Gyro": 291456,
+            "UncalGyro": 291455,
+            "GameRotationVector": 284169,
+            "OrientationDeg": 284169,
+            "NMEA": 61956,
+            "Status": 121341,
+            "Raw": 85742,
+            "Agc": 85742,
+            "Nav": 4870,
+            "Fix": 1376
+          },
+          "fix_provider_counts": {
+            "gps": 1376
+          },
+          "native_nonmock_gps_fixes": 1376,
+          "native_finite_uncal_accel": 284169,
+          "embedded_logger_nmea_gga_fix_qualities": {
+            "0": 46,
+            "1": 1376
+          }
+        },
+        {
+          "sensor_log_index": 3,
+          "bytes": 98357892,
+          "row_types": {
+            "UncalMag": 70943,
+            "UncalGyro": 71559,
+            "Gyro": 71559,
+            "UncalAccel": 71559,
+            "Accel": 71559,
+            "Mag": 70942,
+            "Pressure": 56675,
+            "GameRotationVector": 71552,
+            "OrientationDeg": 71552,
+            "NMEA": 107378,
+            "Status": 132461,
+            "Raw": 66801,
+            "Agc": 11344,
+            "Fix": 1417,
+            "Nav": 7569
+          },
+          "fix_provider_counts": {
+            "gps": 1417
+          },
+          "native_nonmock_gps_fixes": 1417,
+          "native_finite_uncal_accel": 71559,
+          "embedded_logger_nmea_gga_fix_qualities": {
+            "0": 3,
+            "1": 1417
+          }
+        },
+        {
+          "sensor_log_index": 4,
+          "bytes": 65791005,
+          "row_types": {
+            "ListenerRegistration": 6,
+            "Accel": 71501,
+            "UncalAccel": 71501,
+            "UncalGyro": 71501,
+            "Mag": 70577,
+            "UncalMag": 70576,
+            "Gyro": 71499,
+            "Pressure": 35287,
+            "GnssMeasurementsStatus": 1,
+            "GnssNavigationStatus": 1,
+            "GameRotationVector": 71494,
+            "OrientationDeg": 71494,
+            "Status": 49704,
+            "NMEA": 28899,
+            "Raw": 34965,
+            "Agc": 8365,
+            "Fix": 1362
+          },
+          "fix_provider_counts": {
+            "gps": 1362
+          },
+          "native_nonmock_gps_fixes": 1362,
+          "native_finite_uncal_accel": 71501,
+          "embedded_logger_nmea_gga_fix_qualities": {
+            "1": 1362
+          }
+        }
+      ],
+      "other_regular_members": 0,
+      "independently_identified_reference_members": 0
+    }
+  },
+  "logs_with_both_native_streams": 7,
+  "total_sensor_logs": 7,
+  "qualified_new_walks": 0,
+  "evidence_scope": "No independent rover reference or linked timing file in the verified release packs. Inline Android NMEA is a phone logger output."
+}
