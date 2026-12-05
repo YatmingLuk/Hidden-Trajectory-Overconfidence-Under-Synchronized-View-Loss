@@ -1,0 +1,105 @@
+{
+  "code_sha256": "ac89d38febeca34d9269958993ec0f7e33671c43ce4fa6d07978ce033694f92e",
+  "fit": {
+    "context_cut": 1.5144849474479147,
+    "endpoints": {
+      "coef": [
+        -0.5800695848077005,
+        -0.4462153276722412
+      ],
+      "mean": [
+        1.4425867135917765
+      ],
+      "sd": [
+        0.25615129696608124
+      ]
+    },
+    "fit_counts": {
+      "13": 5,
+      "24": 14,
+      "33": 9
+    },
+    "full": {
+      "coef": [
+        -0.6399701143310143,
+        -0.45136786697946285,
+        -0.0031369074813604216,
+        0.12520506167787104,
+        0.048536641472260035,
+        -0.34189754969331326,
+        0.0461785247496864,
+        0.4407194760562263,
+        0.02168257823882916,
+        -0.05078022189377026,
+        0.021682578238829086
+      ],
+      "mean": [
+        1.4425867135917763,
+        -0.043967503833145835,
+        0.2993203837563542,
+        6.472391340929164,
+        1.9325440478535314,
+        6.472502230691478,
+        2.0342349268226734,
+        3.1860823287410174,
+        1.311122260992911,
+        0.6666666666666666
+      ],
+      "sd": [
+        0.25615129696608113,
+        1.4391352192262739,
+        1.25037318348019,
+        0.09107252874600452,
+        0.4767675855512062,
+        0.09106198153692982,
+        0.34208158366484104,
+        2.2529004200713985,
+        1.0276865283165564,
+        0.4714045207910315
+      ]
+    },
+    "prevalence": 0.3708994708994709
+  },
+  "holdout_hashes": {
+    "dataset_forest_area/dataset_13/Google Pixel 9 Pro/gnss_log_2026_09_22_14_34_26.txt": "c26cd42b0c7a4e1ff61bafa1ca002bb7cff79b4a2c7991c15ac98e63da8a3295",
+    "dataset_forest_area/dataset_13/RTK_points.txt": "5993a793c6873bbfcec16e38966e32086248170675ba5fd997b5a4f3a966dd19"
+  },
+  "metadata": {
+    "clock": "Vienna_civil_local_time",
+    "n_fixed": 497,
+    "n_imu": 82511,
+    "n_phone": 816,
+    "n_ref": 817,
+    "overlap": {
+      "Vienna_civil_local_time": [
+        810,
+        811
+      ],
+      "literal_CET_UTC_plus_1": [
+        0,
+        0
+      ]
+    }
+  },
+  "native_support": {
+    "candidate": 32,
+    "eligible": 9,
+    "no_fixed_rtk_bracket": 14,
+    "no_mirrored_pair": 1,
+    "short_chord": 8
+  },
+  "private_forecast_lock_sha256": "9196eb545b720bb748efa5480587d588d1901130e6b6eecc35246afe697c1013",
+  "protocol_sha256": "d334f40521f38bfb59ac8366c6be654e65a7c1630ea8d3983031166bb8d49ddf",
+  "source_files": {
+    "collected_data/15_01_2026/dataset_33/Pixel_7pro/gnss_log_2026_01_15_14_18_36.txt": "0c8e42b5334b9be49f973bb85325350db7a7bc443164e2eca6599a769377fa37",
+    "collected_data/15_01_2026/dataset_33/description33.txt": "0b9c0cbc34667fc9c26e787b54293dfc45e3a9d1e894348979e5717f8a530003",
+    "collected_data/15_01_2026/dataset_33/rover_trajectory_data/dataset_33_trajectory.txt": "d82b66d769f572c95e1dbca9ce60baeadcdfbba4ccdd10c1baa4bf5f55de4920",
+    "collected_data/16_12_2025/dataset_13/Pixel_7pro/gnss_log_2025_12_16_14_21_58.txt": "d017ec0c2c9380e4725ea42caf8ebedfeb3dc9b1aed3f7e434417ebd34464520",
+    "collected_data/16_12_2025/dataset_13/description13.txt": "db757cc36052276d92eba52f8c2ea6b3c2ee6ba553e2c420ffe138dc12fe257a",
+    "collected_data/16_12_2025/dataset_13/rover_trajectory_data/dataset_13_trajectory.txt": "61ce3d72ec1c4cc56b07d8cd5a8a341028777003d3957172d5516be8bc449bff",
+    "collected_data/18_12_2025/dataset_24/Pixel_7pro/gnss_log_2025_12_18_15_07_23.txt": "e9a7cc50df29df234b66c5cad2c2e782a2c74e1f70bb59d1018f3b3e0fc08496",
+    "collected_data/18_12_2025/dataset_24/description24.txt": "2c9511698c1dcca40a99a0cec1d8825131372d352bb9636912200e3c99205919",
+    "collected_data/18_12_2025/dataset_24/rover_trajectory_data/dataset_24_trajectory.txt": "e720b60b79fa051b86aa96e0914808df69ad3cdc66063cebe01808903fc2b688"
+  },
+  "test_reference_coordinates_read": false
+}

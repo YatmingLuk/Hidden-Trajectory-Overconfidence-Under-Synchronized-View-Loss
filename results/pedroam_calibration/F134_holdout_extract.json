@@ -1,0 +1,17 @@
+{
+  "downloaded_bytes": 16934067,
+  "member_checks": [
+    {
+      "path": "dataset_forest_area/dataset_13/Google Pixel 9 Pro/gnss_log_2026_09_22_14_34_26.txt",
+      "bytes": 76557757,
+      "crc32": "5ff98547",
+      "sha256": "c26cd42b0c7a4e1ff61bafa1ca002bb7cff79b4a2c7991c15ac98e63da8a3295"
+    },
+    {
+      "path": "dataset_forest_area/dataset_13/RTK_points.txt",
+      "bytes": 127321,
+      "crc32": "3d4e2744",
+      "sha256": "5993a793c6873bbfcec16e38966e32086248170675ba5fd997b5a4f3a966dd19"
+    }
+  ]
+}

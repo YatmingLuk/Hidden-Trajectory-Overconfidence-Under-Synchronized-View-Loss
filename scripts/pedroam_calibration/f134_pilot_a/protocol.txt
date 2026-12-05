@@ -1,0 +1,30 @@
+F134A: prospective independent acquisition replay, locked before reference-coordinate scoring
+- Restore approved Pilot A, not Pilot B or NavWareSet.
+- Train F116 ridge-logistic event readout on the three already named April-release
+  Vienna winter source walks 13/24/33, equal mass per whole acquisition; retain
+  penalty .025, original A/B inputs, selected minimum-magnitude mirrored shifts,
+  source-fit median endpoint speed contexts, and event at/behind the chord's
+  constant-speed midpoint. One chosen event, not a full CDF.
+- Maintain two simple comparators for the same binary event: source-only
+  prevalence (constant across arms) and endpoint-speed-only ridge logistic with
+  the same fit set and penalty. Use proper Brier and logarithmic score.
+- Select unscored November forest dataset_13, one Pixel 9 Pro and the paired
+  RTK member; largest forest RTK text member in inventory among the previously
+  unscored candidates. It is a physically distinct date/collection relative
+  to the winter source, a mounted instrumented walk, not natural handheld.
+  Do not use F116 forest_09 or any prior outcomes for choices. Participant
+  overlap is unknown; no generalization by participant is claimed.
+- Fixed nonoverlapping 24s windows at 1Hz, 10-cell gaps, first start integer
+  second covering the joint span plus 30 seconds (the existing F116 forest
+  convention). GPS endpoints use 550ms and chord >=2m. Require A/B sampled
+  in the query cell before masking, fixed RTK bracket <=1.25s, and 2 mirrored
+  B offsets; take the smallest absolute mirrored pair. Use matching budgets
+  in the two rich arms; coarse is the union mask, not an equal-budget arm.
+- Freeze training hashes, trial member hashes, mask/window set and all
+  probabilities before parsing any held-out RTK coordinates. Test local
+  civil clock vs literal UTC+01 by epoch overlap only. Use the original
+  frame sanity on unadjusted coordinates after opening, no test fitting.
+- Report grouped revision, Brier and log scores for each sign/arm and
+  source-fit contexts; keep empty context rows visible. Source equal-walk
+  summaries and one new held-out recording stay separate. No window-level
+  significance inference or transport claim from a one-recording result.
